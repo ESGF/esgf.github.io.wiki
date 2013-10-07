@@ -193,5 +193,5 @@ Park)
 
 * * *
 
-![doe_logo_transparent.png](http://esgf.org/media/images/wiki/ESGF_Index) ESGF
+![doe_logo_transparent.png](http://esgf.org/media/images/wiki/DOE-logo.png) ESGF
 is sponsored by the U.S. Department of Energy
