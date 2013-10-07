@@ -144,7 +144,7 @@ TDS if you do.
     
         sed -e 's#cmip5\.#lucid.#' -e 's#IPCC5#LUCID#' -e 's#CMIP5#LUCID#' -i /usr/local/cdat/lib/python2.6/site-packages/esgcet-2.8.5-py2.6.egg/esgcet/config/lucid_handler.py
 
-  * I have published the GeoMIP data followed as the steps show in [ http://esgf.org/wiki/ESGF_Node/LUCIDexample ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|LUCIDexample.md) , used "geomip" instead of lucid, and "GeoMIP" instead of "LUCID". But there is a point must be careful, at the 8th step, after "sed" the geomip_handler.py as:  sed -e 's#cmip5\\.#geomip.#' -e 's#IPCC5#GeoMIP#' -e 's#CMIP5#GeoMIP#' -i /usr/local/cdat/lib/python2.6/site-packages/esgcet-2.8.5-py2.6.egg/esgcet/config/geomip_handler.py  We need to change "result = (project_id[:5]=="GeoMIP")" to "result = (project_id[:6]=="GeoMIP")" in line 144 of geomip_handler.py file. If not, there would be error info "project_id must be GeoMIP" when publishing the GeoMIP data with "--project geomip". That's because the result of project_id[:5] is "GeoMI" but not "GeoMIP". 
+  * I have published the GeoMIP data followed as the steps show in [ http://esgf.org/wiki/ESGF_Node/LUCIDexample ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|LUCIDexample.md) , used "geomip" instead of lucid, and "GeoMIP" instead of "LUCID". But there is a point must be careful, at the 8th step, after "sed" the geomip_handler.py as:  sed -e 's#cmip5\\.#geomip.#' -e 's#IPCC5#GeoMIP#' -e 's#CMIP5#GeoMIP#' -i /usr/local/cdat/lib/python2.6/site-packages/esgcet-2.8.5-py2.6.egg/esgcet/config/geomip_handler.py  We need to change "result = (project_id[:5]=="GeoMIP")" to "result = (project_id[:6]=="GeoMIP")" in line 144 of geomip_handler.py file. If not, there would be error info "project_id must be GeoMIP" when publishing the GeoMIP data with "--project geomip". That's because the result of project_id[:5] is "GeoMI" but not "GeoMIP". 
 
 Regards,
 
@@ -187,8 +187,8 @@ Qizhong Wu  2012/04/16
         esgpublish --map test.dataset.map --project lucid -i lucid.esg.ini --publish
 
 The configuration is very tricky, so check the [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|FAQ.md) and the [
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md) and the [
 Publisher
-](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|Publisher.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher.md)
 documentation if anything fails.
 

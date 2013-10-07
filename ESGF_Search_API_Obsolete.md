@@ -374,7 +374,7 @@ returned:
 
 ##  References
 
-  * [ ESGF Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_CV.md)
+  * [ ESGF Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV.md)
 
-  * [ ESGF Search REST API ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_REST_API.md)
+  * [ ESGF Search REST API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API.md)
 

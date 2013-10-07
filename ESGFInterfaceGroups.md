@@ -35,57 +35,57 @@ and/or contact the group lead.
 
 ** Priority **
 
-[ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|RegistryGroup.md)
+[ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|RegistryGroup.md)
 
 Gavin
 
 High
 
-[ Search Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGroup
-s|SearchGroup.md)
+[ Search Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGrou
+ps|SearchGroup.md)
 
 Luca
 
 High
 
-[ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|SecurityGroup.md)
+[ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|SecurityGroup.md)
 
 Rachana
 
 High
 
-[ Threeds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/SGF
-InterfaceGroups|ThreddsGroup.md)
+[ Threeds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/ESG
+FInterfaceGroups|ThreddsGroup.md)
 
 Bob
 
 High
 
 [ Information Architecture (Data Model) Group ](https://github.com/ESGF/esgf.g
-ithub.io/wiki/SGFInterfaceGroups|InformationArchitecture.md)
+ithub.io/wiki/ESGFInterfaceGroups|InformationArchitecture.md)
 
 Stephen
 
 Lower
 
-[ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|MetadataGroup.md)
+[ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|MetadataGroup.md)
 
 Mark
 
 Lower
 
 [ QC / DOI Group
-](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGroups|QCGroup.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|QCGroup.md)
 
 Martina
 
 Lower
 
-[ Notification Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfac
-eGroups|NotificationGroup.md)
+[ Notification Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfa
+ceGroups|NotificationGroup.md)
 
 Gavin
 
@@ -93,7 +93,7 @@ Lower
 
 (note: group pages are initially empty, see below for suggested tasks)
 
-_ See the [ roadmap ](https://github.com/ESGF/esgf.github.io/wiki/oadMap.md)
+_ See the [ roadmap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md)
 page for specific activities taking place and their POCs (point of contacts) _
 
 #  1\. High Priority Interfaces
@@ -109,22 +109,22 @@ Lead
 
     
 
-[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/avin.md)
+[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md)
 
 Interested Parties
 
     
 
 Nate, Phil, [ Luca
-](https://github.com/ESGF/esgf.github.io/wiki/ucaCinquini.md) , Feiyi, Rick,
+](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini.md) , Feiyi, Rick,
 Neill
 
 Page
 
     
 
-[ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|RegistryGroup.md)
+[ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|RegistryGroup.md)
 
 The registry is a concept that spans both P2P and Gateway architectures and is
 therefore vital to establishing a migration path to the P2P system. It is also
@@ -144,7 +144,7 @@ Lead
 
     
 
-[ Luca ](https://github.com/ESGF/esgf.github.io/wiki/ucaCinquini.md)
+[ Luca ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini.md)
 
 Interested Parties
 
@@ -153,8 +153,8 @@ Page
 
     
 
-[ Search Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGroup
-s|SearchGroup.md)
+[ Search Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGrou
+ps|SearchGroup.md)
 
 Until recently faceted search has been embedded in the Gateway UI. There is
 now 2 independend implementations of faceted search: Gateway and P2P. Also
@@ -183,14 +183,14 @@ Interested Parties
     
 
 Phil, Luca, Nate, [ Gavin
-](https://github.com/ESGF/esgf.github.io/wiki/avin.md) , Neill
+](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md) , Neill
 
 Page
 
     
 
-[ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|SecurityGroup.md)
+[ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|SecurityGroup.md)
 
 A security interface control document already exists but needs extending to
 cover some features required for the P2P development that are currently only
@@ -205,8 +205,8 @@ Lead
 
     
 
-[ Roland ](https://github.com/ESGF/esgf.github.io/wiki/olandSchweitzer.md) & [
-Bob ](https://github.com/ESGF/esgf.github.io/wiki/rach1.md)
+[ Roland ](https://github.com/ESGF/esgf.github.io/wiki/RolandSchweitzer.md) &
+[ Bob ](https://github.com/ESGF/esgf.github.io/wiki/drach1.md)
 
 Interested Parties
 
@@ -215,8 +215,8 @@ Page
 
     
 
-[ Thredds Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGrou
-ps|ThreddsGroup.md)
+[ Thredds Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGro
+ups|ThreddsGroup.md)
 
 THREDDS XML is a flexible XML schema with many features that are not used in
 ESGF. It is not clear whether these features are compatible with ESGF
@@ -264,14 +264,14 @@ Interested Parties
     
 
 Luca, Sebastian, [ Gavin
-](https://github.com/ESGF/esgf.github.io/wiki/avin.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md)
 
 Page
 
     
 
 [ Information Architecture Group ](https://github.com/ESGF/esgf.github.io/wiki
-/SGFInterfaceGroups|InformationArchitecture.md)
+/ESGFInterfaceGroups|InformationArchitecture.md)
 
 What is an ESGF dataset? How do they relate to data files? What's the
 difference between a dataset it's location (given it may be in many places at
@@ -291,8 +291,8 @@ Interested Parties
 
      Nate, Stephen Pascoe, Charlotte Pascoe?, Luca, Cecelia, Sylvia, Sebastian 
 
-Page: [ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterf
-aceGroups|MetadataGroup.md)
+Page: [ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInter
+faceGroups|MetadataGroup.md)
 
 Display of Metafor CIM metadata and it's association with ESGF datasets is an
 important requirement for CMIP5 and presently there is no alternative to the
@@ -313,7 +313,7 @@ Page
     
 
 [ QC Group
-](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGroups|QCGroup.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|QCGroup.md)
 
 Good documentation exists on Quality Control for CMIP5. It would be useful to
 generalise this to other data activities such as observations and CORDEX and
@@ -329,26 +329,26 @@ Lead
 
     
 
-[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/avin.md)
+[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md)
 
 Interested Parties
 
     
 
-[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/avin.md) ,
+[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md) ,
 
 Page
 
     
 
-[ NotificationGroup ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterface
-Groups|NotificationGroup.md)
+[ NotificationGroup ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfac
+eGroups|NotificationGroup.md)
 
 The notification and metrics system should be documented at some point.
 
 * * *
 
 Please also see the [ RoadMap
-](https://github.com/ESGF/esgf.github.io/wiki/oadMap.md) page for more status
+](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md) page for more status
 on the implementations of the interfaces we have come up with.
 

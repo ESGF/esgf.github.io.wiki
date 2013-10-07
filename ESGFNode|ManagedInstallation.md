@@ -42,7 +42,7 @@ include:
 
   1. The ESGF node-manager component for metrics and logging 
   2. P2P services like search, web-frontend, LAS 
-  3. Security services provided by an ESGF Gateway: [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) and ESGF [ AuthorizationService ](https://github.com/ESGF/esgf.github.io/wiki/uthorizationService.md)
+  3. Security services provided by an ESGF Gateway: [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) and ESGF [ AuthorizationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorizationService.md)
 
   4. GridFTP 
 
@@ -62,7 +62,7 @@ The installation divides into 3 parts.
 
     
 
-  * The final step is to configure ESGF security. This requires configuration changes to several other components and the deployment of the [ OpenidRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/penidRelyingParty.md) webapp which allows users to download secured data via a browser by supplying their OpenID. The ESGF Security filters filter HTTP requests to TDS and calls an external [ AuthorsationService ](https://github.com/ESGF/esgf.github.io/wiki/uthorsationService.md) (usually situated at a Gateay) to determine whether the request is allowed. 
+  * The final step is to configure ESGF security. This requires configuration changes to several other components and the deployment of the [ OpenidRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty.md) webapp which allows users to download secured data via a browser by supplying their OpenID. The ESGF Security filters filter HTTP requests to TDS and calls an external [ AuthorsationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorsationService.md) (usually situated at a Gateay) to determine whether the request is allowed. 
 
 ##  Prerequisites
 
@@ -363,7 +363,7 @@ servlet:
 ** TODO: details on each item below **
 
   1. Install TDS security filters 
-  2. Install [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/yProxyClient.md)
+  2. Install [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient.md)
 
 ##  References
 

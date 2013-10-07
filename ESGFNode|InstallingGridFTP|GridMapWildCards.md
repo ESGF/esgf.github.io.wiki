@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallingGridFTP|GridMapWildCards.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP|GridMapWildCards.md)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 ##  Enabling Wildcards in the Gridmap File

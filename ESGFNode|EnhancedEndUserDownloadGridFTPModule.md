@@ -16,11 +16,11 @@ Contents
 
 ##  Enhanced End-User Downloading with the new GridFTP Callout Module
 
-This [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/in|view|ESGProjec
-t|InstallingGridFTP.md) callout module is an improved security model version
+This [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProje
+ct|InstallingGridFTP.md) callout module is an improved security model version
 of the [ GridFTP Token Authorization callout module ](https://github.com/ESGF/
-esgf.github.io/wiki/in|view|ESGProject|GridFTPServerWithTokenAuthorizationModu
-leConfig.md) . It primarily allows end user downloads from the ESG Datanodes
+esgf.github.io/wiki/bin|view|ESGProject|GridFTPServerWithTokenAuthorizationMod
+uleConfig.md) . It primarily allows end user downloads from the ESG Datanodes
 and communicates with an Authorization Service for transfer decisions. This
 page documents how to install and configure it for this.
 
@@ -32,17 +32,17 @@ For anything on the page to work, the Globus GridFTP server must be installed
 on your system! For documentation on installing the GridFTP server, please
 consult this page:
 
-  * [ Installing GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallingGridFTP.md)
+  * [ Installing GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md)
 
 If GridFTP is already installed, it is still ** required ** that the GridFTP
 server be upgraded to at least version 3.24. If you're unsure if you have that
 version, please upgrade by following the simple upgrade instructions here:
 
-  * [ Upgrading GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallingGridFTP.md)
+  * [ Upgrading GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md)
 
 ** NOTE ** : This module also ** requires ** the libglobus_adq C library, so it's a pre-requisite that you follow the instructions at the following page BEFORE attempting anything on this page: 
 
-  * [ SAML Authz Client Instructions ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|SAMLAuthzClientInstructions.md)
+  * [ SAML Authz Client Instructions ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|SAMLAuthzClientInstructions.md)
 
 You will also need to know where the "libglobus_adq" directory is located,
 since this project refers to it.
@@ -110,7 +110,7 @@ contacted.
 
 This Authorization Service will be contacted by the Module and passed the
 OpenID of the user (pulled by GridFTP from the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) certificate the user
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) certificate the user
 was issued), along with the operation type (i.e. "read") and file name. The
 result of the Authorization service will determine if the user is able to
 transfer the file or not.
@@ -236,7 +236,7 @@ following environment variables BEFORE starting the GridFTP server:
 Finally, these instructions need to be followed for enabling wildcards in the
 GridMap file:
 
-  * [ Grid Map Wild cards ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallingGridFTP|GridMapWildCards.md)
+  * [ Grid Map Wild cards ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP|GridMapWildCards.md)
 
 After this, starting the GridFTP server should be possible using the properly
 configured ESG SAML callout module!
@@ -258,7 +258,7 @@ And if you want GridFTP logging enabled, use something like this:
 ###  Troubleshooting the GridFTP server startup
 
 If you see an error starting [ GridFTP ](https://github.com/ESGF/esgf.github.i
-o/wiki/mip5DataNode|InstallingGridFTP.md) similar to this:
+o/wiki/Cmip5DataNode|InstallingGridFTP.md) similar to this:
 
     
     
@@ -323,7 +323,7 @@ case it looks like "//PATH/TO/FILE", and yet it should look like
 "gsiftp://HOSTNAME:PORT//PATH/TO/FILE". This error is usually solved by making
 sure that your GridFTP server is upgraded to a later version. Please see the
 following page to upgrade your [ GridFTP
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallingGridFTP.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md)
 server
 
 ESGF_Wiki: ESGFNode/EnhancedEndUserDownloadGridFTPModule (last edited

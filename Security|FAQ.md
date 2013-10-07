@@ -109,9 +109,9 @@ ESG is ` keystore-tomcat ` .
 The ** trustore ** , on the contrary, holds certificates for client
 authentication. These are used to guarantee the server that clients are those
 _ trusted _ . While relying on [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) , the trustore must
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) , the trustore must
 contain at least one certificate from the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) certificate chain.
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) certificate chain.
 Normally this is a common CA or the server generated SimpleCA. This way the
 server knows the client is to be trusted. The typical file name in ESG is `
 jssecacerts ` .
@@ -183,7 +183,7 @@ project.
     
         cat hostcert.pem CA1.pem CA2.pem ... > cert.bundle
 
-  3. Create an empty keystore as mentioned in [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/ecurity|FAQ.md)
+  3. Create an empty keystore as mentioned in [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md)
 
   4. Use the extkeytool to import the certificate chain and key into the trustore. 
     
@@ -512,7 +512,7 @@ is compliant with the target CA.
 Also, you will be prompted for the CA password when you issue this command to
 sign a certificate. If you're running Globus Simple CA and do not remember the
 CA password, it is available in your [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) configuration file _
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) configuration file _
 /etc/myproxy-server.config _ .
 
 ####  Step 4: Get the signed Certificate back from the CA
@@ -540,7 +540,7 @@ certificate and the key in two separate steps as follows:
 
 The next step is to create a new keystore and load it up with this new
 certificate/key pair. If you do not have [ ImportKey
-](https://github.com/ESGF/esgf.github.io/wiki/mportKey.md) already on your
+](https://github.com/ESGF/esgf.github.io/wiki/ImportKey.md) already on your
 system, you can download it from here:
 
 [ http://www.agentbob.info/agentbob/79-AB.html
@@ -561,7 +561,7 @@ input:
     java ImportKey NEW-KEY.der NEW-CERT-signed.der
 
 This creates a new keystore located at ${HOME}/keystore. [ ImportKey
-](https://github.com/ESGF/esgf.github.io/wiki/mportKey.md) and the default
+](https://github.com/ESGF/esgf.github.io/wiki/ImportKey.md) and the default
 alias is "importkey" and the default keystore password is "importkey".
 
 ####  Step 7: Rename and reset the keystore password(s)
@@ -602,7 +602,7 @@ Now that we have a new certificate generated and a shiny new keystore for our
 node, we need to import the certificate into our truststore. In ESG, a
 datanode or P2P node needs to trust itself for proper ORP ( [
 OpenIdRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/penIdRelyingParty.md) )
+](https://github.com/ESGF/esgf.github.io/wiki/OpenIdRelyingParty.md) )
 interactions with TDS (Thredds) and/or other local Java web services.
 Importing the certificate to our truststore is easy:
 
@@ -760,7 +760,7 @@ found). Check the Gateway DB to see it's there.
 ##  gridFTP
 
 That's a Datanode specific issue, check it here: [ Data Node FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md)
 
 ##  Others
 
@@ -781,8 +781,8 @@ other means valid certificate. Just something to consider.
 
 For other security issues which could be derived from either the Gateway or
 the Data-node refer to the [ Gateway FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/mip5Gateway|FAQ.md) (especially
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) (especially
 for publication problems) or the [ ESGF Node FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) (especially for
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) (especially for
 gridFTP problems).
 

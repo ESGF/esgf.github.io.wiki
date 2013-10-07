@@ -185,7 +185,7 @@ Search in all page revisions
 
 You can use regular expressions and other search modifiers (see [
 HelpOnSearching
-](https://github.com/ESGF/esgf.github.io/wiki/elpOnSearching.md) ), e.g. :
+](https://github.com/ESGF/esgf.github.io/wiki/HelpOnSearching.md) ), e.g. :
 
 ` regex:seriali[sz]e `
 
@@ -194,23 +194,23 @@ here:
 
   * If you like to browse manually, good starting points to explore a wiki are: 
 
-  * [ RecentChanges ](https://github.com/ESGF/esgf.github.io/wiki/ecentChanges.md) : see where people are currently working 
+  * [ RecentChanges ](https://github.com/ESGF/esgf.github.io/wiki/RecentChanges.md) : see where people are currently working 
 
-  * [ TitleIndex ](https://github.com/ESGF/esgf.github.io/wiki/itleIndex.md) : a list of all pages in the wiki 
+  * [ TitleIndex ](https://github.com/ESGF/esgf.github.io/wiki/TitleIndex.md) : a list of all pages in the wiki 
 
-  * [ WordIndex ](https://github.com/ESGF/esgf.github.io/wiki/ordIndex.md) : a list of all words that are part of page title (thus, a list of the concepts in a wiki) 
+  * [ WordIndex ](https://github.com/ESGF/esgf.github.io/wiki/WordIndex.md) : a list of all words that are part of page title (thus, a list of the concepts in a wiki) 
 
-  * [ WantedPages ](https://github.com/ESGF/esgf.github.io/wiki/antedPages.md) : a list of linked, but not existing pages 
+  * [ WantedPages ](https://github.com/ESGF/esgf.github.io/wiki/WantedPages.md) : a list of linked, but not existing pages 
 
-  * [ OrphanedPages ](https://github.com/ESGF/esgf.github.io/wiki/rphanedPages.md) : a list of existing, but not linked pages 
+  * [ OrphanedPages ](https://github.com/ESGF/esgf.github.io/wiki/OrphanedPages.md) : a list of existing, but not linked pages 
 
-  * [ AbandonedPages ](https://github.com/ESGF/esgf.github.io/wiki/bandonedPages.md) : a list of pages that have seen no changes for long 
+  * [ AbandonedPages ](https://github.com/ESGF/esgf.github.io/wiki/AbandonedPages.md) : a list of pages that have seen no changes for long 
 
-  * [ RandomPage ](https://github.com/ESGF/esgf.github.io/wiki/andomPage.md) : some random pages 
+  * [ RandomPage ](https://github.com/ESGF/esgf.github.io/wiki/RandomPage.md) : some random pages 
 
-  * [ PageSize ](https://github.com/ESGF/esgf.github.io/wiki/ageSize.md) : size statistics 
+  * [ PageSize ](https://github.com/ESGF/esgf.github.io/wiki/PageSize.md) : size statistics 
 
-  * [ PageHits ](https://github.com/ESGF/esgf.github.io/wiki/ageHits.md) : hit statistics 
+  * [ PageHits ](https://github.com/ESGF/esgf.github.io/wiki/PageHits.md) : hit statistics 
 
 You can navigate to other wiki pages related to the current page by selecting
 these actions, available through the dropdown lists in the edit bars at the

@@ -89,7 +89,7 @@ development. The dress code is casual, check the [ weather
   * Thursday - December 1st 
     * AM 9am - 12pm: ** The Future of ESGF **
 
-      * Basic [ Road Map ](https://github.com/ESGF/esgf.github.io/wiki/oadMap.md) Sketch... 
+      * Basic [ Road Map ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md) Sketch... 
 
       * Facilitated discussion with everyone for what they would like to see in ESGF P2P's future releases 
         * Ontologies and provenance (Dean) 
@@ -113,7 +113,7 @@ development. The dress code is casual, check the [ weather
     * GPG 
 
 For installation be sure your VM has the [ requisite software
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md)
 
 * * *
 
@@ -131,7 +131,7 @@ See you at next year's ESGF P2P F2F 2012!
 (please look over the website and these resources in preparation for this
 meeting)
 
-  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Index.md) . 
+  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md) . 
 
   * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/.md)
 

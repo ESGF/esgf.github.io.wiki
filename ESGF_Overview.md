@@ -21,7 +21,7 @@ holdings and services, trust each other for registering users and establishing
 access control decisions. The net result is that a user can use a web browser
 or rich desktop client, connect to any Node, and seamlessly find and access
 data throughout the federation.  (see [ ESGF Architecture
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Architecture.md) for more
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Architecture.md) for more
 details.)
 
 ![ESGF Architecture
@@ -32,7 +32,7 @@ multiple applications and servers, either developed by some of the ESGF
 partners, or freely available from the community. The ESGF software
 development methodology is based on the principle of ** modularity ** , **
 open source ** and ** open development ** . (see the [ ESGF_Manifesto
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Manifesto.md) for more
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Manifesto.md) for more
 details.)
 
 ##  The ESGF Collaboration

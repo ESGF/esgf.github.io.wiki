@@ -15,9 +15,9 @@
     * web-fe Help tab 
     * updated FAQs 
     * linking help information with PURLs 
-    * linking to [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/elpDesk.md)
+    * linking to [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk.md)
 
-  * Replication software [ replication_software_usage.html ](https://github.com/ESGF/esgf.github.io/wiki/sgfCmip5Meetings.md)
+  * Replication software [ replication_software_usage.html ](https://github.com/ESGF/esgf.github.io/wiki/EsgfCmip5Meetings.md)
 
 For future telcos:
 
@@ -36,51 +36,51 @@ otherwise.
 
 #  Previous Meetings
 
-  * [ ESGFCmip5Meetings/20120807 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20120807.md)
+  * [ ESGFCmip5Meetings/20120807 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120807.md)
 
-  * [ ESGFCmip5Meetings/20120724 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20120724.md)
+  * [ ESGFCmip5Meetings/20120724 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120724.md)
 
-  * [ ESGFCmip5Meetings/20120508 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20120508.md)
+  * [ ESGFCmip5Meetings/20120508 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120508.md)
 
-  * [ ESGFCmip5Meetings/20120320 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20120320.md)
+  * [ ESGFCmip5Meetings/20120320 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120320.md)
 
-  * [ ESGFCmip5Meetings/20120207 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20120207.md)
+  * [ ESGFCmip5Meetings/20120207 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120207.md)
 
-  * [ ESGFCmip5Meetings/20122410 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20122410.md) (p2p demo) 
+  * [ ESGFCmip5Meetings/20122410 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20122410.md) (p2p demo) 
 
-  * [ ESGFCmip5Meetings/20120110 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20120110.md)
+  * [ ESGFCmip5Meetings/20120110 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120110.md)
 
-  * [ ESGFCmip5Meetings/20111115 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20111115.md)
+  * [ ESGFCmip5Meetings/20111115 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111115.md)
 
-  * [ ESGFCmip5Meetings/20111101 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20111101.md)
+  * [ ESGFCmip5Meetings/20111101 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111101.md)
 
-  * [ ESGFCmip5Meetings/20111025 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20111025.md)
+  * [ ESGFCmip5Meetings/20111025 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111025.md)
 
-  * [ ESGFCmip5Meetings/20111018 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20111018.md)
+  * [ ESGFCmip5Meetings/20111018 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018.md)
 
-  * [ ESGFCmip5Meetings/20111018_QC ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20111018_QC.md) ( [ also here ](https://github.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5-qc|wiki|ESGFCmip5Meetings_20111018QC.md) ) 
+  * [ ESGFCmip5Meetings/20111018_QC ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018_QC.md) ( [ also here ](https://github.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5-qc|wiki|ESGFCmip5Meetings_20111018QC.md) ) 
 
-  * [ ESGFCmip5Meetings/20111005 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20111005.md)
+  * [ ESGFCmip5Meetings/20111005 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111005.md)
 
-  * [ ESGFCmip5Meetings/20110929 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110929.md)
+  * [ ESGFCmip5Meetings/20110929 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110929.md)
 
-  * [ ESGFCmip5Meetings/20110808 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110808.md)
+  * [ ESGFCmip5Meetings/20110808 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110808.md)
 
-  * [ ESGFCmip5Meetings/20110726 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110726.md)
+  * [ ESGFCmip5Meetings/20110726 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110726.md)
 
-  * [ ESGFCmip5Meetings/20110719 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110719.md)
+  * [ ESGFCmip5Meetings/20110719 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110719.md)
 
-  * [ ESGFCmip5Meetings/20110621 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110621.md)
+  * [ ESGFCmip5Meetings/20110621 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110621.md)
 
-  * [ ESGFCmip5Meetings/20110614 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110614.md)
+  * [ ESGFCmip5Meetings/20110614 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110614.md)
 
-  * [ ESGFCmip5Meetings/20110607 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110607.md)
+  * [ ESGFCmip5Meetings/20110607 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110607.md)
 
-  * [ ESGFCmip5Meetings/20110531 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110531.md)
+  * [ ESGFCmip5Meetings/20110531 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110531.md)
 
-  * [ ESGFCmip5Meetings/20110524 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110524.md)
+  * [ ESGFCmip5Meetings/20110524 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110524.md)
 
-  * [ ESGFCmip5Meetings/20110517 ](https://github.com/ESGF/esgf.github.io/wiki/SGFCmip5Meetings|20110517.md)
+  * [ ESGFCmip5Meetings/20110517 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110517.md)
 
 A historical record of earlier meetings is available on the [ GO-ESSP CMIP5
 Wiki Page ](https://github.com/ESGF/esgf.github.io/wiki/|go-

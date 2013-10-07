@@ -4,7 +4,7 @@
 updated anymore since some Gateways are not providing the required
 information.  
 You might try [ Cmip5Status/P2PArchiveView
-](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|P2PArchiveView.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md)
 though be warned it's not finished and might contain errors. **
 
 This data reflects the current state of the archive extracted by an automated

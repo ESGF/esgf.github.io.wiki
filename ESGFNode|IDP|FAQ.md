@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|FAQ.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 Contents
@@ -91,7 +91,7 @@ tomcat.tomcat ` . Try the following:
 Be sure to also check out this section if your answer is not resolved here:
 
 [ General FAQ MyProxy section
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) (client-side)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) (client-side)
 
 ##  Where is the Myproxy-server start script located?
 
@@ -198,7 +198,7 @@ Make sure your firewall has the port open. From the node try:
     telnet <your.gateway.host.domain>  7512
 
 _ Note: Change 7512 to the appropriate [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) port if you are not
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) port if you are not
 using the default one. _
 
 An ` Unable&#160;to&#160;connect ` will signal a problem at the gateway.
@@ -260,7 +260,7 @@ This should be changed in future releases.
 unknown"
 
 This error indicates that the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server is unable to
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is unable to
 find/use the pam_pgsql modules on your system.
 
 ** Step 1 ** : Most probably the postgres library is missing (e.g. ` libpq.so* ` ). First check that the libpq.so.* files exist in /lib (or sometimes /lib64 on your system). If they do not, be sure to copy them over. For example, using the install scripts, they may be located in /usr/local/pgsql/lib/, so you can run the following to make sure that they are usable by the system: 
@@ -289,7 +289,7 @@ not found.
 ##  MyProxy is issuing a certificate without any username
 
 If the certificate from [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) has a subject like
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) has a subject like
 (notice the ** null ** ):
 
     
@@ -323,7 +323,7 @@ JAVA_CMD there is properly filled with all required information.
 
 Both files might change so check the scripts in ` /etc/myproxy-server.config `
 . This is the file that configures which scripts are run in order to create
-the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 certificates.
 
 It is advisable to change ` java ` to ` $JAVA_HOME/bin/java ` to avoid
@@ -337,7 +337,7 @@ problems if the path is not correctly set.
 Error...
 
 The certificates created by the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server are signed
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server are signed
 with a master certificate. This certificate needs to be added to the
 truststore.
 
@@ -486,7 +486,7 @@ First check if your proxy certificate is properly created:
 
 If you see some _ null _ values that's probably it, please refer to the entry
 " [ MyProxy is issuing a certificate without any username
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|FAQ.md) "
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md) "
 
 * * *
 

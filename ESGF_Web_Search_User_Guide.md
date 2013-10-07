@@ -20,7 +20,7 @@ links to download files individually, or ask the site to generate a ** wget
 script ** to download all files at once. Alternatively, expert users can
 bypass the search interface and generate a wget script directly by typing a
 URL that contains the desired search constraints - this is described in detail
-[ here ](https://github.com/ESGF/esgf.github.io/wiki/SGF_scripting.md) .
+[ here ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_scripting.md) .
 
 ###  Free Text Search
 
@@ -65,7 +65,7 @@ window that lists the current selection.
 
 ###  References
 
-  * [ Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_CV.md) : list of facet names and reserved keywords to be used in searching 
+  * [ Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV.md) : list of facet names and reserved keywords to be used in searching 
 
-  * [ User Guide ](https://github.com/ESGF/esgf.github.io/wiki/e-user-guide.md) : complete guide to using the ESGF portal user interface 
+  * [ User Guide ](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide.md) : complete guide to using the ESGF portal user interface 
 

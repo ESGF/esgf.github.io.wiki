@@ -10,5 +10,5 @@ Email: ` <fwang2&#160;AT&#160;gmail.com> `
 * * *
 
 [ CategoryHomepage
-](https://github.com/ESGF/esgf.github.io/wiki/ategoryHomepage.md)
+](https://github.com/ESGF/esgf.github.io/wiki/CategoryHomepage.md)
 

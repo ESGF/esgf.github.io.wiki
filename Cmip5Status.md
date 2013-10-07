@@ -23,21 +23,21 @@ This page is intended to contain information regarding services of public
 access from every ESGF member.
 
 See [ Cmip5Status/Tests
-](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|Tests.md) for
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests.md) for
 information on integration testing  
 See [ Cmip5Status/Replication
-](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|Replication.md) for
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Replication.md) for
 information on ongoing replication.
 
 #  Archive
 
   * For a view on what's been published see the [ CMIP5 Data availability view ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|esg_tables|esg_static_table.html.md) . 
 
-  * For an overview of bulk data movement between core centres see [ Cmip5Status/DataMovement ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|DataMovement.md)
+  * For an overview of bulk data movement between core centres see [ Cmip5Status/DataMovement ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|DataMovement.md)
 
-  * For an overview of the current archive data amounts see the [ P2P CMIP5 Archive view ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|P2PArchiveView.md) new!  . 
+  * For an overview of the current archive data amounts see the [ P2P CMIP5 Archive view ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md) new!  . 
 
-  * For an overview of the status of CMIP5 data nodes see the [ CMIP5 Node Status ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|CMIP5NodeStatus.md) page. 
+  * For an overview of the status of CMIP5 data nodes see the [ CMIP5 Node Status ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|CMIP5NodeStatus.md) page. 
 
 This last page is generated automatically every day. It is a prototype that
 harvest some Gateways that are known to have cmip5 data. Dataset deletion is
@@ -421,7 +421,7 @@ pcmdi9.llnl.gov
 
 7512
 
-PCMDI P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+PCMDI P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 Server
 
 NCAR
@@ -450,8 +450,8 @@ www.esg.anl.gov
 
 7512
 
-ANL Gateway [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
-Server
+ANL Gateway [ MyProxy
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Server
 
 ANL
 
@@ -459,7 +459,7 @@ dev.esg.anl.gov
 
 7512
 
-ANL P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+ANL P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 Server
 
 #  Test Nodes & Gateways

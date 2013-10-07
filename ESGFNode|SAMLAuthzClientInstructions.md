@@ -6,16 +6,16 @@
 
 This package contains a C-based client library that builds on top of gSOAP for
 handling the SOAP communication. gSOAP was chosen to generate the SAML [
-AuthzDecisionQuery ](https://github.com/ESGF/esgf.github.io/wiki/in|view|ESGPr
-oject|AuthzDecisionQuery.md) based query objects and handle the [
-AuthzDecisionStatement ](https://github.com/ESGF/esgf.github.io/wiki/in|view|E
-SGProject|AuthzDecisionStatement.md) objects in response. The skeleton code
+AuthzDecisionQuery ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGP
+roject|AuthzDecisionQuery.md) based query objects and handle the [
+AuthzDecisionStatement ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|
+ESGProject|AuthzDecisionStatement.md) objects in response. The skeleton code
 was automatically generated from WSDL, which saved a lot of time that could
 have been used addressing the many details involved from scratch.
 
 This package is named ** libglobus_adq ** , which for lack of a better name,
 stands for (libglobus_ [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionQuery.md) ).
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) ).
 
 Since this package DEPENDS on gSOAP, instructions for downloading and building
 are included. If your distribution already has gSOAP installed, be sure to
@@ -132,7 +132,7 @@ error like this:
     Authz Decision Query failed for Openid https://esg.prototype.ucar.edu/myopenid/testUser
 
 This is normal since the code tries to contact a [ SamlAuthzService
-](https://github.com/ESGF/esgf.github.io/wiki/amlAuthzService.md) running on
+](https://github.com/ESGF/esgf.github.io/wiki/SamlAuthzService.md) running on
 the localhost, port 8080.
 
 If you contact a properly running service, but enter a user's OpenID that is

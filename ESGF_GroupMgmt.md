@@ -129,7 +129,7 @@ at the end, you may run into confusing usage information.
 When logged into the ESGF Shell as the superuser, simply issue the groupadd
 command to create a new group. Here's an example when creating a new group
 called ' [ TestGroup
-](https://github.com/ESGF/esgf.github.io/wiki/estGroup.md) ':
+](https://github.com/ESGF/esgf.github.io/wiki/TestGroup.md) ':
 
     
     
@@ -227,9 +227,9 @@ The esgf-sh that is installed in the Borough Park release does not support
 group names with spaces in them. This has been addressed and this feature is
 supported in subsequent releases. For the most part one should eschew spaces
 in names. The convention is (bactrian) [ CamelCase
-](https://github.com/ESGF/esgf.github.io/wiki/amelCase.md) or using underscore
-(_). Yes, clearly, "CMIP5 Research" violates this rule of thumb, but currently
-exists as-is due to historical inertia.
+](https://github.com/ESGF/esgf.github.io/wiki/CamelCase.md) or using
+underscore (_). Yes, clearly, "CMIP5 Research" violates this rule of thumb,
+but currently exists as-is due to historical inertia.
 
 -gavin 
 
@@ -258,9 +258,9 @@ Once logged in, we need to issue a few queries to find out some pieces of
 information. Of particular interest are the ** id ** fields of the user and
 group that you're working with. For example, if we want to make our user
 'johnsmith' a member of ' [ TestGroup
-](https://github.com/ESGF/esgf.github.io/wiki/estGroup.md) ', we need the id
+](https://github.com/ESGF/esgf.github.io/wiki/TestGroup.md) ', we need the id
 of 'johnsmith' as a user, and the id of ' [ TestGroup
-](https://github.com/ESGF/esgf.github.io/wiki/estGroup.md) ' as a group. We
+](https://github.com/ESGF/esgf.github.io/wiki/TestGroup.md) ' as a group. We
 also need some role information, so determining all of that is illustrated
 below.
 
@@ -297,7 +297,7 @@ Now we should discover the available roles:
     (7 rows)
 
 If we've decided that _ johnsmith _ should be a _ publisher _ of the _ [
-TestGroup ](https://github.com/ESGF/esgf.github.io/wiki/estGroup.md) _ , then
+TestGroup ](https://github.com/ESGF/esgf.github.io/wiki/TestGroup.md) _ , then
 we finally put that all together in the following query:
 
     
@@ -308,7 +308,7 @@ we finally put that all together in the following query:
 The values being inserted into this table are in the order of: ** user_id,
 group_id, role_id, approved ** . So the above query said that we are adding
 user id 14 (johnsmith) to group id 5 ( [ TestGroup
-](https://github.com/ESGF/esgf.github.io/wiki/estGroup.md) ) with the role of
+](https://github.com/ESGF/esgf.github.io/wiki/TestGroup.md) ) with the role of
 id 4 (publisher) and that they're automatically approved. If we wanted to
 allow _ johnsmith _ to also be an admin of the group, we would use the admin
 role id of 5 and modify the query as follows:

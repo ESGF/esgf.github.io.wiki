@@ -11,11 +11,11 @@ t|ESG+Gateway+Guide.md) .
 
 ##  Sub pages:
 
-  * [ Install ](https://github.com/ESGF/esgf.github.io/wiki/mip5Gateway|Install.md) : Help regarding Gateway installation. 
+  * [ Install ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|Install.md) : Help regarding Gateway installation. 
 
-  * [ Faq ](https://github.com/ESGF/esgf.github.io/wiki/mip5Gateway|FAQ.md) : An FAQ for providing help on pretty much everything relating to. 
+  * [ Faq ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) : An FAQ for providing help on pretty much everything relating to. 
 
-  * [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|MyProxyWithAttributeCalloutConfig.md) : A step by step guide on configuring the MyProxy server. 
+  * [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig.md) : A step by step guide on configuring the MyProxy server. 
 
 ##  Links
 

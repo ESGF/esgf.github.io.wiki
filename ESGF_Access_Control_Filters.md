@@ -41,10 +41,10 @@ secure: the authentication filter will allow the request to proceed through if
 at least one of the policy services determines that the resource is free.
 
 In the example below, the _ [ RegexPolicyService
-](https://github.com/ESGF/esgf.github.io/wiki/egexPolicyService.md) _ will
+](https://github.com/ESGF/esgf.github.io/wiki/RegexPolicyService.md) _ will
 allow free access to any URL that matches one of the configured patterns,
 while the _ [ LocalXmlPolicyService
-](https://github.com/ESGF/esgf.github.io/wiki/ocalXmlPolicyService.md) _ will
+](https://github.com/ESGF/esgf.github.io/wiki/LocalXmlPolicyService.md) _ will
 allow free access to any class of URLs that is marked as such in the typical
 ESGF policy configuration files.
 

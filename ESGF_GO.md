@@ -25,5 +25,5 @@ existing Globus Online account and the Globus Connect software installed:
 ##  Additional Information
 
 Are you an ESGF Node Administrator? If so, please read the [ documentation for
-Administrators ](https://github.com/ESGF/esgf.github.io/wiki/SGF_GO_Admin.md)
+Administrators ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_GO_Admin.md)
 

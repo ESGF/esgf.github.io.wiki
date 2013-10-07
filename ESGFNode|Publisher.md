@@ -35,9 +35,9 @@ database. The schema is defined in the ` esgcet.model ` package using the [
 SQLAlchemy ](https://github.com/ESGF/esgf.github.io/wiki/.md) object
 relational mapper. The schema is summarised below using UML. [
 EnterpriseArchitect
-](https://github.com/ESGF/esgf.github.io/wiki/nterpriseArchitect.md) source of
-these diagrams is available on request from [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/tephenPascoe.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/EnterpriseArchitect.md) source
+of these diagrams is available on request from [ StephenPascoe
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) .
 
 ###  Current Schema
 

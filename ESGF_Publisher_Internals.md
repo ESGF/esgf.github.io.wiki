@@ -321,14 +321,14 @@ obtained from:
   * project-specific internally generated metadata, such as the CMIP5 product field. 
 
 All project handlers inherit from the abstract base class [ ProjectHandler
-](https://github.com/ESGF/esgf.github.io/wiki/rojectHandler.md) . The most
+](https://github.com/ESGF/esgf.github.io/wiki/ProjectHandler.md) . The most
 important methods that project handlers must implement are:
 
   * readContext: populate the project context, typically by reading metadata from a file 
   * getContext: return the project context 
 
 For example, the [ BasicHandler
-](https://github.com/ESGF/esgf.github.io/wiki/asicHandler.md) implementation
+](https://github.com/ESGF/esgf.github.io/wiki/BasicHandler.md) implementation
 reads standard netCDF header information:
 
     

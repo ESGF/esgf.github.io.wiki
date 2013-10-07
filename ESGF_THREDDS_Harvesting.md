@@ -13,7 +13,7 @@ The most common way of ingesting metadata into an ESGF Node is by parsing a
 hierarchy of THREDDS catalogs. Parsing of the catalogs can be initiated either
 by the ESGF Publisher application, or simply by invoking the ESGF class _
 esg.search.publish.impl. [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) _ from
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) _ from
 the command line. The following considerations apply:
 
   * Harvesting can be limited to a single catalog, or it can extend to parse the full hierarchy of catalogs with one single commands. 

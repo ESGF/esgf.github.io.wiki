@@ -3,7 +3,7 @@
 
 Please follow these steps to register and download data from the ESGF system.
 
-  1. ** Browser Selection ** . At this time, we recommend using [ FireFox ](https://github.com/ESGF/esgf.github.io/wiki/ireFox.md) for best results during the registration process. Support for Chrome and Internet Explorer is forthcoming. 
+  1. ** Browser Selection ** . At this time, we recommend using [ FireFox ](https://github.com/ESGF/esgf.github.io/wiki/FireFox.md) for best results during the registration process. Support for Chrome and Internet Explorer is forthcoming. 
 
   2. ** Registration ** . Access any of the ESGF portals (for example, the [ PCMDI ](https://github.com/ESGF/esgf.github.io/wiki/|.md) portal) and click on the "Create Account" link. Enter your information. You will be assigned an "OpenID" (a URL string) that you will be using to login throughout the federation. Although your browser should remember it, makes sure to write down your OpenID somewhere. Your registration is effective immediately - there is no need to wait for a confirmation email. 
 
@@ -13,5 +13,6 @@ Please follow these steps to register and download data from the ESGF system.
   4. ** wget scripts ** . After you have successfully downloaded a file from the web browser, and registered with the appropriate group, you may start creating "wget" scripts to download files more efficiently. 
 
 Need more Info? See [ the user FAQ.
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_User_FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_FAQ.md)
 
+ESGF_Wiki: ESGF_Data_Download (last edited 2012-10-30 15:26:44 by  [

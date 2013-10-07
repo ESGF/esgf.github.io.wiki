@@ -8,5 +8,5 @@ member
 * * *
 
 [ CategoryHomepage
-](https://github.com/ESGF/esgf.github.io/wiki/ategoryHomepage.md)
+](https://github.com/ESGF/esgf.github.io/wiki/CategoryHomepage.md)
 

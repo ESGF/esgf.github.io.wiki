@@ -21,7 +21,7 @@ Useful documentation for getting started with the ESGF publisher:
 
   * [ Tutorial ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|CMIP5_publication_tutorial.ppt.md)
 
-  * [ Configuring the publisher for a new project ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Project_Configuration.md)
+  * [ Configuring the publisher for a new project ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Project_Configuration.md)
 
   * [ Configuration reference document ](https://github.com/ESGF/esgf.github.io/wiki/|Members|bdrach|.personal|esg-publisher-configuration|.md)
 
@@ -67,7 +67,7 @@ ESGF truststore (used by tomcat).
          HTTPServer | /thredds/fileServer/ | HTTPServer | fileservice
          GridFTP | gsiftp://myhost.domain:2811/ | GRIDFTP | fileservice
 
-  * Obtain a digital certificate from an ESGF trusted [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server, and rename it to whatever path you have defined in esg.ini 
+  * Obtain a digital certificate from an ESGF trusted [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server, and rename it to whatever path you have defined in esg.ini 
 
     * Example: myproxy-logon -s jpl-esg.jpl.nasa.gov -l rootAdmin -T -o ~/user.pem 
   * Run the usual commands to parse the data on the local Data Node, ingest it in the local Postgres database, and send it for harvesting to the configured Index Node. For example for the NASA AIRS collection: 
@@ -97,7 +97,7 @@ Solr engine is accessible on _ localhost:8984 _ ) :
 
   * cd <WEBDIR>/esg-search/WEB-INF/classes 
 
-  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) <TDS catalog URL> <filter regular expression> THREDDS true [optional log file] 
+  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) <TDS catalog URL> <filter regular expression> THREDDS true [optional log file] 
 
     * _ filter _ is a regular expression that is used to publish/unpublish only those catalogs that match it. To apply no filtering, i.e. publish all catalogs, use the special values ** * ** or ** ALL ** . 
 
@@ -105,19 +105,19 @@ Solr engine is accessible on _ localhost:8984 _ ) :
 
     * Optionally, the path to a log file can be supplied as the last invocation argument - the log file will keep track of which THREDDS catalogs were published successfully, and which failed. 
     * Example: to publish the full hierarchy of NASA-JPL THREDDS catalogs: 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) * THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) * THREDDS true /tmp/publishing.log 
 
     * Example: to publish only those catalogs in the NASA-JPL hierarchy that match the regular expression ".*AIRS.*" (note the leading and trailing symbols...): 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) .*AIRS.* THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) .*AIRS.* THREDDS true /tmp/publishing.log 
 
     * Example: to publish the full hierarchy of PCMDI THREDDS catalogs: 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) [ http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) * THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) [ http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) * THREDDS true /tmp/publishing.log 
 
 ###  Using the esgf-crawl command
 
 The ** esgf-crawl ** command, which is installed as part of the standard ESGF
 installation, provides a handy shortcut to running the [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) . To
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) . To
 publish a hierarchy of THREDDS catalogs, simply run:
 
   * ** esgf-crawl --outdir <log directory> \-- <THREDDS catalog URL> **
@@ -156,24 +156,24 @@ In all cases, the ** esgunpublish ** command has the following effects:
 ###  Using the ESGF THREDDS Parser
 
 Alternatively, you can execute the Java program _ [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) _ on
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) _ on
 the local machine to parse a hierarchy of THREDDS catalogs and unpublish them
 from the local Index Node. This is one of the options available to you if, at
 the time of publishing, you have crawled existing catalogs from a local or
 remote THREDDS Data Server, instead of running the ESGF publisher application.
 
 The [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) program
-can be run as follows:
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md)
+program can be run as follows:
 
   * cd /usr/local/tomcat/webapps/esg-search/WEB-INF/classes 
-  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib/:../lib/fetched !esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) <THREDDS catalog URL> <filter regular expression> THREDDS false 
+  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib/:../lib/fetched !esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) <THREDDS catalog URL> <filter regular expression> THREDDS false 
 
 For example:
 
-  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib/:../lib/fetched !esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) * THREDDS false 
+  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib/:../lib/fetched !esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) * THREDDS false 
 
-  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) .*AIRS.* THREDDS false /tmp/publishing.log 
+  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) .*AIRS.* THREDDS false /tmp/publishing.log 
 
 The full hierarchy of THREDDS catalogs starting at the supplied URL will be
 parsed and unpublished from the local Index Node, i.e. from the underlying
@@ -182,9 +182,9 @@ Solr metadata repository.
 Please note the following:
 
   * Any other version of the same datasets that is indexed on the system will be left completely untouched: these other versions need to be un-published or re-published independently 
-  * The [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) does nothing to the local or remote THREDDS data server - existing catalogs will remain unchanged. 
+  * The [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) does nothing to the local or remote THREDDS data server - existing catalogs will remain unchanged. 
 
-  * Similarly, the [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) has no interaction with the local Postgres database: if the datasets were published locally, they will remain in the database untill they are unpublished through the ESGF publisher. 
+  * Similarly, the [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) has no interaction with the local Postgres database: if the datasets were published locally, they will remain in the database untill they are unpublished through the ESGF publisher. 
 
   * The specified filter does not prevent the full hierarchy of catalogs to be crawled, but it does prevent publishing or un-publishing of records for those catalogs taht don't match the regular expression. 
 
@@ -192,7 +192,7 @@ Please note the following:
 
 The ** esgf-crawl ** command can be used for unpublishing data as well, as a
 handy alternative to running the [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md)
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md)
 directly. To unpublish a hierarchy of THREDDS catalogs, simply run:
 
   * ** esgf-crawl --remove --outdir /tmp -- <THREDDS catalog URL> **
@@ -200,7 +200,7 @@ directly. To unpublish a hierarchy of THREDDS catalogs, simply run:
     * Example: esgf-crawl --remove --outdir /tmp -- ' [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md) ' 
 
 The same considerations as in the discussion of the [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) apply.
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) apply.
 
 ###  Un-publishing directly from Solr
 
@@ -211,8 +211,8 @@ server to remove all records matching any possible search criteria, including
 removing all records at once. Note that separate unpublishing requests need to
 be sent to all local Solr cores ("datasets", "files" and "aggregations"). Just
 like when using the [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) , these
-operations will remove metadata from the Solr index, but will not affect
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) ,
+these operations will remove metadata from the Solr index, but will not affect
 neither the THREDDS catalogs, nor the local Postgres database.
 
 Examples:
@@ -237,11 +237,11 @@ Publication to an Index Node via the Publisher application is secured via the
 standard ESGF security infrastructure: in order for a user to be able to
 publish a data collection, the following requisites must be fulfilled:
 
-  * The user must obtain an X509 certificate from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server at the Node where he/she registered. 
+  * The user must obtain an X509 certificate from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server at the Node where he/she registered. 
 
-  * The user certificate, sent by the Publisher application as part of the publishing request to the Index Node, must be trusted by that Node (which entails that the root CA certificate used by the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server be contained in the Index Node Tomcat trust-store) 
+  * The user certificate, sent by the Publisher application as part of the publishing request to the Index Node, must be trusted by that Node (which entails that the root CA certificate used by the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server be contained in the Index Node Tomcat trust-store) 
 
-  * The Index Node administrator must configure the access control so that the specific data collection can be published by members of a particular group that are granted "publisher" role. This process is described in detail in the reference [ Configuring Access Control for Publishing and Downloading Data ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Access_Control.md) . 
+  * The Index Node administrator must configure the access control so that the specific data collection can be published by members of a particular group that are granted "publisher" role. This process is described in detail in the reference [ Configuring Access Control for Publishing and Downloading Data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control.md) . 
 
   * The user executing the publishing must be granted membership in that group with role of "publisher" (note that if the collection is controlled by more than one group, the user needs only be a publisher in one of them). 
 
@@ -249,7 +249,7 @@ Note that the security constraints only apply when publishing data via the
 ESGF Publisher, because this involves a request from a Data Node to a
 generally remote Index Node. There is no security applied when publishing data
 through the local [ PublishingServiceMain
-](https://github.com/ESGF/esgf.github.io/wiki/ublishingServiceMain.md) class
+](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain.md) class
 or esgf-crawl command, since any local access is assumed to be authorized
 already (as it already is for ingesting data in the local Postgres database).
 
@@ -280,9 +280,9 @@ http://localhost:8984/solr/files/update?commit=true
 
 ##  References
 
-  * [ Configuring Access Control for Publishing and Downloading Data ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Access_Control.md)
+  * [ Configuring Access Control for Publishing and Downloading Data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control.md)
 
-  * [ THREDDS Catalogs Harvesting ](https://github.com/ESGF/esgf.github.io/wiki/SGF_THREDDS_Harvesting.md)
+  * [ THREDDS Catalogs Harvesting ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_THREDDS_Harvesting.md)
 
   * [ ESG Publication Scripts ](https://github.com/ESGF/esgf.github.io/wiki/|Members|bdrach|.personal|esg-publication-scripts|.md) ESG Publisher documentation at PCMDI 
 

@@ -19,7 +19,7 @@ in different languages, running within different web application containers.
 
 ##  Specifications
 
-  * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_API.md)
+  * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API.md)
 
 ##  Meeting Notes
 
@@ -38,3 +38,4 @@ NM862A_aCvNZWhLTDZNudmR0QD3h-eXBTqaTZM|edit.md)
 
   * [ Twitter Search API ](https://github.com/ESGF/esgf.github.io/wiki/|doc|get|search.md)
 
+ESGF_Wiki: ESGFInterfaceGroups/SearchGroup (last edited 2011-10-29 11:39:44 by

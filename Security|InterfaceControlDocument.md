@@ -72,7 +72,7 @@ Identity Provider.
   3. The channel between the Identity Provider and the Relying Party is over SSL, and is mutually authenticated. [PJK3] 
   4. OpenID identifiers issued are Yadis IDs, and XRI identifiers are not allowed. 
   5. Relying parties enforce Identity Provider white list once the OpenID protocol discovery establishes the OpenID provider to contact. 
-  6. An individual organization's deployed Relying Party(s) may accept [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/dPs.md) from outside the federation if they wish but they do so at their own risk. They may enable users with such OpenIDs to access resources within their organization but such OpenIDs may not be allocated ESG federation wide attributes. Only users with OpenIDs from one of the trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/dPs.md) may be allocated ESG federation attributes. 
+  6. An individual organization's deployed Relying Party(s) may accept [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) from outside the federation if they wish but they do so at their own risk. They may enable users with such OpenIDs to access resources within their organization but such OpenIDs may not be allocated ESG federation wide attributes. Only users with OpenIDs from one of the trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) may be allocated ESG federation attributes. 
 
 ###  PKI Authentication
 
@@ -81,7 +81,7 @@ Identity Provider.
 
   3. ESG federation resources can be accessed only with certificates from CA trusted by the ESG Federation. 
   4. Issued PKI credentials are stored on the local file system at $HOME/.esg/credentials.pem. 
-  5. Downloaded trust root data from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server is stored on the local file system in the $HOME/.esg/certificates/ directory. 
+  5. Downloaded trust root data from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is stored on the local file system in the $HOME/.esg/certificates/ directory. 
 
   6. It is recommended that the PKI credentials issued to the users be short-term credentials, so as to reduce revocation burden. But none of the protocols depend on the lifetime of the credential. 
 
@@ -253,9 +253,9 @@ remote attribute services. The Attribute Service interface uses the standard
 SAML Assertion Query/Request Profile. It has a single operation:
 
 samlp:Request with saml: [ AttributeQuery
-](https://github.com/ESGF/esgf.github.io/wiki/ttributeQuery.md) as input
+](https://github.com/ESGF/esgf.github.io/wiki/AttributeQuery.md) as input
 samlp:Response with saml:Assertion with saml: [ AttributeStatement
-](https://github.com/ESGF/esgf.github.io/wiki/ttributeStatement.md) as output
+](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement.md) as output
 
 All interactions with the service should be over SSL with mutual
 authentication.
@@ -287,7 +287,7 @@ VO attributes can be embedded as part of the user's X.509 Certificate. It is
 required that the VO attribute "group" should be embedded in the user's X.509
 Certificate. The attribute is embedded as SAML v2.0 Assertion with [
 AttributeStatement
-](https://github.com/ESGF/esgf.github.io/wiki/ttributeStatement.md) , as part
+](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement.md) , as part
 of a non-critical certificate extension, with OID "1.2.3.4.4.3.2.1.7.8". The
 value of the extension is UTF-8 encoded saml:Assertion.
 
@@ -303,7 +303,7 @@ their priority of use with respect to the other entries.  ESGF adds these two
 entries:
 
   1. Attribute Service endpoint 
-  2. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) Service endpoint 
+  2. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Service endpoint 
 
 This is illustrated by an example:
 
@@ -335,16 +335,16 @@ This is illustrated by an example:
             </XRD>
     </xrds:XRDS>    
 
-  1. The entries must each have a special ID attribute. The OpenID service type is defined in the OpenID specification. ESGF XRD documents should follow this. For the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) service the ID urn:esg:security:myproxy-service is used. For the Attribute Service: urn:esg:security:attribute-service. 
+  1. The entries must each have a special ID attribute. The OpenID service type is defined in the OpenID specification. ESGF XRD documents should follow this. For the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) service the ID urn:esg:security:myproxy-service is used. For the Attribute Service: urn:esg:security:attribute-service. 
 
-  2. They must be assigned a lower priority to than the OpenID Provider endpoint entry. ESGF will use "0" to denote the OpenID Provider service priority, "10" for the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server and "20" for the Attribute Service. 
+  2. They must be assigned a lower priority to than the OpenID Provider endpoint entry. ESGF will use "0" to denote the OpenID Provider service priority, "10" for the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server and "20" for the Attribute Service. 
 
   3. Due to a bug in the current implementation of OpenID4Java and Python implementations, the OpenID Provider entry must be the last entry in the XRD document. 
 
 These entries are added, to facilitate two new use cases:
 
   1. Data Node Manager Notification - get user e-mail address by retrieving Yadis document, getting Attribute Service endpoint and querying this service. 
-  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/yProxyLogon.md) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/ebStart.md) initialization - initialize this application's start up settings with the user's [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server address obtained by retrieving the Yadis document. 
+  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart.md) initialization - initialize this application's start up settings with the user's [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server address obtained by retrieving the Yadis document. 
 
 ##  Authorization Service Protocol
 
@@ -359,14 +359,14 @@ certificates from a trusted ESGF CA.
 The service has a single operation with following specification:
 
 SAMLRequest contains a [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionQuery.md) as input
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) as input
 SAMLResponse contains an Assertion with [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionStatement.md) as
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md) as
 output.
 
 SAMLRequest should be parsed, and for each action specified should be
 evaluated and a [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionStatement.md) with
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md) with
 only permitted actions and decisions set to Permit returned to the caller. The
 service may also return a decision of Denied when access to the resource is
 denied, or Undetermined when an authorization decision cannot be established
@@ -375,7 +375,7 @@ denied, or Undetermined when an authorization decision cannot be established
 ** SOAP/SAML Request **
 
 The [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionQuery.md) request
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) request
 must be keyed on the user's OpenID (which uniquely identifies the user within
 the federation), a particular resource, and a single specific action. The
 Format of the OpenID has been agreed to "urn:esg:openid".
@@ -390,14 +390,14 @@ their local resources.
 ** SOAP/SAML Response **
 
 The [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionStatement.md)
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md)
 response references the [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionQuery.md) it's in
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) it's in
 response to, along with the decision for the query request.  One [
 AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionStatement.md) is
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md) is
 issued for each [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/uthzDecisionQuery.md) the
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) the
 Authorization Service receives.
 
 ##  User Registration Interface

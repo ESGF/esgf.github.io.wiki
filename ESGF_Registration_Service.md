@@ -42,8 +42,8 @@ The XML registration request document contains the following mandatory fields:
 The XML registration request _ must _ be submitted through an ** HTTP POST **
 request, as the value of the HTTP parameter named ** xml ** .
 
-Example [ registration request ](https://github.com/ESGF/esgf.github.io/wiki/S
-GF_Registration_Service_Examples.md)
+Example [ registration request ](https://github.com/ESGF/esgf.github.io/wiki/E
+SGF_Registration_Service_Examples.md)
 
 TODO: allow for optional fields _ first_name _ , _ last_name _ , _ email _ ?
 Or should they be retrieved through the user's Attribute Service ?
@@ -70,7 +70,7 @@ In case an error arises on the server side, the Registration Service must send
 an HTTP response with status code = 500 ("Internal Server Error").
 
 Example [ registration response ](https://github.com/ESGF/esgf.github.io/wiki/
-SGF_Registration_Service_Examples.md)
+ESGF_Registration_Service_Examples.md)
 
 TODO: implement more complex processing of registration request by the service
 

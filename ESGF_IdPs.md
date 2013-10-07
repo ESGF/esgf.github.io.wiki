@@ -69,5 +69,5 @@ node managers must make sure that they use an up-to-date ESGF truststore as
 part of their Tomcat installation.
 
 See also the [ search static file
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_Shards.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards.md)
 

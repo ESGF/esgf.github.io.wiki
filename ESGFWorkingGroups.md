@@ -41,49 +41,49 @@ people like yourself!!! ![:-\)](http://esgf.org/media/images/wiki/smile.png)
 
 ** Lead/Convener **
 
-[ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|RegistryGroup.md)
+[ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|RegistryGroup.md)
 
 Gavin
 
-[ Search Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGroup
-s|SearchGroup.md)
+[ Search Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGrou
+ps|SearchGroup.md)
 
 Luca
 
-[ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|SecurityGroup.md)
+[ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|SecurityGroup.md)
 
 Rachana
 
-[ Threeds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/SGF
-InterfaceGroups|ThreddsGroup.md)
+[ Threeds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/ESG
+FInterfaceGroups|ThreddsGroup.md)
 
 [ Information Architecture (Data Model) Group ](https://github.com/ESGF/esgf.g
-ithub.io/wiki/SGFInterfaceGroups|InformationArchitecture.md)
+ithub.io/wiki/ESGFInterfaceGroups|InformationArchitecture.md)
 
 Stephen
 
-[ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGro
-ups|MetadataGroup.md)
+[ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
+oups|MetadataGroup.md)
 
 Mark
 
 [ QC / DOI Group
-](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfaceGroups|QCGroup.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|QCGroup.md)
 
 Martina
 
-[ Notification Group ](https://github.com/ESGF/esgf.github.io/wiki/SGFInterfac
-eGroups|NotificationGroup.md)
+[ Notification Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfa
+ceGroups|NotificationGroup.md)
 
 Gavin
 
 (note: Use the [ WorkingGroupTemplate
-](https://github.com/ESGF/esgf.github.io/wiki/orkingGroupTemplate.md) to start
-a new working group - fill out the entries)
+](https://github.com/ESGF/esgf.github.io/wiki/WorkingGroupTemplate.md) to
+start a new working group - fill out the entries)
 
-_ See the [ roadmap ](https://github.com/ESGF/esgf.github.io/wiki/oadMap.md)
+_ See the [ roadmap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md)
 page for specific activities taking place and their POCs (point of contacts) _
 
 (work in progress)

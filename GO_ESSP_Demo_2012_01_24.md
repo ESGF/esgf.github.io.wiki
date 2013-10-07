@@ -58,9 +58,9 @@ Demo sites:
 
   * _ NOTE: the search RESTful API is the reference implementation of the commonly agreed API established by the ESGF search working group, and it is fully documented on the ESGF wiki _ : 
 
-    * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_API.md)
+    * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API.md)
 
-    * [ ESGF Search Service Implementation ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_Service.md)
+    * [ ESGF Search Service Implementation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service.md)
 
 ** Replicas and Versions **
 

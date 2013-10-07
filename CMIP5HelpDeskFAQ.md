@@ -21,13 +21,13 @@ Contents
     1.       1. [ Do all CMIP5 models use the same calendar? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
 
 See also [ a full list of CMIP5 FAQs and Guides
-](https://github.com/ESGF/esgf.github.io/wiki/MIP5_FAQs.md)
+](https://github.com/ESGF/esgf.github.io/wiki/CMIP5_FAQs.md)
 
 #  CMIP5 Help Desk FAQ
 
 This FAQ contains some recent questions and answers that were presented to the
 CMIP5 Help Desk. See also [ CMIP5HelpDeskGuide
-](https://github.com/ESGF/esgf.github.io/wiki/MIP5HelpDeskGuide.md)
+](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskGuide.md)
 
 #  User Account and Authentication Issues
 
@@ -63,11 +63,11 @@ request that they resend a confirmation request.
     
 
 Begin by referring to the " [ MyProxyLogon
-](https://github.com/ESGF/esgf.github.io/wiki/yProxyLogon.md) " section of the
-following link; [ http://pcmdi3.llnl.gov/esgcet/help/download-help.htm
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md) " section of
+the following link; [ http://pcmdi3.llnl.gov/esgcet/help/download-help.htm
 ](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|help|download-
 help.htm.md) . If after following the "Trouble Shooting [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) " steps, contact the
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) " steps, contact the
 Help Desk.
 
 #  Data Access Issues

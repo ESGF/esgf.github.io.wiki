@@ -95,9 +95,9 @@ Nodes.
 
 ###  Related Links
 
-  * ESGF [ Administrator Guide ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Admin_Guide.md)
+  * ESGF [ Administrator Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Admin_Guide.md)
 
-  * ESGF [ Transition Guide ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Transition.md)
+  * ESGF [ Transition Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition.md)
 
 ###  Installation
 
@@ -221,7 +221,7 @@ trusted ESGF certificates:
 
 ####  Step 5: Configuration
 
-  * It is important to make sure that the ** Data Node belongs to the same peer group as the other IdP and Index nodes with which it has to interact ** \- otherwise users won't be able to login or register for data access, because the URLs won't be found in the list of trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/dPs.md) and Attribute Services. At the same time, you must also select a default peer that is in the same group to exchange the information with. The relevant properties are ** node.peer.group=<peer group name> ** and ** esgf.default.peer=<default peer name> ** in the file ** /esg/config/esgf.properties ** (see also notes on how to change these values through the node script). 
+  * It is important to make sure that the ** Data Node belongs to the same peer group as the other IdP and Index nodes with which it has to interact ** \- otherwise users won't be able to login or register for data access, because the URLs won't be found in the list of trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) and Attribute Services. At the same time, you must also select a default peer that is in the same group to exchange the information with. The relevant properties are ** node.peer.group=<peer group name> ** and ** esgf.default.peer=<default peer name> ** in the file ** /esg/config/esgf.properties ** (see also notes on how to change these values through the node script). 
 
     * If you are configuring a Data Node that is part of the CMIP5 production environment, you should set these properties to ** node.peer.group=esgf-prod ** and ** esgf.default.peer=pcmdi9.llnl.gov ** . 
 
@@ -298,7 +298,7 @@ hosted on the NASA/JPL Data Node:
     
     </policies>
 
-  * If you need to do anything more complicated, please consult the [ ESGF Access Control Guide ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Access_Control.md) . 
+  * If you need to do anything more complicated, please consult the [ ESGF Access Control Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control.md) . 
 
 ####  Step 6: Restart the data node
 

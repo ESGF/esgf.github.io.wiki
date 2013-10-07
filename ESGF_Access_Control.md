@@ -51,7 +51,7 @@ people, follow the steps below:
 
 will grant reading privileges to the projectX resources to members of the _
 Area_51 _ group, and members of the _ [ UsGov
-](https://github.com/ESGF/esgf.github.io/wiki/sGov.md) _ group.
+](https://github.com/ESGF/esgf.github.io/wiki/UsGov.md) _ group.
 
   * The special group _ ANY _ can be used to allow unrestricted access to all users, independently of role. For example, the following statement: 
     

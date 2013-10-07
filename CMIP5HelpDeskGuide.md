@@ -24,7 +24,7 @@ The help desk email address is [ cmip5-helpdesk@stfc.ac.uk
 The web application url is [ https://footprints.badc.rl.ac.uk
 ](https://github.com/ESGF/esgf.github.io/wiki/.md) . Answers to popular
 questions are being documented in [ CMIP5HelpDeskFAQ
-](https://github.com/ESGF/esgf.github.io/wiki/MIP5HelpDeskFAQ.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskFAQ.md) .
 
 The help-desk system provides a email and
 
@@ -98,7 +98,7 @@ the issue is nothing to do with the CMIP5 helpdesk
 '''Action'''
 
 this marks queries where you are required to do some work [ BR
-](https://github.com/ESGF/esgf.github.io/wiki/R.md) (note - this could be as
+](https://github.com/ESGF/esgf.github.io/wiki/BR.md) (note - this could be as
 simple as closing the query following the user emailing in to say "thanks" !)
 
 '''Open'''
@@ -107,7 +107,7 @@ this has limited use.
 
 You can use this to mark queries that highlight some additional work that
 could be done, but isn't essential, that you intend to do at some point. [ BR
-](https://github.com/ESGF/esgf.github.io/wiki/R.md) (do think if you are
+](https://github.com/ESGF/esgf.github.io/wiki/BR.md) (do think if you are
 likely to actually do this, otherwise just close the query.. you could always
 re-open it at a later date!)
 
@@ -157,7 +157,7 @@ If a query has been created by an agent forwarding an email from a user (e.g.
 if the user emailed esg-support) the query will initially have the agent as
 the contact. NOTE: no notification will have been sent to the user yet. The
 agent should enter the web app and update the query to introduce the user to
-the [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/elpDesk.md) .
+the [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk.md) .
 
 ###  Procedure
 
@@ -434,7 +434,7 @@ Inconsistent search results in Gateway
 Assign to all affected gateways
 
 Problem using wget scripts or [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) logon
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) logon
 
 Assign to Stephen Pascoe or Estani Gonzalez + affected Gateway
 

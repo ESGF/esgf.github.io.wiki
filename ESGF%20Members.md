@@ -31,7 +31,7 @@ British Atmospheric Data Centre
 [ http://badc.nerc.ac.uk/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
 
 [ BADC-NCAS-logo-colour-small.jpg
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)
 
 CMCC
 
@@ -40,7 +40,7 @@ Centro Euro-Mediterraneo per i Cambiamenti Climatici
 [ http://www.cmcc.it/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
 
 [ logo_cmcc.jpg
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)
 
 DKRZ
 
@@ -49,13 +49,13 @@ Deutsches Klimarechenzentrum GmbH
 [ http://www.dkrz.de ](https://github.com/ESGF/esgf.github.io/wiki/.md)
 
 [ dkrz_logo_rgb_short.tif
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)  
 [ dkrz_logo_rgb_full.tif
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)  
 [ dkrz_logo_cmyk_full.tif
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)  
 [ dkrz_logo_cmyk_short.tif
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)
 
 LBNL/NERSC
 
@@ -63,9 +63,10 @@ LBNL - National Energy Research Scientific Computing Center
 
 [ http://www.nersc.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/.md)
 
-[ lbl_logo.gif ](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)  
+[ lbl_logo.gif
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)  
 [ nersc_logo.png
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)
 
 LLNL/PCMDI
 
@@ -82,9 +83,9 @@ Max-Planck Institute for Meteorology
 ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
 
 [ mpi- m_logo.png
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)  
 [ mpi-m_logo_inv.png
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)
 
 NASA/JPL
 
@@ -118,7 +119,7 @@ NOAA - Pacific Marine Environmental Laboratory
 [ http://www.pmel.noaa.gov ](https://github.com/ESGF/esgf.github.io/wiki/.md)
 
 [ noaa_pmel.jpg
-](https://github.com/ESGF/esgf.github.io/wiki/SGF%20Members.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md)
 
 ORNL
 

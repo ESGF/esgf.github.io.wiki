@@ -118,7 +118,7 @@ The access log service must be secured to limit the visibility of the metrics
 logs to selected users. All files should be owned by the user that runs
 tomcat, usually 'tomcat'.
 
-  * Add a new resource to conf/server.xml: in the [ GlobalNamingResources ](https://github.com/ESGF/esgf.github.io/wiki/lobalNamingResources.md) element add:   
+  * Add a new resource to conf/server.xml: in the [ GlobalNamingResources ](https://github.com/ESGF/esgf.github.io/wiki/GlobalNamingResources.md) element add:   
 
     
             <Resource name="MetricsUserDatabase" auth="Container"

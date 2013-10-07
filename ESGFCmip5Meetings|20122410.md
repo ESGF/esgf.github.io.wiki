@@ -13,5 +13,5 @@
   6. Click "Proceed". 
 
 [ Demonstration Walk Through script
-](https://github.com/ESGF/esgf.github.io/wiki/O_ESSP_Demo_2012_01_24.md)
+](https://github.com/ESGF/esgf.github.io/wiki/GO_ESSP_Demo_2012_01_24.md)
 

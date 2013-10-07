@@ -12,65 +12,65 @@ Contents
 
 ###  Sub pages:
 
-  * [ Peer To Peer Node Documentation ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Index.md) (newer) 
+  * [ Peer To Peer Node Documentation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md) (newer) 
 
-  * [ General FAQ ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) : A FAQ for providing help on pretty much everything relating to the ESGF P2P Node. 
+  * [ General FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) : A FAQ for providing help on pretty much everything relating to the ESGF P2P Node. 
 
-  * [ IDP FAQ ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|FAQ.md) : A FAQ for providing help on the ESGF ** IDP ** P2P Node. 
+  * [ IDP FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md) : A FAQ for providing help on the ESGF ** IDP ** P2P Node. 
 
-  * [ Installation procedure ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallationProcedure.md) *: A description of what the install script is doing. 
+  * [ Installation procedure ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallationProcedure.md) *: A description of what the install script is doing. 
 
-  * [ Ports matrix ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|Ports.md) : A description of what ports are being used. 
+  * [ Ports matrix ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Ports.md) : A description of what ports are being used. 
 
-  * [ How to ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|HowTo.md) : A compilation of tutorials which are too large to fit into the FAQ. 
+  * [ How to ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|HowTo.md) : A compilation of tutorials which are too large to fit into the FAQ. 
 
-  * [ Replication ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|Replication.md) : Replication between ESG data nodes. 
+  * [ Replication ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Replication.md) : Replication between ESG data nodes. 
 
-  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|Publisher.md) *: Info related to the ESG publisher application. 
+  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Publisher.md) *: Info related to the ESG publisher application. 
 
-  * [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|GridFTP.md) : Documentation of all GridFTP configurations. 
+  * [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTP.md) : Documentation of all GridFTP configurations. 
 
-  * [ OPeNDAP Client Access ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|ClientAccessToESGFOPeNDAPServers.md) : On setting up client access to OPeNDAP. 
+  * [ OPeNDAP Client Access ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ClientAccessToESGFOPeNDAPServers.md) : On setting up client access to OPeNDAP. 
 
-  * [ ESGF P2P Node Architecture ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Architecture.md) : What to know about the node before you use it and how it's built. 
+  * [ ESGF P2P Node Architecture ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Architecture.md) : What to know about the node before you use it and how it's built. 
 
-  * [ ESGF Testbed ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Testbed.md) : How to setup the testbed. 
+  * [ ESGF Testbed ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Testbed.md) : How to setup the testbed. 
 
-  * [ Federation Registry Service ](https://github.com/ESGF/esgf.github.io/wiki/ederationRegistry.md) : Central data store for disseminating federation info 
+  * [ Federation Registry Service ](https://github.com/ESGF/esgf.github.io/wiki/FederationRegistry.md) : Central data store for disseminating federation info 
 
-  * [ Configuring Metrics Service ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|ConfiguringMetricsService.md) : How to setup metrics service (with security) 
+  * [ Configuring Metrics Service ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ConfiguringMetricsService.md) : How to setup metrics service (with security) 
 
-  * [ ESGF Standalone Attribute Service ](https://github.com/ESGF/esgf.github.io/wiki/SGF_IdpReplication.md) : How to configure a standalone attribute service. 
+  * [ ESGF Standalone Attribute Service ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_IdpReplication.md) : How to configure a standalone attribute service. 
 
-  * [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|MyProxyWithAttributeCalloutConfig.md) : A step by step guide on configuring the MyProxy server. 
+  * [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig.md) : A step by step guide on configuring the MyProxy server. 
 
 ###  Sub Projects
 
   * [ (projects page) ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html.md)
 
-  * [ Installer ](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|InstallationProcedure.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md)
+  * [ Installer ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallationProcedure.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md)
 
-  * [ Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/odeManager.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager-site|.md)
+  * [ Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/NodeManager.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager-site|.md)
 
-  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|Publisher.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-publisher-site.md)
+  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-publisher-site.md)
 
-  * [ IdP ](https://github.com/ESGF/esgf.github.io/wiki/dP.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp-site|.md)
+  * [ IdP ](https://github.com/ESGF/esgf.github.io/wiki/IdP.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp-site|.md)
 
-  * [ ORP ](https://github.com/ESGF/esgf.github.io/wiki/RP.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-orp-site|.md)
+  * [ ORP ](https://github.com/ESGF/esgf.github.io/wiki/ORP.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-orp-site|.md)
 
-  * [ Security ](https://github.com/ESGF/esgf.github.io/wiki/ecurity.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security-site|.md)
+  * [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security-site|.md)
 
-  * [ Search ](https://github.com/ESGF/esgf.github.io/wiki/earch.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search-site|.md)
+  * [ Search ](https://github.com/ESGF/esgf.github.io/wiki/Search.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search-site|.md)
 
-  * [ Script Gen ](https://github.com/ESGF/esgf.github.io/wiki/cript%20Gen.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-script-gen-site|.md)
+  * [ Script Gen ](https://github.com/ESGF/esgf.github.io/wiki/Script%20Gen.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-script-gen-site|.md)
 
-  * [ DRSLib ](https://github.com/ESGF/esgf.github.io/wiki/RSLib.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|.md)
+  * [ DRSLib ](https://github.com/ESGF/esgf.github.io/wiki/DRSLib.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|.md)
 
-  * [ Stager ](https://github.com/ESGF/esgf.github.io/wiki/tager.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-stager-site|.md)
+  * [ Stager ](https://github.com/ESGF/esgf.github.io/wiki/Stager.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-stager-site|.md)
 
-  * [ Web-Fe ](https://github.com/ESGF/esgf.github.io/wiki/EDesign.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe-site|.md)
+  * [ Web-Fe ](https://github.com/ESGF/esgf.github.io/wiki/FEDesign.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe-site|.md)
 
-  * [ Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/ashboard.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-dash-g-site|.md)
+  * [ Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/Dashboard.md) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-dash-g-site|.md)
 
 ###  Links
 
@@ -80,7 +80,7 @@ Contents
 
   * [ ESGF Node Bugzilla - bug tracking ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|.md)
 
-  * [ ESGF GridFTP Installations ](https://github.com/ESGF/esgf.github.io/wiki/SGF_GridFTP_Data.md)
+  * [ ESGF GridFTP Installations ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_GridFTP_Data.md)
 
   * [ Cmip5 publisher controlled vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|cmip5_controlled_vocab.txt|view.md)
 
@@ -94,17 +94,17 @@ Contents
 
   * [ Versioning tool (drss-lib) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|.md) : Information regarding the versioning tool which can be also used for output1/output2 product detection and generating a valid DRS directory structure from valid cmip5 files. 
 
-  * [ CI Home ](https://github.com/ESGF/esgf.github.io/wiki/in|view|ESGProject|WebHome.md) : Information regarding GSI (e.g., GridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) ) security for ESG 
+  * [ CI Home ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|WebHome.md) : Information regarding GSI (e.g., GridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) ) security for ESG 
 
-  * [ Securing a esgf node with OpenId+SAML ](https://github.com/ESGF/esgf.github.io/wiki/isplay|CLIMATE|Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure.md) (requires login) 
+  * [ Securing a esgf node with OpenId+SAML ](https://github.com/ESGF/esgf.github.io/wiki/display|CLIMATE|Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure.md) (requires login) 
 
-  * [ Securing End-User GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|GridFTPEndUser.md)
+  * [ Securing End-User GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPEndUser.md)
 
-  * [ Securing BDM GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|GridFTPBDM.md)
+  * [ Securing BDM GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPBDM.md)
 
-  * [ Gathering GridFTP Metrics ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|GridFTPMetrics.md)
+  * [ Gathering GridFTP Metrics ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPMetrics.md)
 
-  * [ LUCID project ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|LUCIDexample.md) : Notes on how to setup the publication environment for publishing to a CMIP5 derived project. 
+  * [ LUCID project ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|LUCIDexample.md) : Notes on how to setup the publication environment for publishing to a CMIP5 derived project. 
 
 ###  Contact
 

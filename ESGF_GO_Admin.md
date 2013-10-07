@@ -8,7 +8,7 @@ _ NOTE: your data must already be accessible by way of one (or more) GridFTP
 servers in order to be transferrable using the ESGF Portal Globus Online
 integration. For more information about preparing your data, please read the
 documentation on _ [ Data Publishing
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Data_Publishing.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Publishing.md) .
 
 There are a few prerequisites to enabling the Globus Online transfer method
 within the ESGF portal.

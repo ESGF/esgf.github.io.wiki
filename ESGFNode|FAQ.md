@@ -76,7 +76,7 @@ installer|quo_vadis.md) .
 
 Currently we test and build on ** CentOS/RedHat 5 ** . There are installations
 that have been successfully done on Ubuntu and [ SuSe
-](https://github.com/ESGF/esgf.github.io/wiki/uSe.md) . I suspect most LINUX
+](https://github.com/ESGF/esgf.github.io/wiki/SuSe.md) . I suspect most LINUX
 distributions are supported with little or no modifications necessary. The
 current installation does NOT support Windows or Mac. (For the mac, the only
 real issue is how mac users are created i.e. not using useradd. I suspect that
@@ -93,7 +93,7 @@ the last three libraries, however, GIT is needed to pull down the CDAT
 distribution, hence these are actually prerequisites for building GIT. To
 support the GridFTP installation you will need ** Flex ** and ** Bison ** [
 (see below for details)
-](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md)
 
 ** NOTE: ** the node will not work with OpenSSL 1.0. See [ Bug 123 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi.md)
 
@@ -191,9 +191,9 @@ zlib-devel
 
   * zlib-devel: Header files and libraries for Zlib development 
 
-[ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/xtUtils.md)
+[ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils.md)
 
-  * perl- [ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/xtUtils.md) * 
+  * perl- [ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils.md) * 
 
 perl-Archive-Tar
 
@@ -336,7 +336,7 @@ To fix this, simply restart the node:
     %> esg-node restart
 
 This issue may be related to a page caching chichen/egg issue. Much like
-having to run [ LaTex ](https://github.com/ESGF/esgf.github.io/wiki/aTex.md)
+having to run [ LaTex ](https://github.com/ESGF/esgf.github.io/wiki/LaTex.md)
 multiple times to compile a document. The cause is still under investigation,
 but the solution is relatively straight forward.
 
@@ -496,7 +496,7 @@ Please be sure to check out this page as well if your question is not answered
 here:
 
 [ IDP Node type FAQ on MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|FAQ.md) (server-
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md) (server-
 side)
 
 ###  Cannot connect to MyProxy Server
@@ -559,7 +559,7 @@ Untrusted&#160;self-signed&#160;certificate&#160;in&#160;chain&#160;with&#160;ha
 The error above appears to indicate that whatever's in your $X509_CERT_DIR is
 not compatible with the MyProxy server that you're trying to get credentials
 from. For example, if for some reason the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server is no longer
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is no longer
 trusted (i.e. trustroots have changed on the server side), you have little
 choice but to clear out or remove the existing X509_CERT_DIR and try again. An
 example of this is shown below:
@@ -572,7 +572,7 @@ example of this is shown below:
 
 The X509_CERT_DIR directory on the client side, while not useless, is
 disposable. So you can rm -rf it if you'd like before every [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) logon if you wanted
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) logon if you wanted
 to be very inefficient about things. In most cases if you run into trouble,
 that will solve the issue.
 
@@ -694,7 +694,7 @@ this:
 The causes might be many, so you'll have to debug the server. You'll have to
 mimic the starting command as much as possible in order to debug it properly
 (see [ debugging gridFTP
-](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) above). For
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) above). For
 Example a complete debug command (in our case) looks like this:
 
     
@@ -746,7 +746,7 @@ So you'll have to:
         
         
 
-  2. Check the [ Certificates' directory missing ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) problem. 
+  2. Check the [ Certificates' directory missing ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) problem. 
 
   3. If you are using chroot, assure the <chroot>/$X509_CERT_DIR exists. For example this should do: 
     
@@ -757,7 +757,7 @@ So you'll have to:
 (normally this implies ` /esg/gridftp_root/etc/grid-security/certificates&#160;==
 /etc/grid-security/certificates ` )
 
-  4. Check the file exists and you have permission to download it (see [ Permission missing ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) ) 
+  4. Check the file exists and you have permission to download it (see [ Permission missing ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) ) 
 
 ####  Permission missing
 
@@ -848,7 +848,7 @@ inconsistency.  The only known solution is to restart the server.
 /usr/local/cdat/lib/python2.6/site-packages/cdtime.so:"
 
 It looks like a problem with the [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/eLinux.md) security extension,
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) security extension,
 which (apparently) affect shared library loading. E.g., from
 
 [ http://www.archiware.com/support/index.php?_m=knowledgebase&_a=viewarticle&k
@@ -868,14 +868,14 @@ reloc:
 Fatal: modload: failed to load module '/usr/local/aw/bin/libarchdev.so'
 
 This problem is most probably caused by the security extension [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/eLinux.md) . [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/eLinux.md) is active in newer
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) . [ SeLinux
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) is active in newer
 Linux distributions with 2.6. kernels. [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/eLinux.md) changes some system
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) changes some system
 default behaviour, including the shared library loading.
 
 This can be checked by disabling [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/eLinux.md) : just add the line
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) : just add the line
 
   * SELINUX=disabled 
 
@@ -886,9 +886,9 @@ to the file
 an restart the host.
 
 In case the shared libary can be loaded this way, but the [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/eLinux.md) shall be kept active,
-it is required to adopt the security context for the shared library loading by
-using the chcon program.
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) shall be kept
+active, it is required to adopt the security context for the shared library
+loading by using the chcon program.
 
 ###  Got Error: "Parent THREDDS catalog is null, cannot start algorithm
 without parent THREDDS catalog"
@@ -946,7 +946,7 @@ Particularly check the esg.ini file for this properties (check for typos!):
 
 this appears to be a problem with tomcat at the gateway. Contact the gateway
 admin. Or see the gateway [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/mip5Gateway|FAQ.md) if you are
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) if you are
 one.
 
 ###  While trying to publish I get a gaierror: (-2, 'Name or service not
@@ -1027,7 +1027,7 @@ gateway, it must be republished or somehow that new url must get in there
 ###  I'm still having problems
 
 If you have access to the gateway look at the [ Gateway's publishing FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/mip5Gateway|FAQ.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) .
 
 * * *
 
@@ -1063,8 +1063,8 @@ The probable cause for this is that the tomcat ssl certificate for the node is
 missing from the truststore. This is required for the time being.
 
 The installer should have already done this, but check it is there with [ this
-](https://github.com/ESGF/esgf.github.io/wiki/ecurity|FAQ.md) and [ insert it
-](https://github.com/ESGF/esgf.github.io/wiki/ecurity|FAQ.md) if it's not.
+](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md) and [ insert it
+](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md) if it's not.
 
 ###  I cannot retrieve a file directly from the node
 
@@ -1074,13 +1074,13 @@ probably at the SAML as the attribute server is not properly identifying
 either:
 
   * the transaction: check you are not accessing it in https mode at the node (if so change to http and try again). Check the gateway link to the file works. 
-  * the data node: most specifically this might be a certificate issue, see [ the previous entry ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|FAQ.md) . 
+  * the data node: most specifically this might be a certificate issue, see [ the previous entry ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) . 
 
 ###  I'm still having security related issues!
 
-See the [ Security ](https://github.com/ESGF/esgf.github.io/wiki/ecurity.md)
+See the [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security.md)
 subsection and specially its [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/ecurity|FAQ.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md) .
 
 * * *
 
@@ -1115,7 +1115,7 @@ specifically:
 
 #  ESGF IDP Node FAQ
 
-[ here ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|FAQ.md)
+[ here ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md)
 
 * * *
 

@@ -12,9 +12,9 @@ kind of assertions about users:
 The ATS querying mechanism is based on the Security Assertion Markup Language
 (SAML): a client sends a SAML/XML request as the payload of a SOAP request
 carried over HTTP (see [ example request ](https://github.com/ESGF/esgf.github
-.io/wiki/SGF_Attribute_Service_Examples.md) ), and receives a SAML/XML
+.io/wiki/ESGF_Attribute_Service_Examples.md) ), and receives a SAML/XML
 assertion as the payload of the SOAP/HTTP response (see [ example response ](h
-ttps://github.com/ESGF/esgf.github.io/wiki/SGF_Attribute_Service_Examples.md)
+ttps://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples.md)
 ).
 
 The ATS has an extension mechanism such that it can retrieve the user
@@ -57,11 +57,11 @@ the ESGF Node database, and reads the database connection properties (host,
 username and password) from the file /esg/config/esgf.properties. To test the
 system, you may want to start by running the ATS in ** demo mode ** , by
 connecting it to a fake pool of users that is stored in an XML configuration
-file  (see [ ESGFusers.xml ](https://github.com/ESGF/esgf.github.io/wiki/SGF_A
-ttribute_Service_Examples.md) ).  You can do so by using a trimmed-down Spring
-configuration file ( [ see XML file ](https://github.com/ESGF/esgf.github.io/w
-iki/SGF_Attribute_Service_Examples.md) ) that instantiates an _ attribute
-factory _ that parses the aforementioned demo users XML file:
+file  (see [ ESGFusers.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_
+Attribute_Service_Examples.md) ).  You can do so by using a trimmed-down
+Spring configuration file ( [ see XML file ](https://github.com/ESGF/esgf.gith
+ub.io/wiki/ESGF_Attribute_Service_Examples.md) ) that instantiates an _
+attribute factory _ that parses the aforementioned demo users XML file:
 
     
     
@@ -109,12 +109,12 @@ the base URL of the web application:
 The form text field is used to input a valid user openid, i.e. the openid of a
 user that is found in the back-end metadata storage (in the demo case, in the
 sample XML file). Clicking on "Submit" will send a valid SAML request to the
-ATS (see [ example request ](https://github.com/ESGF/esgf.github.io/wiki/SGF_A
-ttribute_Service_Examples.md) ), which will return a corresponding response
-(see [ example response ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Attr
-ibute_Service_Examples.md) ). You can input in the text form any of the user
+ATS (see [ example request ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_
+Attribute_Service_Examples.md) ), which will return a corresponding response
+(see [ example response ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Att
+ribute_Service_Examples.md) ). You can input in the text form any of the user
 openids that are contained in the file [ ESGFusers.xml ](https://github.com/ES
-GF/esgf.github.io/wiki/SGF_Attribute_Service_Examples.md) . Using a different
+GF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples.md) . Using a different
 OpenID will result in an _ Unknown Principle _ SAML response from the ATS.
 
 ##  Extension Points
@@ -122,7 +122,7 @@ OpenID will result in an _ Unknown Principle _ SAML response from the ATS.
 The ATS can be configured to read the user metadata from a pluggable back-end
 storage. In order to do so, you must do the following:
 
-  * Provide an implementation of the Java interface [ SAMLAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Attribute_Service_Examples.md) that is specialized to your specific back-end storage, for example _ esgf.security.contributed. [ MyDatabaseSamlAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/yDatabaseSamlAttributeFactory.md) _ . This implementation will be responsible for accepting a user's openid, reading the user attributes from the back-end storage, and using these attributes to populate an instance of the object _ SAMLAttributes _ , which is then returned to the caller. Several example factories are included in the code, specifically: 
+  * Provide an implementation of the Java interface [ SAMLAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples.md) that is specialized to your specific back-end storage, for example _ esgf.security.contributed. [ MyDatabaseSamlAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/MyDatabaseSamlAttributeFactory.md) _ . This implementation will be responsible for accepting a user's openid, reading the user attributes from the back-end storage, and using these attributes to populate an instance of the object _ SAMLAttributes _ , which is then returned to the caller. Several example factories are included in the code, specifically: 
 
     * SAMLAttributeFactoryTrivialImpl: example factory that only knows of one user 
     * SAMLAttributeFactoryLocalXmlImpl: the aforementioned demo factory that reads user from an XML file 
@@ -156,7 +156,7 @@ the ATS to recognize the client Distinguished Name. Specifically, you must:
   * Finally, enable the "whiteList" property in the Spring configuration file, and populate the whiteList content with the identity of the client 
 
 In the [ demo example Spring configuration file ](https://github.com/ESGF/esgf
-.github.io/wiki/SGF_Attribute_Service_Examples.md) , if the property _
+.github.io/wiki/ESGF_Attribute_Service_Examples.md) , if the property _
 whiteListCertificateProvider _ is uncommented, the ATS will accept requests
 only from a client with a trusted certificate and Distinguished Name equal to
 _ CN= [ https://esg-gateway.jpl.nasa.gov/myopenid/rootAdmin

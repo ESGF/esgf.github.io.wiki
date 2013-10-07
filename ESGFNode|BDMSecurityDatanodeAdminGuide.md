@@ -13,8 +13,8 @@ Contents
 
 As a Data Node administrator, the tasks that are required are (in short),
 requesting BDM access from the Gateway administrator, making sure [ GridFTP ](
-https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|InstallingGridFTP.md)
-has been installed, downloading and installing the BDM security module,
+https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallingGridFTP.md
+) has been installed, downloading and installing the BDM security module,
 configuring the BDM security module, and then (re-)starting the GridFTP
 server.
 
@@ -24,7 +24,7 @@ For anything on the page to work, the Globus GridFTP server must be installed
 on your system! For documentation on installing the GridFTP server, please
 consult this page:
 
-  * [ http://esgf.org/wiki/ESGFNode/InstallingGridFTP ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|InstallingGridFTP.md)
+  * [ http://esgf.org/wiki/ESGFNode/InstallingGridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md)
 
 ###  Download and Installation of BDM Security Module
 

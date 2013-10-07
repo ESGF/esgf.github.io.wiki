@@ -4,7 +4,7 @@
 
   * [ Installation procedure (1.2) ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|Gateway+Installation+Instructions+\(version+1.2\).md) : General info on how to install the gateway. 
 
-  * [ Pitfalls ](https://github.com/ESGF/esgf.github.io/wiki/mip5Gateway|Install|Pitfalls.md) : Some pitfalls that you should avoid while installing the gateway 
+  * [ Pitfalls ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|Install|Pitfalls.md) : Some pitfalls that you should avoid while installing the gateway 
 
 ##  Notes on upgrades
 

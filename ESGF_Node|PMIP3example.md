@@ -3,15 +3,15 @@
 #  Using ESGF for distributing PMIP3 data
 
 ... a kind of tutorial prepared by [ JeanyvesPeterschmitt
-](https://github.com/ESGF/esgf.github.io/wiki/eanyvesPeterschmitt.md) and [
+](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt.md) and [
 SebastienDenvil
-](https://github.com/ESGF/esgf.github.io/wiki/ebastienDenvil.md) , based on
+](https://github.com/ESGF/esgf.github.io/wiki/SebastienDenvil.md) , based on
 the very useful [ LUCID example
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|LUCIDexample.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|LUCIDexample.md)
 provided by [ EstanislaoGonzalez
-](https://github.com/ESGF/esgf.github.io/wiki/stanislaoGonzalez.md) and a lot
+](https://github.com/ESGF/esgf.github.io/wiki/EstanislaoGonzalez.md) and a lot
 of help from [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/tephenPascoe.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) .
 
 Contents
 
@@ -81,20 +81,20 @@ this experiment, both in the _ CMIP5 _ and the _ PMIP3 _ database/projects
 
 [ ![attachment:BADC_PMIP3_1pctCO2_enhanced.png](http://esgf.org/media/images/w
 iki/PMIP3example)
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 
 ##  HOWTO add another new model...
 
 If everything is already set up (following the instructions provided below),
 and _ another _ new model must be processed
 
-  1. [ Add the new model to PMIP3_models_drslib.csv ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+  1. [ Add the new model to PMIP3_models_drslib.csv ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 
-  2. [ Add the new model to esgcet_models_table.txt ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+  2. [ Add the new model to esgcet_models_table.txt ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 
-  3. [ Add the new model to esg.pmip3.ini ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+  3. [ Add the new model to esg.pmip3.ini ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 
-  4. [ Update the Data Node database ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+  4. [ Update the Data Node database ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 
   5. Go through the rest of the steps: move the data with drs_tool, generate the map files, generate the catalogs, publish the datasets 
 
@@ -147,7 +147,7 @@ Note: we put all the configuration files in a PMIP3 specific configuration
 directory. This makes it possible to have the same user uses the same
 python+drslib to handles data for different projects (we just have to set up
 and find correctly the [ PMIP3_metaconfig.conf
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md) file)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md) file)
 
     
     
@@ -246,9 +246,9 @@ Add a line describing the current PMIP3 model and institute at the end of the
 list used by drslib
 
 Get the current PMIP3_models_drslib.csv from [ PMIP3_models_drslib.csv
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 (possibly out of date) or from [ JeanyvesPeterschmitt
-](https://github.com/ESGF/esgf.github.io/wiki/eanyvesPeterschmitt.md)
+](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt.md)
 
     
     
@@ -501,7 +501,7 @@ Data Publisher
 ##  Setting up the Data Node for publishing PMIP3 data
 
 Note: this part is hugely based on the [ LUCID example
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|LUCIDexample.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|LUCIDexample.md)
 
 ###  Thredds and catalog configuration
 
@@ -536,9 +536,9 @@ Add a line about the current PMIP3 model (and the other models performing
 paleo experiments) to the models' table specified in esg.pmip3.ini file
 
 Get the current PMIP3 models' list from [ PMIP3_models_table.txt
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md)
 (possibly out of date) or from [ JeanyvesPeterschmitt
-](https://github.com/ESGF/esgf.github.io/wiki/eanyvesPeterschmitt.md)
+](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt.md)
 
     
     
@@ -555,7 +555,7 @@ Get the current PMIP3 models' list from [ PMIP3_models_table.txt
 
   * Unless the PMIP3 handler is added to the standard esgcet _ egg _ , make sure you make a backup of the PMIP3 handler before updating a data node, and put it back in place after the update! Otherwise you will get an error message at the _ esgscan_directory _ stage 
 
-  * You can get the current PMIP3 handler and _ init _ files from [ pmip3_handler.py ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md) and [ __init__.py ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Node|PMIP3example.md) (possibly out of date) or from [ JeanyvesPeterschmitt ](https://github.com/ESGF/esgf.github.io/wiki/eanyvesPeterschmitt.md)
+  * You can get the current PMIP3 handler and _ init _ files from [ pmip3_handler.py ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md) and [ __init__.py ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example.md) (possibly out of date) or from [ JeanyvesPeterschmitt ](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt.md)
     
     
     # Create a PMIP3 handler based on the existing CMIP5 handler
@@ -726,7 +726,7 @@ Get the current PMIP3 models' list from [ PMIP3_models_table.txt
 ###  Specifying the access rights to the data
 
 See [ ESGF_Access_Control
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Access_Control.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control.md)
 
 ##  Publishing the data
 

@@ -110,7 +110,7 @@ customized for your specific deployment.
 The authorization filter must be configured immediately after the
 authentication filter. It uses an implementation of _ [
 AuthorizationServiceFilterCollaborator ](https://github.com/ESGF/esgf.github.i
-o/wiki/uthorizationServiceFilterCollaborator.md) _ to establish the user
+o/wiki/AuthorizationServiceFilterCollaborator.md) _ to establish the user
 authorization. In this case, the implementation supplied is _
 SAMLAuthorizationServiceFilterCollaborator _ , which will send the
 authorization query to the configured SAML Authorization Service. The SAML
@@ -147,7 +147,7 @@ application.
 Note that if the web application required the user only to authenticate, but
 not to be specially authorized, the authorization filter could be configured
 with the _ [ NoAuthorizationServiceFilterCollaborator ](https://github.com/ESG
-F/esgf.github.io/wiki/oAuthorizationServiceFilterCollaborator.md) _ instead.
+F/esgf.github.io/wiki/NoAuthorizationServiceFilterCollaborator.md) _ instead.
 
 ###  Step 3: Enforcer Filter
 

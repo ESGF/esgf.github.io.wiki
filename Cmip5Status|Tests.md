@@ -55,11 +55,11 @@ Java SAML service.
 
 See also
 
-  * Results will be reported at [ Test Results ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|Tests|TestResults.md)
+  * Results will be reported at [ Test Results ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|TestResults.md)
 
-  * Resource information is at [ Test Gateway and Datanode status Matrix ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status.md) . 
+  * Resource information is at [ Test Gateway and Datanode status Matrix ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status.md) . 
 
-  * Notes and examples of automating tests are at [ Automating Tests ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|Tests|AutomatingTests.md) . 
+  * Notes and examples of automating tests are at [ Automating Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|AutomatingTests.md) . 
 
   * GIT repository for bits of automated testing code: [ git://esgf.org/esgf-federation-tools.git ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb|.md)
 
@@ -75,23 +75,23 @@ In the body of the email put "subscribe esgf-federation-testing".
 
 ##  Integration Tests
 
-[ Integration Tests ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|T
-ests|IntegrationTests.md)
+[ Integration Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|
+Tests|IntegrationTests.md)
 
 ##  Cross Cutting Tests
 
-[ Cross Cutting Tests ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status
-|Tests|CrossCuttingTests.md)
+[ Cross Cutting Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Statu
+s|Tests|CrossCuttingTests.md)
 
 ##  Interface Level Tests
 
-[ Interface Tests ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|Tes
-ts|InterfaceTests.md)
+[ Interface Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Te
+sts|InterfaceTests.md)
 
 ##  Replication Tests
 
-[ Replication Tests ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|T
-ests|ReplicationTests.md)
+[ Replication Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|
+Tests|ReplicationTests.md)
 
 ##  Notes regarding tests
 

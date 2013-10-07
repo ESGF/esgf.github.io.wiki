@@ -23,7 +23,7 @@ configuration of [ GlobusConnect
 platform and easy to use tool for coordinating transfers.
 
 [ Setting up Globus Connect
-](https://github.com/ESGF/esgf.github.io/wiki/lobusConnectSetup.md)
+](https://github.com/ESGF/esgf.github.io/wiki/GlobusConnectSetup.md)
 
 If you already have Globus Connect configured on your machine, please skip to
 the next section.

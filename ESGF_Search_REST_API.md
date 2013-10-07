@@ -264,7 +264,7 @@ The keyword parameters ** start= ** and/or ** end= ** can be used to query for
 data with temporal coverage that _ overlaps _ the specified range. The
 parameter values can either be date-times in the format "YYYY-MM-DDTHH:MM:SSZ"
 (UTC ISO 8601 format), or special values supported by the Solr [ DateMath
-](https://github.com/ESGF/esgf.github.io/wiki/ateMath.md) syntax.
+](https://github.com/ESGF/esgf.github.io/wiki/DateMath.md) syntax.
 
 Examples:
 
@@ -299,7 +299,7 @@ timestamp="2012-03-15T19:59:09Z".
 
 The constraint values can either be date-times in the format "YYYY-MM-
 DDTHH:MM:SSZ" (UTC ISO 8601 format), or special values supported by the Solr [
-DateMath ](https://github.com/ESGF/esgf.github.io/wiki/ateMath.md) syntax.
+DateMath ](https://github.com/ESGF/esgf.github.io/wiki/DateMath.md) syntax.
 
 Examples:
 
@@ -514,5 +514,5 @@ Example:
   * Download all observational files with variable _ hus _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/wget/?variable=hus&project=obs4MIPs&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget|.md)
 
 For more information on the wget scrip see [ ESGF_wget
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_wget.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_wget.md)
 

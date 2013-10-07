@@ -2,17 +2,17 @@
 #  Wget Script
 
 [ How can I download files?
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_Data_Download.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Download.md)
 
 [ Here to the wget script FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_User_FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_FAQ.md)
 
 The ESGF P2P Index Node (portal) offers the possibility to download files via
 a so-called wget script.
 
 The wget script is a bash script encapsulating calls to the wget while
 providing a rich set of extra [ features
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_wget.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_wget.md) .
 
 ###  Pre-Requisites
 
@@ -32,7 +32,7 @@ If something goes wrong you would see something like this:
         Unable to establish SSL connection.
 
 You may also try [ this workaround
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_User_FAQ.md) , though be
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_FAQ.md) , though be
 warned you'll be turning off security from your side (i.e. no guarantee the
 data comes from where it is supposed to come)
 
@@ -104,7 +104,7 @@ v1.2
 
 It is possible to define the directory structure where the files will be
 downloaded to. See [ Defining a Download Directory Structure
-](https://github.com/ESGF/esgf.github.io/wiki/SGF_wget.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_wget.md)
 
 v1.2
 

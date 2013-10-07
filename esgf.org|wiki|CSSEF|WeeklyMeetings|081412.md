@@ -1,6 +1,6 @@
   * [ Comments ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  * [ Info ](https://github.com/ESGF/esgf.github.io/wiki/sgf.org|wiki|CSSEF|WeeklyMeetings|081412.md)
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/sgf.org|wiki|CSSEF|WeeklyMeetings|081412.md)
+  * [ Info ](https://github.com/ESGF/esgf.github.io/wiki/esgf.org|wiki|CSSEF|WeeklyMeetings|081412.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/esgf.org|wiki|CSSEF|WeeklyMeetings|081412.md)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 #  September 14, 2012

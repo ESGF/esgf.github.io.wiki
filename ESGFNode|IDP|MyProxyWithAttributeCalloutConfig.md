@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/SGFNode|IDP|MyProxyWithAttributeCalloutConfig.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig.md)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 Contents
@@ -22,7 +22,7 @@ Contents
 ##  MyProxy Installation and Configuration
 
 This document more or less documents my experience setting up [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) using an external
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) using an external
 application to perform attribute callouts on certificate issue to users. It's
 documented in a more or less narrative form that shows step by step how to
 recreate what I've done. Note that all steps along the way were performed as
@@ -57,7 +57,7 @@ Extract the installer and change into the newly created directory:
 Set your desired GLOBUS_LOCATION to the directory where Globus should be
 installed (which likely doesn't exist yet; for this example, it will be
 /usr/local/gt4.2.0) and then configure and build the required [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) and Simple CA pieces
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) and Simple CA pieces
 (only, rather than the entire Globus Toolkit):
 
     
@@ -83,25 +83,25 @@ that was installed has PAM support built in. To test this, run
 
 ** VERY IMPORTANT MYPROXY UPDATE ** : 
 
-The [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+The [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 software included with gt4.2.0 is version 4.2. That was sufficient for the
 time of the writing of this document, but now it is crucial that you use the
 latest version available (or at least version 4.6, which this document will
 point you to). The reason is both for security reasons and for functionality
 that this page relies on it supporting. However, the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) 5.x code is NOT
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) 5.x code is NOT
 recommended at this time, as it's not compatible with 4.x clients.
 
 NOTE: There is likely a later version available by the time you try this, so
 please download the latest version possible to ensure that you have other
 security related changes. The official [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) releases can be
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) releases can be
 downloaded from [ here
 ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|download.html.md) .
 
 To upgrade to [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) version 4.6 (which is
-known to work with ESGF), simply execute the following before continuing on
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) version 4.6 (which
+is known to work with ESGF), simply execute the following before continuing on
 with these instructions as normal:
 
     
@@ -307,17 +307,17 @@ that doesn't exist on your filesystem. However, it is important that you add
 this entry to the configuration file, though the file itself is explained
 later (in the section titled _ Configuring the External Attribute Callout
 piece with [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/in|view|ESGProject|MyProxy.md) _
-below). Write down the path used for this entry, as you will be creating this
-file a couple of steps later. Similarly, the _ certificate_mapapp _ entry is a
-file that is downloaded in the next step below. Be sure that the location in
-the configuration above matches the final location of the newly downloaded
+](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy.md)
+_ below). Write down the path used for this entry, as you will be creating
+this file a couple of steps later. Similarly, the _ certificate_mapapp _ entry
+is a file that is downloaded in the next step below. Be sure that the location
+in the configuration above matches the final location of the newly downloaded
 file at that time.
 
 ##  Configuring the Certificate Mapapp Callout piece with MyProxy
 
 [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/in|view|ESGProject|MyProxy.md)
+](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy.md)
 can call a script called the "myproxy-certificate-mapapp" that is generally
 used to map a username into a DN suitable for the issued credential
 certificate. For the case of ESG, the DN should contain the user's !OpenID,
@@ -428,7 +428,7 @@ Finally, the /etc/pam.d/myproxy file needs to contain the following:
     auth      required    pam_pgsql.so
     account   required    pam_pgsql.so
 
-Now, the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+Now, the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 server should be configured to use the ESG database for authentication! When
 we're ready to test the installation below, if there are problems, be sure to
 read the PKISSO page mentioned above which has more details on how the
@@ -505,7 +505,7 @@ The following postgresql JDBC driver is required as well:
   * [ http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|postgresql-8.3-603.jdbc3.jar.md)
 
 To hook this script up to [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) , we add the
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) , we add the
 following line to /etc/myproxy-server.config:
 
     
@@ -522,14 +522,14 @@ Configure your local environment:
     
     . $GLOBUS_LOCATION/etc/globus-user-env.sh
 
-Run [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server
+Run [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server
 in debug mode:
 
     
     
     $GLOBUS_LOCATION/sbin/myproxy-server -d
 
-Run the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+Run the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 Client:
 
     
@@ -544,7 +544,7 @@ If everything is configured properly, you should see something like this:
     A credential has been received for user root in /tmp/x509up_u0.
 
 _ ** NOTE: If the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server is on a
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is on a
 machine with an already populated /etc/grid-security/ directory and you wish
 not to overwrite the certificates in there, you can use the following
 environment variables to make sure that the MyProxy server uses the proper
@@ -656,7 +656,7 @@ The Psql command used for testing/debugging is as follows:
 ##  Troubleshooting: PAM Debugging
 
 If there are problems getting the auth to work through the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server, it may be
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server, it may be
 useful to make sure PAM is doing the right thing. To enable PAM debugging,
 make sure that your /etc/pam.d/myproxy file contains these lines instead:
 
@@ -682,7 +682,7 @@ Then restart syslog by doing this:
     /etc/init.d/syslog restart
 
 After restarting the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server, you should
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server, you should
 now see PAM debugging output now in the /PAM/DEBUG/LOGFILE file that you've
 chosen above.
 

@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|Replication|GlobusOnline.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication|GlobusOnline.md)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 ##  Replication with Globus Online
@@ -18,8 +18,8 @@ Once that is configured, you are granted access to the CLI (command line
 interface).
 
 2\. Activate the endpoints by specifying your ESG [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) server. You can do it
-using the CLI interface like this:
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server. You can do
+it using the CLI interface like this:
 
     
     
@@ -51,7 +51,7 @@ monitoring page. To see this, first logon, and then visit:
 ###  References:
 
 [ http://esgf.org/wiki/Cmip5DataNode/Replication
-](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|Replication.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication.md)
 
 [ http://www.globusonline.org
 ](https://github.com/ESGF/esgf.github.io/wiki/.md)

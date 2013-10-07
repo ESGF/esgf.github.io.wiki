@@ -133,9 +133,9 @@ where it will be automatically found by the wget script.
 
 ###  References
 
-  * [ List of allowed ESGF search categories, and corresponding values ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_CV.md)
+  * [ List of allowed ESGF search categories, and corresponding values ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV.md)
 
-  * [ Detailed description of ESGF query syntax ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_API.md)
+  * [ Detailed description of ESGF query syntax ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API.md)
 
-  * [ More details on ESGF query syntax and examples ](https://github.com/ESGF/esgf.github.io/wiki/SGF_Search_Service.md)
+  * [ More details on ESGF query syntax and examples ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service.md)
 

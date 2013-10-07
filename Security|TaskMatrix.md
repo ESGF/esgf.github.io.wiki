@@ -42,16 +42,16 @@ procedure is not automated or documented.
 
 We need an automated way of distributing a consistent set of trust roots
 across the federation and this should be updated regularly. [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) can apparently do
-this ( [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md)
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) can apparently do
+this ( [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
 provisioning). Although in a Gateway section, this also needs to work on
 nodes.
 
 Deployment
 
-[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) Java [
-WebStart ](https://github.com/ESGF/esgf.github.io/wiki/ebStart.md) application
-linked from Gateways
+[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Java [
+WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart.md)
+application linked from Gateways
 
 ?
 
@@ -66,7 +66,7 @@ Some recent bug-fixes to the Gateway code have yet to propergate to PCMDI.
 Implementation
 
 OpenID whitelisting implemented in [ OpenidRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/penidRelyingParty.md) .war
+](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty.md) .war
 
 Not implemented?
 
@@ -80,7 +80,7 @@ associate downloads with email addresses
 Deployment
 
 [ OpenidRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/penidRelyingParty.md) .war
+](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty.md) .war
 deployed on all nodes
 
 successfully deployed on a test server at BADC and demonstrated OpenID and SSL
@@ -88,14 +88,14 @@ client authenticated TDS requests.
 
 Deployment
 
-[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) servers
-deployed at all [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/dPs.md)
+[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) servers
+deployed at all [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md)
 listening on port 7512
 
-PCMDI [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) still
-listening on non-standard port. NCAR [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) status unknown. BADC
-[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/yProxy.md) listening
+PCMDI [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
+still listening on non-standard port. NCAR [ MyProxy
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) status unknown. BADC
+[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) listening
 on standard port.
 
 PCMDI's myproxy server is still listening on 2119. esg.prototype.ucar.edu

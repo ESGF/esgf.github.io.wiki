@@ -183,7 +183,7 @@ There are other options available. Use the "--help" option to see a list.
 
   * [ Developers' Documentation ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|.md)
 
-  * [ Replication Testing ](https://github.com/ESGF/esgf.github.io/wiki/mip5Status|Tests|ReplicationTests.md)
+  * [ Replication Testing ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|ReplicationTests.md)
 
 ###  Data Movement Agents
 
@@ -192,8 +192,8 @@ movement agents are the Bulk Data Mover (BDM) and globus-url-copy. These must
 be installed separately.
 
 BDM is available [ from LBL
-](https://github.com/ESGF/esgf.github.io/wiki/oftware|BDM|.md) . The _ globus-
-url-copy _ tool is part of the [ Globus Toolkit
+](https://github.com/ESGF/esgf.github.io/wiki/Software|BDM|.md) . The _
+globus-url-copy _ tool is part of the [ Globus Toolkit
 ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|.md) .
 
 ####  Experimental Data Movement Agents
@@ -206,7 +206,7 @@ that arise. The experimental data movement agents are:
 
   * [ Data Mover Lite ](https://github.com/ESGF/esgf.github.io/wiki/|dml|.md) (DML) 
 
-  * [ Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/mip5DataNode|Replication|GlobusOnline.md) (Link to wiki page of instructions.) 
+  * [ Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication|GlobusOnline.md) (Link to wiki page of instructions.) 
 
   * wget (a common Linux tool) 
 

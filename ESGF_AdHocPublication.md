@@ -20,7 +20,7 @@ desktop, or from a remote Linux machine. At the current time, only Linux and
 MacOS X desktop platforms are supported.
 
 Please follow the [ BundlerSetupGuide
-](https://github.com/ESGF/esgf.github.io/wiki/undlerSetupGuide.md) for these
+](https://github.com/ESGF/esgf.github.io/wiki/BundlerSetupGuide.md) for these
 instructions.
 
 ###  PubSvc: Enabling Ad-Hoc Publication on your Data Node
@@ -31,6 +31,6 @@ Publication Platform ** . This requires that an ESGF Data node has already
 been installed and configured.
 
 Please follow the [ PubSvcSetupGuide
-](https://github.com/ESGF/esgf.github.io/wiki/ubSvcSetupGuide.md) for these
+](https://github.com/ESGF/esgf.github.io/wiki/PubSvcSetupGuide.md) for these
 instructions.
 
