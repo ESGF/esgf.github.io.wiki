@@ -1,4 +1,3 @@
-./Cmip5Status.md
 ./Cmip5Status|ArchiveView.md
 ./Cmip5Status|CMIP5NodeStatus.md
 ./Cmip5Status|P2PArchiveView.md
