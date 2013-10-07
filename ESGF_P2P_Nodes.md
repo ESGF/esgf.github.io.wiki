@@ -35,6 +35,6 @@
 
 ###  Other URLs that must be enabled for outgoing HTTP connections
 
-  * [ http://198.128.245.140 ](https://github.com/ESGF/esgf.github.io/wiki/.md) _ [b.k.a rainbow.llnl.gov] _ (ESGF distribution server) 
+  * [ http://198.128.245.140 ](https://github.com/ESGF/esgf.github.io/wiki/) _ [b.k.a rainbow.llnl.gov] _ (ESGF distribution server) 
 
-  * [ http://www.googlemaps.com/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md) (to allow map display of geospatial search widget) 
+  * [ http://www.googlemaps.com/ ](https://github.com/ESGF/esgf.github.io/wiki/|) (to allow map display of geospatial search widget) 

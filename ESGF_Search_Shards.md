@@ -90,5 +90,5 @@ situation calls.
     </shards>
 
 See also [ idp static file
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_IdPs.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_IdPs)
 

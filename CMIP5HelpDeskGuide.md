@@ -3,28 +3,28 @@
 
 Contents
 
-  1. [ CMIP5 Help Desk Guide ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Terminology ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Anatomy of a Query ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Standard Fields ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Query Information ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Assignees and Notifications ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Contact Information ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      5. [ Description ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Initial Response after manual forwarding ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Procedure ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Responding by Email ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ Triage ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ 1\. Determine the Gateway where the problem occurred ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ 2\. Determine the User's OpenID and/or Home Gateway ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ 3\. Deduce Problem Type ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ CMIP5 Help Desk Guide ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Terminology ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Anatomy of a Query ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Standard Fields ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Query Information ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Assignees and Notifications ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Contact Information ](https://github.com/ESGF/esgf.github.io/wiki/)
+      5. [ Description ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Initial Response after manual forwarding ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Procedure ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Responding by Email ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ Triage ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ 1\. Determine the Gateway where the problem occurred ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ 2\. Determine the User's OpenID and/or Home Gateway ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ 3\. Deduce Problem Type ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 The help desk email address is [ cmip5-helpdesk@stfc.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk.md) .
-The web application url is [ https://footprints.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/.md) . Answers to popular
-questions are being documented in [ CMIP5HelpDeskFAQ
-](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskFAQ.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk) . The
+web application url is [ https://footprints.badc.rl.ac.uk
+](https://github.com/ESGF/esgf.github.io/wiki/) . Answers to popular questions
+are being documented in [ CMIP5HelpDeskFAQ
+](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskFAQ) .
 
 The help-desk system provides a email and
 
@@ -98,7 +98,7 @@ the issue is nothing to do with the CMIP5 helpdesk
 '''Action'''
 
 this marks queries where you are required to do some work [ BR
-](https://github.com/ESGF/esgf.github.io/wiki/BR.md) (note - this could be as
+](https://github.com/ESGF/esgf.github.io/wiki/BR) (note - this could be as
 simple as closing the query following the user emailing in to say "thanks" !)
 
 '''Open'''
@@ -107,9 +107,9 @@ this has limited use.
 
 You can use this to mark queries that highlight some additional work that
 could be done, but isn't essential, that you intend to do at some point. [ BR
-](https://github.com/ESGF/esgf.github.io/wiki/BR.md) (do think if you are
-likely to actually do this, otherwise just close the query.. you could always
-re-open it at a later date!)
+](https://github.com/ESGF/esgf.github.io/wiki/BR) (do think if you are likely
+to actually do this, otherwise just close the query.. you could always re-open
+it at a later date!)
 
 '''Chasing'''
 
@@ -157,7 +157,7 @@ If a query has been created by an agent forwarding an email from a user (e.g.
 if the user emailed esg-support) the query will initially have the agent as
 the contact. NOTE: no notification will have been sent to the user yet. The
 agent should enter the web app and update the query to introduce the user to
-the [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk.md) .
+the [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk) .
 
 ###  Procedure
 
@@ -181,8 +181,8 @@ query and check the history. Make sure the user was emailed.
 ##  Responding by Email
 
 If the subject line is retained, any replies to  [ cmip5-helpdesk@stfc.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk.md)
-will trigger notifications according to the  default emailing rules.
+](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk) will
+trigger notifications according to the  default emailing rules.
 
 In general the customer updates a query by email and Agents update via  the
 web interface. If carfully configured, it is possible for Agents  to update
@@ -347,62 +347,62 @@ versa according to the following table.
 ESG-PCMDI
 
 [ http://pcmdi3.llnl.gov/esgcet/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|)
 
 [ https://pcmdi3.llnl.gov/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
 
 ESG-BADC
 
 [ http://cmip-gw.badc.rl.ac.uk/
-](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 [ http://ceda.ac.uk/openid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|openid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|openid|*)
 
 ESG-DKRZ
 
-[ http://ipcc-ar5.dkrz.de/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+[ http://ipcc-ar5.dkrz.de/ ](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 [ http://ipcc-ar5.dkrz.de/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
 
 ESG-NCAR
 
 [ http://www.earthsystemgrid.org/
-](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 [ http://www.earthsystemgrid.org/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*)
 
 || ESG-NCI || [ http://esg.nci.org.au/esgcet/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|.md) || [
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|) || [
 http://esg.nci.org.au/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*.md) ||
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*) ||
 
 NASA-JPL
 
 [ http://esg-gateway.jpl.nasa.gov/
-](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 [ http://esg-gateway.jpl.nasa.gov/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*)
 
 ESG-ORNL
 
 [ http://esg2-gw.ccs.ornl.gov/
-](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 [ http://esg2-gw.ccs.ornl.gov/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*)
 
 ESG-NERSC
 
 [ http://esg.nersc.gov/esgcet/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|)
 
 [ http://esg.nersc.gov/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
 
 A user may have created multiple OpenIDs to access different Gateways.  If
 this is the case they should be encouraged to use 1 OpenID  throughout. That
@@ -434,7 +434,7 @@ Inconsistent search results in Gateway
 Assign to all affected gateways
 
 Problem using wget scripts or [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) logon
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) logon
 
 Assign to Stephen Pascoe or Estani Gonzalez + affected Gateway
 

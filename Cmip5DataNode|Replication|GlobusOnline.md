@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication|GlobusOnline.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication|GlobusOnline)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 ##  Replication with Globus Online
@@ -9,17 +9,17 @@ Globus Online, this document covers what to do with the file from there.
 The basic steps to using Globus Online are:
 
 1\. Visit [ http://www.globusonline.org
-](https://github.com/ESGF/esgf.github.io/wiki/.md) and create an account, or
+](https://github.com/ESGF/esgf.github.io/wiki/) and create an account, or
 sign-on using your existing account ( [
 https://www.globusonline.org/signon/signon
-](https://github.com/ESGF/esgf.github.io/wiki/|signon|signon.md) ). When you
-have an account, you must first add your SSH key using the online interface.
-Once that is configured, you are granted access to the CLI (command line
+](https://github.com/ESGF/esgf.github.io/wiki/|signon|signon) ). When you have
+an account, you must first add your SSH key using the online interface. Once
+that is configured, you are granted access to the CLI (command line
 interface).
 
 2\. Activate the endpoints by specifying your ESG [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server. You can do
-it using the CLI interface like this:
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server. You can do it
+using the CLI interface like this:
 
     
     
@@ -46,14 +46,13 @@ command of this form:
 monitoring page. To see this, first logon, and then visit:
 
 [ https://www.globusonline.org/xfer/manageTasks
-](https://github.com/ESGF/esgf.github.io/wiki/|xfer|manageTasks.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|xfer|manageTasks)
 
 ###  References:
 
 [ http://esgf.org/wiki/Cmip5DataNode/Replication
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication)
 
-[ http://www.globusonline.org
-](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://www.globusonline.org ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ESGF_Wiki: Cmip5DataNode/Replication/GlobusOnline (last edited 2011-02-01

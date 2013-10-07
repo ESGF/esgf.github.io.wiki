@@ -10,19 +10,19 @@ otherwise, please follow this sequence of steps:
 Details on how to do this from scratch are located here:
 
 [ http://esgf.org/wiki/ESGFNode/InstallingGridFTP
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP)
 
 2) Configure GridFTP for BDM/Replication:
 
 Details on how to do this are located here:
 
 [ http://esgf.org/wiki/ESGFNode/BDMSecurityDatanodeAdminGuide ](https://github
-.com/ESGF/esgf.github.io/wiki/ESGFNode|BDMSecurityDatanodeAdminGuide.md)
+.com/ESGF/esgf.github.io/wiki/ESGFNode|BDMSecurityDatanodeAdminGuide)
 
 3) Configure GridFTP for use with gathering Metrics data
 
 Details on how to do this are located here:
 
 [ http://esgf.org/wiki/ESGFNode/GridFTPMetrics
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPMetrics.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPMetrics)
 

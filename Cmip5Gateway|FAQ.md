@@ -2,14 +2,14 @@
 
 Contents
 
-  1. [ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Servlet does not start: Could not resolve placeholder 'x.y.z' ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Servlet does not start: No bean named 'statefulQuerySynchController' ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ After trying to join a group the user is redirected to a non existing page (probably at a non existing server) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Logs show exception: User-specified log class 'org.apache.commons.logging.impl.Log4JLogger' cannot be found or is not useable. ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ How do I update the project name given you know the old project name? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ How do I update the collection (dataset) given you know the UUID? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    7. [ The search does not reflect the latest DB changes I've made ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Servlet does not start: Could not resolve placeholder 'x.y.z' ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Servlet does not start: No bean named 'statefulQuerySynchController' ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ After trying to join a group the user is redirected to a non existing page (probably at a non existing server) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Logs show exception: User-specified log class 'org.apache.commons.logging.impl.Log4JLogger' cannot be found or is not useable. ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ How do I update the project name given you know the old project name? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ How do I update the collection (dataset) given you know the UUID? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    7. [ The search does not reflect the latest DB changes I've made ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Gateway
 

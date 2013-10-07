@@ -48,7 +48,7 @@ For example, the following URL will generate a wget script that match _ all _
 files in the ESGF, across all sites:
 
 [ http://esg-datanode.jpl.nasa.gov/esg-search/wget
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget)
 
 Actually, the above script will contain download links for only the first 100
 files. You can paginate through the files, and limit the total number of
@@ -56,7 +56,7 @@ files, by using a combination of the _ offset _ and _ limit _ parameters. For
 example the following URL will retrieve files 301 through 400:
 
 [ http://esg-datanode.jpl.nasa.gov/esg-search/wget?offset=300&limit=100
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget)
 
 Please note that the maximum possible value of file downloads per script is
 limit <= 1000.
@@ -68,7 +68,7 @@ variable _ hus _ :
 
 [ http://esg-datanode.jpl.nasa.gov/esg-
 search/wget?variable=hus&project=obs4MIPs
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget)
 
 The following URL will select all _ model _ files that contain the variable
 with CF standard name _ air_temperature _ and conform to the _ CMIP5 _
@@ -76,7 +76,7 @@ experiment _ decadal2000 _ , across all models and sites:
 
 [ http://pcmdi9.llnl.gov/esg-search/wget?cf_standard_name=air_temperature&expe
 riment=decadal2000&project=CMIP5 ](https://github.com/ESGF/esgf.github.io/wiki
-/|esg-search|wget.md)
+/|esg-search|wget)
 
 Note that you can type your wget URL at _ any _ of the ESGF sites - the wget
 script that is generated will automatically find files across all ESGF sites,
@@ -133,9 +133,9 @@ where it will be automatically found by the wget script.
 
 ###  References
 
-  * [ List of allowed ESGF search categories, and corresponding values ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV.md)
+  * [ List of allowed ESGF search categories, and corresponding values ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV)
 
-  * [ Detailed description of ESGF query syntax ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API.md)
+  * [ Detailed description of ESGF query syntax ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API)
 
-  * [ More details on ESGF query syntax and examples ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service.md)
+  * [ More details on ESGF query syntax and examples ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service)
 

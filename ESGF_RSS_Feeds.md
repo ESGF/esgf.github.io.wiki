@@ -4,7 +4,7 @@
 ESGF provides powerful RSS notification feeds that are based on the underlying
 ESGF Search Services. For a general description of RSS feeds in ESGF, please
 see the [ ESGF RSS User Guide
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_RSS.md) . This document
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_RSS) . This document
 contains additional information that describes some of the current
 implementation details and choices, as well as example RSS documents.
 
@@ -117,7 +117,7 @@ Example metadata content for an item of type File:
 
 ###  References
 
-  * [ nodes.rss.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_RSS_Feeds.md)
+  * [ nodes.rss.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_RSS_Feeds)
 
-  * [ obs4MIPs.REMSS.AMSRE.mon.rss.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_RSS_Feeds.md)
+  * [ obs4MIPs.REMSS.AMSRE.mon.rss.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_RSS_Feeds)
 

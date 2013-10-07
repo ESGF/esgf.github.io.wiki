@@ -8,104 +8,104 @@ use the link to upload the attachment).
 _
 
 [ ![\[RSS\]](http://esgf.org/media/images/wiki/moin-rss.png)
-](https://github.com/ESGF/esgf.github.io/wiki/RecentChanges.md)
+](https://github.com/ESGF/esgf.github.io/wiki/RecentChanges)
 
 ** 2013-08-26 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards)
 
 [ ESGF_Search_Shards
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards)
 
 15:41
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards)
 
-[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini.md)
+[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini)
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/BadContent.md)
+](https://github.com/ESGF/esgf.github.io/wiki/BadContent)
 
-[ BadContent ](https://github.com/ESGF/esgf.github.io/wiki/BadContent.md)
+[ BadContent ](https://github.com/ESGF/esgf.github.io/wiki/BadContent)
 
 15:41
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/BadContent.md)
+](https://github.com/ESGF/esgf.github.io/wiki/BadContent)
 
 Antispam subsystem
 
 ** 2013-08-22 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/meetings|ESGFP_OSG_PKI.md)
+](https://github.com/ESGF/esgf.github.io/wiki/meetings|ESGFP_OSG_PKI)
 
 [ meetings/ESGFP_OSG_PKI
-](https://github.com/ESGF/esgf.github.io/wiki/meetings|ESGFP_OSG_PKI.md)
+](https://github.com/ESGF/esgf.github.io/wiki/meetings|ESGFP_OSG_PKI)
 
 23:30
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/meetings|ESGFP_OSG_PKI.md)
+](https://github.com/ESGF/esgf.github.io/wiki/meetings|ESGFP_OSG_PKI)
 
-[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md) [1-2]
+[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin) [1-2]
 
 ** 2013-07-17 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/EZ-Pub.md)
+](https://github.com/ESGF/esgf.github.io/wiki/EZ-Pub)
 
-[ EZ-Pub ](https://github.com/ESGF/esgf.github.io/wiki/EZ-Pub.md)
+[ EZ-Pub ](https://github.com/ESGF/esgf.github.io/wiki/EZ-Pub)
 
 18:15
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/EZ-Pub.md)
+](https://github.com/ESGF/esgf.github.io/wiki/EZ-Pub)
 
-[ TomBarron ](https://github.com/ESGF/esgf.github.io/wiki/TomBarron.md)
+[ TomBarron ](https://github.com/ESGF/esgf.github.io/wiki/TomBarron)
 
 ** 2013-06-26 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5)
 
-[ Release_1.5 ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5.md)
+[ Release_1.5 ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5)
 
 18:50
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5)
 
-[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md) [1-2]
+[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin) [1-2]
 
 ** 2013-06-23 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md)
+](https://github.com/ESGF/esgf.github.io/wiki/RoadMap)
 
-[ RoadMap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md)
+[ RoadMap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap)
 
 01:31
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md)
+](https://github.com/ESGF/esgf.github.io/wiki/RoadMap)
 
-[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin.md)
+[ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin)
 
 ** 2013-06-18 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView)
 
 [ Cmip5 Status/P2 PArchive View
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView)
 
 15:17
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView)
 
 cmip2  [1-2]
 
@@ -115,42 +115,42 @@ cmip2  [1-2]
 ** 2013-06-17 **
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
 
 [ ESGF_Search_REST_API
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
 
 17:34
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
 
-[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini.md)
+[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini)
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index)
 
-[ ESGF_Index ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md)
+[ ESGF_Index ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index)
 
 17:20
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index)
 
-[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini.md)
+[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini)
 
 [ ![\[DIFF\]](http://esgf.org/media/images/wiki/moin-diff.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API_Obsolete.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API_Obsolete)
 
 [ ESGF_Search_API_Obsolete
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API_Obsolete.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API_Obsolete)
 
 17:19
 
 [ ![Info](http://esgf.org/media/images/wiki/moin-info.png)
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API_Obsolete.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API_Obsolete)
 
-[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini.md)
+[ LucaCinquini ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini)
 
 Renamed from 'ESGF_Search_API'.
 

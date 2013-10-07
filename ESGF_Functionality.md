@@ -1,7 +1,7 @@
 
 Contents
 
-  1. [ ESGF Functionality ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESGF Functionality ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  ESGF Functionality
 

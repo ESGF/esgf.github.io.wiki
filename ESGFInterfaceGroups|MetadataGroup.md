@@ -2,7 +2,7 @@
 
 Contents
 
-  1. [ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Metadata Group ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Metadata Group
 

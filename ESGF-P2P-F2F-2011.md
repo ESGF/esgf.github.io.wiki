@@ -6,7 +6,7 @@
 Below is the agenda. It is relatively structured in the beginning (day 1) but
 is intended to morph over time into a more free form forum for discussion and
 development. The dress code is casual, check the [ weather
-](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550)
 
 ** Please by at the badge office by 8:00am the latest. One of the hosts (Gavin or Dean) will escort you to the meeting room from there. **
 
@@ -89,7 +89,7 @@ development. The dress code is casual, check the [ weather
   * Thursday - December 1st 
     * AM 9am - 12pm: ** The Future of ESGF **
 
-      * Basic [ Road Map ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md) Sketch... 
+      * Basic [ Road Map ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap) Sketch... 
 
       * Facilitated discussion with everyone for what they would like to see in ESGF P2P's future releases 
         * Ontologies and provenance (Dean) 
@@ -113,7 +113,7 @@ development. The dress code is casual, check the [ weather
     * GPG 
 
 For installation be sure your VM has the [ requisite software
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ)
 
 * * *
 
@@ -131,27 +131,27 @@ See you at next year's ESGF P2P F2F 2012!
 (please look over the website and these resources in preparation for this
 meeting)
 
-  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md) . 
+  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) . 
 
-  * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/)
 
-  * [ Developer's page ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html.md)
+  * [ Developer's page ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html)
 
-  * [ Projects ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html.md)
+  * [ Projects ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html)
 
-  * A great [ book on GIT ](https://github.com/ESGF/esgf.github.io/wiki/|book|.md)
+  * A great [ book on GIT ](https://github.com/ESGF/esgf.github.io/wiki/|book|)
 
 ##  Contacts
 
   * Hosts 
-    * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov.md) ) 
+    * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) 
 
-    * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov.md) ) 
+    * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) ) 
 
   * Admins 
-    * Wendy Gibson ( [ gibson34@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gibson34@llnl.gov.md) ) 
+    * Wendy Gibson ( [ gibson34@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gibson34@llnl.gov) ) 
 
-    * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov.md) ) 
+    * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov) ) 
 
 ##  Attendees
 
@@ -178,25 +178,25 @@ meeting)
 
 ##  Presentations
 
-  * [ Dean: Welcome (keynote) ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_Welcome.pdf.md)
+  * [ Dean: Welcome (keynote) ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_Welcome.pdf)
 
-  * [ Bob: CMIP5 Publication Tutorial ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|CMIP5_publication_tutorial.pdf.md)
+  * [ Bob: CMIP5 Publication Tutorial ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|CMIP5_publication_tutorial.pdf)
 
-  * [ Viji: DML ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|DML_Presentation.pdf.md)
+  * [ Viji: DML ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|DML_Presentation.pdf)
 
-  * [ Sandro: Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_Dashboard.pdf.md)
+  * [ Sandro: Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_Dashboard.pdf)
 
-  * [ Charles: UV-CDAT (demo) ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_UVCDAT_Integration_demo.pdf.md)
+  * [ Charles: UV-CDAT (demo) ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_UVCDAT_Integration_demo.pdf)
 
-  * [ Alex: ESG Network100 ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Esg2NET100.pdf.md)
+  * [ Alex: ESG Network100 ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Esg2NET100.pdf)
 
-  * [ Estani: Replication ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Replication.pdf.md)
+  * [ Estani: Replication ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Replication.pdf)
 
-  * [ Estani: Scripted Downloads ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ScriptedDownloads.pdf.md)
+  * [ Estani: Scripted Downloads ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ScriptedDownloads.pdf)
 
-  * [ Estani: ESGF Stager ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Stager.pdf.md)
+  * [ Estani: ESGF Stager ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Stager.pdf)
 
-  * [ John Caron: State of Thredds ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Thredds.pdf.md)
+  * [ John Caron: State of Thredds ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Thredds.pdf)
 
   * John Harney: Web Front End 
   * Sebastien Denvil: IPSL Syncro-Data 
@@ -204,7 +204,7 @@ meeting)
 
 ###  Notes
 
-  * [ Sandro: Notes ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Notes_Nov30_F2F_P2P_meeting.pdf.md)
+  * [ Sandro: Notes ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Notes_Nov30_F2F_P2P_meeting.pdf)
 
-  * [ Gavin: Notes/Agenda ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|esgf-p2p-f2p-day2.pdf.md)
+  * [ Gavin: Notes/Agenda ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|esgf-p2p-f2p-day2.pdf)
 

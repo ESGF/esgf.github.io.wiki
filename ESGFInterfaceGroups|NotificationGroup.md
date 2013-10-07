@@ -2,7 +2,7 @@
 
 Contents
 
-  1. [ Notification Group ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Notification Group ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Notification Group
 

@@ -8,7 +8,7 @@ _ NOTE: your data must already be accessible by way of one (or more) GridFTP
 servers in order to be transferrable using the ESGF Portal Globus Online
 integration. For more information about preparing your data, please read the
 documentation on _ [ Data Publishing
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Publishing.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Publishing) .
 
 There are a few prerequisites to enabling the Globus Online transfer method
 within the ESGF portal.
@@ -21,8 +21,8 @@ activate the source endpoint, the ESGF portal needs mkproxy to be installed in
 then installs and erases the working dir. Run this as root for proper install
 access:
 
-[ http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh ](https://github.com/E
-SGF/esgf.github.io/wiki/|~neillm|esg|install_mkproxy.sh.md)
+[ http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh
+](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|install_mkproxy.sh)
 
 An example of how this can be installed in 2 steps is shown below:
 
@@ -61,7 +61,7 @@ In order for oAuth to work correctly such that the user does not have to link
 their ESG credential with their Globus Online account, the portal must have
 its own account.
 
-  * [ https://www.globusonline.org/SignUp ](https://github.com/ESGF/esgf.github.io/wiki/|SignUp.md)
+  * [ https://www.globusonline.org/SignUp ](https://github.com/ESGF/esgf.github.io/wiki/|SignUp)
 
 3) You must create the /esg/config/globusonline.properties file to configure
 the portal to use the Globus Online account and password you created above. It

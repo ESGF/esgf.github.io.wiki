@@ -2,7 +2,7 @@
 
 #  P2P Node Installation
 
-** The definitive and complete source for installation information is [ here ](https://github.com/ESGF/esgf.github.io/wiki/|dist|.md) . **
+** The definitive and complete source for installation information is [ here ](https://github.com/ESGF/esgf.github.io/wiki/|dist|) . **
 
 This page contains information extending that documentation.
 
@@ -25,9 +25,9 @@ The script is the preferred way to install the ESGF Node stack. It is
 recommended to create an "esg-user" account that is able to issue the command
 "sudo -s" to become root. More information on the details of the installation
 process is available from the [ distribution site
-](https://github.com/ESGF/esgf.github.io/wiki/|dist|.md) and the [ installer
+](https://github.com/ESGF/esgf.github.io/wiki/|dist|) and the [ installer
 project site ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-
-site|.md) .
+site|) .
 
 ##  Procedure
 
@@ -45,15 +45,15 @@ prompting the user each time during an initial install. Order of installation
 is important! If the script aborts at any point do not continue until the
 issue at hand has been resolved. The general sequence is as follows:
 
-  1. ** Basic Tools & Utilities: ** The installation script depends on some fundamental tools and utilities. The script will check for these utilities and, as it does with all modules, it also checks their versions against a prescribed minimum version. [ Tools and Utils ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|ScriptDetails|ToolsAndUtilities.md)
+  1. ** Basic Tools & Utilities: ** The installation script depends on some fundamental tools and utilities. The script will check for these utilities and, as it does with all modules, it also checks their versions against a prescribed minimum version. [ Tools and Utils ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|ScriptDetails|ToolsAndUtilities)
 
     * Curl 
     * GIT 
     * Java 
     * Ant 
-  2. ** Install Postgres: ** Postgres will be downloaded and installed in ` /usr/local/pgsql ` . You will need to supply a database admin username/password and a password for the esgcet database user. [ ESGFNode/ScriptDetails/Postgres ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|Postgres.md)
+  2. ** Install Postgres: ** Postgres will be downloaded and installed in ` /usr/local/pgsql ` . You will need to supply a database admin username/password and a password for the esgcet database user. [ ESGFNode/ScriptDetails/Postgres ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|Postgres)
 
-  3. * ** Install [ CDAT ](https://github.com/ESGF/esgf.github.io/wiki/|cdat-site|.md) : ** CDAT will be downloaded and installed in ` /usr/local/cdat ` . It will compile Python 2.6 into the same directory. [ ESGFNode/ScriptDetails/CDAT ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|CDAT.md)
+  3. * ** Install [ CDAT ](https://github.com/ESGF/esgf.github.io/wiki/|cdat-site|) : ** CDAT will be downloaded and installed in ` /usr/local/cdat ` . It will compile Python 2.6 into the same directory. [ ESGFNode/ScriptDetails/CDAT ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|CDAT)
 
   4. * ** Install ESGCET: ** The ` esgcet ` Python package (also known as the "Publisher") will be downloaded and installed into the CDAT installation. You will be asked to supply a default gateway and list of data directories. A test dataset will be scanned and ingested into the publisher's postgres database. Though you may supply any number of directories, it is recommended that you use one (the presented default) and manage the file system below that location. 
 
@@ -69,7 +69,7 @@ issue at hand has been resolved. The general sequence is as follows:
 
   10. ** Install My-Proxy client. ** As part of the publishing process the data node uses Grid credentials obtained from a myproxy server at the gateway. For this a myproxy client is required. The client will be installed into ` $GLOBUS_LOCATION/bin ` . ** NOTE: ** The PCMDI myproxy server listens on the non-standard port 2119. 
 
-  11. * ** Install GridFTP ** There are are two configurations of GridFTP installed. The default is what we call the "end user" configuration. There is also another configuration for performing large transfers using the ** B ** ulks ** D ** ata ** M ** over. There are two libraries that must be installed on your system as a prerequisite to the GridFTP install - they are listed [ here ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md) . 
+  11. * ** Install GridFTP ** There are are two configurations of GridFTP installed. The default is what we call the "end user" configuration. There is also another configuration for performing large transfers using the ** B ** ulks ** D ** ata ** M ** over. There are two libraries that must be installed on your system as a prerequisite to the GridFTP install - they are listed [ here ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ) . 
 
   12. ** Publish Test Dataset ** The script will execute ` myproxy-logon ` to acquire Grid credentials from the gateway and then will publish the test dataset to the gateway. 
     
@@ -201,7 +201,7 @@ following...
     %> chkconfig --add esg-node
 
 [ installer page ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-installer-site|.md)
+installer-site|)
 
 * * *
 
@@ -211,13 +211,11 @@ Taken from inspecting the esg-node script at commit 0d9e2d2 on 2011-09-23
 
 ###  External dependencies
 
-See [ releases page
-](https://github.com/ESGF/esgf.github.io/wiki/|releases.md)
+See [ releases page ](https://github.com/ESGF/esgf.github.io/wiki/|releases)
 
 ###  Installer subsystems
 
-See [ git repositories
-](https://github.com/ESGF/esgf.github.io/wiki/|gitweb.md)
+See [ git repositories ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb)
 
 ###  TODO
 

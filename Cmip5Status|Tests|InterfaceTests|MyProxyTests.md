@@ -1,12 +1,12 @@
-  * [ Info ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|InterfaceTests|MyProxyTests.md)
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|InterfaceTests|MyProxyTests.md)
+  * [ Info ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|InterfaceTests|MyProxyTests)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|InterfaceTests|MyProxyTests)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 #  MyProxy Automated Tests
 
 Download the following java package:
 
-  * [ http://www.mcs.anl.gov/~neillm/esg/myproxy-java-test-12-06-2010.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|myproxy-java-test-12-06-2010.tar.gz.md)
+  * [ http://www.mcs.anl.gov/~neillm/esg/myproxy-java-test-12-06-2010.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|myproxy-java-test-12-06-2010.tar.gz)
 
 Untar the package and edit the myproxytester.properties file to contain values
 appropriate to the MyProxy server that you wish to test against. Default

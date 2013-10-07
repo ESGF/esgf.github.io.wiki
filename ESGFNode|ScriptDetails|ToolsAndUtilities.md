@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|ToolsAndUtilities.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|ToolsAndUtilities)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 #  ScriptDetails: Tools and Utilties
@@ -22,11 +22,11 @@ Ant
 The setup function of each package detects whether an installation exists and
 if necessary installs it from either the project's download site (e.g. curl is
 downloaded from [ http://curl.haxx.se/download/
-](https://github.com/ESGF/esgf.github.io/wiki/|download|.md) ) or from the [
-esgf distribution site ](https://github.com/ESGF/esgf.github.io/wiki/|dist.md)
-. They are installed into ` /usr/local/$PACKAGE ` . You can see the full list
-of tools and libraries used in the ESGF P2P Node application stack on the [
-release page ](https://github.com/ESGF/esgf.github.io/wiki/|releases|.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/|download|) ) or from the [ esgf
+distribution site ](https://github.com/ESGF/esgf.github.io/wiki/|dist) . They
+are installed into ` /usr/local/$PACKAGE ` . You can see the full list of
+tools and libraries used in the ESGF P2P Node application stack on the [
+release page ](https://github.com/ESGF/esgf.github.io/wiki/|releases|) .
 
 The script contains configuration variables for the version of each package so
 that it will install only that version.

@@ -1,11 +1,11 @@
 
 Contents
 
-  1. [ Using the Bundler to Publish Data ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Downloading the Bundler ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Configuring the Bundler ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Running the Bundler to Publish your Data ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Troubleshooting ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Using the Bundler to Publish Data ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Downloading the Bundler ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Configuring the Bundler ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Running the Bundler to Publish your Data ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Troubleshooting ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Using the Bundler to Publish Data
 

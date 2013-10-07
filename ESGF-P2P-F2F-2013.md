@@ -3,12 +3,12 @@
 
 ** DATES: ** Tuesday December 3rd - Thursday December 5th (3 Days) 
 
-** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](https://github.com/ESGF/esgf.github.io/wiki/|maps.md)
+** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](https://github.com/ESGF/esgf.github.io/wiki/|maps)
 
 ** Goal: ** Review current status of ESGF software, plan future development, discuss infrastructure and collaboration 
 
 The dress code is casual, check the [ weather
-](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550)
 
 * * *
 
@@ -16,20 +16,19 @@ The dress code is casual, check the [ weather
 
 All guests must fill out and return the [ Visitor Form
 ](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
-forms|Group_Visitor_Data_Form.pdf.md)
+forms|Group_Visitor_Data_Form.pdf)
 
 For non US Citizen, you must complete additional forms. To receive the forms,
 please e-mail: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov.md) .  [
-Foreign National Visitor Form ](https://github.com/ESGF/esgf.github.io/wiki
-/|visitor-forms|IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf.md)
+](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
+National Visitor Form ](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
+forms|IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
 
 Please contact the e-mail list: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov.md) (cc [
-gavin@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov.md) & [
-williams13@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov.md) ) for
+](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [
+gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) &
+[ williams13@llnl.gov
+](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) for
 required forms by August 8th!!  This is to start the paper work rolling to get
 you on site.  You may also fax the required forms to us at ** +1-925-422-7675
 ** . Please have a cover page that indicates this is for the ESGF workshop in

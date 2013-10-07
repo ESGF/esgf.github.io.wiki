@@ -4,9 +4,9 @@
 
 Demo sites:
 
-  * [ http://pcmdi9.llnl.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md) (release version of web portal UI) 
+  * [ http://pcmdi9.llnl.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/|) (release version of web portal UI) 
 
-  * [ http://esg-datanode.jpl.nasa.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md) (beta version of web portal UI, includes additional functionality still under testing) 
+  * [ http://esg-datanode.jpl.nasa.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/|) (beta version of web portal UI, includes additional functionality still under testing) 
 
 ** Searching from the web portal UI **
 
@@ -43,24 +43,24 @@ Demo sites:
 
   * Science use case: download all model datasets containing Specific Humidity, monthly means, for all decadal experiments - across all sites, models, ensembles 
   * Start by figuring out how many such datasets are in the system (1509 at the time of this writing) 
-    * [ http://pcmdi9.llnl.gov/esg-search/search?project=CMIP5&time_frequency=mon&experiment_family=Decadal&variable=hus&latest=true&replica=false&facets=model,experiment,ensemble ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+    * [ http://pcmdi9.llnl.gov/esg-search/search?project=CMIP5&time_frequency=mon&experiment_family=Decadal&variable=hus&latest=true&replica=false&facets=model,experiment,ensemble ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
   * Decide to download one model at a time 
-    * [ http://pcmdi9.llnl.gov/esg-search/search?project=CMIP5&time_frequency=mon&experiment_family=Decadal&variable=hus&latest=true&replica=false&facets=model,experiment,ensemble&model=MPI-ESM-LR ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+    * [ http://pcmdi9.llnl.gov/esg-search/search?project=CMIP5&time_frequency=mon&experiment_family=Decadal&variable=hus&latest=true&replica=false&facets=model,experiment,ensemble&model=MPI-ESM-LR ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
   * Generate the wget script for files 
-    * [ http://pcmdi9.llnl.gov/esg-search/wget?project=CMIP5&time_frequency=mon&experiment_family=Decadal&variable=hus&latest=true&replica=false&facets=model,experiment,ensemble&model=MPI-ESM-LR ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget.md)
+    * [ http://pcmdi9.llnl.gov/esg-search/wget?project=CMIP5&time_frequency=mon&experiment_family=Decadal&variable=hus&latest=true&replica=false&facets=model,experiment,ensemble&model=MPI-ESM-LR ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget)
 
   * Other examples: 
-    * search by file tracking id: [ http://pcmdi9.llnl.gov/esg-search/search?type=File&tracking_id=2209a0d0-9b77-4ecb-b2ab-b7ae412e7a3f ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+    * search by file tracking id: [ http://pcmdi9.llnl.gov/esg-search/search?type=File&tracking_id=2209a0d0-9b77-4ecb-b2ab-b7ae412e7a3f ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-    * search by checksum: [ http://pcmdi9.llnl.gov/esg-search/search?type=File&checksum=cbff465c9cd8c9833fd7b85235be2d47 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+    * search by checksum: [ http://pcmdi9.llnl.gov/esg-search/search?type=File&checksum=cbff465c9cd8c9833fd7b85235be2d47 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
   * _ NOTE: the search RESTful API is the reference implementation of the commonly agreed API established by the ESGF search working group, and it is fully documented on the ESGF wiki _ : 
 
-    * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API.md)
+    * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API)
 
-    * [ ESGF Search Service Implementation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service.md)
+    * [ ESGF Search Service Implementation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service)
 
 ** Replicas and Versions **
 

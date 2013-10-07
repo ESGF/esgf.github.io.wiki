@@ -2,7 +2,7 @@
 
 Contents
 
-  1. [ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Security Group
 

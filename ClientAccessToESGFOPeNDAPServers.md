@@ -4,10 +4,10 @@
 First compile your client with the appropriate OPeNDAP netCDF client libraries
 as described [ here
 ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|netCDF-
-ESGSecurityExtension.md) . (N.B. this the BADC Wiki point so the Beta release,
+ESGSecurityExtension) . (N.B. this the BADC Wiki point so the Beta release,
 but you should use the [ official release
 ](https://github.com/ESGF/esgf.github.io/wiki/|software|netcdf|release-
-notes-4.1.2.html.md) ).
+notes-4.1.2.html) ).
 
 Then to access the protected servers you must collect the necessary
 certificates and keys. Phil Kershaw provided the following explanation for
@@ -47,7 +47,7 @@ like this:
 
   1. Use the MyProxyLogon Java WebStart application that is available from the ESGF Web Front end. (see the link in the image below). 
 
-  2. [ Python client ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|MyProxyClient.md) . Follow the installation instructions and then use the [ console script ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|MyProxyClient.md) . 
+  2. [ Python client ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|MyProxyClient) . Follow the installation instructions and then use the [ console script ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|MyProxyClient) . 
 
 ####  Using the Java WebStart application:
 
@@ -65,12 +65,12 @@ see a login screen like this:
 UI](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
 
 N.B. All of the details about your OpenID can be found on [ the DKRZ help page
-](https://github.com/ESGF/esgf.github.io/wiki/|help|download-help.htm.md) . In
+](https://github.com/ESGF/esgf.github.io/wiki/|help|download-help.htm) . In
 particular there is a table at the bottom in the Troubleshooting MyProxy
 section that spells it our for each MyProxy provider. I reproduced the PCMDI 9
 entry here. N.B. When entering the hostname into the MyProxy client, just use
 the hostname not the [ https://
-](https://github.com/ESGF/esgf.github.io/wiki/.md) part.
+](https://github.com/ESGF/esgf.github.io/wiki/) part.
 
 OpenID
 
@@ -79,7 +79,7 @@ MyProxy Hostname
 MyProxy User Name
 
 [ https://pcmdi9.llnl.gov/esgf-idp/openid/USERNAME
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|openid|USERNAME.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|openid|USERNAME)
 
 pcmdi9.llnl.gov
 

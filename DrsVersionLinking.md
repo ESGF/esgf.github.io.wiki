@@ -7,13 +7,13 @@ Author
 
 Contents
 
-  1. [ Why we use symbolic links in drslib ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ DRS Directory Structure overview ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Implementation Requirements ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Solution implemented in drslib ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Alternative Implementation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ Conclusion ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ References ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Why we use symbolic links in drslib ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ DRS Directory Structure overview ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Implementation Requirements ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Solution implemented in drslib ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Alternative Implementation ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ Conclusion ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 This document explains the reasoning behind one aspect of drslib's
 implementation of  the Data Reference Syntax [1] that has proved
@@ -182,5 +182,5 @@ are unlikely to find a better solution.
 
 [1] [ http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf ](
 https://github.com/ESGF/esgf.github.io/wiki/|cmip5|docs|cmip5_data_reference_s
-yntax.pdf.md)
+yntax.pdf)
 

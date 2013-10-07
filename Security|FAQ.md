@@ -4,39 +4,39 @@
 
 Contents
 
-  1. [ Security FAQ ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ This fact shows commands that refers to variables. What do they mean? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Java Truststore/Keystore + Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Truststore/keystore? What's the difference? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ How do I check a certificate is in a tomcat truststore? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ How do I add a public certificate to a tomcat truststore? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      5. [ How do I import my own .pem certificate and private key into a keystore? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      6. [ How do I change an key-/truststore password? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      7. [ How do I export a certificate from the truststore? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      8. [ How do I debug tomcat SSL connection? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      9. [ I might be debugging... but I get a lot of: log4j:ERROR Attempted to append to closed appender named [xxxx]. ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      10. [ What does "javax.net.ssl.SSLPeerUnverifiedException: Target is not trusted" mean? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      11. [ How do I regenerate my node's certificate? (Manually) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ Step 1: Locate Java's keytool program ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        2. [ Step 2: Generate a new CSR (Certificate Signing Request) using OpenSSL ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        3. [ Step 3: Ship the CSR to your CA ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        4. [ Step 4: Get the signed Certificate back from the CA ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        5. [ Step 5: Convert the PEM formatted Certificate/Key to DER format ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        6. [ Step 6: Use ImportKey tool to create a new keystore ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        7. [ Step 7: Rename and reset the keystore password(s) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        8. [ Step 8: Import our new Certificate to our esg-truststore.ts ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        9. [ Step 9: Update your $CATALINA_HOME/conf/server.xml ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      12. [ How do I regenerate my node's certificate? (Automated: via the esg-node script) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ X509 ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ How do I view/retrieve a remote certificate from a SSL connection? (e.g. to https://pcmdi3.llnl.gov) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ How do I export a server x509 certificate? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ OpenId ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ How do I know the openId really exists? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ gridFTP ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ Others ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Other FAQs ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Security FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ This fact shows commands that refers to variables. What do they mean? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Java Truststore/Keystore + Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Truststore/keystore? What's the difference? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ How do I check a certificate is in a tomcat truststore? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ How do I add a public certificate to a tomcat truststore? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      5. [ How do I import my own .pem certificate and private key into a keystore? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      6. [ How do I change an key-/truststore password? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      7. [ How do I export a certificate from the truststore? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      8. [ How do I debug tomcat SSL connection? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      9. [ I might be debugging... but I get a lot of: log4j:ERROR Attempted to append to closed appender named [xxxx]. ](https://github.com/ESGF/esgf.github.io/wiki/)
+      10. [ What does "javax.net.ssl.SSLPeerUnverifiedException: Target is not trusted" mean? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      11. [ How do I regenerate my node's certificate? (Manually) ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ Step 1: Locate Java's keytool program ](https://github.com/ESGF/esgf.github.io/wiki/)
+        2. [ Step 2: Generate a new CSR (Certificate Signing Request) using OpenSSL ](https://github.com/ESGF/esgf.github.io/wiki/)
+        3. [ Step 3: Ship the CSR to your CA ](https://github.com/ESGF/esgf.github.io/wiki/)
+        4. [ Step 4: Get the signed Certificate back from the CA ](https://github.com/ESGF/esgf.github.io/wiki/)
+        5. [ Step 5: Convert the PEM formatted Certificate/Key to DER format ](https://github.com/ESGF/esgf.github.io/wiki/)
+        6. [ Step 6: Use ImportKey tool to create a new keystore ](https://github.com/ESGF/esgf.github.io/wiki/)
+        7. [ Step 7: Rename and reset the keystore password(s) ](https://github.com/ESGF/esgf.github.io/wiki/)
+        8. [ Step 8: Import our new Certificate to our esg-truststore.ts ](https://github.com/ESGF/esgf.github.io/wiki/)
+        9. [ Step 9: Update your $CATALINA_HOME/conf/server.xml ](https://github.com/ESGF/esgf.github.io/wiki/)
+      12. [ How do I regenerate my node's certificate? (Automated: via the esg-node script) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ X509 ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ How do I view/retrieve a remote certificate from a SSL connection? (e.g. to https://pcmdi3.llnl.gov) ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ How do I export a server x509 certificate? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ OpenId ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ How do I know the openId really exists? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ gridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ Others ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Other FAQs ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  General
 
@@ -109,16 +109,16 @@ ESG is ` keystore-tomcat ` .
 The ** trustore ** , on the contrary, holds certificates for client
 authentication. These are used to guarantee the server that clients are those
 _ trusted _ . While relying on [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) , the trustore must
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) , the trustore must
 contain at least one certificate from the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) certificate chain.
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) certificate chain.
 Normally this is a common CA or the server generated SimpleCA. This way the
 server knows the client is to be trusted. The typical file name in ESG is `
 jssecacerts ` .
 
 See: [ http://java.sun.com/j2se/1.4.2/docs/guide/security/jsse/JSSERefGuide.ht
 ml#Stores ](https://github.com/ESGF/esgf.github.io/wiki/|j2se|1.4.2|docs|guide
-|security|jsse|JSSERefGuide.html.md)
+|security|jsse|JSSERefGuide.html)
 
 ###  How do I check a certificate is in a tomcat truststore?
 
@@ -154,7 +154,7 @@ MUST ** always restart tomcat.
     Ex %> esg-node --register <hostname of machine you wish to have cert of>
 
 see the [ esgf installer site ](https://github.com/ESGF/esgf.github.io/wiki
-/|esgf-installer-site.md)
+/|esgf-installer-site)
 
 ###  How do I create an empty keystore?
 
@@ -171,9 +171,8 @@ simply by creating a new keystore and deleting the private key in it.
 
 This is a little complicated since neither ` keytool ` nor ` openssl ` tools
 can achieve this.  For this you'll need the [ extkeytool
-](https://github.com/ESGF/esgf.github.io/wiki/|display|SHIB|IdPPKIConfig.md)
-from the [ Shibboleth ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
-project.
+](https://github.com/ESGF/esgf.github.io/wiki/|display|SHIB|IdPPKIConfig) from
+the [ Shibboleth ](https://github.com/ESGF/esgf.github.io/wiki/|) project.
 
   1. You will have to export the key to der (pkcs8) format: 
     
@@ -183,7 +182,7 @@ project.
     
         cat hostcert.pem CA1.pem CA2.pem ... > cert.bundle
 
-  3. Create an empty keystore as mentioned in [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md)
+  3. Create an empty keystore as mentioned in [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ)
 
   4. Use the extkeytool to import the certificate chain and key into the trustore. 
     
@@ -198,8 +197,8 @@ project.
 If you used the esg-node installation script to setup your node you can import
 certificates, update certificates, create keystores, etc. The above steps are
 all done using the _ \--install-keypair _ option. See the [ installer page
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md) for
-more details on the esg-node script and it's options.
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) for more
+details on the esg-node script and it's options.
 
 _ \--install-keypair _ \- takes as input private key and public cert files and
 installs them. <key> <cert> [<keystore> <alias> <password>]
@@ -224,7 +223,7 @@ installs them. <key> <cert> [<keystore> <alias> <password>]
 
 The password of the keystore and that from the private key saved in it ** MUST
 ** be the same  (see [ this
-](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi.md) )
+](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi) )
 
 ###  How do I export a certificate from the truststore?
 
@@ -280,9 +279,9 @@ java.util.logging.config.file ` , e.g.
     java ... -Djava.util.logging.config.file="<path_to_log_props>" ...
 
 Links: [ tomcat 6.0
-](https://github.com/ESGF/esgf.github.io/wiki/|tomcat-6.0-doc|logging.html.md)
-, [ (older tomcat 5.5.)
-](https://github.com/ESGF/esgf.github.io/wiki/|tomcat-5.5-doc|logging.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|tomcat-6.0-doc|logging.html) ,
+[ (older tomcat 5.5.)
+](https://github.com/ESGF/esgf.github.io/wiki/|tomcat-5.5-doc|logging.html)
 
 2) ** Activate SSL debugging ** : in order to tell tomcat that it should also
 debug connections a special VM argument is also required ` javax.net.debug `
@@ -318,7 +317,7 @@ application quited.
 
 Links: [ debugging SSL Java SE 6 ](https://github.com/ESGF/esgf.github.io/wiki
 /|docs|cd|E17409_01|javase|6|docs|technotes|guides|security|jsse|JSSERefGuide.
-html.md)
+html)
 
 ***  For Example if you are using eclipse alter the tomcat server start script (probably in ` Run->Run&#160;Configurations...->"Tomcat&#160;vX.X&#160;Server"->Arguments ` ) and add the following VM arguments: 
     
@@ -349,34 +348,34 @@ from the parent appender is added to a child category. So change this:
 
     
     
-    [   1](https://github.com/ESGF/esgf.github.io/wiki/.md) <root>
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/.md)     <priority value="ERROR" />
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/.md)     <appender-ref ref="my_log" />
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/.md) </root>
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/.md) <logger name="some.class" additivity="false">
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/.md)     <level value="DEBUG" />
-    [   7](https://github.com/ESGF/esgf.github.io/wiki/.md)     <appender-ref ref="my_log" />
-    [   8](https://github.com/ESGF/esgf.github.io/wiki/.md) </logger>
+    [   1](https://github.com/ESGF/esgf.github.io/wiki/) <root>
+    [   2](https://github.com/ESGF/esgf.github.io/wiki/)     <priority value="ERROR" />
+    [   3](https://github.com/ESGF/esgf.github.io/wiki/)     <appender-ref ref="my_log" />
+    [   4](https://github.com/ESGF/esgf.github.io/wiki/) </root>
+    [   5](https://github.com/ESGF/esgf.github.io/wiki/) <logger name="some.class" additivity="false">
+    [   6](https://github.com/ESGF/esgf.github.io/wiki/)     <level value="DEBUG" />
+    [   7](https://github.com/ESGF/esgf.github.io/wiki/)     <appender-ref ref="my_log" />
+    [   8](https://github.com/ESGF/esgf.github.io/wiki/) </logger>
     
 
 into this:
 
     
     
-    [   1](https://github.com/ESGF/esgf.github.io/wiki/.md) <root>
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/.md)     <priority value="ERROR" />
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/.md)     <appender-ref ref="my_log" />
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/.md) </root>
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/.md) <logger name="some.class">
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/.md)     <level value="DEBUG" />
-    [   7](https://github.com/ESGF/esgf.github.io/wiki/.md) </logger>
+    [   1](https://github.com/ESGF/esgf.github.io/wiki/) <root>
+    [   2](https://github.com/ESGF/esgf.github.io/wiki/)     <priority value="ERROR" />
+    [   3](https://github.com/ESGF/esgf.github.io/wiki/)     <appender-ref ref="my_log" />
+    [   4](https://github.com/ESGF/esgf.github.io/wiki/) </root>
+    [   5](https://github.com/ESGF/esgf.github.io/wiki/) <logger name="some.class">
+    [   6](https://github.com/ESGF/esgf.github.io/wiki/)     <level value="DEBUG" />
+    [   7](https://github.com/ESGF/esgf.github.io/wiki/) </logger>
     
 
 ` some.class ` is already referencing ` my_log ` , so there's no need to do it
 twice. ` additivity="false" ` is apparently forbidding ` some.class ` _
 descendants _ to write to the previous appenders, ` some.class ` itself is not
 being affected by this. (not clear to me, see [ this
-](https://github.com/ESGF/esgf.github.io/wiki/|log4j|1.2|manual.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|log4j|1.2|manual.html)
 
 ###  What does "javax.net.ssl.SSLPeerUnverifiedException: Target is not
 trusted" mean?
@@ -512,7 +511,7 @@ is compliant with the target CA.
 Also, you will be prompted for the CA password when you issue this command to
 sign a certificate. If you're running Globus Simple CA and do not remember the
 CA password, it is available in your [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) configuration file _
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) configuration file _
 /etc/myproxy-server.config _ .
 
 ####  Step 4: Get the signed Certificate back from the CA
@@ -540,11 +539,11 @@ certificate and the key in two separate steps as follows:
 
 The next step is to create a new keystore and load it up with this new
 certificate/key pair. If you do not have [ ImportKey
-](https://github.com/ESGF/esgf.github.io/wiki/ImportKey.md) already on your
+](https://github.com/ESGF/esgf.github.io/wiki/ImportKey) already on your
 system, you can download it from here:
 
 [ http://www.agentbob.info/agentbob/79-AB.html
-](https://github.com/ESGF/esgf.github.io/wiki/|agentbob|79-AB.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|agentbob|79-AB.html)
 
 Download and compile the code as follows:
 
@@ -561,8 +560,8 @@ input:
     java ImportKey NEW-KEY.der NEW-CERT-signed.der
 
 This creates a new keystore located at ${HOME}/keystore. [ ImportKey
-](https://github.com/ESGF/esgf.github.io/wiki/ImportKey.md) and the default
-alias is "importkey" and the default keystore password is "importkey".
+](https://github.com/ESGF/esgf.github.io/wiki/ImportKey) and the default alias
+is "importkey" and the default keystore password is "importkey".
 
 ####  Step 7: Rename and reset the keystore password(s)
 
@@ -602,7 +601,7 @@ Now that we have a new certificate generated and a shiny new keystore for our
 node, we need to import the certificate into our truststore. In ESG, a
 datanode or P2P node needs to trust itself for proper ORP ( [
 OpenIdRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/OpenIdRelyingParty.md) )
+](https://github.com/ESGF/esgf.github.io/wiki/OpenIdRelyingParty) )
 interactions with TDS (Thredds) and/or other local Java web services.
 Importing the certificate to our truststore is easy:
 
@@ -617,13 +616,12 @@ The esg-truststore.ts file referenced should be the official one available
 from the ESG Certificate page here:
 
 [ http://esgf.org/esg-certs/index.html
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs|index.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs|index.html)
 
 Direct link to truststore:
 
 [ https://rainbow.llnl.gov/dist/certs/esg-truststore.ts
-](https://github.com/ESGF/esgf.github.io/wiki/|dist|certs|esg-
-truststore.ts.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|dist|certs|esg-truststore.ts)
 
 ####  Step 9: Update your $CATALINA_HOME/conf/server.xml
 
@@ -656,7 +654,7 @@ associated with installation and maintenance of the node. The following
 describes using the script to perform the tasks described in the previous
 entry in a regimented way.  For info on the installer (esg-node script) goto [
 http://esgf.org/esgf-installer-site/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|)
 
 Please be sure to copy into a safe location the tomcat truststore, keystore,
 the exisiting pem files you may have, and the hostcert.pem and hostkey.pem
@@ -760,7 +758,7 @@ found). Check the Gateway DB to see it's there.
 ##  gridFTP
 
 That's a Datanode specific issue, check it here: [ Data Node FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ)
 
 ##  Others
 
@@ -781,8 +779,8 @@ other means valid certificate. Just something to consider.
 
 For other security issues which could be derived from either the Gateway or
 the Data-node refer to the [ Gateway FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) (especially
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ) (especially
 for publication problems) or the [ ESGF Node FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) (especially for
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) (especially for
 gridFTP problems).
 

@@ -4,40 +4,40 @@
 
 Contents
 
-  1. [ ESGF Security Interface Control Document ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Authentication Protocol ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ OpenID Authentication ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ PKI Authentication ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ PKI/HTTPS Authentication for HTTP Services ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        2. [ Authentication Assertion ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Attribute Exchange ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ Site Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        2. [ VO Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        3. [ VO Attribute Value Agreements ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Attribute Service Protocol ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Attribute Propagation Protocol ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ OpenID Propagation of attributes ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        2. [ PKI Propagation of Attributes ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Identity Service Discovery ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ Authorization Service Protocol ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ User Registration Interface ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    7. [ Data Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    8. [ Publisher Service ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    9. [ Replication ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    10. [ Federation Metadata Interface ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    11. [ Appendix ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ OpenID Attribute Propagation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ Example ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Attribute Service Request/Response ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ Example Request ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        2. [ Example Attribute Service Response ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Example Authorization Service Request ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Example Authorization Service Response ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    12. [ Document data ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    13. [ Questions ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    14. [ References ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESGF Security Interface Control Document ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Authentication Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ OpenID Authentication ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ PKI Authentication ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ PKI/HTTPS Authentication for HTTP Services ](https://github.com/ESGF/esgf.github.io/wiki/)
+        2. [ Authentication Assertion ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Attribute Exchange ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ Site Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
+        2. [ VO Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
+        3. [ VO Attribute Value Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Attribute Service Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Attribute Propagation Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ OpenID Propagation of attributes ](https://github.com/ESGF/esgf.github.io/wiki/)
+        2. [ PKI Propagation of Attributes ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Identity Service Discovery ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ Authorization Service Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ User Registration Interface ](https://github.com/ESGF/esgf.github.io/wiki/)
+    7. [ Data Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/)
+    8. [ Publisher Service ](https://github.com/ESGF/esgf.github.io/wiki/)
+    9. [ Replication ](https://github.com/ESGF/esgf.github.io/wiki/)
+    10. [ Federation Metadata Interface ](https://github.com/ESGF/esgf.github.io/wiki/)
+    11. [ Appendix ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ OpenID Attribute Propagation ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ Example ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Attribute Service Request/Response ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ Example Request ](https://github.com/ESGF/esgf.github.io/wiki/)
+        2. [ Example Attribute Service Response ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Example Authorization Service Request ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Example Authorization Service Response ](https://github.com/ESGF/esgf.github.io/wiki/)
+    12. [ Document data ](https://github.com/ESGF/esgf.github.io/wiki/)
+    13. [ Questions ](https://github.com/ESGF/esgf.github.io/wiki/)
+    14. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Introduction
 
@@ -72,16 +72,16 @@ Identity Provider.
   3. The channel between the Identity Provider and the Relying Party is over SSL, and is mutually authenticated. [PJK3] 
   4. OpenID identifiers issued are Yadis IDs, and XRI identifiers are not allowed. 
   5. Relying parties enforce Identity Provider white list once the OpenID protocol discovery establishes the OpenID provider to contact. 
-  6. An individual organization's deployed Relying Party(s) may accept [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) from outside the federation if they wish but they do so at their own risk. They may enable users with such OpenIDs to access resources within their organization but such OpenIDs may not be allocated ESG federation wide attributes. Only users with OpenIDs from one of the trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) may be allocated ESG federation attributes. 
+  6. An individual organization's deployed Relying Party(s) may accept [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) from outside the federation if they wish but they do so at their own risk. They may enable users with such OpenIDs to access resources within their organization but such OpenIDs may not be allocated ESG federation wide attributes. Only users with OpenIDs from one of the trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) may be allocated ESG federation attributes. 
 
 ###  PKI Authentication
 
   1. Every ESG user must have an X.509 certificate from a Certificate Authority trusted by the ESG federation. 
-  2. User X.509 certificates contain the user's OpenID as the certificate Distinguished Name CN field e.g. /O=ESG Org/OU=Climate Modeling Group/CN= [ http://myname.openid.esgorg.ac.uk ](https://github.com/ESGF/esgf.github.io/wiki/.md) . 
+  2. User X.509 certificates contain the user's OpenID as the certificate Distinguished Name CN field e.g. /O=ESG Org/OU=Climate Modeling Group/CN= [ http://myname.openid.esgorg.ac.uk ](https://github.com/ESGF/esgf.github.io/wiki/) . 
 
   3. ESG federation resources can be accessed only with certificates from CA trusted by the ESG Federation. 
   4. Issued PKI credentials are stored on the local file system at $HOME/.esg/credentials.pem. 
-  5. Downloaded trust root data from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is stored on the local file system in the $HOME/.esg/certificates/ directory. 
+  5. Downloaded trust root data from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is stored on the local file system in the $HOME/.esg/certificates/ directory. 
 
   6. It is recommended that the PKI credentials issued to the users be short-term credentials, so as to reduce revocation burden. But none of the protocols depend on the lifetime of the credential. 
 
@@ -253,9 +253,9 @@ remote attribute services. The Attribute Service interface uses the standard
 SAML Assertion Query/Request Profile. It has a single operation:
 
 samlp:Request with saml: [ AttributeQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AttributeQuery.md) as input
+](https://github.com/ESGF/esgf.github.io/wiki/AttributeQuery) as input
 samlp:Response with saml:Assertion with saml: [ AttributeStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement.md) as output
+](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement) as output
 
 All interactions with the service should be over SSL with mutual
 authentication.
@@ -287,8 +287,8 @@ VO attributes can be embedded as part of the user's X.509 Certificate. It is
 required that the VO attribute "group" should be embedded in the user's X.509
 Certificate. The attribute is embedded as SAML v2.0 Assertion with [
 AttributeStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement.md) , as part
-of a non-critical certificate extension, with OID "1.2.3.4.4.3.2.1.7.8". The
+](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement) , as part of
+a non-critical certificate extension, with OID "1.2.3.4.4.3.2.1.7.8". The
 value of the extension is UTF-8 encoded saml:Assertion.
 
 ##  Identity Service Discovery
@@ -303,7 +303,7 @@ their priority of use with respect to the other entries.  ESGF adds these two
 entries:
 
   1. Attribute Service endpoint 
-  2. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Service endpoint 
+  2. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Service endpoint 
 
 This is illustrated by an example:
 
@@ -335,16 +335,16 @@ This is illustrated by an example:
             </XRD>
     </xrds:XRDS>    
 
-  1. The entries must each have a special ID attribute. The OpenID service type is defined in the OpenID specification. ESGF XRD documents should follow this. For the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) service the ID urn:esg:security:myproxy-service is used. For the Attribute Service: urn:esg:security:attribute-service. 
+  1. The entries must each have a special ID attribute. The OpenID service type is defined in the OpenID specification. ESGF XRD documents should follow this. For the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) service the ID urn:esg:security:myproxy-service is used. For the Attribute Service: urn:esg:security:attribute-service. 
 
-  2. They must be assigned a lower priority to than the OpenID Provider endpoint entry. ESGF will use "0" to denote the OpenID Provider service priority, "10" for the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server and "20" for the Attribute Service. 
+  2. They must be assigned a lower priority to than the OpenID Provider endpoint entry. ESGF will use "0" to denote the OpenID Provider service priority, "10" for the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server and "20" for the Attribute Service. 
 
   3. Due to a bug in the current implementation of OpenID4Java and Python implementations, the OpenID Provider entry must be the last entry in the XRD document. 
 
 These entries are added, to facilitate two new use cases:
 
   1. Data Node Manager Notification - get user e-mail address by retrieving Yadis document, getting Attribute Service endpoint and querying this service. 
-  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart.md) initialization - initialize this application's start up settings with the user's [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server address obtained by retrieving the Yadis document. 
+  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart) initialization - initialize this application's start up settings with the user's [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server address obtained by retrieving the Yadis document. 
 
 ##  Authorization Service Protocol
 
@@ -359,14 +359,14 @@ certificates from a trusted ESGF CA.
 The service has a single operation with following specification:
 
 SAMLRequest contains a [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) as input
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) as input
 SAMLResponse contains an Assertion with [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md) as
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) as
 output.
 
 SAMLRequest should be parsed, and for each action specified should be
 evaluated and a [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md) with
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) with
 only permitted actions and decisions set to Permit returned to the caller. The
 service may also return a decision of Denied when access to the resource is
 denied, or Undetermined when an authorization decision cannot be established
@@ -375,10 +375,10 @@ denied, or Undetermined when an authorization decision cannot be established
 ** SOAP/SAML Request **
 
 The [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) request
-must be keyed on the user's OpenID (which uniquely identifies the user within
-the federation), a particular resource, and a single specific action. The
-Format of the OpenID has been agreed to "urn:esg:openid".
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) request must
+be keyed on the user's OpenID (which uniquely identifies the user within the
+federation), a particular resource, and a single specific action. The Format
+of the OpenID has been agreed to "urn:esg:openid".
 
 The resource is represented by its access URL, and the default SAML action
 namespace (urn:oasis:names:tc:SAML:1.0:action:rwedc-negation) is used.
@@ -390,14 +390,14 @@ their local resources.
 ** SOAP/SAML Response **
 
 The [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md)
-response references the [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) it's in
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) response
+references the [ AuthzDecisionQuery
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) it's in
 response to, along with the decision for the query request.  One [
 AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement.md) is
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) is
 issued for each [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery.md) the
+](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) the
 Authorization Service receives.
 
 ##  User Registration Interface
@@ -629,14 +629,14 @@ default to the "default" value.
 
 ##  References
 
-  1. SAML 2.0 Specification [ http://saml.xml.org/saml-specifications ](https://github.com/ESGF/esgf.github.io/wiki/|saml-specifications.md)
+  1. SAML 2.0 Specification [ http://saml.xml.org/saml-specifications ](https://github.com/ESGF/esgf.github.io/wiki/|saml-specifications)
 
-  2. SAML 2.0 Assertion Query Profile [ http://docs.oasis-open.org/security/saml/v2.0/saml-profiles-2.0-os.pdf ](https://github.com/ESGF/esgf.github.io/wiki/|security|saml|v2.0|saml-profiles-2.0-os.pdf.md)
+  2. SAML 2.0 Assertion Query Profile [ http://docs.oasis-open.org/security/saml/v2.0/saml-profiles-2.0-os.pdf ](https://github.com/ESGF/esgf.github.io/wiki/|security|saml|v2.0|saml-profiles-2.0-os.pdf)
 
-  3. OpenID 2.0 Specification [ http://wiki.openid.net/OpenID_Authentication_2 ](https://github.com/ESGF/esgf.github.io/wiki/|OpenID_Authentication_2.md)
+  3. OpenID 2.0 Specification [ http://wiki.openid.net/OpenID_Authentication_2 ](https://github.com/ESGF/esgf.github.io/wiki/|OpenID_Authentication_2)
 
-  4. OpenID Attribute Exchange 1.0 Specification [ http://openid.net/specs/openid-attribute-exchange-1_0.html ](https://github.com/ESGF/esgf.github.io/wiki/|specs|openid-attribute-exchange-1_0.html.md)
+  4. OpenID Attribute Exchange 1.0 Specification [ http://openid.net/specs/openid-attribute-exchange-1_0.html ](https://github.com/ESGF/esgf.github.io/wiki/|specs|openid-attribute-exchange-1_0.html)
 
-  5. Yadis [ http://yadis.org ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  5. Yadis [ http://yadis.org ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ESGF_Wiki: Security/InterfaceControlDocument (last edited 2011-01-17 22:39:26

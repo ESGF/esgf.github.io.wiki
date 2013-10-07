@@ -1,4 +1,4 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP|GridMapWildCards.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP|GridMapWildCards)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 ##  Enabling Wildcards in the Gridmap File
@@ -11,7 +11,7 @@ To get started on using this, download the following package file (recent as
 of 08/12/2009; based on the globus_4_2_0 tag, meaning it's compatible with the
 globus 4.2.x releases):
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/globus_gss_assist-5.5.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|globus_gss_assist-5.5.tar.gz.md)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/globus_gss_assist-5.5.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|globus_gss_assist-5.5.tar.gz)
 
 An example of downloading an applying the patch is shown below:
 

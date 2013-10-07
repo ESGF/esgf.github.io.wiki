@@ -24,4 +24,3 @@ HTTP Verb: POST
 
 #####  Examples
 
-ESGF_Wiki: fe-services/AdministrativeServices (last edited 2013-06-13 03:38:38

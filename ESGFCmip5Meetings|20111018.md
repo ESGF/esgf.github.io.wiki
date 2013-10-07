@@ -8,37 +8,37 @@ future directions.
 Dean - Introduce the ESGF P2P Node and recap the above agenda.
 
   * \- Start the ball rolling by pointing everyone to the main ESGF P2P Node wiki page: 
-    * [ http://esgf.org/wiki/ESGF_Index ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md)
+    * [ http://esgf.org/wiki/ESGF_Index ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index)
 
 \- Give a system overview:
 
-    * [ http://esgf.org/wiki/ESGF_Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Overview.md)
+    * [ http://esgf.org/wiki/ESGF_Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Overview)
 
 \- Discuss the vision and how the project works.
 
-    * [ http://esgf.org/wiki/ESGF_Manifesto ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Manifesto.md)
+    * [ http://esgf.org/wiki/ESGF_Manifesto ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Manifesto)
 
 Luca - Functionality
 
-  * [ http://esgf.org/wiki/ESGF_Functionality ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Functionality.md) (Demonstrable by: [ http://pcmdi9.llnl.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/|.md) and peers) 
+  * [ http://esgf.org/wiki/ESGF_Functionality ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Functionality) (Demonstrable by: [ http://pcmdi9.llnl.gov/ ](https://github.com/ESGF/esgf.github.io/wiki/|) and peers) 
 
   * \- Architecture 
-    * [ http://esgf.org/wiki/ESGF_Architecture ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Architecture.md)
+    * [ http://esgf.org/wiki/ESGF_Architecture ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Architecture)
 
 \- Interface groups (how we work)
 
-    * [ http://esgf.org/wiki/ESGFInterfaceGroups ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups.md)
+    * [ http://esgf.org/wiki/ESGFInterfaceGroups ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups)
 
 John - ESGF User Interface (administration, search & download)
 
-  * [ http://esgf.org/wiki/fe-user-guide ](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide.md)
+  * [ http://esgf.org/wiki/fe-user-guide ](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide)
 
 Gavin - Releases & Components (the stack)
 
-  * [ http://esgf.org/releases/ ](https://github.com/ESGF/esgf.github.io/wiki/|releases|.md)
+  * [ http://esgf.org/releases/ ](https://github.com/ESGF/esgf.github.io/wiki/|releases|)
 
   * \- Installation 
-    * [ http://esgf.org/wiki/Cmip5DataNode/InstallationProcedure ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallationProcedure.md) [ http://rainbow.llnl.gov/dist/ ](https://github.com/ESGF/esgf.github.io/wiki/|dist|.md) [ http://esgf.org/esgf-installer-site/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md) \- Roadmap  [ http://esgf.org/wiki/RoadMap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md) \- Timelines 
+    * [ http://esgf.org/wiki/Cmip5DataNode/InstallationProcedure ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallationProcedure) [ http://rainbow.llnl.gov/dist/ ](https://github.com/ESGF/esgf.github.io/wiki/|dist|) [ http://esgf.org/esgf-installer-site/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) \- Roadmap  [ http://esgf.org/wiki/RoadMap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap) \- Timelines 
 
       * Sort term monthly release cycles, elongated after full standard functionality established) 
 \- Quick governance (more details deferred for another discussion)
@@ -66,4 +66,3 @@ download / replication.  Stephen, Luca, Phil, Neill, Rachana - work on
 interoperable standards based security interface and infrastructure.  Bob &
 Feiyi publisher collaboration and integration.  etc....
 
-ESGF_Wiki: ESGFCmip5Meetings/20111018 (last edited 2011-10-21 22:50:14 by  [

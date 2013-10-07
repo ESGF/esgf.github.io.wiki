@@ -2,20 +2,20 @@
 
 Contents
 
-  1. [ Objective ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Methodology ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Identify a Baseline ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Testing Approach ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Key Federation Testing Tasks ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Communication ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Integration Tests ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Cross Cutting Tests ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Interface Level Tests ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ Replication Tests ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ Notes regarding tests ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    7. [ Gateway endpoints ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ WDCC Gateways ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ NASA/JPL Gateway ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Objective ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Methodology ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Identify a Baseline ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Testing Approach ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Key Federation Testing Tasks ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Communication ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Integration Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Cross Cutting Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Interface Level Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ Replication Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ Notes regarding tests ](https://github.com/ESGF/esgf.github.io/wiki/)
+    7. [ Gateway endpoints ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ WDCC Gateways ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ NASA/JPL Gateway ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Objective
 
@@ -55,13 +55,13 @@ Java SAML service.
 
 See also
 
-  * Results will be reported at [ Test Results ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|TestResults.md)
+  * Results will be reported at [ Test Results ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|TestResults)
 
-  * Resource information is at [ Test Gateway and Datanode status Matrix ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status.md) . 
+  * Resource information is at [ Test Gateway and Datanode status Matrix ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status) . 
 
-  * Notes and examples of automating tests are at [ Automating Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|AutomatingTests.md) . 
+  * Notes and examples of automating tests are at [ Automating Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|AutomatingTests) . 
 
-  * GIT repository for bits of automated testing code: [ git://esgf.org/esgf-federation-tools.git ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb|.md)
+  * GIT repository for bits of automated testing code: [ git://esgf.org/esgf-federation-tools.git ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb|)
 
 #  Key Federation Testing Tasks
 
@@ -70,28 +70,28 @@ See also
 The mailing list " ** esgf-federation-testing ** " focuses on all things
 related to federation testing:  To join the mailing list send email to [
 majordomo@lists.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/majordomo@lists.llnl.gov.md) .
-In the body of the email put "subscribe esgf-federation-testing".
+](https://github.com/ESGF/esgf.github.io/wiki/majordomo@lists.llnl.gov) .  In
+the body of the email put "subscribe esgf-federation-testing".
 
 ##  Integration Tests
 
 [ Integration Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|
-Tests|IntegrationTests.md)
+Tests|IntegrationTests)
 
 ##  Cross Cutting Tests
 
 [ Cross Cutting Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Statu
-s|Tests|CrossCuttingTests.md)
+s|Tests|CrossCuttingTests)
 
 ##  Interface Level Tests
 
 [ Interface Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Te
-sts|InterfaceTests.md)
+sts|InterfaceTests)
 
 ##  Replication Tests
 
 [ Replication Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|
-Tests|ReplicationTests.md)
+Tests|ReplicationTests)
 
 ##  Notes regarding tests
 

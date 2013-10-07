@@ -144,7 +144,7 @@ TDS if you do.
     
         sed -e 's#cmip5\.#lucid.#' -e 's#IPCC5#LUCID#' -e 's#CMIP5#LUCID#' -i /usr/local/cdat/lib/python2.6/site-packages/esgcet-2.8.5-py2.6.egg/esgcet/config/lucid_handler.py
 
-  * I have published the GeoMIP data followed as the steps show in [ http://esgf.org/wiki/ESGF_Node/LUCIDexample ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|LUCIDexample.md) , used "geomip" instead of lucid, and "GeoMIP" instead of "LUCID". But there is a point must be careful, at the 8th step, after "sed" the geomip_handler.py as:  sed -e 's#cmip5\\.#geomip.#' -e 's#IPCC5#GeoMIP#' -e 's#CMIP5#GeoMIP#' -i /usr/local/cdat/lib/python2.6/site-packages/esgcet-2.8.5-py2.6.egg/esgcet/config/geomip_handler.py  We need to change "result = (project_id[:5]=="GeoMIP")" to "result = (project_id[:6]=="GeoMIP")" in line 144 of geomip_handler.py file. If not, there would be error info "project_id must be GeoMIP" when publishing the GeoMIP data with "--project geomip". That's because the result of project_id[:5] is "GeoMI" but not "GeoMIP". 
+  * I have published the GeoMIP data followed as the steps show in [ http://esgf.org/wiki/ESGF_Node/LUCIDexample ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|LUCIDexample) , used "geomip" instead of lucid, and "GeoMIP" instead of "LUCID". But there is a point must be careful, at the 8th step, after "sed" the geomip_handler.py as:  sed -e 's#cmip5\\.#geomip.#' -e 's#IPCC5#GeoMIP#' -e 's#CMIP5#GeoMIP#' -i /usr/local/cdat/lib/python2.6/site-packages/esgcet-2.8.5-py2.6.egg/esgcet/config/geomip_handler.py  We need to change "result = (project_id[:5]=="GeoMIP")" to "result = (project_id[:6]=="GeoMIP")" in line 144 of geomip_handler.py file. If not, there would be error info "project_id must be GeoMIP" when publishing the GeoMIP data with "--project geomip". That's because the result of project_id[:5] is "GeoMI" but not "GeoMIP". 
 
 Regards,
 
@@ -152,22 +152,22 @@ Qizhong Wu  2012/04/16
 
   1. Alter the ` __init__.py ` to point to this (this can be achieved certainly simpler, but you'll have to find out how. Feel free to correct this entry if you do!) 
     
-        [   1](https://github.com/ESGF/esgf.github.io/wiki/.md) from ipcc4_handler import IPCC4Handler
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/.md) from ipcc5_handler import IPCC5Handler
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/.md) from tamip_handler import TAMIPHandler
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/.md) from obs4mips_handler import Obs4mipsHandler
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/.md) from lucid_handler import LUCIDHandler
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/.md) builtinProjectHandlers = {
-    [   7](https://github.com/ESGF/esgf.github.io/wiki/.md)     'basic_builtin' : BasicHandler,
-    [   8](https://github.com/ESGF/esgf.github.io/wiki/.md)     'ipcc4_builtin' : IPCC4Handler,
-    [   9](https://github.com/ESGF/esgf.github.io/wiki/.md)     'ipcc5_builtin' : IPCC5Handler,
-    [  10](https://github.com/ESGF/esgf.github.io/wiki/.md)     'lucid_builtin' : LUCIDHandler,
-    [  11](https://github.com/ESGF/esgf.github.io/wiki/.md)     'tamip_builtin' : TAMIPHandler,
-    [  12](https://github.com/ESGF/esgf.github.io/wiki/.md)     'obs4mips_builtin' : Obs4mipsHandler,
-    [  13](https://github.com/ESGF/esgf.github.io/wiki/.md)     }
-    [  14](https://github.com/ESGF/esgf.github.io/wiki/.md) builtinFormatHandlers = {
-    [  15](https://github.com/ESGF/esgf.github.io/wiki/.md)     'netcdf_builtin' : CdunifFormatHandler,
-    [  16](https://github.com/ESGF/esgf.github.io/wiki/.md)     }
+        [   1](https://github.com/ESGF/esgf.github.io/wiki/) from ipcc4_handler import IPCC4Handler
+    [   2](https://github.com/ESGF/esgf.github.io/wiki/) from ipcc5_handler import IPCC5Handler
+    [   3](https://github.com/ESGF/esgf.github.io/wiki/) from tamip_handler import TAMIPHandler
+    [   4](https://github.com/ESGF/esgf.github.io/wiki/) from obs4mips_handler import Obs4mipsHandler
+    [   5](https://github.com/ESGF/esgf.github.io/wiki/) from lucid_handler import LUCIDHandler
+    [   6](https://github.com/ESGF/esgf.github.io/wiki/) builtinProjectHandlers = {
+    [   7](https://github.com/ESGF/esgf.github.io/wiki/)     'basic_builtin' : BasicHandler,
+    [   8](https://github.com/ESGF/esgf.github.io/wiki/)     'ipcc4_builtin' : IPCC4Handler,
+    [   9](https://github.com/ESGF/esgf.github.io/wiki/)     'ipcc5_builtin' : IPCC5Handler,
+    [  10](https://github.com/ESGF/esgf.github.io/wiki/)     'lucid_builtin' : LUCIDHandler,
+    [  11](https://github.com/ESGF/esgf.github.io/wiki/)     'tamip_builtin' : TAMIPHandler,
+    [  12](https://github.com/ESGF/esgf.github.io/wiki/)     'obs4mips_builtin' : Obs4mipsHandler,
+    [  13](https://github.com/ESGF/esgf.github.io/wiki/)     }
+    [  14](https://github.com/ESGF/esgf.github.io/wiki/) builtinFormatHandlers = {
+    [  15](https://github.com/ESGF/esgf.github.io/wiki/)     'netcdf_builtin' : CdunifFormatHandler,
+    [  16](https://github.com/ESGF/esgf.github.io/wiki/)     }
     
 
   2. Now add the created project and model names to the database by pointing to the created esg.ini which holds information on the project 
@@ -187,8 +187,8 @@ Qizhong Wu  2012/04/16
         esgpublish --map test.dataset.map --project lucid -i lucid.esg.ini --publish
 
 The configuration is very tricky, so check the [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md) and the [
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ) and the [
 Publisher
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher)
 documentation if anything fails.
 

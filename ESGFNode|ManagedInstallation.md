@@ -14,15 +14,15 @@
 
 Contents
 
-  1. [ ESGF Datanode - Manual Minimum Installation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Prerequisites ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Part 1: THREDDS Data Server ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Part 2: ESG Publisher ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Part 3: ESGF Security ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Enable Tomcat SSL security ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Install ESGF OpenID Relying Party ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Install TDS security filters ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ References ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESGF Datanode - Manual Minimum Installation ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Prerequisites ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Part 1: THREDDS Data Server ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Part 2: ESG Publisher ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Part 3: ESGF Security ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Enable Tomcat SSL security ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Install ESGF OpenID Relying Party ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Install TDS security filters ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 This document describes how to install a minimum ESGF datanode  without using
 the ` esg-node ` script. This method is "Managed" in the sense that the person
@@ -42,7 +42,7 @@ include:
 
   1. The ESGF node-manager component for metrics and logging 
   2. P2P services like search, web-frontend, LAS 
-  3. Security services provided by an ESGF Gateway: [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) and ESGF [ AuthorizationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorizationService.md)
+  3. Security services provided by an ESGF Gateway: [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) and ESGF [ AuthorizationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorizationService)
 
   4. GridFTP 
 
@@ -62,7 +62,7 @@ The installation divides into 3 parts.
 
     
 
-  * The final step is to configure ESGF security. This requires configuration changes to several other components and the deployment of the [ OpenidRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty.md) webapp which allows users to download secured data via a browser by supplying their OpenID. The ESGF Security filters filter HTTP requests to TDS and calls an external [ AuthorsationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorsationService.md) (usually situated at a Gateay) to determine whether the request is allowed. 
+  * The final step is to configure ESGF security. This requires configuration changes to several other components and the deployment of the [ OpenidRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty) webapp which allows users to download secured data via a browser by supplying their OpenID. The ESGF Security filters filter HTTP requests to TDS and calls an external [ AuthorsationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorsationService) (usually situated at a Gateay) to determine whether the request is allowed. 
 
 ##  Prerequisites
 
@@ -77,7 +77,7 @@ Before you begin you will need
 ##  Part 1: THREDDS Data Server
 
 Download the TDS war from the [ THREDDS website
-](https://github.com/ESGF/esgf.github.io/wiki/|projects|THREDDS.md) and follow
+](https://github.com/ESGF/esgf.github.io/wiki/|projects|THREDDS) and follow
 the installation instructions there. At the end of the process you should be
 able to see TDS serving it's default content by visiting the webapp's URL.
 
@@ -230,7 +230,7 @@ test deployment guides exist on the web about how to create your own
 certificate/key pair [TODO: link].
 
 Download the ESGF truststore in Java Keystore format from [ http://esgf.org
-/esg-certs ](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs.md) . This
+/esg-certs ](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs) . This
 truststore contains the public certificate of certificate authorities in the
 federation. You must then add your server's certificate to the truststore.
 
@@ -280,7 +280,7 @@ Edit ` <application-dir>/WEB-INF/classes/esg-orp.properties ` setting the
 keystoreFile, keystorePassword and keystoreAlias parameters.
 
 Restart tomcat and navigate to [ http://localhost/OpenidRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty.md) . Try
+](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty) . Try
 loging in with an ESGF OpenID.
 
 ###  Install TDS security filters
@@ -363,7 +363,7 @@ servlet:
 ** TODO: details on each item below **
 
   1. Install TDS security filters 
-  2. Install [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient.md)
+  2. Install [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient)
 
 ##  References
 

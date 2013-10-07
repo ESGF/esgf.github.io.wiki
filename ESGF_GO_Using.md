@@ -1,10 +1,10 @@
 
 Contents
 
-  1. [ Using Globus Online in ESGF ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Moving Data From ESG To My Desktop/Workstation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ What is Globus Connect, and do I need it? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Using Globus Online and Globus Connect ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Using Globus Online in ESGF ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Moving Data From ESG To My Desktop/Workstation ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ What is Globus Connect, and do I need it? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Using Globus Online and Globus Connect ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Using Globus Online in ESGF
 
@@ -19,17 +19,17 @@ you're ready to move data.
 If you would like to download data from an ESG node to your personal
 workstation, laptop, or desktop machine, you will need to do a one time
 configuration of [ GlobusConnect
-](https://github.com/ESGF/esgf.github.io/wiki/|globus_connect|.md) , a cross
+](https://github.com/ESGF/esgf.github.io/wiki/|globus_connect|) , a cross
 platform and easy to use tool for coordinating transfers.
 
 [ Setting up Globus Connect
-](https://github.com/ESGF/esgf.github.io/wiki/GlobusConnectSetup.md)
+](https://github.com/ESGF/esgf.github.io/wiki/GlobusConnectSetup)
 
 If you already have Globus Connect configured on your machine, please skip to
 the next section.
 
 To read more about Globus Connect, [ check the official documentation
-](https://github.com/ESGF/esgf.github.io/wiki/|globus_connect|.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/|globus_connect|) .
 
 ###  Using Globus Online and Globus Connect
 
@@ -37,5 +37,5 @@ Below is a short video showing how you can browse the P2P node for data, and
 download it using Globus Connect:
 
 [ http://www.youtube.com/watch?v=Zv2Niyskym0
-](https://github.com/ESGF/esgf.github.io/wiki/|watch.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|watch)
 

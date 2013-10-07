@@ -3,12 +3,12 @@
 
 ** DATES: ** Tuesday November 27th - Thursday November 29th (3 Days) 
 
-** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](https://github.com/ESGF/esgf.github.io/wiki/|maps.md)
+** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](https://github.com/ESGF/esgf.github.io/wiki/|maps)
 
 ** Goal: ** Review current status of ESGF software, plan future development, discuss infrastructure and collaboration 
 
 The dress code is casual, check the [ weather
-](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550)
 
 * * *
 
@@ -16,20 +16,19 @@ The dress code is casual, check the [ weather
 
 All guests must fill out and return the [ Visitor Form
 ](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
-forms|Group_Visitor_Data_Form.pdf.md)
+forms|Group_Visitor_Data_Form.pdf)
 
 For non US Citizen, you must complete additional forms. To receive the forms,
 please e-mail: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov.md) .  [
-Foreign National Visitor Form ](https://github.com/ESGF/esgf.github.io/wiki
-/|visitor-forms|IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf.md)
+](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
+National Visitor Form ](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
+forms|IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
 
 Please contact the e-mail list: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov.md) (cc [
-gavin@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov.md) & [
-williams13@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov.md) ) for
+](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [
+gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) &
+[ williams13@llnl.gov
+](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) for
 required forms by October 8th!!  This is to start the paper work rolling to
 get you on site.  You may also fax the required forms to us at **
 +1-925-422-7675 ** . Please have a cover page that indicates this is for the
@@ -43,32 +42,32 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 
     * ** 8:30-8:45: Introduction ** (Dean Williams) 
 
-      * [ Welcome, goals and logistics ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Dean Williams) 
+      * [ Welcome, goals and logistics ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Dean Williams) 
 
     * ** 8:45-10:30: Presentations ** . Presentations on new development only, including status updates. Each presentation should last no more than 20 minutes, including 5 minutes for questions. 
 
-      * [ ESGF Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Dean Williams) 
+      * [ ESGF Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Dean Williams) 
 
-      * [ The ESGF Computing Platform ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Gavin Bell) 
+      * [ The ESGF Computing Platform ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Gavin Bell) 
 
-      * [ The Next Generation of ESGF Publishing Services ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Luca Cinquini) 
+      * [ The Next Generation of ESGF Publishing Services ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Luca Cinquini) 
 
-      * [ EZPub ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Mike Ganzberger.) 
+      * [ EZPub ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Mike Ganzberger.) 
 
-        * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](https://github.com/ESGF/esgf.github.io/wiki/|p|scigest|downloads|list.md) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( [ tbarron@ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/tbarron@ornl.gov.md) ). 
+        * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](https://github.com/ESGF/esgf.github.io/wiki/|p|scigest|downloads|list) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( [ tbarron@ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/tbarron@ornl.gov) ). 
 
       * Web Portal UI update and future directions (John Harney) 
     * ** 10:45-11:00: Break **
 
     * ** 11:00-12:30: Presentations **
 
-      * [ LAS-ESGF integration ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Roland Schweitzer) 
+      * [ LAS-ESGF integration ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Roland Schweitzer) 
 
-      * [ UV-CDAT and integration with ESGF ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Charles) 
+      * [ UV-CDAT and integration with ESGF ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Charles) 
 
-      * [ Dashboard & Desktop capabilities and update ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Sandro) 
+      * [ Dashboard & Desktop capabilities and update ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Sandro) 
 
-      * [ Overview of the current status for the deep storage access in ESGF ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Alex Sim) 
+      * [ Overview of the current status for the deep storage access in ESGF ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Alex Sim) 
 
       * Overview of Installation script and process (Gavin) 
   * ** Day 1: November 27th, PM **
@@ -105,13 +104,13 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
     * ** 8:30-10:30: Presentations ** . Each presentation should be 15 minutes, + 5 minutes for questions. 
 
       * Provenance (Eric Stephen) 
-      * [ Open Climate GIS ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Ben Koziol) 
+      * [ Open Climate GIS ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Ben Koziol) 
 
-      * [ Regional Climate Modeling Toolkit ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Andrew Hart) 
+      * [ Regional Climate Modeling Toolkit ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Andrew Hart) 
 
-      * [ Support for observations ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) (Misha) 
+      * [ Support for observations ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Misha) 
 
-      * [ NASA observational data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012.md) [ sandy.mov ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|f2f_2012|sandy.mov.md) (Jerry) 
+      * [ NASA observational data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) [ sandy.mov ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|f2f_2012|sandy.mov) (Jerry) 
 
     * ** 10:30-10:45: Break **
 
@@ -137,9 +136,9 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 
       * Guiding principles (Occam's Razor) 
       * Project strutcture and layout 
-      * Developer Tools ( [ skeleton outline ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html.md) ) 
+      * Developer Tools ( [ skeleton outline ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html) ) 
 
-      * [ GitHub ](https://github.com/ESGF/esgf.github.io/wiki/|ESGF.md)
+      * [ GitHub ](https://github.com/ESGF/esgf.github.io/wiki/|ESGF)
 
       * Ticket system 
       * User support 
@@ -161,7 +160,7 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
       * UV-CDAT (Charles) 
       * Dashboard and Desktop (Sandro) 
       * ESGF Shell (Gavin) 
-    * [open invite to evening dinner @ 6:30pm [ Tera Mia ](https://github.com/ESGF/esgf.github.io/wiki/|.md) ] 
+    * [open invite to evening dinner @ 6:30pm [ Tera Mia ](https://github.com/ESGF/esgf.github.io/wiki/|) ] 
 
   * ** Day 3: Thursday, November 29th, AM **
 
@@ -187,22 +186,22 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 ** Software Requisites **
 
   * Required 
-    * [ GIT ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+    * [ GIT ](https://github.com/ESGF/esgf.github.io/wiki/|)
 
-    * [ JAVA ](https://github.com/ESGF/esgf.github.io/wiki/|technetwork|java|javase|downloads|index.html.md)
+    * [ JAVA ](https://github.com/ESGF/esgf.github.io/wiki/|technetwork|java|javase|downloads|index.html)
 
     * GCC (Ex: i686-apple-darwin10-gcc-4.2.1 (GCC) 4.2.1) 
-    * [ ANT ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+    * [ ANT ](https://github.com/ESGF/esgf.github.io/wiki/|)
 
-    * [ VMWare ](https://github.com/ESGF/esgf.github.io/wiki/|web|vmware|downloads.md) (for macs - Fusion) - not the "player" with clean CentOS/RH 5 or 6 installed (bridged network configuration) 
+    * [ VMWare ](https://github.com/ESGF/esgf.github.io/wiki/|web|vmware|downloads) (for macs - Fusion) - not the "player" with clean CentOS/RH 5 or 6 installed (bridged network configuration) 
 
   * Good to have 
-    * [ GPG ](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+    * [ GPG ](https://github.com/ESGF/esgf.github.io/wiki/|)
 
-    * [ Amazon EC2 account ](https://github.com/ESGF/esgf.github.io/wiki/|ec2|.md)
+    * [ Amazon EC2 account ](https://github.com/ESGF/esgf.github.io/wiki/|ec2|)
 
 For installation be sure your VM has the [ requisite software
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ)
 
 * * *
 
@@ -217,32 +216,32 @@ See you at next year's ESGF P2P F2F ** 2013! **
 
 ##  Resources
 
-  * [ Notes ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|f2f_2012|ESGF_F2F_WORKSHOP_NOTES.pdf.md)
+  * [ Notes ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|f2f_2012|ESGF_F2F_WORKSHOP_NOTES.pdf)
 
 (please look over the website and these resources in preparation for this
 meeting)
 
-  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md) . 
+  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) . 
 
-  * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/)
 
-  * [ Developer's page ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html.md)
+  * [ Developer's page ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html)
 
-  * [ Projects ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html.md)
+  * [ Projects ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html)
 
-  * A great [ book on GIT ](https://github.com/ESGF/esgf.github.io/wiki/|book|.md)
+  * A great [ book on GIT ](https://github.com/ESGF/esgf.github.io/wiki/|book|)
 
 ##  Contacts
 
   * Hosts 
-    * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov.md) ) 
+    * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) 
 
-    * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov.md) ) 
+    * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) ) 
 
   * Admins 
-    * Angela E. Jefferson ( [ jefferson9@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/jefferson9@llnl.gov.md) ) 
+    * Angela E. Jefferson ( [ jefferson9@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/jefferson9@llnl.gov) ) 
 
-    * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov.md) ) 
+    * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov) ) 
 
 ##  Attendees
 
@@ -268,7 +267,7 @@ meeting)
   * Misha Krassovski - Oak Ridge National Laboratory 
   * Nathan Hook - National Center for Atmospheric Research 
   * Neil Miller - University of Chicago/Argonne National Laboratory 
-  * Renata [ McCoy ](https://github.com/ESGF/esgf.github.io/wiki/McCoy.md) \- Lawrence Livermore National Security 
+  * Renata [ McCoy ](https://github.com/ESGF/esgf.github.io/wiki/McCoy) \- Lawrence Livermore National Security 
 
   * Roland Schweitzer - Weathertop Consulting, LLC 
   * Sandro Fiore - Center for Climate Change (CMCC) 

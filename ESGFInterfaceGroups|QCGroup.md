@@ -2,7 +2,7 @@
 
 Contents
 
-  1. [ Quality Control / DOI Group ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Quality Control / DOI Group ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Quality Control / DOI Group
 

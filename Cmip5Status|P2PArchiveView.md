@@ -5,7 +5,7 @@ system. It is helpful to spot problems and gain a general view of it.
 ** Don't use the modeling center names on this page for citation. **   
 For a more general but accurate view of what is available or will be shortly
 see: [ http://cmip-pcmdi.llnl.gov/cmip5/availability.html
-](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|availability.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|availability.html)
 
 #  CMIP5 Archive Status
 
@@ -603,7 +603,7 @@ users. To browse and download CMIP5 data.
 ** Last Modification **
 
 [ adm07.cmcc.it
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CMCC-CESM
 
@@ -636,7 +636,7 @@ CMCC-CMS
 2013-03-14 08:34:57
 
 [ albedo2.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-0
 
@@ -1283,7 +1283,7 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 2012-10-18 09:11:56
 
 [ bcccsm.cma.gov.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 bcc-csm1-1
 
@@ -1306,7 +1306,7 @@ bcc-csm1-1-m
 2013-04-11 14:42:03
 
 [ bmbf-ipcc-ar5.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MPI-ESM-LR
 
@@ -1367,7 +1367,7 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 2012-07-06 08:27:45
 
 [ cmip3.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-0
 
@@ -1832,7 +1832,7 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 2012-12-20 16:09:20
 
 [ dapp2p.cccma.ec.gc.ca
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CanAM4
 
@@ -1865,7 +1865,7 @@ CanESM2
 2013-01-17 23:34:57
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MIROC4h
 
@@ -1958,7 +1958,7 @@ NICAM-09
 2012-10-16 04:10:53
 
 [ esg01.nersc.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CESM1-CAM5-1-FV2
 
@@ -1971,7 +1971,7 @@ CESM1-CAM5-1-FV2
 2012-08-16 23:22:27
 
 [ esg2.e-inis.ie
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 EC-EARTH
 
@@ -1984,7 +1984,7 @@ EC-EARTH
 2012-12-04 16:23:27
 
 [ esg.bnu.edu.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 BNU-ESM
 
@@ -1997,7 +1997,7 @@ BNU-ESM
 2013-03-13 00:42:05
 
 [ esg.cnrm-game-meteo.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CNRM-CM5
 
@@ -2020,7 +2020,7 @@ CNRM-CM5-2
 2013-05-30 13:17:53
 
 [ esgdata1.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CFSv2-2011
 
@@ -2083,7 +2083,7 @@ GISS-E2-R-CC
 2013-03-12 22:22:55
 
 [ esgf-data1.ceda.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CNRM-CM5
 
@@ -2142,7 +2142,7 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 2012-10-23 14:02:26
 
 [ esg.lasg.ac.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 FGOALS-g2
 
@@ -2175,7 +2175,7 @@ FGOALS-s2
 2013-03-15 17:03:33
 
 [ esgnode1.nci.org.au
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-0
 
@@ -2208,7 +2208,7 @@ CSIRO-Mk3-6-0
 2012-08-21 20:20:06
 
 [ esgnode2.nci.org.au
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-0
 
@@ -2241,7 +2241,7 @@ CSIRO-Mk3-6-0
 2012-10-25 01:33:15
 
 [ esgtest.lasg.ac.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 FGOALS-s2
 
@@ -2254,7 +2254,7 @@ FGOALS-s2
 2012-10-27 19:06:16
 
 [ norstore-trd-bio1.hpc.ntnu.no
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 NorESM1-M
 
@@ -2277,7 +2277,7 @@ NorESM1-ME
 2012-11-14 19:06:36
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GISS-E2-H
 
@@ -2476,7 +2476,7 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 2013-04-03 09:39:51
 
 [ pcmdi9.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-0
 
@@ -2945,7 +2945,7 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 2012-06-13 12:02:05
 
 [ tds.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CCSM4
 
@@ -3008,7 +3008,7 @@ SP-CCSM4
 2013-04-10 20:49:34
 
 [ vesg.ipsl.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-LR
 
@@ -3041,7 +3041,7 @@ IPSL-CM5B-LR
 2013-03-03 16:30:09
 
 [ vesg.ipsl.jussieu.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-MR
 

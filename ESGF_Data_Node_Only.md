@@ -3,23 +3,23 @@
 
 Contents
 
-  1. [ ESGF Peer-to-peer Data Node Installation and Configuration Guide ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Before installation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Related Links ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Installation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Step 1: Backup ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Step 2: Clean up ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Step 3: Install ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Step 4: Download the newest certificates ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      5. [ Step 5: Configuration ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      6. [ Step 6: Restart the data node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      7. [ Step 7: Verify the installation is correct ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ Starting/Stopping etc. the Node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ Maintenance ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Keeping Certificates Updated ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    7. [ Common problems ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    8. [ A Brief Note on Topology ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESGF Peer-to-peer Data Node Installation and Configuration Guide ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Before installation ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Related Links ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Installation ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Step 1: Backup ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Step 2: Clean up ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Step 3: Install ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Step 4: Download the newest certificates ](https://github.com/ESGF/esgf.github.io/wiki/)
+      5. [ Step 5: Configuration ](https://github.com/ESGF/esgf.github.io/wiki/)
+      6. [ Step 6: Restart the data node ](https://github.com/ESGF/esgf.github.io/wiki/)
+      7. [ Step 7: Verify the installation is correct ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ Starting/Stopping etc. the Node ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ Maintenance ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Keeping Certificates Updated ](https://github.com/ESGF/esgf.github.io/wiki/)
+    7. [ Common problems ](https://github.com/ESGF/esgf.github.io/wiki/)
+    8. [ A Brief Note on Topology ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ###  Introduction
 
@@ -82,7 +82,7 @@ Nodes.
 
   * Check all system prerequisites 
   * Obtain the ESGF installer script (esg-node) 
-    * Get the [ bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer|esg-bootstrap.md) script. 
+    * Get the [ bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer|esg-bootstrap) script. 
 
     * cd /usr/local/bin; esg-bootstrap 
   * For upgrades, gather information about postgres users, specifically: 
@@ -95,9 +95,9 @@ Nodes.
 
 ###  Related Links
 
-  * ESGF [ Administrator Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Admin_Guide.md)
+  * ESGF [ Administrator Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Admin_Guide)
 
-  * ESGF [ Transition Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition.md)
+  * ESGF [ Transition Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition)
 
 ###  Installation
 
@@ -221,7 +221,7 @@ trusted ESGF certificates:
 
 ####  Step 5: Configuration
 
-  * It is important to make sure that the ** Data Node belongs to the same peer group as the other IdP and Index nodes with which it has to interact ** \- otherwise users won't be able to login or register for data access, because the URLs won't be found in the list of trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) and Attribute Services. At the same time, you must also select a default peer that is in the same group to exchange the information with. The relevant properties are ** node.peer.group=<peer group name> ** and ** esgf.default.peer=<default peer name> ** in the file ** /esg/config/esgf.properties ** (see also notes on how to change these values through the node script). 
+  * It is important to make sure that the ** Data Node belongs to the same peer group as the other IdP and Index nodes with which it has to interact ** \- otherwise users won't be able to login or register for data access, because the URLs won't be found in the list of trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) and Attribute Services. At the same time, you must also select a default peer that is in the same group to exchange the information with. The relevant properties are ** node.peer.group=<peer group name> ** and ** esgf.default.peer=<default peer name> ** in the file ** /esg/config/esgf.properties ** (see also notes on how to change these values through the node script). 
 
     * If you are configuring a Data Node that is part of the CMIP5 production environment, you should set these properties to ** node.peer.group=esgf-prod ** and ** esgf.default.peer=pcmdi9.llnl.gov ** . 
 
@@ -298,7 +298,7 @@ hosted on the NASA/JPL Data Node:
     
     </policies>
 
-  * If you need to do anything more complicated, please consult the [ ESGF Access Control Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control.md) . 
+  * If you need to do anything more complicated, please consult the [ ESGF Access Control Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control) . 
 
 ####  Step 6: Restart the data node
 
@@ -322,23 +322,23 @@ export JAVA_OPTS="-Xmx15G -Xms10G -XX:MaxPermSize=512m"
 
 In a browser, check the following locations
 
-  * [ http://HOSTNAME/esgf-node-manager/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|.md)
+  * [ http://HOSTNAME/esgf-node-manager/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|)
 
 Node manager. You should see a nifty diagram.
 
 [ http://HOSTNAME/esgf-node-manager/registration.xml
 ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-
-manager|registration.xml.md)
+manager|registration.xml)
 
 XML Registry, showing the peer nodes and service endpoints.
 
 [ http://HOSTNAME/thredds/catalog.html
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html)
 
 THREDDS catalog.
 
 [ https://HOSTNAME/esg-orp/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-orp|home.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esg-orp|home.htm)
 
 OpenID Relying Service. You should see a Data Access Login page.
 
@@ -473,7 +473,7 @@ following...
     %> chkconfig --add esg-node
 
 [ installer page ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-installer-site|.md)
+installer-site|)
 
 * * *
 

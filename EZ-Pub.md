@@ -24,11 +24,11 @@ To use the EZ-Pub bundler, one needs
 
 The EZ-Pub bundler can be downloaded from
 
-  * [ http://code.google.com/p/scigest/downloads/list ](https://github.com/ESGF/esgf.github.io/wiki/|p|scigest|downloads|list.md)
+  * [ http://code.google.com/p/scigest/downloads/list ](https://github.com/ESGF/esgf.github.io/wiki/|p|scigest|downloads|list)
 
 A direct link for the latest version is:
 
-  * [ http://scigest.googlecode.com/files/ezpub_MacOSX.2012.1019a.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|files|ezpub_MacOSX.2012.1019a.tar.gz.md)
+  * [ http://scigest.googlecode.com/files/ezpub_MacOSX.2012.1019a.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|files|ezpub_MacOSX.2012.1019a.tar.gz)
 
 You can download the package using your browser (just click on the link
 above), or using a command like the following in a Terminal window:

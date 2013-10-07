@@ -56,7 +56,7 @@ the metadata store for ingestion.
 
   * ** Pull Publishing Service **
 
-    * URL: " [ https://<hostname>/esg-search/ws/harvest ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|harvest.md) " 
+    * URL: " [ https://<hostname>/esg-search/ws/harvest ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|harvest) " 
 
     * HTTP POST data: encoded as form (key, value) pairs 
       * "uri": location identifier of remote metadata repository or catalog 
@@ -72,9 +72,9 @@ the metadata store for ingestion.
                     https://test-datanode.jpl.nasa.gov/esg-search/ws/harvest
 
     * Note: authorization is based on the resource "uri" 
-  * ** Pull [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing.md) Service **
+  * ** Pull [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing) Service **
 
-    * URL: " [ https://<hostname>/esg-search/ws/unharvest ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|unharvest.md) " 
+    * URL: " [ https://<hostname>/esg-search/ws/unharvest ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|unharvest) " 
 
     * HTTP POST data: encoded as form (key, value) pairs 
       * "uri": location identifier of remote metadata repository or catalog 
@@ -98,7 +98,7 @@ for ingestion.
 
   * ** Push Publishing Service **
 
-    * URL: " [ https://<hostname>/esg-search/ws/publish ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|publish.md) " 
+    * URL: " [ https://<hostname>/esg-search/ws/publish ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|publish) " 
 
     * HTTP POST data: metadata record encoded as Solr/XML (with optional "<doc schema=...>" attribute for additional project-specific validation). 
 
@@ -113,9 +113,9 @@ for ingestion.
 
     * Note: authorization is based on the record identifier 
     * Note: example XML records are contained in the "esgf-search" module Git repository, and attached to this web page. 
-  * ** Push [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing.md) Service **
+  * ** Push [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing) Service **
 
-    * URL: " [ https://<hostname>/esg-search/ws/unpublish ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|unpublish.md) " 
+    * URL: " [ https://<hostname>/esg-search/ws/unpublish ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|unpublish) " 
 
     * HTTP POST data: metadata record encoded as XML 
     * Examples: 
@@ -134,9 +134,9 @@ for ingestion.
 A generic "delete" service is provided to remove records by identifier from
 the metadata store.
 
-  * ** Delete [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing.md) Service **
+  * ** Delete [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing) Service **
 
-    * URL: " [ https://<hostname>/esg-search/ws/delete ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|delete.md) " 
+    * URL: " [ https://<hostname>/esg-search/ws/delete ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|delete) " 
 
     * HTTP POST data: encoded as form (key, value) pairs 
       * "id": identifier of record to be deleted (key and value pairs may be repeated any number of times to delete more than one record at a time) 
@@ -164,11 +164,11 @@ repository, in the future they might be made available and read from some URL
 location. Meta-schemas are modularized to encode distinct sets of
 requirements. Specifically at this time the following schemas are available:
 
-  * ** [ esgf.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publishing_Services.md) ** : contains core requirements that ALL XML records must comply with (each record must have an "id", a "type", a "title", etc.). This schema is ALWAYS enforced. 
+  * ** [ esgf.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publishing_Services) ** : contains core requirements that ALL XML records must comply with (each record must have an "id", a "type", a "title", etc.). This schema is ALWAYS enforced. 
 
-  * ** [ geo.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publishing_Services.md) ** : contains requirements for Earth Sciences data (for geospatial and temporal location). This schema is always enforced, but all of its elements are optional so it only applies to Earth Sciences datasets. 
+  * ** [ geo.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publishing_Services) ** : contains requirements for Earth Sciences data (for geospatial and temporal location). This schema is always enforced, but all of its elements are optional so it only applies to Earth Sciences datasets. 
 
-  * ** [ cmip5.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publishing_Services.md) ** : contains requirements specific to CMIP5 model data (and similar datasets such as obs4MIPs and ana4MIPs). This schema is enforced ONLY if the publisher agent explicitly requests it (in "pull" operations), or flags the records as such (in "push" operations). 
+  * ** [ cmip5.xml ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publishing_Services) ** : contains requirements specific to CMIP5 model data (and similar datasets such as obs4MIPs and ana4MIPs). This schema is enforced ONLY if the publisher agent explicitly requests it (in "pull" operations), or flags the records as such (in "push" operations). 
 
 ESGF meta-schemas are XML documents (conforming to a single XSD schema) that
 allow for encoding of a complex validation semantics, specifically:

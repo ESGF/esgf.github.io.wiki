@@ -1,10 +1,10 @@
 
 Contents
 
-  1. [ Setup Globus Online Account For Use With ESGF ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Watch Account Setup On YouTube ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Detailed Description of Account Setup ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Connecting Globus Online and ESG Identities ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Setup Globus Online Account For Use With ESGF ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Watch Account Setup On YouTube ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Detailed Description of Account Setup ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Connecting Globus Online and ESG Identities ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Setup Globus Online Account For Use With ESGF
 
@@ -14,7 +14,7 @@ A quick (optional) video is provided for your reference that covers all of the
 detailed descriptive steps outlined below.
 
 [ http://youtu.be/1ZgKF_zLsvE
-](https://github.com/ESGF/esgf.github.io/wiki/|1ZgKF_zLsvE.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|1ZgKF_zLsvE)
 
 _ NOTE: This video is a little outdated now, but is provided as a reference.
 The instructions on this page below are now much easier than the steps shown
@@ -26,9 +26,9 @@ Prior to using Globus Online from ESG Gateway, a Globus Online account must be
 set up and linked with your ESG account. This is a one time setup that only
 needs to be completed once.
 
-  1. [ Sign up for a Globus Online account ](https://github.com/ESGF/esgf.github.io/wiki/|signup.md) if you do not have an account already. 
+  1. [ Sign up for a Globus Online account ](https://github.com/ESGF/esgf.github.io/wiki/|signup) if you do not have an account already. 
 
-  2. [ Sign in ](https://github.com/ESGF/esgf.github.io/wiki/|signin.md) to Globus Online (using your Globus Online username and password) 
+  2. [ Sign in ](https://github.com/ESGF/esgf.github.io/wiki/|signin) to Globus Online (using your Globus Online username and password) 
 
   3. Click the "My Profile" option from the page or from the drop down menu in the top bar. 
   4. Select "Manage Identities" from the menu options on the left. 
@@ -37,7 +37,7 @@ needs to be completed once.
 ####  Connecting Globus Online and ESG Identities
 
   * Open a terminal/command line session, but keep the Globus Online website loaded in another window. 
-  * Download and Launch [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md) in order to retrieve a credential as follows: 
+  * Download and Launch [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) in order to retrieve a credential as follows: 
     
     
     wget http://www.mcs.anl.gov/~neillm/esg/esg-myproxy-logon.sh

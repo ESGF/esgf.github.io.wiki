@@ -2,19 +2,19 @@
 
 Contents
 
-  1. [ Thredds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Syntactic description of ESG THREDDS XML ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ The Master Catalog ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ A Sub-Catalog ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Known issues, grey areas and inconsistencies ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Group Roadmap ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Thredds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Syntactic description of ESG THREDDS XML ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ The Master Catalog ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ A Sub-Catalog ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Known issues, grey areas and inconsistencies ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Group Roadmap ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  Thredds / Publishing Group
 
 Definition of an ESGF THREDDS profile is in development as the document
 attached below.
 
-  * [ ESGF_THREDDS_v01.doc ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|ThreddsGroup.md)
+  * [ ESGF_THREDDS_v01.doc ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|ThreddsGroup)
 
 #  Syntactic description of ESG THREDDS XML
 
@@ -81,10 +81,10 @@ how the gridFTP or SRM services will be used.).
       </service>
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) ) ** TODO: **
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) ** TODO: **
 Define semantics of ` requires_authorization ` . The above says LAS and
 OPeNDAP does not require authorization. Is this right?  > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) ) What is the
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) What is the
 purpose of the ` application ` property?
 
 Below the service elements, the publisher provide a property that describes
@@ -169,15 +169,15 @@ specifics of these properties. Please fill this in as needed.]
             [... and many more varaible elements ...]
 
 The < [ metadata ](https://github.com/ESGF/esgf.github.io/wiki/|projects|THRED
-DS|tech|catalog|v1.0.2|InvCatalogSpec.html.md) > and < [ variables ](https://g
-ithub.com/ESGF/esgf.github.io/wiki/|projects|THREDDS|tech|catalog|v1.0.2|InvCa
-talogSpec.html.md) > element are standard THREDDS elements. The are used by
-ESG to describe the physical parameters that are contained in the sub-catalog.
-In this case we are describing the collecction as a whole and so this metadata
-is _ not _ inherited by the sub-data sets.
+DS|tech|catalog|v1.0.2|InvCatalogSpec.html) > and < [ variables ](https://gith
+ub.com/ESGF/esgf.github.io/wiki/|projects|THREDDS|tech|catalog|v1.0.2|InvCatal
+ogSpec.html) > element are standard THREDDS elements. The are used by ESG to
+describe the physical parameters that are contained in the sub-catalog. In
+this case we are describing the collecction as a whole and so this metadata is
+_ not _ inherited by the sub-data sets.
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) ) ** NOTE: **
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) ** NOTE: **
 Current ESGF THREDDS catalogs do not put the ` variables ` element inside `
 metadata ` , it is a child of the top-level ` dataset ` element. ** TODO: **
 clarify the use of ` metadata ` tag.
@@ -191,10 +191,10 @@ clarify the use of ` metadata ` tag.
 
 THREDDS provides a standard way to describe the [ underlying geometry of the
 data ](https://github.com/ESGF/esgf.github.io/wiki/|projects|THREDDS|tech|cata
-log|v1.0.2|InvCatalogSpec.html.md) and the [ format ](https://github.com/ESGF/
-esgf.github.io/wiki/|projects|THREDDS|tech|catalog|v1.0.2|InvCatalogSpec.html.
-md) that is used to store the data and the publisher provides there here, but
-as far as I know they will all be the same for CMIP5 data.
+log|v1.0.2|InvCatalogSpec.html) and the [ format ](https://github.com/ESGF/esg
+f.github.io/wiki/|projects|THREDDS|tech|catalog|v1.0.2|InvCatalogSpec.html)
+that is used to store the data and the publisher provides there here, but as
+far as I know they will all be the same for CMIP5 data.
 
     
     
@@ -210,7 +210,7 @@ initialize an LAS UI and give the user access to all of the variables in this
 data set container.
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) ) ** NOTE: **
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) ** NOTE: **
 Current ESGF THREDDS catalogs only use the ` access ` elements for LAS
 endpoints. They use a ` @urlPath ` attribute on the ` dataset ` element and
 declare a ` service ` element for file datasets and aggregations. ** TODO: **
@@ -312,7 +312,7 @@ This data set will also enable OPeNDAP access to the aggregation via the
 serviceName="gridded" attribute.
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md) ) We should be
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) We should be
 clear that this snippet is of a THREDDS configuration catalog, not what
 clients will see over HTTP. The NcML definition will not be shown to the
 client.
@@ -322,7 +322,7 @@ client.
 ESGF THREDDS catalogs are now being consumed by a wide variety of tools:
 
   * IPSL's download tool 
-  * [ MOHC's download tool ](https://github.com/ESGF/esgf.github.io/wiki/MohcUseOfThredds.md)
+  * [ MOHC's download tool ](https://github.com/ESGF/esgf.github.io/wiki/MohcUseOfThredds)
 
   * Estani's Replication script? 
   * Ad-hoc replication scripts at BADC 
@@ -338,8 +338,7 @@ compatible with ESGF THREDDS catalogs
 Catalogs can contain files labeled "*.nc_0", "*.nc_1" etc. This was unexpected
 and broke scripts
 
-[ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe.md)
+[ StephenPascoe ](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe)
 
 Changes to a catalog can only be detected by downloading it -- inefficient for
 large collections -- a checksum or change date for each catalogRef would be

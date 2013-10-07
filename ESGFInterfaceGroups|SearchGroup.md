@@ -2,11 +2,11 @@
 
 Contents
 
-  1. [ ESGF Search API Working Group ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Goal ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Specifications ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Meeting Notes ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ References ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESGF Search API Working Group ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Goal ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Specifications ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Meeting Notes ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  ESGF Search API Working Group
 
@@ -19,23 +19,22 @@ in different languages, running within different web application containers.
 
 ##  Specifications
 
-  * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API.md)
+  * [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_API)
 
 ##  Meeting Notes
 
 See [ https://docs.google.com/document/d/1ANFn-NM862A_aCvNZWhLTDZNudmR0QD3h-
 eXBTqaTZM/edit?hl=en_US&authkey=CK_FlrEJ
 ](https://github.com/ESGF/esgf.github.io/wiki/|document|d|1ANFn-
-NM862A_aCvNZWhLTDZNudmR0QD3h-eXBTqaTZM|edit.md)
+NM862A_aCvNZWhLTDZNudmR0QD3h-eXBTqaTZM|edit)
 
 ##  References
 
-  * [ New York Times Articles Search API ](https://github.com/ESGF/esgf.github.io/wiki/|docs|article_search_api.md)
+  * [ New York Times Articles Search API ](https://github.com/ESGF/esgf.github.io/wiki/|docs|article_search_api)
 
-  * [ Open Search draft specification ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|1.1.md)
+  * [ Open Search draft specification ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|1.1)
 
-  * [ ESIP usage of Open Search protocol ](https://github.com/ESGF/esgf.github.io/wiki/|index.php|How-To_Guide_for_Implementing_ESIP_Federated_Search_Servers.md)
+  * [ ESIP usage of Open Search protocol ](https://github.com/ESGF/esgf.github.io/wiki/|index.php|How-To_Guide_for_Implementing_ESIP_Federated_Search_Servers)
 
-  * [ Twitter Search API ](https://github.com/ESGF/esgf.github.io/wiki/|doc|get|search.md)
+  * [ Twitter Search API ](https://github.com/ESGF/esgf.github.io/wiki/|doc|get|search)
 
-ESGF_Wiki: ESGFInterfaceGroups/SearchGroup (last edited 2011-10-29 11:39:44 by

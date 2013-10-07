@@ -8,15 +8,15 @@ otherwise, please follow this sequence of steps:
 1) Install GridFTP
 
 Details on how to do this from scratch are located [ here
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md) :
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP) :
 
 2) Configure GridFTP for End user Downloads:
 
 Details on how to do this are located [ here ](https://github.com/ESGF/esgf.gi
-thub.io/wiki/ESGFNode|EnhancedEndUserDownloadGridFTPModule.md) :
+thub.io/wiki/ESGFNode|EnhancedEndUserDownloadGridFTPModule) :
 
 3) Configure GridFTP for use with gathering Metrics data
 
 Details on how to do this are located [ here
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPMetrics.md) :
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPMetrics) :
 

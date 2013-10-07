@@ -11,14 +11,14 @@ testing an ESGF peer-to-peer Node. The following abbreviatiosn are used:
 ###  Installation
 
 The complete installation guide is here: [
-http://esgf.org/wiki/ESGFNode/InstallationProcedure ](https://github.com/ESGF/
-esgf.github.io/wiki/ESGFNode|InstallationProcedure.md)  
+http://esgf.org/wiki/ESGFNode/InstallationProcedure
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallationProcedure)  
 And you can find more specific information on the node here: [
 http://esgf.org/wiki/ESGF_Node
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node)
 
 There are some [ ports being used
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Ports.md) which will be
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Ports) which will be
 require to be open.
 
 To install the full ESGF Node software stack, you must run the installation
@@ -31,7 +31,7 @@ machine:
 
   * sudo -s 
   * cd /usr/local/bin 
-  * wget [ http://rainbow.llnl.gov/dist/esgf-installer/esg-bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer|esg-bootstrap.md)
+  * wget [ http://rainbow.llnl.gov/dist/esgf-installer/esg-bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer|esg-bootstrap)
 
   * chmod 755 esg-bootstrap 
   * esg-bootstrap 
@@ -43,7 +43,7 @@ do the following instead:
 
   * sudo -s 
   * cd /usr/local/bin 
-  * wget [ http://rainbow.llnl.gov/dist/devel/esgf-installer/esg-bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|devel|esgf-installer|esg-bootstrap.md)
+  * wget [ http://rainbow.llnl.gov/dist/devel/esgf-installer/esg-bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|devel|esgf-installer|esg-bootstrap)
 
   * chmod 755 esg-bootstrap 
   * esg-bootstrap --devel 
@@ -60,8 +60,8 @@ You can start and stop all the services at once with the following commands:
   * esg-node stop 
 
 For details, please read the [ ESGF installer page
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site.md) . You
-can also get more information via the script embedded help:
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site) . You can
+also get more information via the script embedded help:
 
   * esg-node --help 
 
@@ -69,7 +69,7 @@ can also get more information via the script embedded help:
 
 The local rootAdmin OpenID is ( [ https://<esgf-node>/esgf-
 idp/openid/rootAdmin ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-idp|openid|rootAdmin.md) ) and the password is the one given at installation
+idp|openid|rootAdmin) ) and the password is the one given at installation
 time, also present at /esg/config/.esgf_pass
 
 After starting the ESGF node, you may want to verify that all services are up.
@@ -77,27 +77,27 @@ You can do so by using a web browser and accessing the following URLs (note
 that if you have not installed the full ESGF stack, some of these services
 will not be available):
 
-  * ESGF Node Manager: [ http://<HOSTNAME>/esgf-node-manager/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|.md) (this is simply a landing page for the ESGF Node Manager application, showing it is up) 
+  * ESGF Node Manager: [ http://<HOSTNAME>/esgf-node-manager/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|) (this is simply a landing page for the ESGF Node Manager application, showing it is up) 
 
-  * ESGF Node Registry: [ http://<HOSTNAME>/esgf-node-manager/registration.xml ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|registration.xml.md) (this is the text output of the registry containing the critical information about this ESGF Node, and all other Nodes in the federation) 
+  * ESGF Node Registry: [ http://<HOSTNAME>/esgf-node-manager/registration.xml ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|registration.xml) (this is the text output of the registry containing the critical information about this ESGF Node, and all other Nodes in the federation) 
 
-  * TDS: [ http://<HOSTNAME>/thredds/ ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|.md) (the top-level TDS catalog) 
+  * TDS: [ http://<HOSTNAME>/thredds/ ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|) (the top-level TDS catalog) 
 
-  * ESGF Identity Provider: [ http://<HOSTNAME>/esgf-idp/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|.md) (index page used to test the Identity Provider, it is not usually seen when a user connects from another client) 
+  * ESGF Identity Provider: [ http://<HOSTNAME>/esgf-idp/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|) (index page used to test the Identity Provider, it is not usually seen when a user connects from another client) 
 
-  * ESGF Openid Relying Party: [ http://<HOSTNAME>/esg-orp/home.htm ](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty|home.htm.md) (main and only page of the ORP) 
+  * ESGF Openid Relying Party: [ http://<HOSTNAME>/esg-orp/home.htm ](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty|home.htm) (main and only page of the ORP) 
 
-  * ESGF Security Services (Attribute and Authorization): [ http://<HOSTNAME>/esgf-security/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|.md) (convenient page which used to test the Attribute and Authorization Services by issuing proper POST requests to the real web service endpoints) 
+  * ESGF Security Services (Attribute and Authorization): [ http://<HOSTNAME>/esgf-security/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|) (convenient page which used to test the Attribute and Authorization Services by issuing proper POST requests to the real web service endpoints) 
 
-  * ESG Search Web Services: [ http://<HOSTNAME>/esg-search/search/ ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|.md) (root REST URL to query the ESGF search services directly) 
+  * ESG Search Web Services: [ http://<HOSTNAME>/esg-search/search/ ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) (root REST URL to query the ESGF search services directly) 
 
-  * ESGF Web User Interface: [ http://<HOSTNAME>/esgf-web-fe/live ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|live.md) (index page of the ESGF web front end application) 
+  * ESGF Web User Interface: [ http://<HOSTNAME>/esgf-web-fe/live ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|live) (index page of the ESGF web front end application) 
 
-  * Live Access Server: [ http://<HOSTNAME>/las/getUI.do ](https://github.com/ESGF/esgf.github.io/wiki/|las|getUI.do.md) (index page) 
+  * Live Access Server: [ http://<HOSTNAME>/las/getUI.do ](https://github.com/ESGF/esgf.github.io/wiki/|las|getUI.do) (index page) 
 
-  * Solr master server: [ http://<HOSTNAME>:8984/solr/ ](https://github.com/ESGF/esgf.github.io/wiki/|solr|.md) (index page only accessible from inside the firewall) 
+  * Solr master server: [ http://<HOSTNAME>:8984/solr/ ](https://github.com/ESGF/esgf.github.io/wiki/|solr|) (index page only accessible from inside the firewall) 
 
-  * Solr slave server: [ http://<HOSTNAME>:8983/solr/ ](https://github.com/ESGF/esgf.github.io/wiki/|solr|.md) (index page accessible from outside, it requires administrators to login) 
+  * Solr slave server: [ http://<HOSTNAME>:8983/solr/ ](https://github.com/ESGF/esgf.github.io/wiki/|solr|) (index page accessible from outside, it requires administrators to login) 
 
 ###  Configuration
 
@@ -106,9 +106,9 @@ automatically configured:
 
   * ** Thredds Data Server ** . The TDS web deployment descriptor (<WEBDIR>/thredds/WEB-INF/web.xml) is configured to contact the local ESGF Security Services, specifically: 
 
-    * The [ AuthenticationFilter ](https://github.com/ESGF/esgf.github.io/wiki/AuthenticationFilter.md) is configured to redirect to the local Openid Relying Party (ORP): openidRelyingPartyUrl= [ http://<HOSTNAME>/esg-orp/home.htm ](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty|home.htm.md)
+    * The [ AuthenticationFilter ](https://github.com/ESGF/esgf.github.io/wiki/AuthenticationFilter) is configured to redirect to the local Openid Relying Party (ORP): openidRelyingPartyUrl= [ http://<HOSTNAME>/esg-orp/home.htm ](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty|home.htm)
 
-    * The [ AuthorizationFilter ](https://github.com/ESGF/esgf.github.io/wiki/AuthorizationFilter.md) is configured to contact the local ESGF Authorization Service (AZS): authorizationServiceUrl= [ http://<HOSTNAME>/esg-orp/saml/soap/secure/authorizationService.htm ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|authorizationService.htm.md)
+    * The [ AuthorizationFilter ](https://github.com/ESGF/esgf.github.io/wiki/AuthorizationFilter) is configured to contact the local ESGF Authorization Service (AZS): authorizationServiceUrl= [ http://<HOSTNAME>/esg-orp/saml/soap/secure/authorizationService.htm ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|authorizationService.htm)
 
   * ** Identity Provider ** . The ESGF IdP is by default configured to connect to the ESGF Node database. The connection parameters (database url, username and password) are contained in the file  /esg/config/esgf.properties  . 
 
@@ -123,7 +123,7 @@ automatically configured:
 
   * ** Attribute Service ** . The ESGF Attribute Service is responsible for reporting the user access control attributes for the attribute types it manages (and some basic user information). By default, it is configured to lookup user attributes in the ESGF Node database, and the connection parameters are specified in the file  /esg/config/esgf.properties  . 
 
-  * ** [ Openid Relying Party ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Openid_Relying_Party.md) ** . The ESGF ORP (now _ esgf-orp _ previously at _ [ OpenRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenRelyingParty.md) _ ) is used for redirecting the user while accessing via OpenID and is configured to use these files: ||/esg/config/esgf_idp.xml || _ white list _ of trusted identity providers that is automatically generated by the ESGF Node Manager || ||/esg/config/esgf_idp_static ||this file should contain all the gateways IdP, plus any other you really trust || 
+  * ** [ Openid Relying Party ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Openid_Relying_Party) ** . The ESGF ORP (now _ esgf-orp _ previously at _ [ OpenRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenRelyingParty) _ ) is used for redirecting the user while accessing via OpenID and is configured to use these files: ||/esg/config/esgf_idp.xml || _ white list _ of trusted identity providers that is automatically generated by the ESGF Node Manager || ||/esg/config/esgf_idp_static ||this file should contain all the gateways IdP, plus any other you really trust || 
 
   * ** Solr ** . Following the recommended guidelines, the master Solr running on port 8984 should only be accessible from inside your institution firewall, and the slave Solr running on port 8983 should be accessible from the outside. Access to the slave Solr web URLs is controlled by the file  /usr/local/esgf-solr-3.1.0-slave/etc/webdefault.xml  , which by default is configured to allow access to the _ /admin/ _ URLs only to users with the _ admin _ role, and to allow nobody access to _ /update/ _ URLs. The default credentials that are set up (in the file  realm.properties  in the same directory) are those of the node installer (username and password) set in the beginning of the installation script. 
 
@@ -152,15 +152,15 @@ your local policy files, specific to your data
 
 For more information on configuring the Policy Service please see [ ESGF
 Access Control
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control) .
 
   * ** Registry Service ** . The ESGF Registry Service maps a given attribute type to the URL of the Attribute Service that manages that attribute. 
 
     * Example: the attribute type "CMIP5 Research" is managed by the PCMDI Attribute Service: 
-      * <attribute type="CMIP5 Research" service=" [ https://esgf-node1.llnl.gov/esgf-security/saml/soap/secure/attributeService.htm"/> ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm"|>.md)
+      * <attribute type="CMIP5 Research" service=" [ https://esgf-node1.llnl.gov/esgf-security/saml/soap/secure/attributeService.htm"/> ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm"|>)
 
     * Example: the attribute type "MY OWN" is managed by the local Attribute Service just installed: 
-      * <attribute type="MY OWN" service=" [ https://<HOSTNAME>/esgf-security/saml/soap/secure/attributeService.htm"/> ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm"|>.md)
+      * <attribute type="MY OWN" service=" [ https://<HOSTNAME>/esgf-security/saml/soap/secure/attributeService.htm"/> ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm"|>)
 
 /esg/config/esgf_ats.xml
 

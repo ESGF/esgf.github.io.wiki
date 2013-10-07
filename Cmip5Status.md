@@ -1,43 +1,43 @@
 
 Contents
 
-  1. [ Archive ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Operational Nodes & Gateways ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Gateways (Operational/Production System) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Datanodes (Operational/Production System) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  3. [ Model Documentation Metrics ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  4. [ MyProxy Servers ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  5. [ Test Nodes & Gateways ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Gateways (Test) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Datanodes (Test) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  6. [ Top-level resources and services ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ OAI Metadata Exchange ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ THREDDS Catalogs ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ "Data" Node TDS dataset example ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ fileserver root access for replicated data ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  7. [ Institutional Information ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Modeling centers ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Institutional project status ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Archive ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Operational Nodes & Gateways ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Gateways (Operational/Production System) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Datanodes (Operational/Production System) ](https://github.com/ESGF/esgf.github.io/wiki/)
+  3. [ Model Documentation Metrics ](https://github.com/ESGF/esgf.github.io/wiki/)
+  4. [ MyProxy Servers ](https://github.com/ESGF/esgf.github.io/wiki/)
+  5. [ Test Nodes & Gateways ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Gateways (Test) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Datanodes (Test) ](https://github.com/ESGF/esgf.github.io/wiki/)
+  6. [ Top-level resources and services ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ OAI Metadata Exchange ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ THREDDS Catalogs ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ "Data" Node TDS dataset example ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ fileserver root access for replicated data ](https://github.com/ESGF/esgf.github.io/wiki/)
+  7. [ Institutional Information ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Modeling centers ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Institutional project status ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 This page is intended to contain information regarding services of public
 access from every ESGF member.
 
 See [ Cmip5Status/Tests
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests.md) for
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests) for
 information on integration testing  
 See [ Cmip5Status/Replication
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Replication.md) for
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Replication) for
 information on ongoing replication.
 
 #  Archive
 
-  * For a view on what's been published see the [ CMIP5 Data availability view ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|esg_tables|esg_static_table.html.md) . 
+  * For a view on what's been published see the [ CMIP5 Data availability view ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|esg_tables|esg_static_table.html) . 
 
-  * For an overview of bulk data movement between core centres see [ Cmip5Status/DataMovement ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|DataMovement.md)
+  * For an overview of bulk data movement between core centres see [ Cmip5Status/DataMovement ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|DataMovement)
 
-  * For an overview of the current archive data amounts see the [ P2P CMIP5 Archive view ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md) new!  . 
+  * For an overview of the current archive data amounts see the [ P2P CMIP5 Archive view ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView) new!  . 
 
-  * For an overview of the status of CMIP5 data nodes see the [ CMIP5 Node Status ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|CMIP5NodeStatus.md) page. 
+  * For an overview of the status of CMIP5 data nodes see the [ CMIP5 Node Status ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|CMIP5NodeStatus) page. 
 
 This last page is generated automatically every day. It is a prototype that
 harvest some Gateways that are known to have cmip5 data. Dataset deletion is
@@ -61,7 +61,7 @@ Contact
 PCMDI
 
 [ http://pcmdi3.llnl.gov/esgcet
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet)
 
 1.3.2
 
@@ -71,7 +71,7 @@ Production Gateway
 
 DKRZ
 
-[ http://ipcc-ar5.dkrz.de ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://ipcc-ar5.dkrz.de ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 1.3.4
 
@@ -82,7 +82,7 @@ Production Gateway
 NCI
 
 [ http://esg.nci.org.au/esgcet
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet)
 
 1.3.2
 
@@ -93,7 +93,7 @@ Production Gateway
 NCAR
 
 [ http://www.earthsystemgrid.org
-](https://github.com/ESGF/esgf.github.io/wiki/.md)
+](https://github.com/ESGF/esgf.github.io/wiki/)
 
 2.0.0-RC1
 
@@ -103,8 +103,7 @@ Production Gateway
 
 BADC
 
-[ http://cmip-gw.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://cmip-gw.badc.rl.ac.uk ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 1.3.2
 
@@ -115,7 +114,7 @@ Production Gateway
 NASA
 
 [ http://esg-gateway.jpl.nasa.gov/
-](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 1.3.1
 
@@ -125,8 +124,7 @@ Production Gateway
 
 ORNL
 
-[ http://esg2-gw.ccs.ornl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://esg2-gw.ccs.ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 1.3.2
 
@@ -138,7 +136,7 @@ Production Gateway
 NERSC
 
 [ http://esg.nersc.gov/esgcet
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet)
 
 1.2.0 RC1
 
@@ -149,7 +147,7 @@ Production Gateway
 ANL
 
 [ http://www.esg.anl.gov/gateway
-](https://github.com/ESGF/esgf.github.io/wiki/|gateway.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|gateway)
 
 1.3.1 RC1
 
@@ -172,7 +170,7 @@ PKI?
 BADC
 
 [ http://cmip-dn.badc.rl.ac.uk/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -183,7 +181,7 @@ Production _ data _ node
 BCC
 
 [ http://bcccsm.cma.gov.cn/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -193,7 +191,7 @@ pub: ` <zhangli&#160;AT&#160;cma&#160;DOT&#160;gov&#160;DOT&#160;cn> `
 BNU
 
 [ http://esg.bnu.edu.cn/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -204,7 +202,7 @@ Production _ data _ node
 CCCMA
 
 [ http://dap.cccma.uvic.ca/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -213,7 +211,7 @@ Production _ data _ node
 CNRM
 
 [ http://esg.cnrm-game-meteo.fr/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -223,7 +221,7 @@ decadal runs: ` <elodie&#160;DOT&#160;fernandez&#160;AT&#160;cerfacs&#160;DOT&#1
 CMCC
 
 [ http://adm07.cmcc.it/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -232,7 +230,7 @@ Production _ data _ node
 DIAS
 
 [ http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -245,7 +243,7 @@ data: ` <ogochi&#160;AT&#160;jamstec&#160;DOT&#160;go&#160;DOT&#160;jp> `
 DKRZ
 
 [ http://bmbf-ipcc-ar5.dkrz.de/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 SSL from DFN. Previously known as cmip1.dkrz.de
 
@@ -256,14 +254,14 @@ SSL from DFN. Previously known as cmip1.dkrz.de
 GFDL
 
 [ http://esgdata.gfdl.noaa.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 ` <serguei.nikonov@noaa.gov> `
 
 IPSL
 
 [ http://vesg.ipsl.fr/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -274,7 +272,7 @@ Production _ data _ node
 JPL
 
 [ http://esg-datanode.jpl.nasa.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -283,7 +281,7 @@ Production _ data _ node
 LASG
 
 [ http://esg.lasg.ac.cn/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -296,7 +294,7 @@ data?: ` <ckj&#160;AT&#160;lasg&#160;DOT&#160;ipa&#160;DOT&#160;ac&#160;DOT&#160
 NCAR
 
 [ http://tds.ucar.edu/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -305,7 +303,7 @@ Production _ data _ node
 NCC
 
 [ http://norstore-trd-bio1.hpc.ntnu.no/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -314,7 +312,7 @@ Production _ data _ node
 NCCS
 
 [ http://esg.nccs.nasa.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -325,7 +323,7 @@ Production _ data _ node
 NCI
 
 [ http://esgnode1.nci.org.au/thredds/catalog.html
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html)
 
 Production _ data _ node
 
@@ -334,7 +332,7 @@ Production _ data _ node
 NERSC
 
 [ http://esg-datanode.nersc.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -343,7 +341,7 @@ Production _ data _ node
 ORNL
 
 [ http://esg2-sdn1.ccs.ornl.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -352,7 +350,7 @@ Production _ data _ node
 ORNL
 
 [ http://esg2-sdnl1.ccs.ornl.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -361,7 +359,7 @@ Production _ data _ node
 PCMDI
 
 [ http://pcmdi7.llnl.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -372,7 +370,7 @@ Production _ data _ node
 ANL
 
 [ http://esg.anl.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node
 
@@ -381,7 +379,7 @@ Production _ data _ node
 ICHEC
 
 [ http://esg2.e-inis.ie/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Production _ data _ node for EC-EARTH data
 
@@ -391,11 +389,11 @@ Production _ data _ node for EC-EARTH data
 
 The metrics on model documentation have moved:
 
-* Known Bugs by Release: [ http://esrl.noaa.gov/cog/curator-classic/known_bugs ](https://github.com/ESGF/esgf.github.io/wiki/|cog|curator-classic|known_bugs.md) This lists model documentation related known bugs in the 1.3.4 and 2.0 operational versions of the ESG Gateway along with their impact on users. 
+* Known Bugs by Release: [ http://esrl.noaa.gov/cog/curator-classic/known_bugs ](https://github.com/ESGF/esgf.github.io/wiki/|cog|curator-classic|known_bugs) This lists model documentation related known bugs in the 1.3.4 and 2.0 operational versions of the ESG Gateway along with their impact on users. 
 
-* Metadata-to-Data Metrics: [ http://esrl.noaa.gov/cog/curator-classic/metadata2data ](https://github.com/ESGF/esgf.github.io/wiki/|cog|curator-classic|metadata2data.md) This lists by center success rates with the metadata-to-data connection. 
+* Metadata-to-Data Metrics: [ http://esrl.noaa.gov/cog/curator-classic/metadata2data ](https://github.com/ESGF/esgf.github.io/wiki/|cog|curator-classic|metadata2data) This lists by center success rates with the metadata-to-data connection. 
 
-* Display Metrics: [ http://esrl.noaa.gov/cog/curator-classic/display_metrics ](https://github.com/ESGF/esgf.github.io/wiki/|cog|curator-classic|display_metrics.md) This lists how many upper-level model documentation records coming out of the Metafor questionnaire have been stored by each center. It also lists statistics on duplicates in the system and the percentage of display errors. 
+* Display Metrics: [ http://esrl.noaa.gov/cog/curator-classic/display_metrics ](https://github.com/ESGF/esgf.github.io/wiki/|cog|curator-classic|display_metrics) This lists how many upper-level model documentation records coming out of the Metafor questionnaire have been stored by each center. It also lists statistics on duplicates in the system and the percentage of display errors. 
 
 #  MyProxy Servers
 
@@ -421,7 +419,7 @@ pcmdi9.llnl.gov
 
 7512
 
-PCMDI P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
+PCMDI P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
 Server
 
 NCAR
@@ -450,8 +448,8 @@ www.esg.anl.gov
 
 7512
 
-ANL Gateway [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Server
+ANL Gateway [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
+Server
 
 ANL
 
@@ -459,7 +457,7 @@ dev.esg.anl.gov
 
 7512
 
-ANL P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
+ANL P2P [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
 Server
 
 #  Test Nodes & Gateways
@@ -487,7 +485,7 @@ Contact
 PCMDI
 
 [ http://pcmdi6.llnl.gov/esgcet
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet)
 
 1.3.0-RC3
 
@@ -498,7 +496,7 @@ Test Gateway
 DKRZ
 
 [ http://albedo2.dkrz.de/esgcet
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet)
 
 1.3.4
 
@@ -509,7 +507,7 @@ Test Gateway
 NCAR
 
 [ http://esg.prototype.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/.md)
+](https://github.com/ESGF/esgf.github.io/wiki/)
 
 1.3.1-SNAPSHOT
 
@@ -520,7 +518,7 @@ Test Gateway
 BADC
 
 [ http://cmip-gw2.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/.md)
+](https://github.com/ESGF/esgf.github.io/wiki/)
 
 1.2.0 RC1
 
@@ -531,7 +529,7 @@ Note: No registration testing req'd
 NASA
 
 [ http://test-gateway.jpl.nasa.gov/
-](https://github.com/ESGF/esgf.github.io/wiki/|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 1.3.0
 
@@ -542,7 +540,7 @@ Test Gateway
 NERSC
 
 [ http://esg.nersc.gov/esgcet
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet)
 
 1.2.0 RC1
 
@@ -563,7 +561,7 @@ Missing PKI?
 BADC
 
 [ http://cmip-dn1.badc.rl.ac.uk/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Test _ data _ node
 
@@ -572,7 +570,7 @@ Test _ data _ node
 DKRZ
 
 [ http://bmbf-ipcc-ar5.dkrz.de/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 SSL from DFN. Previously known as cmip1.dkrz.de
 
@@ -581,7 +579,7 @@ SSL from DFN. Previously known as cmip1.dkrz.de
 DKRZ
 
 [ http://cmip2.dkrz.de/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Test _ data _ node
 
@@ -590,7 +588,7 @@ Test _ data _ node
 NCAR
 
 [ http://tds.prototype.ucar.edu/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Test _ data _ node
 
@@ -599,7 +597,7 @@ Test _ data _ node
 PCMDI
 
 [ http://esg-test1.llnl.gov/thredds
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds)
 
 Test _ data _ node
 
@@ -624,7 +622,7 @@ ESG-PCMDI
 project_cmip5
 
 [ http://pcmdi3.llnl.gov/esgcet/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|oai|repository.htm)
 
 CMIP5 Model Data
 
@@ -633,7 +631,7 @@ ESG-PCMDI
 project_obs4mips
 
 [ http://pcmdi3.llnl.gov/esgcet/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|oai|repository.htm)
 
 MERRA Reanalysis Data
 
@@ -642,7 +640,7 @@ ESG-BADC
 project_cmip5
 
 [ http://cmip-gw.badc.rl.ac.uk/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm)
 
 CMIP5 Model data (MOHC & IPSL)
 
@@ -651,7 +649,7 @@ ESG-BADC
 project_tamip2
 
 [ http://cmip-gw.badc.rl.ac.uk/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm)
 
 Transverse AMIP Model Data
 
@@ -660,7 +658,7 @@ ESG-NCI
 project_cmip5
 
 [ http://esg.nci.org.au/esgcet/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|oai|repository.htm)
 
 CMIP5 Model Data
 
@@ -669,7 +667,7 @@ ESG-JPL
 project_obs4mips
 
 [ http://esg-gateway.jpl.nasa.gov/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm)
 
 NASA observations for CMIP5
 
@@ -678,7 +676,7 @@ ESG-WDCC
 project_cmip5
 
 [ http://ipcc-ar5.dkrz.de/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm)
 
 CMIP5 Model Data
 
@@ -687,7 +685,7 @@ ESG-NCAR
 project_cmip5
 
 [ http://www.earthsystemgrid.org/oai/repository.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|oai|repository.htm)
 
 CMIP5 Model Data
 
@@ -702,105 +700,105 @@ Comment
 PCMDI
 
 [ http://pcmdi3.llnl.gov/thredds/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml)
 
 Default
 
 DKRZ
 
 [ http://bmbf-ipcc-ar5.dkrz.de/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Default
 
 BADC
 
 [ http://cmip-dn.badc.rl.ac.uk/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Production
 
 BADC
 
 [ http://cmip-dn1.badc.rl.ac.uk/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Test
 
 NASA/JPL
 
 [ http://esg-datanode.jpl.nasa.gov/thredds/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml)
 
 Production
 
 NASA/GSFC
 
 [ http://esg.nccs.nasa.gov/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Production
 
 NCAR
 
 [ http://tds.ucar.edu/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Production
 
 NERSC
 
 [ http://esg-datanode.nersc.gov/thredds/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml)
 
 Production
 
 NCI
 
 [ http://esgnode1.nci.org.au/thredds/catalog.html
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html)
 
 Default
 
 CNRM
 
 [ http://esg.cnrm-game-meteo.fr/thredds/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml)
 
 Production
 
 IPSL
 
 [ https://vesg.ipsl.fr/thredds/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml)
 
 Production
 
 JPL
 
 [ http://esg-datanode.jpl.nasa.gov/thredds/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.xml)
 
 Production
 
 ANL
 
 [ http://esg.anl.gov/thredds/catalog.html
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html)
 
 Production
 
 ORNL
 
 [ http://esg2-sdn1.ccs.ornl.gov/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Production
 
 ORNL
 
 [ http://esg2-sdnl1.ccs.ornl.gov/thredds/esgcet/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
 
 Production (HPSS acess)
 
@@ -819,27 +817,27 @@ DKRZ
 [ http://bmbf-ipcc-ar5.dkrz.de/thredds/esgcet/1/cmip5.output.MPI-M.ECHAM6
 -MPIOM-TR.amip.6hr.atmos.6hrPlev.r1i1p1.v20100928.html ](https://github.com/ES
 GF/esgf.github.io/wiki/|thredds|esgcet|1|cmip5.output.MPI-M.ECHAM6-MPIOM-
-TR.amip.6hr.atmos.6hrPlev.r1i1p1.v20100928.html.md)
+TR.amip.6hr.atmos.6hrPlev.r1i1p1.v20100928.html)
 
 BADC
 
 [ https://cmip-dn1.badc.rl.ac.uk/thredds/esgcet/5/cmip5.output1.MOHC.HadGEM2-E
 S.piControl.6hr.atmos.6hrPlev.r1i1p1.v1.html ](https://github.com/ESGF/esgf.gi
 thub.io/wiki/|thredds|esgcet|5|cmip5.output1.MOHC.HadGEM2-ES.piControl.6hr.atm
-os.6hrPlev.r1i1p1.v1.html.md)
+os.6hrPlev.r1i1p1.v1.html)
 
 IPSL
 
 [ https://vesg.ipsl.fr/thredds/esgcet/1/cmip5.output1.IPSL.IPSL-CM5A-
 LR.piControl.mon.atmos.Amon.r1i1p1.v20110324.html ](https://github.com/ESGF/es
 gf.github.io/wiki/|thredds|esgcet|1|cmip5.output1.IPSL.IPSL-CM5A-
-LR.piControl.mon.atmos.Amon.r1i1p1.v20110324.html.md)
+LR.piControl.mon.atmos.Amon.r1i1p1.v20110324.html)
 
 ORNL
 
 [ http://esg2-sdn1.ccs.ornl.gov/thredds/esgcet/1/ornl.ultrahighres.CESM1.T85F0
 9_12YRS.F1850.v1.html ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|e
-sgcet|1|ornl.ultrahighres.CESM1.T85F09_12YRS.F1850.v1.html.md)
+sgcet|1|ornl.ultrahighres.CESM1.T85F09_12YRS.F1850.v1.html)
 
 ##  fileserver root access for replicated data
 
@@ -852,7 +850,7 @@ Comment
 DKRZ
 
 [ http://bmbf-ipcc-ar5.dkrz.de/thredds/fileServer/new/
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|fileServer|new|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|fileServer|new|)
 
 The _ new _ keyword is only for tests. It should be changed to something more
 appropriate like _ core _ or _ esgf _ .This simplify administration of
@@ -875,13 +873,13 @@ CAWCR
 
 Centre for Australian Weather and Climate Research
 
-[ http://www.cawcr.gov.au ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://www.cawcr.gov.au ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 CCCMA
 
 Canadian Centre for Climate Modelling and Analysis
 
-[ http://www.cccma.ec.gc.ca ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://www.cccma.ec.gc.ca ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 CCSM
 
@@ -907,7 +905,7 @@ Centre National de Recherches Meteorologiques - Centre Europeen de Recherche
 et Formation Avancees en Calcul Scientifique.
 
 [ http://www.cnrm.meteo.fr/cmip5
-](https://github.com/ESGF/esgf.github.io/wiki/|cmip5.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|cmip5)
 
 EC-Earth
 
@@ -943,7 +941,7 @@ IPSL
 
 Institut Pierre Simon Laplace
 
-[ http://icmc.ipsl.fr ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://icmc.ipsl.fr ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 LASG
 
@@ -969,26 +967,26 @@ MPI-M
 Max Planck Institute for Meteorology
 
 [ http://www.mpimet.mpg.de/en/home.html
-](https://github.com/ESGF/esgf.github.io/wiki/|en|home.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|en|home.html)
 
 MRI
 
 Japanese Meteorological Research Institute
 
 [ http://www.mri-jma.go.jp/Welcome.html
-](https://github.com/ESGF/esgf.github.io/wiki/|Welcome.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|Welcome.html)
 
 NASA GISS
 
 NASA Goddard Institute for Space Studies USA
 
-[ http://www.giss.nasa.gov ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://www.giss.nasa.gov ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 NASA GMAO
 
 NASA GLOBAL MODELING AND ASSIMILATION OFFICE USA
 
-[ http://gmao.gsfc.nasa.gov ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+[ http://gmao.gsfc.nasa.gov ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 NCAR
 
@@ -1039,10 +1037,9 @@ institutions.
 DKRZ
 
 [ https://redmine.dkrz.de/collaboration/projects/cmip5/wiki/Status ](https://g
-ithub.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5|wiki|Status.m
-d)
+ithub.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5|wiki|Status)
 
 BADC
 
 [ http://proj.badc.rl.ac.uk/mirp/wiki/CMIP5status
-](https://github.com/ESGF/esgf.github.io/wiki/|mirp|wiki|CMIP5status.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|mirp|wiki|CMIP5status)

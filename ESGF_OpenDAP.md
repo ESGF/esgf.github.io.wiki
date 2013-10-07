@@ -195,9 +195,9 @@ Once you have configured secure OpenDAP access in the TDS, and published some
 data with OpenDAP endpoints, you should be able to obtain data through OpenDAP
 in one of three possible ways:
 
-* ** Browser HTML form ** . Starting from the TDS top-level catalog ** [ http://hostname/thredds/catalog.html ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html.md) ** , navigate the dataset hierarchy down to the file level. Each file should contain both HTTP and OpenDAP hyperlinks. Make sure you can download the full file via HTTP, then click on the OpenDAP link to be presented with an HTML form to prepare an OpenDAP request. 
+* ** Browser HTML form ** . Starting from the TDS top-level catalog ** [ http://hostname/thredds/catalog.html ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html) ** , navigate the dataset hierarchy down to the file level. Each file should contain both HTTP and OpenDAP hyperlinks. Make sure you can download the full file via HTTP, then click on the OpenDAP link to be presented with an HTML form to prepare an OpenDAP request. 
 
-* ** wget ** . You can use a _ wget _ client to issue an OpenDAP request to the TDS, making sure to transmit an X509 certificate as part of the request, where the certificate must be obtained through a call to your My-Proxy server of choice. See [ the OpenDAP client access page ](https://github.com/ESGF/esgf.github.io/wiki/ClientAccessToESGFOPeNDAPServers.md) for detailed explanations on certificate management and authentification. For example: 
+* ** wget ** . You can use a _ wget _ client to issue an OpenDAP request to the TDS, making sure to transmit an X509 certificate as part of the request, where the certificate must be obtained through a call to your My-Proxy server of choice. See [ the OpenDAP client access page ](https://github.com/ESGF/esgf.github.io/wiki/ClientAccessToESGFOPeNDAPServers) for detailed explanations on certificate management and authentification. For example: 
     
     
     myproxy-logon -s jpl-esg.jpl.nasa.gov -l yourusername  -T -o ~/user.pem

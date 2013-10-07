@@ -5,19 +5,19 @@ ESGF.org / CMIP5 Community Wiki
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and work together. In order to help in the
 editing you must first [ create an account
-](https://github.com/ESGF/esgf.github.io/wiki/|wiki.md) , if you already have
-just [ login ](https://github.com/ESGF/esgf.github.io/wiki/|wiki.md) . Then
-send an email with your wiki login name to someone within the [ AdminGroup
-](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup.md) to give you edit
+](https://github.com/ESGF/esgf.github.io/wiki/|wiki) , if you already have
+just [ login ](https://github.com/ESGF/esgf.github.io/wiki/|wiki) . Then send
+an email with your wiki login name to someone within the [ AdminGroup
+](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
 rights (add you to the appropriate group).
 
 #  ESGF.org / CMIP5 Community Wiki
 
 ##  CMIP5 User and Administrator information
 
-  * [ All CMIP5 FAQs ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5_FAQs.md)
+  * [ All CMIP5 FAQs ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5_FAQs)
 
-  * [ ESGF CMIP5 Meetings ](https://github.com/ESGF/esgf.github.io/wiki/EsgfCmip5Meetings.md)
+  * [ ESGF CMIP5 Meetings ](https://github.com/ESGF/esgf.github.io/wiki/EsgfCmip5Meetings)
 
 ##  ESGF Deployment information for CMIP5
 
@@ -25,39 +25,38 @@ System
 
 Version (Release)
 
-[ P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node.md)
+[ P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node)
 
-[ 1.1.1 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|.md) (Bay
-Ridge)
+[ 1.1.1 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|) (Bay Ridge)
 
-[ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway.md)
+[ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway)
 
 [ 1.3.5 ](https://github.com/ESGF/esgf.github.io/wiki/|nexus|content|repositor
-ies|releases|sgf|gateway|.md)
+ies|releases|sgf|gateway|)
 
-  * [ Peer To Peer Node Documentation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index.md) ( [ P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node.md) ) 
+  * [ Peer To Peer Node Documentation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) ( [ P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) ) 
 
-  * [ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway.md)
+  * [ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway)
 
-  * [ Security Overview ](https://github.com/ESGF/esgf.github.io/wiki/Security.md)
+  * [ Security Overview ](https://github.com/ESGF/esgf.github.io/wiki/Security)
 
-  * [ Federation Registry ](https://github.com/ESGF/esgf.github.io/wiki/FederationRegistry.md)
+  * [ Federation Registry ](https://github.com/ESGF/esgf.github.io/wiki/FederationRegistry)
 
-  * [ Current Status ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status.md)
+  * [ Current Status ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status)
 
-  * [ Development Roadmap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap.md)
+  * [ Development Roadmap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap)
 
 ###  Other CMIP5 related sites
 
-  * [ PCMDI CMIP5 Home Page ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|.md)
+  * [ PCMDI CMIP5 Home Page ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|)
 
-  * [ DKRZ CMIP5 Home Page ](https://github.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5|wiki.md)
+  * [ DKRZ CMIP5 Home Page ](https://github.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5|wiki)
 
-  * [ IS-ENES Data infrastructure wiki ](https://github.com/ESGF/esgf.github.io/wiki/|org|enes|dev|datafed|wiki.md)
+  * [ IS-ENES Data infrastructure wiki ](https://github.com/ESGF/esgf.github.io/wiki/|org|enes|dev|datafed|wiki)
 
 See the [ ESGF Members
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members.md) list.
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members) list.
 
 [ How to use this site?
-](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage.md)
+](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage)
 

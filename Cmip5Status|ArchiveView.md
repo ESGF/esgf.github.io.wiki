@@ -4,7 +4,7 @@
 updated anymore since some Gateways are not providing the required
 information.  
 You might try [ Cmip5Status/P2PArchiveView
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView)
 though be warned it's not finished and might contain errors. **
 
 This data reflects the current state of the archive extracted by an automated
@@ -12,7 +12,7 @@ system. It is helpful to spot problems and gain a general view of it.
 ** Don't use the modeling center names on this page for citation. **   
 For a more general but accurate view of what is available or will be shortly
 see: [ http://cmip-pcmdi.llnl.gov/cmip5/availability.html
-](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|availability.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|availability.html)
 
 #  CMIP5 Archive Status
 
@@ -747,13 +747,13 @@ users. To browse and download CMIP5 data, users should go to one of the
 following main CMIP5 Data Portals (or gateways):
 
 PCMDI: [ http://pcmdi3.llnl.gov/esgcet/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|home.htm.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|home.htm)  
 BADC: [ http://cmip-gw.badc.rl.ac.uk/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|home.htm.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/|home.htm)  
 DKRZ: [ http://ipcc-ar5.dkrz.de/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|home.htm.md)  
+](https://github.com/ESGF/esgf.github.io/wiki/|home.htm)  
 NCI: [ http://esg.nci.org.au/esgcet/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|home.htm.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|home.htm)
 
 ** Data node **
 
@@ -774,7 +774,7 @@ NCI: [ http://esg.nci.org.au/esgcet/home.htm
 ** OPeNDAP **
 
 [ adm07.cmcc.it
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CMCC-CESM
 
@@ -793,7 +793,7 @@ CMCC-CESM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ adm07.cmcc.it
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CMCC-CM
 
@@ -812,7 +812,7 @@ CMCC-CM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ adm07.cmcc.it
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CMCC-CMS
 
@@ -831,7 +831,7 @@ CMCC-CMS
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ bcccsm.cma.gov.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 bcc-csm1-1
 
@@ -850,7 +850,7 @@ bcc-csm1-1
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ bcccsm.cma.gov.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 bcc-csm1-1-m
 
@@ -869,7 +869,7 @@ bcc-csm1-1-m
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ bmbf-ipcc-ar5.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MPI-ESM-LR
 
@@ -888,7 +888,7 @@ MPI-ESM-LR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ bmbf-ipcc-ar5.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MPI-ESM-MR
 
@@ -907,7 +907,7 @@ MPI-ESM-MR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ bmbf-ipcc-ar5.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MPI-ESM-P
 
@@ -926,7 +926,7 @@ MPI-ESM-P
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ bmbf-ipcc-ar5.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 NorESM1-M
 
@@ -945,7 +945,7 @@ NorESM1-M
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ bmbf-ipcc-ar5.dkrz.de
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 NorESM1-ME
 
@@ -964,7 +964,7 @@ NorESM1-ME
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ cmip5.fio.org.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 FIO-ESM
 
@@ -983,7 +983,7 @@ FIO-ESM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ cmip-dn.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadCM3
 
@@ -1002,7 +1002,7 @@ HadCM3
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ cmip-dn.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-A
 
@@ -1021,7 +1021,7 @@ HadGEM2-A
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ cmip-dn.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-CC
 
@@ -1040,7 +1040,7 @@ HadGEM2-CC
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ cmip-dn.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-ES
 
@@ -1059,7 +1059,7 @@ HadGEM2-ES
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dap.cccma.uvic.ca
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CanAM4
 
@@ -1078,7 +1078,7 @@ CanAM4
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dap.cccma.uvic.ca
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CanCM4
 
@@ -1097,7 +1097,7 @@ CanCM4
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dap.cccma.uvic.ca
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CanESM2
 
@@ -1116,7 +1116,7 @@ CanESM2
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MIROC4h
 
@@ -1135,7 +1135,7 @@ MIROC4h
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MIROC5
 
@@ -1154,7 +1154,7 @@ MIROC5
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MIROC-ESM
 
@@ -1173,7 +1173,7 @@ MIROC-ESM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MIROC-ESM-CHEM
 
@@ -1192,7 +1192,7 @@ MIROC-ESM-CHEM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MRI-AGCM3-2H
 
@@ -1211,7 +1211,7 @@ MRI-AGCM3-2H
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MRI-AGCM3-2S
 
@@ -1230,7 +1230,7 @@ MRI-AGCM3-2S
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MRI-CGCM3
 
@@ -1249,7 +1249,7 @@ MRI-CGCM3
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 MRI-ESM1
 
@@ -1268,7 +1268,7 @@ MRI-ESM1
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dias-esg-nd.tkl.iis.u-tokyo.ac.jp
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 NICAM-09
 
@@ -1287,7 +1287,7 @@ NICAM-09
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ dods1.extra.cea.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-LR
 
@@ -1306,7 +1306,7 @@ IPSL-CM5A-LR
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg2.e-inis.ie
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 EC-EARTH
 
@@ -1325,7 +1325,7 @@ EC-EARTH
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.bnu.edu.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 BNU-ESM
 
@@ -1344,7 +1344,7 @@ BNU-ESM
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ esg.cnrm-game-meteo.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CNRM-CM5
 
@@ -1363,7 +1363,7 @@ CNRM-CM5
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ esgdata.gfdl.noaa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GFDL-CM2p1
 
@@ -1382,7 +1382,7 @@ GFDL-CM2p1
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgdata.gfdl.noaa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GFDL-CM3
 
@@ -1401,7 +1401,7 @@ GFDL-CM3
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgdata.gfdl.noaa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GFDL-ESM2G
 
@@ -1420,7 +1420,7 @@ GFDL-ESM2G
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgdata.gfdl.noaa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GFDL-ESM2M
 
@@ -1439,7 +1439,7 @@ GFDL-ESM2M
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgdata.gfdl.noaa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GFDL-HIRAM-C180
 
@@ -1458,7 +1458,7 @@ GFDL-HIRAM-C180
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgdata.gfdl.noaa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GFDL-HIRAM-C360
 
@@ -1477,7 +1477,7 @@ GFDL-HIRAM-C360
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.lasg.ac.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 FGOALS-g2
 
@@ -1496,7 +1496,7 @@ FGOALS-g2
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.lasg.ac.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 FGOALS-gl
 
@@ -1515,7 +1515,7 @@ FGOALS-gl
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.lasg.ac.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 FGOALS-s2
 
@@ -1534,7 +1534,7 @@ FGOALS-s2
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.lasg.ac.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 test
 
@@ -1553,7 +1553,7 @@ test
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 atmos
 
@@ -1572,7 +1572,7 @@ atmos
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CFSv2-2011
 
@@ -1591,7 +1591,7 @@ CFSv2-2011
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GEOS-5
 
@@ -1610,7 +1610,7 @@ GEOS-5
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GISS-E2-H
 
@@ -1629,7 +1629,7 @@ GISS-E2-H
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GISS-E2-H-CC
 
@@ -1648,7 +1648,7 @@ GISS-E2-H-CC
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GISS-E2-R
 
@@ -1667,7 +1667,7 @@ GISS-E2-R
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esg.nccs.nasa.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 GISS-E2-R-CC
 
@@ -1686,7 +1686,7 @@ GISS-E2-R-CC
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgnode1.nci.org.au
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-0
 
@@ -1705,7 +1705,7 @@ ACCESS1-0
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgnode1.nci.org.au
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 ACCESS1-3
 
@@ -1724,7 +1724,7 @@ ACCESS1-3
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ esgnode1.nci.org.au
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CSIRO-Mk3-6-0
 
@@ -1743,7 +1743,7 @@ CSIRO-Mk3-6-0
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ ipcc.ess.tsinghua.edu.cn
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 pcmdi-test
 
@@ -1762,7 +1762,7 @@ pcmdi-test
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ norstore-trd-bio1.hpc.ntnu.no
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 NorESM1-M
 
@@ -1781,7 +1781,7 @@ NorESM1-M
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ norstore-trd-bio1.hpc.ntnu.no
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 NorESM1-ME
 
@@ -1800,7 +1800,7 @@ NorESM1-ME
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadCM3
 
@@ -1819,7 +1819,7 @@ HadCM3
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-A
 
@@ -1838,7 +1838,7 @@ HadGEM2-A
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-AO
 
@@ -1857,7 +1857,7 @@ HadGEM2-AO
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-CC
 
@@ -1876,7 +1876,7 @@ HadGEM2-CC
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 HadGEM2-ES
 
@@ -1895,7 +1895,7 @@ HadGEM2-ES
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 inmcm4
 
@@ -1914,7 +1914,7 @@ inmcm4
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ pcmdi7.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-LR
 
@@ -1933,7 +1933,7 @@ IPSL-CM5A-LR
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ tds.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CCSM4
 
@@ -1952,7 +1952,7 @@ CCSM4
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ tds.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CESM1-BGC
 
@@ -1971,7 +1971,7 @@ CESM1-BGC
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ tds.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CESM1-CAM5
 
@@ -1990,7 +1990,7 @@ CESM1-CAM5
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ tds.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CESM1-FASTCHEM
 
@@ -2009,7 +2009,7 @@ CESM1-FASTCHEM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ tds.ucar.edu
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 CESM1-WACCM
 
@@ -2028,7 +2028,7 @@ CESM1-WACCM
 ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
 
 [ vesg.ipsl.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-LR
 
@@ -2047,7 +2047,7 @@ IPSL-CM5A-LR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-MR
 
@@ -2066,7 +2066,7 @@ IPSL-CM5A-MR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5B-LR
 
@@ -2085,7 +2085,7 @@ IPSL-CM5B-LR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.jussieu.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-LR
 
@@ -2104,7 +2104,7 @@ IPSL-CM5A-LR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.jussieu.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5A-MR
 
@@ -2123,7 +2123,7 @@ IPSL-CM5A-MR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.jussieu.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 IPSL-CM5B-LR
 
@@ -2142,7 +2142,7 @@ IPSL-CM5B-LR
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.polytechnique.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 day
 
@@ -2161,7 +2161,7 @@ day
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.polytechnique.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 mon
 
@@ -2180,7 +2180,7 @@ mon
 ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ vesg.ipsl.polytechnique.fr
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.html)
 
 night
 

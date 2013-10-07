@@ -14,5 +14,5 @@ Email: ` <tbarron&#160;AT&#160;SPAMFREE&#160;ornl&#160;DOT&#160;gov> `
 * * *
 
 [ CategoryHomepage
-](https://github.com/ESGF/esgf.github.io/wiki/CategoryHomepage.md)
+](https://github.com/ESGF/esgf.github.io/wiki/CategoryHomepage)
 

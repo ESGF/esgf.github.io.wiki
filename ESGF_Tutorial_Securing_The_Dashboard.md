@@ -17,11 +17,11 @@ WEB-INF/web.xml _ ).
 
 As an example, we will secure the ESGF Dashboard, which is a web application
 available at the URL [ http://<esgf_node>/esgf-dashboard/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-dashboard|.md) which
-contains restricted functionality that can be run only by the _ local _ root
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-dashboard|) which contains
+restricted functionality that can be run only by the _ local _ root
 administrator. So in this example the user will log in with the _ local _
 rootAdmin openid ( [ https://<esgf-node>/esgf-idp/openid/rootAdmin
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|openid|rootAdmin.md) )
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|openid|rootAdmin) )
 through the _ local _ IdP, and will be authorized by the _ local _ AzS. If we
 wanted to secure a different web application, the IdP and AzS components could
 in principle be remote services, not necessarily running on the same ESGF node
@@ -110,7 +110,7 @@ customized for your specific deployment.
 The authorization filter must be configured immediately after the
 authentication filter. It uses an implementation of _ [
 AuthorizationServiceFilterCollaborator ](https://github.com/ESGF/esgf.github.i
-o/wiki/AuthorizationServiceFilterCollaborator.md) _ to establish the user
+o/wiki/AuthorizationServiceFilterCollaborator) _ to establish the user
 authorization. In this case, the implementation supplied is _
 SAMLAuthorizationServiceFilterCollaborator _ , which will send the
 authorization query to the configured SAML Authorization Service. The SAML
@@ -147,7 +147,7 @@ application.
 Note that if the web application required the user only to authenticate, but
 not to be specially authorized, the authorization filter could be configured
 with the _ [ NoAuthorizationServiceFilterCollaborator ](https://github.com/ESG
-F/esgf.github.io/wiki/NoAuthorizationServiceFilterCollaborator.md) _ instead.
+F/esgf.github.io/wiki/NoAuthorizationServiceFilterCollaborator) _ instead.
 
 ###  Step 3: Enforcer Filter
 
@@ -172,9 +172,9 @@ Denied) response.
 ###  Via The Node Installer
 
 The instructions above have been codified in the [ esgf installer script
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md) _ ( [
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) _ ( [
 esg-node ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer
-|esg-node.md) ) _ to make things easier for you. Edit your web application's
+|esg-node) ) _ to make things easier for you. Edit your web application's
 web.xml to have this tag in it [towards the beginning of the file of course] :
 
 ** <!--@@esg_security_tokenless_filter_entry@@--> **

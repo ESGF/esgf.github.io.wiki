@@ -11,7 +11,7 @@ publishing, all datasets and files that are part of _ projectX _ will be
 assigned an ID that contains _ projectX _ . For example, a typical ID for one
 of these files will be something like _ projectX.roswell_1947.nc _ , and the
 corresponding download URL will be _ [ http://<your
-](https://github.com/ESGF/esgf.github.io/wiki/.md) data node
+](https://github.com/ESGF/esgf.github.io/wiki/) data node
 here>/thredds/projectX/projectX.roswell_1947.nc _ . In order to make these
 files be published and downloaded only by a very, very restricted group of
 people, follow the steps below:
@@ -51,7 +51,7 @@ people, follow the steps below:
 
 will grant reading privileges to the projectX resources to members of the _
 Area_51 _ group, and members of the _ [ UsGov
-](https://github.com/ESGF/esgf.github.io/wiki/UsGov.md) _ group.
+](https://github.com/ESGF/esgf.github.io/wiki/UsGov) _ group.
 
   * The special group _ ANY _ can be used to allow unrestricted access to all users, independently of role. For example, the following statement: 
     

@@ -37,12 +37,12 @@ Below is an example section:
 
     
     
-    [   1](https://github.com/ESGF/esgf.github.io/wiki/.md) [replication]
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/.md) tds_directory = tdstmp/pcmdi
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/.md) replica_root = /export/data/replicas
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/.md) source_gateway = ESG-PCMDI
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/.md) hessian_service_remote_metadata_url = http://host.tld/hess/remoteMetadataService
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/.md) log_level = DEBUG
+    [   1](https://github.com/ESGF/esgf.github.io/wiki/) [replication]
+    [   2](https://github.com/ESGF/esgf.github.io/wiki/) tds_directory = tdstmp/pcmdi
+    [   3](https://github.com/ESGF/esgf.github.io/wiki/) replica_root = /export/data/replicas
+    [   4](https://github.com/ESGF/esgf.github.io/wiki/) source_gateway = ESG-PCMDI
+    [   5](https://github.com/ESGF/esgf.github.io/wiki/) hessian_service_remote_metadata_url = http://host.tld/hess/remoteMetadataService
+    [   6](https://github.com/ESGF/esgf.github.io/wiki/) log_level = DEBUG
     
 
 The settings above have these meanings.
@@ -64,9 +64,9 @@ each site they replicate from.
 The value assigned to "replica_root" becomes the prefix for the local
 directory path in the download control files. The tree structure of the
 originating data node will be replicated from this point. (See the
-"skip_count" configuration key in the [ Developers' Documentation ](https://gi
-thub.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|.md) for
-information about trimming the original path strings.)
+"skip_count" configuration key in the [ Developers' Documentation
+](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
+for information about trimming the original path strings.)
 
 #####  source_gateway
 
@@ -86,18 +86,19 @@ the replicas will be published.
 The "log_level" does not need to be set by most users. It can be used,
 however, to increase the verbosity of the logs from replication scripts
 without making all scripts in ESG log at the same level. See the "log_level"
-keyword in the [ Developers' Documentation ](https://github.com/ESGF/esgf.gith
-ub.io/wiki/|~cward|esg|replication|epydoc|.md) for more information.
+keyword in the [ Developers' Documentation
+](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
+for more information.
 
 For a complete list of possible key/value pairs and their uses, see the
-"replication.configurationKeys" section of the [ Developers' Documentation ](h
-ttps://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|.md)
+"replication.configurationKeys" section of the [ Developers' Documentation
+](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
 .
 
 ####  Installation
 
 Using easy_install (from the [ setuptools
-](https://github.com/ESGF/esgf.github.io/wiki/|pypi|setuptools.md) python
+](https://github.com/ESGF/esgf.github.io/wiki/|pypi|setuptools) python
 package):
 
     
@@ -179,11 +180,11 @@ There are other options available. Use the "--help" option to see a list.
 
 ####  Links
 
-  * [ Developer News ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication.md)
+  * [ Developer News ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication)
 
-  * [ Developers' Documentation ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|.md)
+  * [ Developers' Documentation ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
 
-  * [ Replication Testing ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|ReplicationTests.md)
+  * [ Replication Testing ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|ReplicationTests)
 
 ###  Data Movement Agents
 
@@ -192,9 +193,9 @@ movement agents are the Bulk Data Mover (BDM) and globus-url-copy. These must
 be installed separately.
 
 BDM is available [ from LBL
-](https://github.com/ESGF/esgf.github.io/wiki/Software|BDM|.md) . The _
-globus-url-copy _ tool is part of the [ Globus Toolkit
-](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/Software|BDM|) . The _ globus-
+url-copy _ tool is part of the [ Globus Toolkit
+](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|) .
 
 ####  Experimental Data Movement Agents
 
@@ -204,9 +205,9 @@ Feedback on how they work with the Replication Client will be appreciated, but
 the Replication Client development team can not promise to address all issues
 that arise. The experimental data movement agents are:
 
-  * [ Data Mover Lite ](https://github.com/ESGF/esgf.github.io/wiki/|dml|.md) (DML) 
+  * [ Data Mover Lite ](https://github.com/ESGF/esgf.github.io/wiki/|dml|) (DML) 
 
-  * [ Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication|GlobusOnline.md) (Link to wiki page of instructions.) 
+  * [ Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication|GlobusOnline) (Link to wiki page of instructions.) 
 
   * wget (a common Linux tool) 
 

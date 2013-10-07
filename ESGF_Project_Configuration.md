@@ -10,7 +10,7 @@ publisher is a utility for:
 The CSSEF project will be used as a running example. See the [ ESGF
 publication reference
 ](https://github.com/ESGF/esgf.github.io/wiki/|Members|bdrach|.personal|esg-
-publisher-configuration|.md) for details.
+publisher-configuration|) for details.
 
 First a few definitions:
 
@@ -227,7 +227,7 @@ The following handlers are built in:
 What if your project data has important metadata that is not extracted by any
 of the built-in handlers? In that case an option is to write a [ customized
 handler ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-
-documentation|customizing-the-esg-publisher-with-handlers|.md) .
+documentation|customizing-the-esg-publisher-with-handlers|) .
 
 ##  Data Layout
 

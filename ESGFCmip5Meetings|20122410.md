@@ -4,7 +4,7 @@
 
 ** How to join the web-ex meeting **
 
-  1. Go to: [ mymeetings.com ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. Go to: [ mymeetings.com ](https://github.com/ESGF/esgf.github.io/wiki/)
 
   2. On the right side of the bottom box is a blue header called "Participant Join". Underneath this label is a link: "Join an Event". Click on this. 
   3. Conference/Meeting Number is: 741490701 
@@ -13,5 +13,5 @@
   6. Click "Proceed". 
 
 [ Demonstration Walk Through script
-](https://github.com/ESGF/esgf.github.io/wiki/GO_ESSP_Demo_2012_01_24.md)
+](https://github.com/ESGF/esgf.github.io/wiki/GO_ESSP_Demo_2012_01_24)
 

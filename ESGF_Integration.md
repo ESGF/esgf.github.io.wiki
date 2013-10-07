@@ -1,10 +1,10 @@
 
 Contents
 
-  1. [ ESG Gateway and ESGF p2p Node Interoperability ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Gateway -> P2P User Migration ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Preparation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Using The Migration Tool ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESG Gateway and ESGF p2p Node Interoperability ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Gateway -> P2P User Migration ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Preparation ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Using The Migration Tool ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  ESG Gateway and ESGF p2p Node Interoperability
 
@@ -135,7 +135,7 @@ wholly and completely purged from the IDP database.  _
 
 _ Alternatively, your organization my just perform the migration and inform
 users of their new openid ( [ http://<idp
-](https://github.com/ESGF/esgf.github.io/wiki/.md) host>/esgf-
+](https://github.com/ESGF/esgf.github.io/wiki/) host>/esgf-
 idp/openid/<username>) thus not incurring the cost of post transition window
 clean up and less overall confusion (IMHO). _ -gavin
 

@@ -12,7 +12,7 @@ Original Agenda was as below. We covered the first 3 topics.
 
   1. Effective prioritizing of tasks for operational CMIP5: 
     1. Trackback / CIM harvest consistent accross Gateways 
-    2. Improving [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) user experience. DML vs. [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md)
+    2. Improving [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) user experience. DML vs. [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon)
 
     3. Next Generation Search -- Gateway 2.0 deployment schedule 
     4. OPeNDAP -- security, consistent configuration. 
@@ -41,18 +41,18 @@ working (PCMDI, Oakridge).
 ##  Improving MyProxy user experience
 
 Some user's find running [ MyProxyLogon
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md) confusing. We'd
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) confusing. We'd
 like users  to be able to supply an OpenID and automatically discover their  [
-MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) endpoint
-(and username where possible, BADC is an  exception). The non-gui [
-MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md)
-jar developed by Estani (in  esg-myproxy-logon.git) can do this but the code
-has diverged from  the GUI code making them difficult to merge.
+MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) endpoint (and
+username where possible, BADC is an  exception). The non-gui [ MyProxyLogon
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) jar developed by
+Estani (in  esg-myproxy-logon.git) can do this but the code has diverged from
+the GUI code making them difficult to merge.
 
-  * Neil will add an OpenID discovery option to [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon.md) -GUI 
+  * Neil will add an OpenID discovery option to [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) -GUI 
 
   * Stephen will investigate DML for GridFTP and wget 
-  * Stephen will add OpenID discovery option to the [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient.md) python package. 
+  * Stephen will add OpenID discovery option to the [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient) python package. 
 
 ##  Improving Search
 

@@ -97,7 +97,7 @@ parameters (this is un-RESTful but self-consistent and more scalable...). At
 the discretion of the site, the <base search url> may contain the version of
 the supported ESGF search API, for example: <base search url> = [
 http://hostname/search/v1/
-](https://github.com/ESGF/esgf.github.io/wiki/|search|v1|.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|search|v1|)
 
 Note also that all parameters are optional, i.e. a simple request to <base
 search url> with no parameters at all should return a response document
@@ -131,9 +131,9 @@ parameters are recognized at this time:
 
   * ** limit ** (default: site specific): the maximum number of returned results. The search engine is also free to override this value with a maximum number of records it is willing to serve for each request. 
 
-  * ** lat ** , ** lon ** , ** bbox ** , ** location ** , ** radius ** , ** polygon ** (default: none): these parameters are used to perform a geo-spatial search according to the [ Open Search Geo extension ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|Extensions|Geo|1.0|Draft_1.md) specification. 
+  * ** lat ** , ** lon ** , ** bbox ** , ** location ** , ** radius ** , ** polygon ** (default: none): these parameters are used to perform a geo-spatial search according to the [ Open Search Geo extension ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|Extensions|Geo|1.0|Draft_1) specification. 
 
-  * ** start ** , ** end ** (default: none): these parameters are used to perform a temporal query according to the [ Open Search Time extension ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|Extensions|Time|1.0|Draft_1.md) specification. 
+  * ** start ** , ** end ** (default: none): these parameters are used to perform a temporal query according to the [ Open Search Time extension ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|Extensions|Time|1.0|Draft_1) specification. 
 
     * The date and time values must be encoded in the format "YYYY-MM-DDTHH:mm:ssZ". 
 
@@ -339,11 +339,11 @@ File
 Notes:
 
   * Each result record must contain one or more URLs that the record can be hyperlinked to. The URL metadata must include the type of the application serving that URL, and a short descriptive name of the application itself. For example, the record representing a single file could contain a URL field for each of the possible ways to download the file: 
-    * url= [ http://myhostname/thredds/fileserver/file_aaa.nc ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|fileserver|file_aaa.nc.md) , type=application/netcdf, name=HTTP Server 
+    * url= [ http://myhostname/thredds/fileserver/file_aaa.nc ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|fileserver|file_aaa.nc) , type=application/netcdf, name=HTTP Server 
 
-    * url= [ http://myhostname/thredds/dodsC/file_aaa.nc ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|dodsC|file_aaa.nc.md) , type=application/opendap, name=OpenDAP Server 
+    * url= [ http://myhostname/thredds/dodsC/file_aaa.nc ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|dodsC|file_aaa.nc) , type=application/opendap, name=OpenDAP Server 
 
-    * url= [ http://myhostname/gridftp/file_aaa.nc ](https://github.com/ESGF/esgf.github.io/wiki/|gridftp|file_aaa.nc.md) , type=application/gridftp, name=GridFTP Server 
+    * url= [ http://myhostname/gridftp/file_aaa.nc ](https://github.com/ESGF/esgf.github.io/wiki/|gridftp|file_aaa.nc) , type=application/gridftp, name=GridFTP Server 
 
   * For simplicity, a search should return only one single version (the latest) of each matching record. If available, each record may contain an optional ** version ** field that is part of its descriptive metadata. The versioning schema may be completely arbitrary, being dependent on the record type, the publishing agent, etc., and should not be used for any other purposes than visual inspection of the record. 
 
@@ -374,7 +374,7 @@ returned:
 
 ##  References
 
-  * [ ESGF Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV.md)
+  * [ ESGF Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV)
 
-  * [ ESGF Search REST API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API.md)
+  * [ ESGF Search REST API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
 

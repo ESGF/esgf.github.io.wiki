@@ -1,9 +1,9 @@
 
 Contents
 
-  1. [ Ad-Hoc Publication Guide ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Bundler: Publishing data to a remote Data Node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ PubSvc: Enabling Ad-Hoc Publication on your Data Node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Ad-Hoc Publication Guide ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Bundler: Publishing data to a remote Data Node ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ PubSvc: Enabling Ad-Hoc Publication on your Data Node ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Ad-Hoc Publication Guide
 
@@ -20,7 +20,7 @@ desktop, or from a remote Linux machine. At the current time, only Linux and
 MacOS X desktop platforms are supported.
 
 Please follow the [ BundlerSetupGuide
-](https://github.com/ESGF/esgf.github.io/wiki/BundlerSetupGuide.md) for these
+](https://github.com/ESGF/esgf.github.io/wiki/BundlerSetupGuide) for these
 instructions.
 
 ###  PubSvc: Enabling Ad-Hoc Publication on your Data Node
@@ -31,6 +31,6 @@ Publication Platform ** . This requires that an ESGF Data node has already
 been installed and configured.
 
 Please follow the [ PubSvcSetupGuide
-](https://github.com/ESGF/esgf.github.io/wiki/PubSvcSetupGuide.md) for these
+](https://github.com/ESGF/esgf.github.io/wiki/PubSvcSetupGuide) for these
 instructions.
 

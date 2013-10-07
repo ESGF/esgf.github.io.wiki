@@ -2,63 +2,63 @@
 
 Contents
 
-  1. [ ESGF Node Installation FAQ ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ What's up with the ESGF P2P Release Names? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ What operating systems are supported for Node installation? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ What do I need on my system before I install? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Can I install it in a machine without host and domain name? (or localhost.localdomain?) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      5. [ When building CDAT I get: "Your Python does not have support for Tkinter CDAT will not work" ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      6. [ When I am installing Thredds I have an error with "reinit" ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      7. [ I set the environment variable but it doesn't take effect!?!? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      8. [ When starting the node after install I get HTTP 500 Jasper error... ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Database ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ I get an java.sql.SQLException from the AccessLoggingFilter ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Postgres will not start: Error regarding /dev/null? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ The THREDDS servlet isn't starting ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ The THREDDS servlet isn't starting: Permission Denied ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Tomcat is complaining about too many open files ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Tomcat is complaining about too many connections "Maximum number of threads (200) created..." ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      5. [ How do I Monitor Tomcat? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ How can I renew my CA when it expires? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ Where can I get more MyProxy help? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Cannot connect to MyProxy Server ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ MyProxy Alert 42 and 43 ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ GridFTP Installation Pre-Requisites ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ How do I debug the gridFTP connection? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ GridFTP authorization fails ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        1. [ Certificates' directory missing ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        2. [ Soap not called ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        3. [ Certificate verify failed ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-        4. [ Permission missing ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Virtual Host or alias ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ Thredds Server (TDS) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ The server have started reporting "404: File not found" for no apparent reason ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    7. [ Publishing ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ PREREQUISITES ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ When installing the Publisher (esgcet) I get: "ImportError: /usr/local/cdat/lib/python2.6/site-packages/cdtime.so:" ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ Got Error: "Parent THREDDS catalog is null, cannot start algorithm without parent THREDDS catalog" ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ Got Error: "esgcet.publish.hessianlib.!RemoteCallException: Java !ServiceException: Access is denied" ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      5. [ Got Error: raise "FOO" / TypeError: exceptions must be old-style classes or derived from BaseException, not str ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      6. [ While trying to publish I get an httplib.BadStatusLine Error ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      7. [ While trying to publish I get a gaierror: (-2, 'Name or service not known') ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      8. [ While publishing to the Gateway: esgcet.publish.hessianlib.RemoteCallException: Java ServiceException: Parent THREDDS catalog is null, cannot start algorithm without parent THREDDS catalog. ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      9. [ How do I recreate the catalogs for datasets that are already in the DB? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      10. [ I'm still having problems ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    8. [ Security ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Do I have every certificate in the right place? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      2. [ I get a 500 when the ORP sends me back from the gateway after OpenID authentication took place ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      3. [ I cannot retrieve a file directly from the node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      4. [ I'm still having security related issues! ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    9. [ MISC ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ What does the "nodeType" numeric value mean, in the registration.xml? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ ESGF IDP Node FAQ ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  3. [ ESGF Node Development FAQ ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ OS specifics ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Why does GIT tell me always that files are modified even after reset or commit? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ ESGF Node Installation FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ What's up with the ESGF P2P Release Names? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ What operating systems are supported for Node installation? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ What do I need on my system before I install? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Can I install it in a machine without host and domain name? (or localhost.localdomain?) ](https://github.com/ESGF/esgf.github.io/wiki/)
+      5. [ When building CDAT I get: "Your Python does not have support for Tkinter CDAT will not work" ](https://github.com/ESGF/esgf.github.io/wiki/)
+      6. [ When I am installing Thredds I have an error with "reinit" ](https://github.com/ESGF/esgf.github.io/wiki/)
+      7. [ I set the environment variable but it doesn't take effect!?!? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      8. [ When starting the node after install I get HTTP 500 Jasper error... ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Database ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ I get an java.sql.SQLException from the AccessLoggingFilter ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Postgres will not start: Error regarding /dev/null? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ The THREDDS servlet isn't starting ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ The THREDDS servlet isn't starting: Permission Denied ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Tomcat is complaining about too many open files ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Tomcat is complaining about too many connections "Maximum number of threads (200) created..." ](https://github.com/ESGF/esgf.github.io/wiki/)
+      5. [ How do I Monitor Tomcat? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ How can I renew my CA when it expires? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ Where can I get more MyProxy help? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Cannot connect to MyProxy Server ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ MyProxy Alert 42 and 43 ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ GridFTP Installation Pre-Requisites ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ How do I debug the gridFTP connection? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ GridFTP authorization fails ](https://github.com/ESGF/esgf.github.io/wiki/)
+        1. [ Certificates' directory missing ](https://github.com/ESGF/esgf.github.io/wiki/)
+        2. [ Soap not called ](https://github.com/ESGF/esgf.github.io/wiki/)
+        3. [ Certificate verify failed ](https://github.com/ESGF/esgf.github.io/wiki/)
+        4. [ Permission missing ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Virtual Host or alias ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ Thredds Server (TDS) ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ The server have started reporting "404: File not found" for no apparent reason ](https://github.com/ESGF/esgf.github.io/wiki/)
+    7. [ Publishing ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ PREREQUISITES ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ When installing the Publisher (esgcet) I get: "ImportError: /usr/local/cdat/lib/python2.6/site-packages/cdtime.so:" ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ Got Error: "Parent THREDDS catalog is null, cannot start algorithm without parent THREDDS catalog" ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ Got Error: "esgcet.publish.hessianlib.!RemoteCallException: Java !ServiceException: Access is denied" ](https://github.com/ESGF/esgf.github.io/wiki/)
+      5. [ Got Error: raise "FOO" / TypeError: exceptions must be old-style classes or derived from BaseException, not str ](https://github.com/ESGF/esgf.github.io/wiki/)
+      6. [ While trying to publish I get an httplib.BadStatusLine Error ](https://github.com/ESGF/esgf.github.io/wiki/)
+      7. [ While trying to publish I get a gaierror: (-2, 'Name or service not known') ](https://github.com/ESGF/esgf.github.io/wiki/)
+      8. [ While publishing to the Gateway: esgcet.publish.hessianlib.RemoteCallException: Java ServiceException: Parent THREDDS catalog is null, cannot start algorithm without parent THREDDS catalog. ](https://github.com/ESGF/esgf.github.io/wiki/)
+      9. [ How do I recreate the catalogs for datasets that are already in the DB? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      10. [ I'm still having problems ](https://github.com/ESGF/esgf.github.io/wiki/)
+    8. [ Security ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Do I have every certificate in the right place? ](https://github.com/ESGF/esgf.github.io/wiki/)
+      2. [ I get a 500 when the ORP sends me back from the gateway after OpenID authentication took place ](https://github.com/ESGF/esgf.github.io/wiki/)
+      3. [ I cannot retrieve a file directly from the node ](https://github.com/ESGF/esgf.github.io/wiki/)
+      4. [ I'm still having security related issues! ](https://github.com/ESGF/esgf.github.io/wiki/)
+    9. [ MISC ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ What does the "nodeType" numeric value mean, in the registration.xml? ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ ESGF IDP Node FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
+  3. [ ESGF Node Development FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ OS specifics ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Why does GIT tell me always that files are modified even after reset or commit? ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  ESGF Node Installation FAQ
 
@@ -70,13 +70,13 @@ Contents
 
 The release names follow an [ alphabetical list of Brooklyn (NYC)
 neighborhoods ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-
-installer|quo_vadis.md) .
+installer|quo_vadis) .
 
 ###  What operating systems are supported for Node installation?
 
 Currently we test and build on ** CentOS/RedHat 5 ** . There are installations
 that have been successfully done on Ubuntu and [ SuSe
-](https://github.com/ESGF/esgf.github.io/wiki/SuSe.md) . I suspect most LINUX
+](https://github.com/ESGF/esgf.github.io/wiki/SuSe) . I suspect most LINUX
 distributions are supported with little or no modifications necessary. The
 current installation does NOT support Windows or Mac. (For the mac, the only
 real issue is how mac users are created i.e. not using useradd. I suspect that
@@ -93,9 +93,9 @@ the last three libraries, however, GIT is needed to pull down the CDAT
 distribution, hence these are actually prerequisites for building GIT. To
 support the GridFTP installation you will need ** Flex ** and ** Bison ** [
 (see below for details)
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ.md)
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ)
 
-** NOTE: ** the node will not work with OpenSSL 1.0. See [ Bug 123 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi.md)
+** NOTE: ** the node will not work with OpenSSL 1.0. See [ Bug 123 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi)
 
 ==centos 6.3 (64bit)==
 
@@ -191,9 +191,9 @@ zlib-devel
 
   * zlib-devel: Header files and libraries for Zlib development 
 
-[ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils.md)
+[ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils)
 
-  * perl- [ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils.md) * 
+  * perl- [ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils) * 
 
 perl-Archive-Tar
 
@@ -283,7 +283,7 @@ ERROR:
     
     %> keytool -list -v -keystore <path to keystore or truststore> -storepass <password value>
 
-  * 2 - Make sure you have installed the ** openssl-devel ** package on your machine. It is a prerequisite that is not done by the installation script. Openssl is needed when building python (the CDAT portion of the install when python is built which needs to have openssl support). (see: [ bug report ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi.md) ) 
+  * 2 - Make sure you have installed the ** openssl-devel ** package on your machine. It is a prerequisite that is not done by the installation script. Openssl is needed when building python (the CDAT portion of the install when python is built which needs to have openssl support). (see: [ bug report ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi) ) 
     
     
     Solution: install openssl-devel
@@ -336,7 +336,7 @@ To fix this, simply restart the node:
     %> esg-node restart
 
 This issue may be related to a page caching chichen/egg issue. Much like
-having to run [ LaTex ](https://github.com/ESGF/esgf.github.io/wiki/LaTex.md)
+having to run [ LaTex ](https://github.com/ESGF/esgf.github.io/wiki/LaTex)
 multiple times to compile a document. The cause is still under investigation,
 but the solution is relatively straight forward.
 
@@ -357,7 +357,7 @@ This will be the case if you are upgrading the esgf node manager from an
 installed version older than 1.0.4.0. The database has to be manually updated.
 As the database admin, run the following script: [ esgf node manager update
 database script ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esg-
-node|db_upgrade|create_access_logging.sql.md)
+node|db_upgrade|create_access_logging.sql)
 
 ###  Postgres will not start: Error regarding /dev/null?
 
@@ -459,7 +459,7 @@ The best approach I know of is using "jconsole". Here's a description of
 what's need to be done: [
 http://download.oracle.com/javase/1.5.0/docs/guide/management/agent.html ](htt
 ps://github.com/ESGF/esgf.github.io/wiki/|javase|1.5.0|docs|guide|management|a
-gent.html.md)
+gent.html)
 
 Basically you need to start tomcat with some extra parameters. The most simple
 one, apparently not viable for production environment because of memory
@@ -486,7 +486,7 @@ probably "unnamed" process. You could check the PID externally to be sure.
 There is good documentation on how to do this using openssl in the official
 Globus Toolkit documentation:
 
-  * [ http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106 ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|5.2|5.2.0|simpleca|admin|.md)
+  * [ http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106 ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|5.2|5.2.0|simpleca|admin|)
 
 ** (client perspective) **
 
@@ -496,8 +496,7 @@ Please be sure to check out this page as well if your question is not answered
 here:
 
 [ IDP Node type FAQ on MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md) (server-
-side)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ) (server-side)
 
 ###  Cannot connect to MyProxy Server
 
@@ -559,7 +558,7 @@ Untrusted&#160;self-signed&#160;certificate&#160;in&#160;chain&#160;with&#160;ha
 The error above appears to indicate that whatever's in your $X509_CERT_DIR is
 not compatible with the MyProxy server that you're trying to get credentials
 from. For example, if for some reason the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is no longer
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is no longer
 trusted (i.e. trustroots have changed on the server side), you have little
 choice but to clear out or remove the existing X509_CERT_DIR and try again. An
 example of this is shown below:
@@ -572,9 +571,9 @@ example of this is shown below:
 
 The X509_CERT_DIR directory on the client side, while not useless, is
 disposable. So you can rm -rf it if you'd like before every [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) logon if you wanted
-to be very inefficient about things. In most cases if you run into trouble,
-that will solve the issue.
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) logon if you wanted to
+be very inefficient about things. In most cases if you run into trouble, that
+will solve the issue.
 
 ###  MyProxy Alert 42 and 43
 
@@ -621,7 +620,7 @@ variables to files that don't exist:
 For more information on MyProxy trustroots, check out the official
 documentation here:
 
-  * [ http://grid.ncsa.illinois.edu/myproxy/trustroots/ ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|trustroots|.md)
+  * [ http://grid.ncsa.illinois.edu/myproxy/trustroots/ ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|trustroots|)
 
 ##  GridFTP
 
@@ -633,12 +632,12 @@ Flex v2.5.35
 
 [ http://downloads.sourceforge.net/project/flex/flex/flex-2.5.35/flex-2.5.35.t
 ar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|project|flex|flex|flex-2.
-5.35|flex-2.5.35.tar.gz.md)
+5.35|flex-2.5.35.tar.gz)
 
 Bison v2.4
 
 [ http://ftp.gnu.org/gnu/bison/bison-2.4.tar.gz
-](https://github.com/ESGF/esgf.github.io/wiki/|gnu|bison|bison-2.4.tar.gz.md)
+](https://github.com/ESGF/esgf.github.io/wiki/|gnu|bison|bison-2.4.tar.gz)
 
 ###  How do I debug the gridFTP connection?
 
@@ -694,7 +693,7 @@ this:
 The causes might be many, so you'll have to debug the server. You'll have to
 mimic the starting command as much as possible in order to debug it properly
 (see [ debugging gridFTP
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) above). For
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) above). For
 Example a complete debug command (in our case) looks like this:
 
     
@@ -746,7 +745,7 @@ So you'll have to:
         
         
 
-  2. Check the [ Certificates' directory missing ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) problem. 
+  2. Check the [ Certificates' directory missing ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) problem. 
 
   3. If you are using chroot, assure the <chroot>/$X509_CERT_DIR exists. For example this should do: 
     
@@ -757,7 +756,7 @@ So you'll have to:
 (normally this implies ` /esg/gridftp_root/etc/grid-security/certificates&#160;==
 /etc/grid-security/certificates ` )
 
-  4. Check the file exists and you have permission to download it (see [ Permission missing ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) ) 
+  4. Check the file exists and you have permission to download it (see [ Permission missing ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) ) 
 
 ####  Permission missing
 
@@ -848,12 +847,12 @@ inconsistency.  The only known solution is to restart the server.
 /usr/local/cdat/lib/python2.6/site-packages/cdtime.so:"
 
 It looks like a problem with the [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) security extension,
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) security extension,
 which (apparently) affect shared library loading. E.g., from
 
 [ http://www.archiware.com/support/index.php?_m=knowledgebase&_a=viewarticle&k
 barticleid=58
-](https://github.com/ESGF/esgf.github.io/wiki/|support|index.php.md) :
+](https://github.com/ESGF/esgf.github.io/wiki/|support|index.php) :
 
 In case you run a Linux host and get the following error message in the
 logfile when starting PresSTORE: Error: modload:
@@ -868,14 +867,14 @@ reloc:
 Fatal: modload: failed to load module '/usr/local/aw/bin/libarchdev.so'
 
 This problem is most probably caused by the security extension [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) . [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) is active in newer
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) . [ SeLinux
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) is active in newer
 Linux distributions with 2.6. kernels. [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) changes some system
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) changes some system
 default behaviour, including the shared library loading.
 
 This can be checked by disabling [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) : just add the line
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) : just add the line
 
   * SELINUX=disabled 
 
@@ -886,9 +885,9 @@ to the file
 an restart the host.
 
 In case the shared libary can be loaded this way, but the [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux.md) shall be kept
-active, it is required to adopt the security context for the shared library
-loading by using the chcon program.
+](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) shall be kept active,
+it is required to adopt the security context for the shared library loading by
+using the chcon program.
 
 ###  Got Error: "Parent THREDDS catalog is null, cannot start algorithm
 without parent THREDDS catalog"
@@ -946,7 +945,7 @@ Particularly check the esg.ini file for this properties (check for typos!):
 
 this appears to be a problem with tomcat at the gateway. Contact the gateway
 admin. Or see the gateway [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) if you are
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ) if you are
 one.
 
 ###  While trying to publish I get a gaierror: (-2, 'Name or service not
@@ -1027,7 +1026,7 @@ gateway, it must be republished or somehow that new url must get in there
 ###  I'm still having problems
 
 If you have access to the gateway look at the [ Gateway's publishing FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ) .
 
 * * *
 
@@ -1040,7 +1039,7 @@ following places:
 
   * $X509_CERT_DIR 
   * ${chroot}$X509_CERT_DIR 
-  * ${chroot} + distro dependent (see [ this ](https://github.com/ESGF/esgf.github.io/wiki/|writing|openssl-certs|others.shtml.md) to know more) 
+  * ${chroot} + distro dependent (see [ this ](https://github.com/ESGF/esgf.github.io/wiki/|writing|openssl-certs|others.shtml) to know more) 
 
     * _ Notes _ : 
 
@@ -1063,8 +1062,8 @@ The probable cause for this is that the tomcat ssl certificate for the node is
 missing from the truststore. This is required for the time being.
 
 The installer should have already done this, but check it is there with [ this
-](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md) and [ insert it
-](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md) if it's not.
+](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ) and [ insert it
+](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ) if it's not.
 
 ###  I cannot retrieve a file directly from the node
 
@@ -1074,13 +1073,13 @@ probably at the SAML as the attribute server is not properly identifying
 either:
 
   * the transaction: check you are not accessing it in https mode at the node (if so change to http and try again). Check the gateway link to the file works. 
-  * the data node: most specifically this might be a certificate issue, see [ the previous entry ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) . 
+  * the data node: most specifically this might be a certificate issue, see [ the previous entry ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) . 
 
 ###  I'm still having security related issues!
 
-See the [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security.md)
+See the [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security)
 subsection and specially its [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ) .
 
 * * *
 
@@ -1115,7 +1114,7 @@ specifically:
 
 #  ESGF IDP Node FAQ
 
-[ here ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md)
+[ here ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ)
 
 * * *
 
@@ -1132,7 +1131,7 @@ This happens because of an error while handling file permissions. See this to
 work around it: [ http://superuser.com/questions/204757/git-chmod-problem-
 checkout-screws-exec-bit
 ](https://github.com/ESGF/esgf.github.io/wiki/|questions|204757|git-chmod-
-problem-checkout-screws-exec-bit.md)
+problem-checkout-screws-exec-bit)
 
 * * *
 

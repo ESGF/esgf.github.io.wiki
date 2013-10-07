@@ -13,9 +13,9 @@ Page discusses the outstanding tasks and priorities in the security area.
 ###  Updated 01/17/2011
 
   1. Data download across multiple Gateways: 
-    1. [ https://vets.development.ucar.edu/jira/browse/SGF-2029 ](https://github.com/ESGF/esgf.github.io/wiki/|jira|browse|SGF-2029.md)
+    1. [ https://vets.development.ucar.edu/jira/browse/SGF-2029 ](https://github.com/ESGF/esgf.github.io/wiki/|jira|browse|SGF-2029)
 
-    2. [ http://esgf.org/bugzilla/show_bug.cgi?id=12 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi.md)
+    2. [ http://esgf.org/bugzilla/show_bug.cgi?id=12 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi)
 
   2. Plan top 5 priorities for next release, Feb end. 
 
@@ -23,12 +23,12 @@ Page discusses the outstanding tasks and priorities in the security area.
 
   1. Central trustroot and whitelisting, documentation and deployment outreach (Item 7) 
     1. Automated PKI deployment (Related to above) 
-  2. Webstart for [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Logon: availability, certificate correctness and automate parameter presentation (Item 2) 
+  2. Webstart for [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Logon: availability, certificate correctness and automate parameter presentation (Item 2) 
 
   3. Whitelisting at authorization services (Item 6) 
   4. Whitelisting at atrribute services (Item 5) 
   5. Publisher does not validate server certificate (Item 11) 
-  6. SAML Assertion in [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) (Item 8) 
+  6. SAML Assertion in [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) (Item 8) 
 
   7. DOEGrids CA for Gateway (Item 13) 
   8. Namespace Attributes (Item 4) 
@@ -79,7 +79,7 @@ Gavin
 
 1.3
 
-[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Webstart
+[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Webstart
 webpage displays user's Attribute service endpoint for copying and pasting
 
 Eric
@@ -95,9 +95,9 @@ Neill
 
 1.5
 
-[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) Webstart
+[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Webstart
 incorporates the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) endpoint from YADIS
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) endpoint from YADIS
 document
 
 Eric
@@ -107,7 +107,7 @@ Eric
 1.6
 
 DML Webstart incorporates [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) from YADIS document
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) from YADIS document
 
 Alex
 
@@ -136,7 +136,7 @@ Gavin
 2.2
 
 Links to DML and [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) webstart added to
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) webstart added to
 Gateway
 
 Eric
@@ -214,7 +214,7 @@ Done
 4.5
 
 Disable VO Attribute exchange with OpenID [ IdPs
-](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md)
+](https://github.com/ESGF/esgf.github.io/wiki/IdPs)
 
 Eric
 
@@ -281,7 +281,7 @@ Central Repository of whitelist
 
 7.1
 
-"Trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs.md) , CAs,
+"Trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) , CAs,
 CRLs, Signing Policy"
 
 Neill
@@ -332,21 +332,21 @@ Update Data node installations to pull down central repository
 
 Gavin
 
-[ 1.0.2 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|.md)
+[ 1.0.2 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|)
 
 DONE
 
 8
 
 SAML Assertions in [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) issued credential
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) issued credential
 
 Code provided, needs to be added to Gateway
 
 8.1
 
 Script to generate SAML assertions that can be used with [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server
 
 Neill
 
@@ -360,7 +360,7 @@ Eric
 
 1.2
 
-[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) module
+[ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) module
 
 9
 

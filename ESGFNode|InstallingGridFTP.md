@@ -2,11 +2,11 @@
 
 Contents
 
-  1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Requirements ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  3. [ Downloading the appropriate Globus Toolkit Source ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  4. [ Building GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  5. [ Upgrading GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Requirements ](https://github.com/ESGF/esgf.github.io/wiki/)
+  3. [ Downloading the appropriate Globus Toolkit Source ](https://github.com/ESGF/esgf.github.io/wiki/)
+  4. [ Building GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
+  5. [ Upgrading GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Introduction
 
@@ -27,14 +27,14 @@ instead of using the binaries.
 
 For the latest Globus source code, you can visit this link:
 
-  * [ http://globus.org/toolkit/downloads/4.2.1/#source ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|downloads|4.2.1|.md)
+  * [ http://globus.org/toolkit/downloads/4.2.1/#source ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|downloads|4.2.1|)
 
 NOTE: The ESG software stack is based on Globus 4.2.x with various patches,
 rather than the officially latest Globus Toolkit release.
 
 The most direct link to the source tarball is here:
 
-  * [ http://www-unix.globus.org/ftppub/gt4/4.2.1/installers/src/gt4.2.1-all-source-installer.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|ftppub|gt4|4.2.1|installers|src|gt4.2.1-all-source-installer.tar.gz.md)
+  * [ http://www-unix.globus.org/ftppub/gt4/4.2.1/installers/src/gt4.2.1-all-source-installer.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|ftppub|gt4|4.2.1|installers|src|gt4.2.1-all-source-installer.tar.gz)
 
 Older versions of the toolkit code are available elsewhere at globus.org.
 
@@ -61,7 +61,7 @@ For ESG, the next section on upgrading GridFTP is ** required ** .
 For use in ESG, we must upgrade GridFTP to a later version to utilize some
 advanced functionality. To do this, we need to pull down the update patch:
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/globus_gridftp_server-3.24.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|globus_gridftp_server-3.24.tar.gz.md)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/globus_gridftp_server-3.24.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|globus_gridftp_server-3.24.tar.gz)
 
 Once downloaded, use GPT to install this:
 

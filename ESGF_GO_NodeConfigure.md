@@ -1,7 +1,7 @@
 
 Contents
 
-  1. [ Configuring Your Node For Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ Configuring Your Node For Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  Configuring Your Node For Globus Online
 
@@ -10,11 +10,11 @@ Globus Online. There are not many steps, but please follow them carefully.
 
 First is to make sure that your node has a Globus Online endpoint name. If
 you're unsure how to do this, send mail to [ Neill Miller
-](https://github.com/ESGF/esgf.github.io/wiki/neillm@mcs.anl.gov.md) with the
+](https://github.com/ESGF/esgf.github.io/wiki/neillm@mcs.anl.gov) with the
 following information:
 
   * GridFTP server hostname and port 
-  * [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server hostname and port 
+  * [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server hostname and port 
 
 Once the endpoint name is created, add the following line to your _
 /esg/config/esgf.properties _ file:

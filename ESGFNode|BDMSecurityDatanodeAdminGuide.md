@@ -2,19 +2,19 @@
 
 Contents
 
-  1. [ BDM Security for Datanode Administrators Overview ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Requirements (IMPORTANT) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Download and Installation of BDM Security Module ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Creating and Editing the Configuration File ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ Starting the GridFTP Server with BDM Security ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Troubleshooting ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ BDM Security for Datanode Administrators Overview ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Requirements (IMPORTANT) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Download and Installation of BDM Security Module ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Creating and Editing the Configuration File ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ Starting the GridFTP Server with BDM Security ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Troubleshooting ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  BDM Security for Datanode Administrators Overview
 
 As a Data Node administrator, the tasks that are required are (in short),
-requesting BDM access from the Gateway administrator, making sure [ GridFTP ](
-https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallingGridFTP.md
-) has been installed, downloading and installing the BDM security module,
+requesting BDM access from the Gateway administrator, making sure [ GridFTP
+](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallingGridFTP)
+has been installed, downloading and installing the BDM security module,
 configuring the BDM security module, and then (re-)starting the GridFTP
 server.
 
@@ -24,7 +24,7 @@ For anything on the page to work, the Globus GridFTP server must be installed
 on your system! For documentation on installing the GridFTP server, please
 consult this page:
 
-  * [ http://esgf.org/wiki/ESGFNode/InstallingGridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP.md)
+  * [ http://esgf.org/wiki/ESGFNode/InstallingGridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP)
 
 ###  Download and Installation of BDM Security Module
 
@@ -32,7 +32,7 @@ Assuming that the GridFTP server is already installed on the Data Node (via
 Gavin's installation script), we first need to download and install the **
 authz_bdm_callout ** module. The download link is provided below:
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/BDM/authz_bdm_callout-12-17-2009.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|BDM|authz_bdm_callout-12-17-2009.tar.gz.md)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/BDM/authz_bdm_callout-12-17-2009.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|BDM|authz_bdm_callout-12-17-2009.tar.gz)
 
 After downloading this package, extract and install it as follows (as root):
 

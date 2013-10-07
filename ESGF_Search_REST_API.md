@@ -119,7 +119,7 @@ the following query:
 
 Example:
 
-  * Determine all the allowed facet names and values at a specific site: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?facets=*&limit=0&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Determine all the allowed facet names and values at a specific site: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?facets=*&limit=0&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ###  CMIP5 Facets
 
@@ -156,7 +156,7 @@ federation, and can be used to discover/query/retrieve CMIP5 data.  (the fa
 
 Example:
 
-  * Determine all the possible values of the "model", "experiment" and "project" facets throughout the federation: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?facets=model,experiment,project&limit=0 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Determine all the possible values of the "model", "experiment" and "project" facets throughout the federation: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?facets=model,experiment,project&limit=0 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ###  Default Query
 
@@ -169,7 +169,7 @@ using all the default values, specifically:
 
 Example:
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ###  Free Text Queries
 
@@ -181,21 +181,21 @@ encoded.
 
 Examples:
 
-  * Search for any text, anywhere: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (the default value of the query parameter) 
+  * Search for any text, anywhere: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (the default value of the query parameter) 
 
-  * Search for _ humidity _ in all metadata fields: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for _ humidity _ in all metadata fields: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for the exact sentence _ specific humidity _ in all metadata fields: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=%22specific%20humidity%22 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for the exact sentence _ specific humidity _ in all metadata fields: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=%22specific%20humidity%22 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for the words _ specific _ AND _ humidity _ , but not necessarily in an exact sequence: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=specific%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for the words _ specific _ AND _ humidity _ , but not necessarily in an exact sequence: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=specific%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for the word _ observations _ ONLY in the metadata field _ product _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=product:observations ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for the word _ observations _ ONLY in the metadata field _ product _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=product:observations ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Using logical AND: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=airs%20AND%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (must use upper case "AND") 
+  * Using logical AND: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=airs%20AND%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (must use upper case "AND") 
 
-  * Using logical OR: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=airs%20OR%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (must use upper case "OR"). This is the same as using simply a blank space: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=airs%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) ) 
+  * Using logical OR: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=airs%20OR%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (must use upper case "OR"). This is the same as using simply a blank space: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=airs%20humidity ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) ) 
 
-  * Search for all datasets that match an id pattern: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=id:obs4MIPs.NASA-JPL.AIRS.* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for all datasets that match an id pattern: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?query=id:obs4MIPs.NASA-JPL.AIRS.* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ###  Facet Queries
 
@@ -240,23 +240,23 @@ returned. If not specified explicitly, the default value is ** type=Dataset **
 
 Examples:
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?cf_standard_name=air_temperature ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?cf_standard_name=air_temperature ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?cf_standard_name=air_temperature&project=obs4MIPs ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?cf_standard_name=air_temperature&project=obs4MIPs ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Combining two values of the same facet with a logical _ OR _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=obs4MIPs&variable=hus&variable=ta ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (search for all observational files that have variable _ ta _ or _ hus _ ) 
+  * Combining two values of the same facet with a logical _ OR _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=obs4MIPs&variable=hus&variable=ta ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (search for all observational files that have variable _ ta _ or _ hus _ ) 
 
   * Using a negative facet: 
-    * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=obs4MIPs&variable=hus&variable=ta&model!=Obs-AIRS ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (search for all observational datasets that have variable _ ta _ or _ hus _ , excluding those produced by _ AIRS _ ) 
+    * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=obs4MIPs&variable=hus&variable=ta&model!=Obs-AIRS ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (search for all observational datasets that have variable _ ta _ or _ hus _ , excluding those produced by _ AIRS _ ) 
 
-    * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=obs4MIPs&variable!=ta&variable!=huss ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (search for all observational datasets that do not contain neither variable _ ta _ nor variable _ huss _ ) 
+    * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=obs4MIPs&variable!=ta&variable!=huss ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (search for all observational datasets that do not contain neither variable _ ta _ nor variable _ huss _ ) 
 
-  * Search by tracking id: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&tracking_id=2209a0d0-9b77-4ecb-b2ab-b7ae412e7a3f ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search by tracking id: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&tracking_id=2209a0d0-9b77-4ecb-b2ab-b7ae412e7a3f ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search by checksum: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&checksum=cbff465c9cd8c9833fd7b85235be2d47 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search by checksum: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&checksum=cbff465c9cd8c9833fd7b85235be2d47 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
   * Issue a query for all supported facets and their values at one site, while returning no results (note that only facets with one or more values are returned): 
-    * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?facets=*&limit=0&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+    * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?facets=*&limit=0&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Temporal Coverage Queries
 
@@ -264,13 +264,13 @@ The keyword parameters ** start= ** and/or ** end= ** can be used to query for
 data with temporal coverage that _ overlaps _ the specified range. The
 parameter values can either be date-times in the format "YYYY-MM-DDTHH:MM:SSZ"
 (UTC ISO 8601 format), or special values supported by the Solr [ DateMath
-](https://github.com/ESGF/esgf.github.io/wiki/DateMath.md) syntax.
+](https://github.com/ESGF/esgf.github.io/wiki/DateMath) syntax.
 
 Examples:
 
-  * Search for data in the past year: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?start=NOW-1YEAR ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (translates into the constraint datetime_stop > NOW-1YEAR) 
+  * Search for data in the past year: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?start=NOW-1YEAR ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (translates into the constraint datetime_stop > NOW-1YEAR) 
 
-  * Search for data before the year 2000: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?end=2000-01-01T00:00:00Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (translates into the constraint datetime_start < 2000-01-01) 
+  * Search for data before the year 2000: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?end=2000-01-01T00:00:00Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (translates into the constraint datetime_start < 2000-01-01) 
 
 ##  Spatial Coverage Queries
 
@@ -279,7 +279,7 @@ query for data with spatial coverage that _ overlaps _ the given bounding box.
 
 Examples:
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?bbox=%5B-10,-10,+10,+10%5D ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md) (translates to: east_degrees:[-10 TO *] AND north_degrees:[-10 TO *] AND west_degrees:[* TO 10] AND south_degrees:[* TO 10]) 
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?bbox=%5B-10,-10,+10,+10%5D ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search) (translates to: east_degrees:[-10 TO *] AND north_degrees:[-10 TO *] AND west_degrees:[* TO 10] AND south_degrees:[* TO 10]) 
 
 ##  Timestamp (aka ''last update'') Queries
 
@@ -299,17 +299,17 @@ timestamp="2012-03-15T19:59:09Z".
 
 The constraint values can either be date-times in the format "YYYY-MM-
 DDTHH:MM:SSZ" (UTC ISO 8601 format), or special values supported by the Solr [
-DateMath ](https://github.com/ESGF/esgf.github.io/wiki/DateMath.md) syntax.
+DateMath ](https://github.com/ESGF/esgf.github.io/wiki/DateMath) syntax.
 
 Examples:
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?from=2010-10-19T22:00:00Z&to=NOW ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?from=2010-10-19T22:00:00Z&to=NOW ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?from=2010-10-19T22:00:00Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?from=2010-10-19T22:00:00Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?to=2011-10-23T22:00:00Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?to=2011-10-23T22:00:00Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?from=NOW-1DAY ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * [ http://esg-datanode.jpl.nasa.gov/esg-search/search?from=NOW-1DAY ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Distributed Queries
 
@@ -320,9 +320,9 @@ assumed.
 
 Examples:
 
-  * Search for all datasets in the federation: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?distrib=true ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for all datasets in the federation: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?distrib=true ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for all datasets at one Node only: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for all datasets at one Node only: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Shard Queries
 
@@ -338,9 +338,9 @@ default if not otherwise specified).
 
 Examples:
 
-  * Query for CMIP5 data at the PCMDI and BADC sites only: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&shards=pcmdi9.llnl.gov:8983/solr,esgf-index1.ceda.ac.uk:8983/solr ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Query for CMIP5 data at the PCMDI and BADC sites only: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&shards=pcmdi9.llnl.gov:8983/solr,esgf-index1.ceda.ac.uk:8983/solr ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Query for all files belonging to a given dataset at one site only: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&shards=esg-datanode.jpl.nasa.gov:8983/solr&dataset_id=obs4MIPs.CNES.AVISO.mon.v1%7Cesg-datanode.jpl.nasa.gov ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Query for all files belonging to a given dataset at one site only: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&shards=esg-datanode.jpl.nasa.gov:8983/solr&dataset_id=obs4MIPs.CNES.AVISO.mon.v1%7Cesg-datanode.jpl.nasa.gov ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Replica Queries
 
@@ -360,15 +360,15 @@ replicas of a Dataset or File), use _ master_id=... _ .
 
 Examples:
 
-  * Search for all datasets in the system (masters and replicas): [ http://esg-datanode.jpl.nasa.gov/esg-search/search ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for all datasets in the system (masters and replicas): [ http://esg-datanode.jpl.nasa.gov/esg-search/search ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for just master datasets, no replicas: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?replica=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for just master datasets, no replicas: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?replica=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for just replica datasets, no masters: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?replica=true ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for just replica datasets, no masters: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?replica=true ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for the master AND replicas of a given dataset: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?master_id=cmip5.output1.BCC.bcc-csm1-1.1pctCO2.day.atmos.day.r1i1p1 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for the master AND replicas of a given dataset: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?master_id=cmip5.output1.BCC.bcc-csm1-1.1pctCO2.day.atmos.day.r1i1p1 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for the master and replicas of a given file: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&master_id=cmip5.output1.BCC.bcc-csm1-1.1pctCO2.day.atmos.day.r1i1p1.huss_day_bcc-csm1-1_1pctCO2_r1i1p1_01600101-02991231.nc ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for the master and replicas of a given file: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?type=File&master_id=cmip5.output1.BCC.bcc-csm1-1.1pctCO2.day.atmos.day.r1i1p1.huss_day_bcc-csm1-1_1pctCO2_r1i1p1_01600101-02991231.nc ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Latest and Version Queries
 
@@ -380,11 +380,11 @@ datasets that were _ superseded _ by newer versions.
 
 Examples:
 
-  * Search for all latest CMIP5 datasets: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&latest=true ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for all latest CMIP5 datasets: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&latest=true ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for all versions of a given dataset: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&master_id=cmip5.output1.NSF-DOE-NCAR.CESM1-CAM5-1-FV2.historical.mon.atmos.Amon.r1i1p1&facets=version ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for all versions of a given dataset: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&master_id=cmip5.output1.NSF-DOE-NCAR.CESM1-CAM5-1-FV2.historical.mon.atmos.Amon.r1i1p1&facets=version ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Search for a specific version of a given dataset: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&master_id=cmip5.output1.NSF-DOE-NCAR.CESM1-CAM5-1-FV2.historical.mon.atmos.Amon.r1i1p1&version=20120712 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Search for a specific version of a given dataset: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&master_id=cmip5.output1.NSF-DOE-NCAR.CESM1-CAM5-1-FV2.historical.mon.atmos.Amon.r1i1p1&version=20120712 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Results Pagination
 
@@ -396,9 +396,9 @@ of limit <= 10,000.
 
 Examples:
 
-  * Query for 100 CMIP5 datasets in the system: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&limit=100 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Query for 100 CMIP5 datasets in the system: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&limit=100 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Query for the next 100 CMIP5 datasets in the system: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&limit=100&offset=100 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Query for the next 100 CMIP5 datasets in the system: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&limit=100&offset=100 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Sorting
 
@@ -408,7 +408,7 @@ last modification time, i.e. to return the most up to date records first.
 
 Example:
 
-  * Return the most recent datasets with variable "hus" published to the ESGF system: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?variable=hus&sort=true&fields=timestamp,variable ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Return the most recent datasets with variable "hus" published to the ESGF system: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?variable=hus&sort=true&fields=timestamp,variable ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Output Format
 
@@ -418,9 +418,9 @@ default) and Solr/JSON.
 
 Examples:
 
-  * Request results in Solr XML format: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?format=application%2Fsolr%2Bxml ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Request results in Solr XML format: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?format=application%2Fsolr%2Bxml ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Request results in Solr JSON format: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?format=application%2Fsolr%2Bjson ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Request results in Solr JSON format: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?format=application%2Fsolr%2Bjson ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Returned Metadata Fields
 
@@ -433,9 +433,9 @@ pseudo field _ score _ is always appended to any fields list.
 
 Examples:
 
-  * Return all available metadata fields for CMIP5 datasets: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&fields=* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Return all available metadata fields for CMIP5 datasets: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&fields=* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
-  * Return only the _ model _ and _ experiment _ fields for CMIP5 datasets: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&fields=model,experiment ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search.md)
+  * Return only the _ model _ and _ experiment _ fields for CMIP5 datasets: [ http://esg-datanode.jpl.nasa.gov/esg-search/search?project=CMIP5&fields=model,experiment ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
 
 ##  Identifiers
 
@@ -468,15 +468,15 @@ vocabulary.
 
 Examples of Dataset URLs:
 
-  * [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/1/obs4MIPs.NASA-JPL.AIRS.mon.v1.xml#obs4MIPs.NASA-JPL.AIRS.mon.v1|application/xml+thredds|Catalog ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|1|obs4MIPs.NASA-JPL.AIRS.mon.v1.xml.md)
+  * [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/1/obs4MIPs.NASA-JPL.AIRS.mon.v1.xml#obs4MIPs.NASA-JPL.AIRS.mon.v1|application/xml+thredds|Catalog ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|1|obs4MIPs.NASA-JPL.AIRS.mon.v1.xml)
 
-  * [ http://esg-datanode.jpl.nasa.gov/las/getUI.do?catid=893EB2D5C79AD40EE2436A3F118649CE_ns_obs4MIPs.NASA-JPL.AIRS.mon.v1|application/las|LAS ](https://github.com/ESGF/esgf.github.io/wiki/|las|getUI.do.md)
+  * [ http://esg-datanode.jpl.nasa.gov/las/getUI.do?catid=893EB2D5C79AD40EE2436A3F118649CE_ns_obs4MIPs.NASA-JPL.AIRS.mon.v1|application/las|LAS ](https://github.com/ESGF/esgf.github.io/wiki/|las|getUI.do)
 
 Examples of File URLs:
 
-  * [ http://esg-datanode.jpl.nasa.gov/thredds/fileServer/esg_dataroot/obs4MIPs/observations/atmos/taNobs/mon/grid/NASA-JPL/AIRS/v20110608/taNobs_AIRS_L3_RetStd-v5_200209-201105.nc|application/netcdf|HTTPServer ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|fileServer|esg_dataroot|obs4MIPs|observations|atmos|taNobs|mon|grid|NASA-JPL|AIRS|v20110608|taNobs_AIRS_L3_RetStd-v5_200209-201105.nc|application|netcdf|HTTPServer.md)
+  * [ http://esg-datanode.jpl.nasa.gov/thredds/fileServer/esg_dataroot/obs4MIPs/observations/atmos/taNobs/mon/grid/NASA-JPL/AIRS/v20110608/taNobs_AIRS_L3_RetStd-v5_200209-201105.nc|application/netcdf|HTTPServer ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|fileServer|esg_dataroot|obs4MIPs|observations|atmos|taNobs|mon|grid|NASA-JPL|AIRS|v20110608|taNobs_AIRS_L3_RetStd-v5_200209-201105.nc|application|netcdf|HTTPServer)
 
-  * [ http://esg-datanode.jpl.nasa.gov/thredds/dodsC/esg_dataroot/obs4MIPs/observations/atmos/taNobs/mon/grid/NASA-JPL/AIRS/v20110608/taNobs_AIRS_L3_RetStd-v5_200209-201105.nc.html|application/opendap-html|OpenDAP ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|dodsC|esg_dataroot|obs4MIPs|observations|atmos|taNobs|mon|grid|NASA-JPL|AIRS|v20110608|taNobs_AIRS_L3_RetStd-v5_200209-201105.nc.html|application|opendap-html|OpenDAP.md)
+  * [ http://esg-datanode.jpl.nasa.gov/thredds/dodsC/esg_dataroot/obs4MIPs/observations/atmos/taNobs/mon/grid/NASA-JPL/AIRS/v20110608/taNobs_AIRS_L3_RetStd-v5_200209-201105.nc.html|application/opendap-html|OpenDAP ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|dodsC|esg_dataroot|obs4MIPs|observations|atmos|taNobs|mon|grid|NASA-JPL|AIRS|v20110608|taNobs_AIRS_L3_RetStd-v5_200209-201105.nc.html|application|opendap-html|OpenDAP)
 
   * gsiftp://esg.anl.gov:2811//Hiram/atmos/av/annual_1year/atmos.1980.ann.nc|application/gridftp|GridFTP 
 
@@ -511,8 +511,8 @@ download of files.
 
 Example:
 
-  * Download all observational files with variable _ hus _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/wget/?variable=hus&project=obs4MIPs&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget|.md)
+  * Download all observational files with variable _ hus _ : [ http://esg-datanode.jpl.nasa.gov/esg-search/wget/?variable=hus&project=obs4MIPs&distrib=false ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget|)
 
 For more information on the wget scrip see [ ESGF_wget
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_wget.md)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_wget)
 

@@ -1,28 +1,28 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 Contents
 
-  1. [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Upgrade MyProxy to latest 4.x version available ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  3. [ Setup and configure SimpleCA. ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  4. [ Generating a Host Certificate/Key ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  5. [ Configuring the basic MyProxy functionality ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  6. [ Configuring the Certificate Mapapp Callout piece with MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  7. [ Using Postgresql as the backend username/password DB with Myproxy ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  8. [ Configuring postgresql with our MyProxy installation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  9. [ Configuring the External Attribute Callout piece with MyProxy (ExtApp) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  10. [ Testing the MyProxy installation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  11. [ Testing the MyProxy Attribute Callout functionality ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  12. [ Programatically extracting the Extension data ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  13. [ Working with the ESG Test Database ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  14. [ Troubleshooting: PAM Debugging ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  15. [ Troubleshooting: Misc (deprecated item) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Upgrade MyProxy to latest 4.x version available ](https://github.com/ESGF/esgf.github.io/wiki/)
+  3. [ Setup and configure SimpleCA. ](https://github.com/ESGF/esgf.github.io/wiki/)
+  4. [ Generating a Host Certificate/Key ](https://github.com/ESGF/esgf.github.io/wiki/)
+  5. [ Configuring the basic MyProxy functionality ](https://github.com/ESGF/esgf.github.io/wiki/)
+  6. [ Configuring the Certificate Mapapp Callout piece with MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/)
+  7. [ Using Postgresql as the backend username/password DB with Myproxy ](https://github.com/ESGF/esgf.github.io/wiki/)
+  8. [ Configuring postgresql with our MyProxy installation ](https://github.com/ESGF/esgf.github.io/wiki/)
+  9. [ Configuring the External Attribute Callout piece with MyProxy (ExtApp) ](https://github.com/ESGF/esgf.github.io/wiki/)
+  10. [ Testing the MyProxy installation ](https://github.com/ESGF/esgf.github.io/wiki/)
+  11. [ Testing the MyProxy Attribute Callout functionality ](https://github.com/ESGF/esgf.github.io/wiki/)
+  12. [ Programatically extracting the Extension data ](https://github.com/ESGF/esgf.github.io/wiki/)
+  13. [ Working with the ESG Test Database ](https://github.com/ESGF/esgf.github.io/wiki/)
+  14. [ Troubleshooting: PAM Debugging ](https://github.com/ESGF/esgf.github.io/wiki/)
+  15. [ Troubleshooting: Misc (deprecated item) ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ##  MyProxy Installation and Configuration
 
 This document more or less documents my experience setting up [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) using an external
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) using an external
 application to perform attribute callouts on certificate issue to users. It's
 documented in a more or less narrative form that shows step by step how to
 recreate what I've done. Note that all steps along the way were performed as
@@ -37,10 +37,10 @@ Become the root Super User:
 Download the Globus toolkit binary installer (be sure to download the
 appropriate one for your platform. You can see which options are available at
 [ http://www-unix.globus.org/ftppub/gt4/4.2.0/installers/bin/ ](https://github
-.com/ESGF/esgf.github.io/wiki/|ftppub|gt4|4.2.0|installers|bin|.md) and the
+.com/ESGF/esgf.github.io/wiki/|ftppub|gt4|4.2.0|installers|bin|) and the
 source is available here: [ http://www-
 unix.globus.org/ftppub/gt4/4.2.0/installers/src/ ](https://github.com/ESGF/esg
-f.github.io/wiki/|ftppub|gt4|4.2.0|installers|src|.md) ):
+f.github.io/wiki/|ftppub|gt4|4.2.0|installers|src|) ):
 
     
     
@@ -57,7 +57,7 @@ Extract the installer and change into the newly created directory:
 Set your desired GLOBUS_LOCATION to the directory where Globus should be
 installed (which likely doesn't exist yet; for this example, it will be
 /usr/local/gt4.2.0) and then configure and build the required [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) and Simple CA pieces
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) and Simple CA pieces
 (only, rather than the entire Globus Toolkit):
 
     
@@ -83,26 +83,25 @@ that was installed has PAM support built in. To test this, run
 
 ** VERY IMPORTANT MYPROXY UPDATE ** : 
 
-The [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
-software included with gt4.2.0 is version 4.2. That was sufficient for the
-time of the writing of this document, but now it is crucial that you use the
-latest version available (or at least version 4.6, which this document will
-point you to). The reason is both for security reasons and for functionality
-that this page relies on it supporting. However, the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) 5.x code is NOT
+The [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) software
+included with gt4.2.0 is version 4.2. That was sufficient for the time of the
+writing of this document, but now it is crucial that you use the latest
+version available (or at least version 4.6, which this document will point you
+to). The reason is both for security reasons and for functionality that this
+page relies on it supporting. However, the [ MyProxy
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) 5.x code is NOT
 recommended at this time, as it's not compatible with 4.x clients.
 
 NOTE: There is likely a later version available by the time you try this, so
 please download the latest version possible to ensure that you have other
 security related changes. The official [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) releases can be
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) releases can be
 downloaded from [ here
-](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|download.html.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|download.html) .
 
-To upgrade to [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) version 4.6 (which
-is known to work with ESGF), simply execute the following before continuing on
-with these instructions as normal:
+To upgrade to [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
+version 4.6 (which is known to work with ESGF), simply execute the following
+before continuing on with these instructions as normal:
 
     
     
@@ -126,7 +125,7 @@ with these instructions as normal:
 
 More notes are available here:
 
-  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/simpleca-admin-installing.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|security|simpleca|admin|simpleca-admin-installing.html.md)
+  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/simpleca-admin-installing.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|security|simpleca|admin|simpleca-admin-installing.html)
     
     
     export GPT_LOCATION=$GLOBUS_LOCATION
@@ -237,8 +236,8 @@ section and move on to modifying the _ /etc/myproxy-server.config _ file.
 Transfer the certificate request to a machine where the CA that should sign
 the host certificate exists. In ESGF, you may need to send the request to [
 esgf-ca@lists.llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/esgf-
-ca@lists.llnl.gov.md) , where it can be signed by PCMDI7. NOTE: DO NOT send
-the generated key in e-mail along with the request!
+ca@lists.llnl.gov) , where it can be signed by PCMDI7. NOTE: DO NOT send the
+generated key in e-mail along with the request!
 
 If you are _ self-signing _ the certificate (which means that you are signing
 the host certificate request by your OWN local CA, use the command below):
@@ -272,9 +271,9 @@ Finally, move the generated certificate and key files to the final locations:
 
 More information about these tools can be found here:
 
-  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/user/grid-cert-request.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|user|grid-cert-request.html.md)
+  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/user/grid-cert-request.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|user|grid-cert-request.html)
 
-  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/grid-ca-sign.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|security|simpleca|admin|grid-ca-sign.html.md)
+  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/grid-ca-sign.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|security|simpleca|admin|grid-ca-sign.html)
 
 ##  Configuring the basic MyProxy functionality
 
@@ -307,21 +306,21 @@ that doesn't exist on your filesystem. However, it is important that you add
 this entry to the configuration file, though the file itself is explained
 later (in the section titled _ Configuring the External Attribute Callout
 piece with [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy.md)
-_ below). Write down the path used for this entry, as you will be creating
-this file a couple of steps later. Similarly, the _ certificate_mapapp _ entry
-is a file that is downloaded in the next step below. Be sure that the location
-in the configuration above matches the final location of the newly downloaded
+](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy) _
+below). Write down the path used for this entry, as you will be creating this
+file a couple of steps later. Similarly, the _ certificate_mapapp _ entry is a
+file that is downloaded in the next step below. Be sure that the location in
+the configuration above matches the final location of the newly downloaded
 file at that time.
 
 ##  Configuring the Certificate Mapapp Callout piece with MyProxy
 
 [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy.md)
-can call a script called the "myproxy-certificate-mapapp" that is generally
-used to map a username into a DN suitable for the issued credential
-certificate. For the case of ESG, the DN should contain the user's !OpenID,
-but we first need to retrieve that information from the ESG database. The _
+](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy) can
+call a script called the "myproxy-certificate-mapapp" that is generally used
+to map a username into a DN suitable for the issued credential certificate.
+For the case of ESG, the DN should contain the user's !OpenID, but we first
+need to retrieve that information from the ESG database. The _
 ESGOpenIDRetriever _ (download link below) is a java program that does just
 that, although it needs to be configured to access the ESG database in order
 to get the user's !OpenID. Edit /usr/local/gt4.2.0/share/myproxy/myproxy-
@@ -363,9 +362,9 @@ myproxy-server.config file above) by changing the contents to the following
 
 NOTE: You can download a copy of this file to avoid typing it out here:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/myproxy-certificate-mapapp ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|myproxy-certificate-mapapp.md)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/myproxy-certificate-mapapp ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|myproxy-certificate-mapapp)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|myproxy-certificate-mapapp.md) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|myproxy-certificate-mapapp) ) 
 
 This file now contains site specific information that will need to be modified
 for ** each ** Gateway. As you can see, the -g option in the JAVA_CMD line
@@ -378,13 +377,13 @@ Also required is the !ESGOpenIDRetriever Java class file. Here's a link to the
 Java Source file so that you can compile it and place it in the appropriate
 directory:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|ESGOpenIDRetriever.java.md)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|ESGOpenIDRetriever.java)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|ESGOpenIDRetriever.java.md) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|ESGOpenIDRetriever.java) ) 
 
 The following postgresql JDBC driver is required as well:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|postgresql-8.3-603.jdbc3.jar.md)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|postgresql-8.3-603.jdbc3.jar)
 
 Finally, make sure the Certificate Mapapp application script is executable!
 
@@ -397,7 +396,7 @@ Finally, make sure the Certificate Mapapp application script is executable!
 It must be noted that this section of the document is loosely based on the
 following document:
 
-  * [ http://www.mcs.anl.gov/~ranantha/esg/PKISSO.html#install ](https://github.com/ESGF/esgf.github.io/wiki/|~ranantha|esg|PKISSO.html.md)
+  * [ http://www.mcs.anl.gov/~ranantha/esg/PKISSO.html#install ](https://github.com/ESGF/esgf.github.io/wiki/|~ranantha|esg|PKISSO.html)
 
 Make sure that you have read the page above and have an idea of what we're
 doing here before reading below.
@@ -428,7 +427,7 @@ Finally, the /etc/pam.d/myproxy file needs to contain the following:
     auth      required    pam_pgsql.so
     account   required    pam_pgsql.so
 
-Now, the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
+Now, the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
 server should be configured to use the ESG database for authentication! When
 we're ready to test the installation below, if there are problems, be sure to
 read the PKISSO page mentioned above which has more details on how the
@@ -440,9 +439,9 @@ has already taken care of the proper configuration on the DB side).
 It should be noted that the following pages were used as a reference for
 getting this to work:
 
-  * [ http://security.ncsa.uiuc.edu/research/grid-howtos/maevizgroup.php ](https://github.com/ESGF/esgf.github.io/wiki/|research|grid-howtos|maevizgroup.php.md)
+  * [ http://security.ncsa.uiuc.edu/research/grid-howtos/maevizgroup.php ](https://github.com/ESGF/esgf.github.io/wiki/|research|grid-howtos|maevizgroup.php)
 
-  * [ http://linux.die.net/man/5/x509v3_config ](https://github.com/ESGF/esgf.github.io/wiki/|man|5|x509v3_config.md)
+  * [ http://linux.die.net/man/5/x509v3_config ](https://github.com/ESGF/esgf.github.io/wiki/|man|5|x509v3_config)
 
 Create a file located at $GLOBUS_LOCATION/bin/esg_attribute_callout_app with
 the following contents. Note for this example, that my GLOBUS_LOCATION is
@@ -488,25 +487,25 @@ updated to match your system.
 
 You can download this file (to avoid typing it) from here:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/esg_attribute_callout_app ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|esg_attribute_callout_app.md)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/esg_attribute_callout_app ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|esg_attribute_callout_app)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/esg_attribute_callout_app ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|esg_attribute_callout_app.md) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/esg_attribute_callout_app ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|esg_attribute_callout_app) ) 
 
 Also required is the ESGGroupRetriever Java class file. Here's a link to the
 Java Source file so that you can compile it and place it in the appropriate
 directory:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|ESGOpenIDRetriever.java.md)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|ESGOpenIDRetriever.java)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGGroupRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|ESGGroupRetriever.java.md) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGGroupRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|ESGGroupRetriever.java) ) 
 
 The following postgresql JDBC driver is required as well:
 
-  * [ http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|postgresql-8.3-603.jdbc3.jar.md)
+  * [ http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|postgresql-8.3-603.jdbc3.jar)
 
 To hook this script up to [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) , we add the
-following line to /etc/myproxy-server.config:
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) , we add the following
+line to /etc/myproxy-server.config:
 
     
     
@@ -522,14 +521,14 @@ Configure your local environment:
     
     . $GLOBUS_LOCATION/etc/globus-user-env.sh
 
-Run [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server
-in debug mode:
+Run [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server in
+debug mode:
 
     
     
     $GLOBUS_LOCATION/sbin/myproxy-server -d
 
-Run the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
+Run the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
 Client:
 
     
@@ -544,11 +543,11 @@ If everything is configured properly, you should see something like this:
     A credential has been received for user root in /tmp/x509up_u0.
 
 _ ** NOTE: If the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is on a
-machine with an already populated /etc/grid-security/ directory and you wish
-not to overwrite the certificates in there, you can use the following
-environment variables to make sure that the MyProxy server uses the proper
-certs that we've generated ** _ :
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is on a machine
+with an already populated /etc/grid-security/ directory and you wish not to
+overwrite the certificates in there, you can use the following environment
+variables to make sure that the MyProxy server uses the proper certs that
+we've generated ** _ :
 
     
     
@@ -557,7 +556,7 @@ certs that we've generated ** _ :
 
 More information can be found here:
 
-  * [ http://grid.ncsa.uiuc.edu/myproxy/nonhostcert.html ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|nonhostcert.html.md)
+  * [ http://grid.ncsa.uiuc.edu/myproxy/nonhostcert.html ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|nonhostcert.html)
 
 ##  Testing the MyProxy Attribute Callout functionality
 
@@ -634,7 +633,7 @@ following:
 I have written a sample C program to extract the extension data from a
 certificate. To download/view this sample, use the following link:
 
-  * [ http://www.mcs.anl.gov/~neillm/esg/certificate_extension_extract.c ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|certificate_extension_extract.c.md)
+  * [ http://www.mcs.anl.gov/~neillm/esg/certificate_extension_extract.c ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|certificate_extension_extract.c)
 
 ##  Working with the ESG Test Database
 
@@ -656,7 +655,7 @@ The Psql command used for testing/debugging is as follows:
 ##  Troubleshooting: PAM Debugging
 
 If there are problems getting the auth to work through the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server, it may be
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server, it may be
 useful to make sure PAM is doing the right thing. To enable PAM debugging,
 make sure that your /etc/pam.d/myproxy file contains these lines instead:
 
@@ -682,9 +681,9 @@ Then restart syslog by doing this:
     /etc/init.d/syslog restart
 
 After restarting the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server, you should
-now see PAM debugging output now in the /PAM/DEBUG/LOGFILE file that you've
-chosen above.
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server, you should now
+see PAM debugging output now in the /PAM/DEBUG/LOGFILE file that you've chosen
+above.
 
 NOTE: Some installs require the word "debug" instead of the "0xffffffff"
 parameter above. If the above doesn't work, please try using "debug" instead.

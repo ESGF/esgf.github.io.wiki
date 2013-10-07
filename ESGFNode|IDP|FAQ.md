@@ -1,34 +1,34 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md)
+  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ)
   * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
 
 Contents
 
-  1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ May I install it in a machine without host and domain name? (or localhost.localdomain?) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ I've used a different password for postgres and dbsuper ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  2. [ Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ The esg-node manager doesn't appear to be running ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  3. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ Where can I get more MyProxy help? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ Where is the Myproxy-server start script located? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ How can I debug the Myproxy-server ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ Myproxy-server does not appear to be running ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ Can I create a valid certificate for MyProxy manually ? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    6. [ The MyProxy certificate has expired! What do I do now? ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    7. [ MyProxy is running but cannot connect from node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    8. [ MyProxy fails while retrieving the certificate from the node ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    9. [ MyProxy ends on node with a Failed writing buffer to BIO Error ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    10. [ MyProxy fails with a "PAM authentication failed for <user>: Module is unknown" ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    11. [ MyProxy is issuing a certificate without any username ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  4. [ Publishing ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ I have a valid certificate but when trying to publish I get an SSL: Error... ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    2. [ While trying to publish I get an httplib.BadStatusLine Error ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    3. [ While trying to publish I get an exception FOO (and something referring strings) ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    4. [ While trying to publish the connection hangs after settinhg allowUnsafeLegacyRenegotiation ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    5. [ While trying to publish I get an 403 ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-  5. [ Other Operating Systems ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-    1. [ SuSE Enterprise Linux ](https://github.com/ESGF/esgf.github.io/wiki/.md)
-      1. [ Postgres doesn't start from the install script ](https://github.com/ESGF/esgf.github.io/wiki/.md)
+  1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ May I install it in a machine without host and domain name? (or localhost.localdomain?) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ I've used a different password for postgres and dbsuper ](https://github.com/ESGF/esgf.github.io/wiki/)
+  2. [ Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ The esg-node manager doesn't appear to be running ](https://github.com/ESGF/esgf.github.io/wiki/)
+  3. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ Where can I get more MyProxy help? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ Where is the Myproxy-server start script located? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ How can I debug the Myproxy-server ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ Myproxy-server does not appear to be running ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ Can I create a valid certificate for MyProxy manually ? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    6. [ The MyProxy certificate has expired! What do I do now? ](https://github.com/ESGF/esgf.github.io/wiki/)
+    7. [ MyProxy is running but cannot connect from node ](https://github.com/ESGF/esgf.github.io/wiki/)
+    8. [ MyProxy fails while retrieving the certificate from the node ](https://github.com/ESGF/esgf.github.io/wiki/)
+    9. [ MyProxy ends on node with a Failed writing buffer to BIO Error ](https://github.com/ESGF/esgf.github.io/wiki/)
+    10. [ MyProxy fails with a "PAM authentication failed for <user>: Module is unknown" ](https://github.com/ESGF/esgf.github.io/wiki/)
+    11. [ MyProxy is issuing a certificate without any username ](https://github.com/ESGF/esgf.github.io/wiki/)
+  4. [ Publishing ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ I have a valid certificate but when trying to publish I get an SSL: Error... ](https://github.com/ESGF/esgf.github.io/wiki/)
+    2. [ While trying to publish I get an httplib.BadStatusLine Error ](https://github.com/ESGF/esgf.github.io/wiki/)
+    3. [ While trying to publish I get an exception FOO (and something referring strings) ](https://github.com/ESGF/esgf.github.io/wiki/)
+    4. [ While trying to publish the connection hangs after settinhg allowUnsafeLegacyRenegotiation ](https://github.com/ESGF/esgf.github.io/wiki/)
+    5. [ While trying to publish I get an 403 ](https://github.com/ESGF/esgf.github.io/wiki/)
+  5. [ Other Operating Systems ](https://github.com/ESGF/esgf.github.io/wiki/)
+    1. [ SuSE Enterprise Linux ](https://github.com/ESGF/esgf.github.io/wiki/)
+      1. [ Postgres doesn't start from the install script ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 #  General
 
@@ -70,9 +70,9 @@ But for the time being, better use the same password for both of them.
 ##  The esg-node manager doesn't appear to be running
 
 If you can't visit the page [ http://localhost/esgf-node-manager/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|.md) then
-check that everything under ` /usr/local/tomcat ` is owned by user `
-tomcat.tomcat ` . Try the following:
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|) then check
+that everything under ` /usr/local/tomcat ` is owned by user ` tomcat.tomcat `
+. Try the following:
 
     
     
@@ -91,7 +91,7 @@ tomcat.tomcat ` . Try the following:
 Be sure to also check out this section if your answer is not resolved here:
 
 [ General FAQ MyProxy section
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ.md) (client-side)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) (client-side)
 
 ##  Where is the Myproxy-server start script located?
 
@@ -184,7 +184,7 @@ which will create the following files:
         -r-------- 1 root root   887 Oct  8 06:55 hostkey.pem
     -rw-r--r-- 1 root root  1380 Oct  8 06:55 hostcert_request.pem
 
-  4. Send the file ` hostcert_request.pem ` to [ esgf-ca group ](https://github.com/ESGF/esgf.github.io/wiki/esgf-ca@lists.llnl.gov.md) for signing. 
+  4. Send the file ` hostcert_request.pem ` to [ esgf-ca group ](https://github.com/ESGF/esgf.github.io/wiki/esgf-ca@lists.llnl.gov) for signing. 
 
   5. Install the signed file as /etc/grid-security/hostcert.pem 
   6. esg-node restart 
@@ -198,7 +198,7 @@ Make sure your firewall has the port open. From the node try:
     telnet <your.gateway.host.domain>  7512
 
 _ Note: Change 7512 to the appropriate [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) port if you are not
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) port if you are not
 using the default one. _
 
 An ` Unable&#160;to&#160;connect ` will signal a problem at the gateway.
@@ -260,7 +260,7 @@ This should be changed in future releases.
 unknown"
 
 This error indicates that the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server is unable to
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is unable to
 find/use the pam_pgsql modules on your system.
 
 ** Step 1 ** : Most probably the postgres library is missing (e.g. ` libpq.so* ` ). First check that the libpq.so.* files exist in /lib (or sometimes /lib64 on your system). If they do not, be sure to copy them over. For example, using the install scripts, they may be located in /usr/local/pgsql/lib/, so you can run the following to make sure that they are usable by the system: 
@@ -289,7 +289,7 @@ not found.
 ##  MyProxy is issuing a certificate without any username
 
 If the certificate from [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) has a subject like
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) has a subject like
 (notice the ** null ** ):
 
     
@@ -323,7 +323,7 @@ JAVA_CMD there is properly filled with all required information.
 
 Both files might change so check the scripts in ` /etc/myproxy-server.config `
 . This is the file that configures which scripts are run in order to create
-the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md)
+the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
 certificates.
 
 It is advisable to change ` java ` to ` $JAVA_HOME/bin/java ` to avoid
@@ -337,9 +337,8 @@ problems if the path is not correctly set.
 Error...
 
 The certificates created by the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy.md) server are signed
-with a master certificate. This certificate needs to be added to the
-truststore.
+](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server are signed with
+a master certificate. This certificate needs to be added to the truststore.
 
 Make sure the CA signing the gateway certificate is in the tomcat truststore.
 This won't be the case if you use the simpleCA.
@@ -413,8 +412,8 @@ NOTE: This is similar but DIFFERENT than using the --register flag, which
 imports keys only available via the remote host's tomcat truststore. Take a
 look at the esg-node --help output to see the other key management flags that
 are available and see the [ installer's site
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|.md) for
-more information on the esg-node script.
+](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) for more
+information on the esg-node script.
 
 You have to restart the server if you change any truststore, they are loaded
 only once at startup.
@@ -486,7 +485,7 @@ First check if your proxy certificate is properly created:
 
 If you see some _ null _ values that's probably it, please refer to the entry
 " [ MyProxy is issuing a certificate without any username
-](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ.md) "
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ) "
 
 * * *
 

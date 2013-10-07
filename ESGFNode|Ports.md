@@ -145,5 +145,5 @@ download the required libraries.
 
 ###  Some notes
 
-  * ** BDM ** ( ** B ** ulk ** D ** ata ** M ** over): It is used for moving data from one node to other ( [ Use cases ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|Bulk+Data+Movement.md) , [ Security Architecture ](https://github.com/ESGF/esgf.github.io/wiki/|internal|security-documents-meetings-action-items|bdm.md) ) 
+  * ** BDM ** ( ** B ** ulk ** D ** ata ** M ** over): It is used for moving data from one node to other ( [ Use cases ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|Bulk+Data+Movement) , [ Security Architecture ](https://github.com/ESGF/esgf.github.io/wiki/|internal|security-documents-meetings-action-items|bdm) ) 
 

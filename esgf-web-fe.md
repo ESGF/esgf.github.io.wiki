@@ -4,10 +4,10 @@
 The ESGF Web front end (ESGF-WEB-FE)
 
 Note: Users may reference the [ user guide
-](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide) .
 
 Note: Developers may reference the [ developer guide
-](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide.md) .
+](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide) .
 
 ###  Current ESGF WEB-FE Architecture
 
@@ -16,5 +16,5 @@ based on the Model-View-Controller (MVC) design.
 
 ###  ESGF WEB-FE Services
 
-[ services ](https://github.com/ESGF/esgf.github.io/wiki/fe-services.md) .
+[ services ](https://github.com/ESGF/esgf.github.io/wiki/fe-services) .
 
