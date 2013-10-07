@@ -1,28 +1,3 @@
-
-Contents
-
-  1. [ CMIP5 Help Desk FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ User Account and Authentication Issues ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1.       1. [ What can I do if my account Creation did not complete? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ What can a user do if they forget their password? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ I can't login to the pcmdi3.llnl.gov ESG web server because it keeps asking to select a certificate to use for identification, do I need to re-register? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ MyProxy authentication failed. Why? ](https://github.com/ESGF/esgf.github.io/wiki/)
-  3. [ Data Access Issues ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1.       1. [ I retrieved inmcm4 piControl data (tas, rlut, rsut). The data files appear truncated - only a small fraction of the estimated size (this was not a network outage as I tried retrieving them twice, and got identical file sizes both times) ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ I am having trouble downloading CNRM-CM5 data ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ I registered at the PCMDI and was able to download several files. Recently I noticed that the list of available data is different depending on which EG server I browse ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ I am frustrated trying to find data sets that had previously been visible... ](https://github.com/ESGF/esgf.github.io/wiki/)
-  4. [ Internal server error ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1.       1. [ Error access BADC CMIP5 data with Firefox 3.6 ... ](https://github.com/ESGF/esgf.github.io/wiki/)
-  5. [ Data Quality Issues ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1.       1. [ INMCM4 hus issue... ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ The grid area of CNRMCM5 (areacella_fx_CNRM-CM5_historical_r0i0p0.nc) seemed wrong ](https://github.com/ESGF/esgf.github.io/wiki/)
-  6. [ Help understanding the data ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1.       1. [ Do all CMIP5 models use the same calendar? ](https://github.com/ESGF/esgf.github.io/wiki/)
-
-See also [ a full list of CMIP5 FAQs and Guides
-](https://github.com/ESGF/esgf.github.io/wiki/CMIP5_FAQs)
-
 #  CMIP5 Help Desk FAQ
 
 This FAQ contains some recent questions and answers that were presented to the

@@ -55,14 +55,14 @@ Get the client running by clicking the "MyProxyLogon" link on the web front
 end in the "Quick Links" section on the right of the page.
 
 ![The MyProxyLogon WebStart link on the Web Front
-End](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+End](http://esgf.org/media/images/wiki/quicklink2.png)
 
 After the WebStart link has triggered the download of the jar and you have
 accepted any security warning to trust the application and run it, you will
 see a login screen like this:
 
 ![The MyProxyLogon Java Client
-UI](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+UI](http://esgf.org/media/images/wiki/myproxy2.png)
 
 N.B. All of the details about your OpenID can be found on [ the DKRZ help page
 ](https://github.com/ESGF/esgf.github.io/wiki/|help|download-help.htm) . In
@@ -109,7 +109,7 @@ attempt to download a data file and then the browser got redirected to a page
 where I could join the group.
 
 ![The group registration
-page.](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+page.](http://esgf.org/media/images/wiki/GroupRegistrationRequest.png)
 
 ###  Some working examples
 
@@ -258,6 +258,6 @@ make OPeNDAP calls and receive responses from the server. Don't worry, once
 you have things working you can set the CURL.VERBOSE flag to 0 and get rid of
 all the noise in your client session.
 
-  * ![A plot of ZG](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+  * ![A plot of ZG](http://esgf.org/media/images/wiki/plotZG.png)
 
 ESGF_Wiki: ClientAccessToESGFOPeNDAPServers (last edited 2012-05-03 22:23:56

@@ -1,16 +1,7 @@
-
-Contents
-
-  1. [ Using the Bundler to Publish Data ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Downloading the Bundler ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Configuring the Bundler ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Running the Bundler to Publish your Data ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Troubleshooting ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Using the Bundler to Publish Data
 
-The client side tool used to enable _ Ad-Hoc Publication _ is called the **
-Bundler ** . This document covers how to download the required software,
+The client side tool used to enable *Ad-Hoc Publication* is called the **Bundler**. 
+This document covers how to download the required software,
 configure it, and run it. It also contains a section on troubleshooting should
 you run into any errors.
 

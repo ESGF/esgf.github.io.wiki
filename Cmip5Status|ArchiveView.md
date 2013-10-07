@@ -16,43 +16,20 @@ see: [ http://cmip-pcmdi.llnl.gov/cmip5/availability.html
 
 #  CMIP5 Archive Status
 
-** Last Update ** : _ Tuesday, 07. August 2012 11:50AM _ (UTC) 
+** Last Update ** : *Tuesday, 07. August 2012 11:50AM* (UTC) 
 
 ##  CMIP5 Federated Archive
 
   * ** Summary **
 
-_ Modeling centers _
-
-32
-
-_ Models _
-
-64
-
-_ Experiments _
-
-108
-
-_ Data nodes _
-
-22
-
-_ Gateways _
-
-5
-
-_ Datasets _
-
-54274
-
-_ Size _
-
-1,482.75 TB
-
-_ Files _
-
-3,222,967
+*Modeling centers* | 32
+*Models* | 64
+*Experiments* | 108
+*Data nodes* | 22
+*Gateways* | 5
+*Datasets* | 54274
+*Size* | 1,482.75 TB
+*Files* | 3,222,967
 
 _ Latest version only; no replicas. _
 

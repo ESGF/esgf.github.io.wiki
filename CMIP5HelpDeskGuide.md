@@ -1,31 +1,3 @@
-
-#  CMIP5 Help Desk Guide
-
-Contents
-
-  1. [ CMIP5 Help Desk Guide ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Terminology ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Anatomy of a Query ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Standard Fields ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Query Information ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Assignees and Notifications ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ Contact Information ](https://github.com/ESGF/esgf.github.io/wiki/)
-      5. [ Description ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Initial Response after manual forwarding ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Procedure ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Responding by Email ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Triage ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ 1\. Determine the Gateway where the problem occurred ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ 2\. Determine the User's OpenID and/or Home Gateway ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ 3\. Deduce Problem Type ](https://github.com/ESGF/esgf.github.io/wiki/)
-
-The help desk email address is [ cmip5-helpdesk@stfc.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk) . The
-web application url is [ https://footprints.badc.rl.ac.uk
-](https://github.com/ESGF/esgf.github.io/wiki/) . Answers to popular questions
-are being documented in [ CMIP5HelpDeskFAQ
-](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskFAQ) .
-
 The help-desk system provides a email and
 
   * It is a "footprints" system, which is a commercial issue tracking package used through a web interface. 
@@ -37,27 +9,21 @@ The help-desk system provides a email and
 
 Agent
 
-    
-
   * A person with a login to the footprints system who can categorise queries and respond to them. 
+
 Query
 
-    
-
   * A request for help from a contact. 
+
 Customer
 
-    
-
   * The user who has the query. This may be different from the submitter if the query was forwarded by an agent. 
+
 Contact
 
-    
-
   * Another name for the customer. 
-Status
 
-    
+Status
 
   * Each query has a status which controls who gets emailed when query is updated. 
 

@@ -1,5 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
 #  Installing the Gateway
 
   * [ Installation procedure (1.2) ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|Gateway+Installation+Instructions+\(version+1.2\)) : General info on how to install the gateway. 
