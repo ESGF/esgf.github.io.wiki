@@ -10,7 +10,7 @@ wiki login name to someone within the [ AdminGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
 rights (essentially adding you to the appropriate group).
 
-![ESGF small logo](http://esgf.org/media/images/wiki/ESGF_Index?action=AttachFile&do=get&target=doe_logo_transparent.png)
+![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
 
 Also, visit the [ ESGF.org ](https://github.com/ESGF/esgf.github.io/wiki/esgfLogo.png)
 web site.
