@@ -2,8 +2,6 @@ Welcome to the esgf.github.io wiki!
 
 The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
 
-ESGF.org Wiki Page
-
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. In order to contribute to this
 body of information you must first [ create an account
