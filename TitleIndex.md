@@ -1,4 +1,3 @@
-
 This is an index of all pages in this Wiki.
 
 See also:
@@ -8,26 +7,6 @@ See also:
   * [ FindPage ](https://github.com/ESGF/esgf.github.io/wiki/FindPage) \-- find content or explore the wiki 
 
 * * *
-
-[ 0 ](https://github.com/ESGF/esgf.github.io/wiki/) | [ A
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ B
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ C
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ D
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ E
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ F
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ G
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ J
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ L
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ M
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ O
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ P
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ R
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ S
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ T
-](https://github.com/ESGF/esgf.github.io/wiki/) | [ U
-](https://github.com/ESGF/esgf.github.io/wiki/)  
-[ Include system pages
-](https://github.com/ESGF/esgf.github.io/wiki/TitleIndex)
 
 ##  0
 
