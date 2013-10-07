@@ -1,4 +1,3 @@
-
 This is an index of all pages in this Wiki.
 
 See also:
@@ -9,25 +8,8 @@ See also:
 
 * * *
 
-[ 0 ](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ A
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ B
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ C
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ D
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ E
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ F
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ G
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ J
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ L
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ M
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ O
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ P
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ R
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ S
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ T
-](https://github.com/ESGF/esgf.github.io/wiki/.md) | [ U
-](https://github.com/ESGF/esgf.github.io/wiki/.md)  
-[ Include system pages
-](https://github.com/ESGF/esgf.github.io/wiki/TitleIndex.md)
+
+[Title Index](https://github.com/ESGF/esgf.github.io/wiki/TitleIndex.md)
 
 ##  0
 
