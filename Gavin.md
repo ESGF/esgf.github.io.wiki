@@ -3,9 +3,9 @@
 
 Email: ` <gavin&#160;AT&#160;SPAMFREE&#160;llnl&#160;DOT&#160;gov> `
 
-[ ESGF.org ](https://github.com/ESGF/esgf.github.io/wiki/|) contributor & [
-committee ](https://github.com/ESGF/esgf.github.io/wiki/|committee.html) [
-member ](https://github.com/ESGF/esgf.github.io/wiki/CommitteeGroup)
+[ ESGF.org ](http://esgf.org/) contributor & [ committee
+](http://esgf.org/committee.html) [ member
+](https://github.com/ESGF/esgf.github.io/wiki/CommitteeGroup)
 
 * * *
 

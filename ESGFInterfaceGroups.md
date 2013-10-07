@@ -163,9 +163,8 @@ common interface to faceted search.
 
 This interface could be based on SOLr's capabilities but shouldn't rely on
 SOLr-specific formats and protocols in the long term. Another source could be
-opensearch ( [ http://www.opensearch.org
-](https://github.com/ESGF/esgf.github.io/wiki/) ) which has an extensible
-mechanism for search parameters.
+opensearch ( [ http://www.opensearch.org ](http://www.opensearch.org) ) which
+has an extensible mechanism for search parameters.
 
 We also need to standardise how searchable information is federated and how
 search results for the same data from different sources will be represented

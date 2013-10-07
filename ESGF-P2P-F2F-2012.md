@@ -3,26 +3,25 @@
 
 ** DATES: ** Tuesday November 27th - Thursday November 29th (3 Days) 
 
-** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](https://github.com/ESGF/esgf.github.io/wiki/|maps)
+** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](http://maps.google.com/maps?q=7000+East+Avenue,+Livermore,+CA&hl=en&ll=37.686232,-121.71195&spn=0.07115,0.048022&sll=37.0625,-95.677068&sspn=124.685896,98.349609&vpsrc=6&hnear=7000+East+Ave,+Livermore,+California+94550&t=m&z=15)
 
 ** Goal: ** Review current status of ESGF software, plan future development, discuss infrastructure and collaboration 
 
 The dress code is casual, check the [ weather
-](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550)
+](http://www.weather.com/weather/5-day/94550)
 
 * * *
 
 ##  Visitor Forms
 
-All guests must fill out and return the [ Visitor Form
-](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
-forms|Group_Visitor_Data_Form.pdf)
+All guests must fill out and return the [ Visitor Form ](http://esgf.org
+/visitor-forms/Group_Visitor_Data_Form.pdf)
 
 For non US Citizen, you must complete additional forms. To receive the forms,
 please e-mail: [ esgf-f2f@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
-National Visitor Form ](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
-forms|IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
+National Visitor Form ](http://esgf.org/visitor-
+forms/IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
 
 Please contact the e-mail list: [ esgf-f2f@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [
@@ -54,7 +53,7 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 
       * [ EZPub ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Mike Ganzberger.) 
 
-        * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](https://github.com/ESGF/esgf.github.io/wiki/|p|scigest|downloads|list) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( [ tbarron@ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/tbarron@ornl.gov) ). 
+        * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](http://code.google.com/p/scigest/downloads/list) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( [ tbarron@ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/tbarron@ornl.gov) ). 
 
       * Web Portal UI update and future directions (John Harney) 
     * ** 10:45-11:00: Break **
@@ -110,7 +109,7 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 
       * [ Support for observations ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Misha) 
 
-      * [ NASA observational data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) [ sandy.mov ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|f2f_2012|sandy.mov) (Jerry) 
+      * [ NASA observational data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) [ sandy.mov ](http://esgf.org/presentations/f2f_2012/sandy.mov) (Jerry) 
 
     * ** 10:30-10:45: Break **
 
@@ -136,9 +135,9 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 
       * Guiding principles (Occam's Razor) 
       * Project strutcture and layout 
-      * Developer Tools ( [ skeleton outline ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html) ) 
+      * Developer Tools ( [ skeleton outline ](http://esgf.org/developer.html) ) 
 
-      * [ GitHub ](https://github.com/ESGF/esgf.github.io/wiki/|ESGF)
+      * [ GitHub ](http://github.com/ESGF)
 
       * Ticket system 
       * User support 
@@ -160,7 +159,7 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
       * UV-CDAT (Charles) 
       * Dashboard and Desktop (Sandro) 
       * ESGF Shell (Gavin) 
-    * [open invite to evening dinner @ 6:30pm [ Tera Mia ](https://github.com/ESGF/esgf.github.io/wiki/|) ] 
+    * [open invite to evening dinner @ 6:30pm [ Tera Mia ](http://www.terramialivermore.com/) ] 
 
   * ** Day 3: Thursday, November 29th, AM **
 
@@ -186,19 +185,19 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
 ** Software Requisites **
 
   * Required 
-    * [ GIT ](https://github.com/ESGF/esgf.github.io/wiki/|)
+    * [ GIT ](http://git-scm.com/)
 
-    * [ JAVA ](https://github.com/ESGF/esgf.github.io/wiki/|technetwork|java|javase|downloads|index.html)
+    * [ JAVA ](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
     * GCC (Ex: i686-apple-darwin10-gcc-4.2.1 (GCC) 4.2.1) 
-    * [ ANT ](https://github.com/ESGF/esgf.github.io/wiki/|)
+    * [ ANT ](http://ant.apache.org/)
 
     * [ VMWare ](https://github.com/ESGF/esgf.github.io/wiki/|web|vmware|downloads) (for macs - Fusion) - not the "player" with clean CentOS/RH 5 or 6 installed (bridged network configuration) 
 
   * Good to have 
-    * [ GPG ](https://github.com/ESGF/esgf.github.io/wiki/|)
+    * [ GPG ](http://www.gnupg.org/)
 
-    * [ Amazon EC2 account ](https://github.com/ESGF/esgf.github.io/wiki/|ec2|)
+    * [ Amazon EC2 account ](http://aws.amazon.com/ec2/)
 
 For installation be sure your VM has the [ requisite software
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ)
@@ -216,20 +215,20 @@ See you at next year's ESGF P2P F2F ** 2013! **
 
 ##  Resources
 
-  * [ Notes ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|f2f_2012|ESGF_F2F_WORKSHOP_NOTES.pdf)
+  * [ Notes ](http://esgf.org/presentations/f2f_2012/ESGF_F2F_WORKSHOP_NOTES.pdf)
 
 (please look over the website and these resources in preparation for this
 meeting)
 
   * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) . 
 
-  * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/)
+  * [ Main ESGF P2P page ](http://esgf.org)
 
-  * [ Developer's page ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html)
+  * [ Developer's page ](http://esgf.org/developer.html)
 
-  * [ Projects ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html)
+  * [ Projects ](http://esgf.org/projects.html)
 
-  * A great [ book on GIT ](https://github.com/ESGF/esgf.github.io/wiki/|book|)
+  * A great [ book on GIT ](http://progit.org/book/)
 
 ##  Contacts
 

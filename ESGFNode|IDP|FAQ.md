@@ -70,9 +70,8 @@ But for the time being, better use the same password for both of them.
 ##  The esg-node manager doesn't appear to be running
 
 If you can't visit the page [ http://localhost/esgf-node-manager/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|) then check
-that everything under ` /usr/local/tomcat ` is owned by user ` tomcat.tomcat `
-. Try the following:
+](http://localhost/esgf-node-manager/) then check that everything under `
+/usr/local/tomcat ` is owned by user ` tomcat.tomcat ` . Try the following:
 
     
     
@@ -411,9 +410,8 @@ rebuilding of the truststore.
 NOTE: This is similar but DIFFERENT than using the --register flag, which
 imports keys only available via the remote host's tomcat truststore. Take a
 look at the esg-node --help output to see the other key management flags that
-are available and see the [ installer's site
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) for more
-information on the esg-node script.
+are available and see the [ installer's site ](http://esgf.org/esgf-installer-
+site/) for more information on the esg-node script.
 
 You have to restart the server if you change any truststore, they are loaded
 only once at startup.

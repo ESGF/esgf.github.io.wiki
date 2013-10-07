@@ -82,7 +82,7 @@ Nodes.
 
   * Check all system prerequisites 
   * Obtain the ESGF installer script (esg-node) 
-    * Get the [ bootstrap ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer|esg-bootstrap) script. 
+    * Get the [ bootstrap ](http://rainbow.llnl.gov/dist/esgf-installer/esg-bootstrap) script. 
 
     * cd /usr/local/bin; esg-bootstrap 
   * For upgrades, gather information about postgres users, specifically: 
@@ -95,9 +95,9 @@ Nodes.
 
 ###  Related Links
 
-  * ESGF [ Administrator Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Admin_Guide)
+  * ESGF [ Administrator Guide ](http://esgf.org/wiki/ESGF_Admin_Guide)
 
-  * ESGF [ Transition Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition)
+  * ESGF [ Transition Guide ](http://esgf.org/wiki/ESGF_Transition)
 
 ###  Installation
 
@@ -322,18 +322,16 @@ export JAVA_OPTS="-Xmx15G -Xms10G -XX:MaxPermSize=512m"
 
 In a browser, check the following locations
 
-  * [ http://HOSTNAME/esgf-node-manager/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|)
+  * [ http://HOSTNAME/esgf-node-manager/ ](http://HOSTNAME/esgf-node-manager/)
 
 Node manager. You should see a nifty diagram.
 
-[ http://HOSTNAME/esgf-node-manager/registration.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-
-manager|registration.xml)
+[ http://HOSTNAME/esgf-node-manager/registration.xml ](http://HOSTNAME/esgf-
+node-manager/registration.xml)
 
 XML Registry, showing the peer nodes and service endpoints.
 
-[ http://HOSTNAME/thredds/catalog.html
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|catalog.html)
+[ http://HOSTNAME/thredds/catalog.html ](http://HOSTNAME/thredds/catalog.html)
 
 THREDDS catalog.
 
@@ -472,8 +470,7 @@ following...
     %> cd /etc/init.d
     %> chkconfig --add esg-node
 
-[ installer page ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-installer-site|)
+[ installer page ](http://esgf.org/esgf-installer-site/)
 
 * * *
 

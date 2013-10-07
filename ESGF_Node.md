@@ -46,43 +46,43 @@ Contents
 
 ###  Sub Projects
 
-  * [ (projects page) ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html)
+  * [ (projects page) ](http://esgf.org/projects.html)
 
-  * [ Installer ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallationProcedure) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|)
+  * [ Installer ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallationProcedure) [ (site) ](http://esgf.org/esgf-installer-site/)
 
-  * [ Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/NodeManager) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager-site|)
+  * [ Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/NodeManager) [ (site) ](http://esgf.org/esgf-node-manager-site/)
 
-  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-publisher-site)
+  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher) [ (site) ](http://esgf.org/esg-publisher-site)
 
-  * [ IdP ](https://github.com/ESGF/esgf.github.io/wiki/IdP) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp-site|)
+  * [ IdP ](https://github.com/ESGF/esgf.github.io/wiki/IdP) [ (site) ](http://esgf.org/esgf-idp-site/)
 
-  * [ ORP ](https://github.com/ESGF/esgf.github.io/wiki/ORP) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-orp-site|)
+  * [ ORP ](https://github.com/ESGF/esgf.github.io/wiki/ORP) [ (site) ](http://esgf.org/esg-orp-site/)
 
-  * [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security-site|)
+  * [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security) [ (site) ](http://esgf.org/esgf-security-site/)
 
-  * [ Search ](https://github.com/ESGF/esgf.github.io/wiki/Search) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search-site|)
+  * [ Search ](https://github.com/ESGF/esgf.github.io/wiki/Search) [ (site) ](http://esgf.org/esg-search-site/)
 
-  * [ Script Gen ](https://github.com/ESGF/esgf.github.io/wiki/Script%20Gen) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esg-script-gen-site|)
+  * [ Script Gen ](https://github.com/ESGF/esgf.github.io/wiki/Script%20Gen) [ (site) ](http://esgf.org/esg-script-gen-site/)
 
-  * [ DRSLib ](https://github.com/ESGF/esgf.github.io/wiki/DRSLib) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|)
+  * [ DRSLib ](https://github.com/ESGF/esgf.github.io/wiki/DRSLib) [ (site) ](http://esgf.org/esgf-drslib-site/)
 
-  * [ Stager ](https://github.com/ESGF/esgf.github.io/wiki/Stager) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-stager-site|)
+  * [ Stager ](https://github.com/ESGF/esgf.github.io/wiki/Stager) [ (site) ](http://esgf.org/esgf-stager-site/)
 
-  * [ Web-Fe ](https://github.com/ESGF/esgf.github.io/wiki/FEDesign) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe-site|)
+  * [ Web-Fe ](https://github.com/ESGF/esgf.github.io/wiki/FEDesign) [ (site) ](http://esgf.org/esgf-web-fe-site/)
 
-  * [ Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/Dashboard) [ (site) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-dash-g-site|)
+  * [ Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/Dashboard) [ (site) ](http://esgf.org/esgf-dash-g-site/)
 
 ###  Links
 
-  * [ ESGF Node ](https://github.com/ESGF/esgf.github.io/wiki/|node.html)
+  * [ ESGF Node ](http://esgf.org/node.html)
 
-  * [ ESGF Node certificates ](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs|)
+  * [ ESGF Node certificates ](http://esgf.org/esg-certs/)
 
-  * [ ESGF Node Bugzilla - bug tracking ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|)
+  * [ ESGF Node Bugzilla - bug tracking ](http://esgf.org/bugzilla/)
 
-  * [ ESGF GridFTP Installations ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_GridFTP_Data)
+  * [ ESGF GridFTP Installations ](http://esgf.org/wiki/ESGF_GridFTP_Data)
 
-  * [ Cmip5 publisher controlled vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|cmip5_controlled_vocab.txt|view)
+  * [ Cmip5 publisher controlled vocabulary ](http://esg-pcmdi.llnl.gov/internal/esg-data-node-documentation/cmip5_controlled_vocab.txt/view)
 
   * [ Bulk Data Mover (BDM) ](https://github.com/ESGF/esgf.github.io/wiki/|bdm|)
 
@@ -90,13 +90,13 @@ Contents
 
 ###  Tutorials
 
-  * [ Publishing ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|CMIP5_publication_tutorial.ppt|view) : Information regarding publication. 
+  * [ Publishing ](http://esg-pcmdi.llnl.gov/internal/esg-data-node-documentation/CMIP5_publication_tutorial.ppt/view) : Information regarding publication. 
 
-  * [ Versioning tool (drss-lib) ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|) : Information regarding the versioning tool which can be also used for output1/output2 product detection and generating a valid DRS directory structure from valid cmip5 files. 
+  * [ Versioning tool (drss-lib) ](http://esgf.org/esgf-drslib-site/) : Information regarding the versioning tool which can be also used for output1/output2 product detection and generating a valid DRS directory structure from valid cmip5 files. 
 
-  * [ CI Home ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|WebHome) : Information regarding GSI (e.g., GridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) ) security for ESG 
+  * [ CI Home ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/WebHome) : Information regarding GSI (e.g., GridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) ) security for ESG 
 
-  * [ Securing a esgf node with OpenId+SAML ](https://github.com/ESGF/esgf.github.io/wiki/display|CLIMATE|Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
+  * [ Securing a esgf node with OpenId+SAML ](http://oodt.jpl.nasa.gov/wiki/display/CLIMATE/Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
 
   * [ Securing End-User GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|GridFTPEndUser)
 

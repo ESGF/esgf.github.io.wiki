@@ -5,7 +5,7 @@
 
   * [ ESG Gateway Security ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|ESG+Security)
 
-  * [ Graphic overview ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|ESGF)
+  * [ Graphic overview ](http://proj.badc.rl.ac.uk/ndg/wiki/Security/ESGF#Authentication)
 
 ##  Sub Pages
 
@@ -19,8 +19,8 @@
 
 ##  Tutorials
 
-  * [ CI Home ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|WebHome) : information regarding GSI (e.g., gridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) ) security for ESG 
+  * [ CI Home ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/WebHome) : information regarding GSI (e.g., gridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) ) security for ESG 
 
-  * [ Securing a data node with openId+saml ](https://github.com/ESGF/esgf.github.io/wiki/display|CLIMATE|Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
+  * [ Securing a data node with openId+saml ](http://oodt.jpl.nasa.gov/wiki/display/CLIMATE/Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
 
   * [ Securing GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|EnhancedEndUserDownloadGridFTPModule)

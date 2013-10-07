@@ -6,12 +6,13 @@
 
 This package contains a C-based client library that builds on top of gSOAP for
 handling the SOAP communication. gSOAP was chosen to generate the SAML [
-AuthzDecisionQuery ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGP
-roject|AuthzDecisionQuery) based query objects and handle the [
-AuthzDecisionStatement ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|
-ESGProject|AuthzDecisionStatement) objects in response. The skeleton code was
-automatically generated from WSDL, which saved a lot of time that could have
-been used addressing the many details involved from scratch.
+AuthzDecisionQuery
+](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/AuthzDecisionQuery)
+based query objects and handle the [ AuthzDecisionStatement
+](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/AuthzDecisionStatement)
+objects in response. The skeleton code was automatically generated from WSDL,
+which saved a lot of time that could have been used addressing the many
+details involved from scratch.
 
 This package is named ** libglobus_adq ** , which for lack of a better name,
 stands for (libglobus_ [ AuthzDecisionQuery
@@ -25,7 +26,7 @@ read the troubleshooting section below if you run into problems.
 
 Download gSOAP 2.7.15 as linked here:
 
-  * [ http://downloads.sourceforge.net/project/gsoap2/gSOAP/2.7.15%20stable/gsoap_2.7.15.tar.gz?use_mirror=cdnetworks-us-1 ](https://github.com/ESGF/esgf.github.io/wiki/|project|gsoap2|gSOAP|2.7.15%20stable|gsoap_2.7.15.tar.gz)
+  * [ http://downloads.sourceforge.net/project/gsoap2/gSOAP/2.7.15%20stable/gsoap_2.7.15.tar.gz?use_mirror=cdnetworks-us-1 ](http://downloads.sourceforge.net/project/gsoap2/gSOAP/2.7.15%20stable/gsoap_2.7.15.tar.gz?use_mirror=cdnetworks-us-1)
 
 Unpack, compile and install the library into a known location (for this
 example, I've chosen _ /usr/local/gsoap _ ). An example session of this is
@@ -50,7 +51,7 @@ included here for your reference:
 
 You can download a source tarball of the package from the following link:
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/libglobus_adq-0.9.1.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|libglobus_adq-0.9.1.tar.gz)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/libglobus_adq-0.9.1.tar.gz ](http://rainbow.llnl.gov/dist/globus/gridftp/libglobus_adq-0.9.1.tar.gz)
 
 The steps to compile and builds this are as follows:
 
@@ -209,7 +210,7 @@ documentation on what that location might be, I'll present a sure-fire way for
 you to find it below. But first, here's the documentation on the location per
 distribution:
 
-  * [ http://gagravarr.org/writing/openssl-certs/others.shtml#selfsigned-openssl ](https://github.com/ESGF/esgf.github.io/wiki/|writing|openssl-certs|others.shtml)
+  * [ http://gagravarr.org/writing/openssl-certs/others.shtml#selfsigned-openssl ](http://gagravarr.org/writing/openssl-certs/others.shtml#selfsigned-openssl)
 
 Now, if you're just confused, or don't know what distribution you're running,
 or are not convinced that outdated documentation is correct, try the method

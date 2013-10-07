@@ -48,9 +48,9 @@ At this point you should be able to use your account on the ftp server.
 
 ###  Directory structure
 
-The ftp directory structure follows the [ CMIP5 DRS convention ](https://githu
-b.com/ESGF/esgf.github.io/wiki/|cmip5|docs|cmip5_data_reference_syntax.pdf) ,
-with one exception:
+The ftp directory structure follows the [ CMIP5 DRS convention ](http://cmip-
+pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf) , with one
+exception:
 
 <product>/<institution>/<model>/<experiment>/<time_frequency>/<realm>/<CMOR_ta
 ble>/<ensemble>/<variable>/<file_version>/<file_name>

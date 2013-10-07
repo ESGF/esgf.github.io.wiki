@@ -109,9 +109,9 @@ along the lines of ../resource.(extension of content desired)?(Search
 parameters) would be a bit more RESTful?
 
 [ http://localhost/resource.html?type=temproal&start_date=
-](https://github.com/ESGF/esgf.github.io/wiki/|resource.html) &end_date= [
+](http://localhost/resource.html?type=temproal&start_date=) &end_date= [
 http://localhost/resource.html?facet_name=facet_value
-](https://github.com/ESGF/esgf.github.io/wiki/|resource.html)
+](http://localhost/resource.html?facet_name=facet_value)
 
 Also, how is content type going to be resolved? Is client content type going
 to be used or extensions or parameter passing going to be used? NCH)

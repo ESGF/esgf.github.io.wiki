@@ -16,13 +16,14 @@ Contents
 
 ##  Enhanced End-User Downloading with the new GridFTP Callout Module
 
-This [ GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProje
-ct|InstallingGridFTP) callout module is an improved security model version of
-the [ GridFTP Token Authorization callout module ](https://github.com/ESGF/esg
-f.github.io/wiki/bin|view|ESGProject|GridFTPServerWithTokenAuthorizationModule
-Config) . It primarily allows end user downloads from the ESG Datanodes and
-communicates with an Authorization Service for transfer decisions. This page
-documents how to install and configure it for this.
+This [ GridFTP
+](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/InstallingGridFTP)
+callout module is an improved security model version of the [ GridFTP Token
+Authorization callout module ](http://www.ci.uchicago.edu/wiki/bin/view/ESGPro
+ject/GridFTPServerWithTokenAuthorizationModuleConfig) . It primarily allows
+end user downloads from the ESG Datanodes and communicates with an
+Authorization Service for transfer decisions. This page documents how to
+install and configure it for this.
 
 This module is referred to as the ESG SAML (GridFTP callout) module.
 
@@ -51,7 +52,7 @@ since this project refers to it.
 
 Retrieve and unpack the ESG SAML module from here:
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/authz_esgsaml_callout-07-18-2011.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|authz_esgsaml_callout-07-18-2011.tar.gz)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/authz_esgsaml_callout-07-18-2011.tar.gz ](http://rainbow.llnl.gov/dist/globus/gridftp/authz_esgsaml_callout-07-18-2011.tar.gz)
 
 Some sample instructions are below (perhaps with an older version of the above
 tarball; adjust commands accordingly):
@@ -155,7 +156,7 @@ appropriate location.
 
 ###  Installing the Additional Plugin for Port information (REQUIRED)
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/customgsiauthzinterface.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|customgsiauthzinterface.tar.gz)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/customgsiauthzinterface.tar.gz ](http://rainbow.llnl.gov/dist/globus/gridftp/customgsiauthzinterface.tar.gz)
 
 Download and install the above module as follows:
 
@@ -258,8 +259,7 @@ And if you want GridFTP logging enabled, use something like this:
 ###  Troubleshooting the GridFTP server startup
 
 If you see an error starting [ GridFTP
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallingGridFTP)
-similar to this:
+](http://esgf.org/wiki/Cmip5DataNode/InstallingGridFTP) similar to this:
 
     
     

@@ -37,5 +37,5 @@ Below is a short video showing how you can browse the P2P node for data, and
 download it using Globus Connect:
 
 [ http://www.youtube.com/watch?v=Zv2Niyskym0
-](https://github.com/ESGF/esgf.github.io/wiki/|watch)
+](http://www.youtube.com/watch?v=Zv2Niyskym0)
 

@@ -13,8 +13,7 @@ Contents
 A quick (optional) video is provided for your reference that covers all of the
 detailed descriptive steps outlined below.
 
-[ http://youtu.be/1ZgKF_zLsvE
-](https://github.com/ESGF/esgf.github.io/wiki/|1ZgKF_zLsvE)
+[ http://youtu.be/1ZgKF_zLsvE ](http://youtu.be/1ZgKF_zLsvE)
 
 _ NOTE: This video is a little outdated now, but is provided as a reference.
 The instructions on this page below are now much easier than the steps shown

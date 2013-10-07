@@ -36,11 +36,10 @@ Become the root Super User:
 
 Download the Globus toolkit binary installer (be sure to download the
 appropriate one for your platform. You can see which options are available at
-[ http://www-unix.globus.org/ftppub/gt4/4.2.0/installers/bin/ ](https://github
-.com/ESGF/esgf.github.io/wiki/|ftppub|gt4|4.2.0|installers|bin|) and the
-source is available here: [ http://www-
-unix.globus.org/ftppub/gt4/4.2.0/installers/src/ ](https://github.com/ESGF/esg
-f.github.io/wiki/|ftppub|gt4|4.2.0|installers|src|) ):
+[ http://www-unix.globus.org/ftppub/gt4/4.2.0/installers/bin/ ](http://www-
+unix.globus.org/ftppub/gt4/4.2.0/installers/bin/) and the source is available
+here: [ http://www-unix.globus.org/ftppub/gt4/4.2.0/installers/src/ ](http
+://www-unix.globus.org/ftppub/gt4/4.2.0/installers/src/) ):
 
     
     
@@ -96,8 +95,8 @@ NOTE: There is likely a later version available by the time you try this, so
 please download the latest version possible to ensure that you have other
 security related changes. The official [ MyProxy
 ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) releases can be
-downloaded from [ here
-](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|download.html) .
+downloaded from [ here ](http://grid.ncsa.illinois.edu/myproxy/download.html)
+.
 
 To upgrade to [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
 version 4.6 (which is known to work with ESGF), simply execute the following
@@ -125,7 +124,7 @@ before continuing on with these instructions as normal:
 
 More notes are available here:
 
-  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/simpleca-admin-installing.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|security|simpleca|admin|simpleca-admin-installing.html)
+  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/simpleca-admin-installing.html ](http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/simpleca-admin-installing.html)
     
     
     export GPT_LOCATION=$GLOBUS_LOCATION
@@ -271,9 +270,9 @@ Finally, move the generated certificate and key files to the final locations:
 
 More information about these tools can be found here:
 
-  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/user/grid-cert-request.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|user|grid-cert-request.html)
+  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/user/grid-cert-request.html ](http://www.globus.org/toolkit/docs/4.2/4.2.0/user/grid-cert-request.html)
 
-  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/grid-ca-sign.html ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|4.2|4.2.0|security|simpleca|admin|grid-ca-sign.html)
+  * [ http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/grid-ca-sign.html ](http://www.globus.org/toolkit/docs/4.2/4.2.0/security/simpleca/admin/grid-ca-sign.html)
 
 ##  Configuring the basic MyProxy functionality
 
@@ -306,17 +305,16 @@ that doesn't exist on your filesystem. However, it is important that you add
 this entry to the configuration file, though the file itself is explained
 later (in the section titled _ Configuring the External Attribute Callout
 piece with [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy) _
-below). Write down the path used for this entry, as you will be creating this
-file a couple of steps later. Similarly, the _ certificate_mapapp _ entry is a
-file that is downloaded in the next step below. Be sure that the location in
-the configuration above matches the final location of the newly downloaded
-file at that time.
+](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/MyProxy) _ below). Write
+down the path used for this entry, as you will be creating this file a couple
+of steps later. Similarly, the _ certificate_mapapp _ entry is a file that is
+downloaded in the next step below. Be sure that the location in the
+configuration above matches the final location of the newly downloaded file at
+that time.
 
 ##  Configuring the Certificate Mapapp Callout piece with MyProxy
 
-[ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/bin|view|ESGProject|MyProxy) can
+[ MyProxy ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/MyProxy) can
 call a script called the "myproxy-certificate-mapapp" that is generally used
 to map a username into a DN suitable for the issued credential certificate.
 For the case of ESG, the DN should contain the user's !OpenID, but we first
@@ -362,9 +360,9 @@ myproxy-server.config file above) by changing the contents to the following
 
 NOTE: You can download a copy of this file to avoid typing it out here:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/myproxy-certificate-mapapp ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|myproxy-certificate-mapapp)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/myproxy-certificate-mapapp ](http://rainbow.llnl.gov/dist/globus/myproxy/myproxy-certificate-mapapp)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|myproxy-certificate-mapapp) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp ](http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp) ) 
 
 This file now contains site specific information that will need to be modified
 for ** each ** Gateway. As you can see, the -g option in the JAVA_CMD line
@@ -377,13 +375,13 @@ Also required is the !ESGOpenIDRetriever Java class file. Here's a link to the
 Java Source file so that you can compile it and place it in the appropriate
 directory:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|ESGOpenIDRetriever.java)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|ESGOpenIDRetriever.java) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGOpenIDRetriever.java ](http://www.mcs.anl.gov/~neillm/esg/ESGOpenIDRetriever.java) ) 
 
 The following postgresql JDBC driver is required as well:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|postgresql-8.3-603.jdbc3.jar)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/postgresql-8.3-603.jdbc3.jar ](http://rainbow.llnl.gov/dist/globus/myproxy/postgresql-8.3-603.jdbc3.jar)
 
 Finally, make sure the Certificate Mapapp application script is executable!
 
@@ -396,7 +394,7 @@ Finally, make sure the Certificate Mapapp application script is executable!
 It must be noted that this section of the document is loosely based on the
 following document:
 
-  * [ http://www.mcs.anl.gov/~ranantha/esg/PKISSO.html#install ](https://github.com/ESGF/esgf.github.io/wiki/|~ranantha|esg|PKISSO.html)
+  * [ http://www.mcs.anl.gov/~ranantha/esg/PKISSO.html#install ](http://www.mcs.anl.gov/~ranantha/esg/PKISSO.html#install)
 
 Make sure that you have read the page above and have an idea of what we're
 doing here before reading below.
@@ -439,9 +437,9 @@ has already taken care of the proper configuration on the DB side).
 It should be noted that the following pages were used as a reference for
 getting this to work:
 
-  * [ http://security.ncsa.uiuc.edu/research/grid-howtos/maevizgroup.php ](https://github.com/ESGF/esgf.github.io/wiki/|research|grid-howtos|maevizgroup.php)
+  * [ http://security.ncsa.uiuc.edu/research/grid-howtos/maevizgroup.php ](http://security.ncsa.uiuc.edu/research/grid-howtos/maevizgroup.php)
 
-  * [ http://linux.die.net/man/5/x509v3_config ](https://github.com/ESGF/esgf.github.io/wiki/|man|5|x509v3_config)
+  * [ http://linux.die.net/man/5/x509v3_config ](http://linux.die.net/man/5/x509v3_config)
 
 Create a file located at $GLOBUS_LOCATION/bin/esg_attribute_callout_app with
 the following contents. Note for this example, that my GLOBUS_LOCATION is
@@ -487,21 +485,21 @@ updated to match your system.
 
 You can download this file (to avoid typing it) from here:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/esg_attribute_callout_app ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|esg_attribute_callout_app)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/esg_attribute_callout_app ](http://rainbow.llnl.gov/dist/globus/myproxy/esg_attribute_callout_app)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/esg_attribute_callout_app ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|esg_attribute_callout_app) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/esg_attribute_callout_app ](http://www.mcs.anl.gov/~neillm/esg/esg_attribute_callout_app) ) 
 
 Also required is the ESGGroupRetriever Java class file. Here's a link to the
 Java Source file so that you can compile it and place it in the appropriate
 directory:
 
-  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|myproxy|ESGOpenIDRetriever.java)
+  * [ http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java ](http://rainbow.llnl.gov/dist/globus/myproxy/ESGOpenIDRetriever.java)
 
-  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGGroupRetriever.java ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|ESGGroupRetriever.java) ) 
+  * ( [ http://www.mcs.anl.gov/~neillm/esg/ESGGroupRetriever.java ](http://www.mcs.anl.gov/~neillm/esg/ESGGroupRetriever.java) ) 
 
 The following postgresql JDBC driver is required as well:
 
-  * [ http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|postgresql-8.3-603.jdbc3.jar)
+  * [ http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar ](http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar)
 
 To hook this script up to [ MyProxy
 ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) , we add the following
@@ -556,7 +554,7 @@ we've generated ** _ :
 
 More information can be found here:
 
-  * [ http://grid.ncsa.uiuc.edu/myproxy/nonhostcert.html ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|nonhostcert.html)
+  * [ http://grid.ncsa.uiuc.edu/myproxy/nonhostcert.html ](http://grid.ncsa.uiuc.edu/myproxy/nonhostcert.html)
 
 ##  Testing the MyProxy Attribute Callout functionality
 
@@ -633,7 +631,7 @@ following:
 I have written a sample C program to extract the extension data from a
 certificate. To download/view this sample, use the following link:
 
-  * [ http://www.mcs.anl.gov/~neillm/esg/certificate_extension_extract.c ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|certificate_extension_extract.c)
+  * [ http://www.mcs.anl.gov/~neillm/esg/certificate_extension_extract.c ](http://www.mcs.anl.gov/~neillm/esg/certificate_extension_extract.c)
 
 ##  Working with the ESG Test Database
 

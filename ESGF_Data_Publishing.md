@@ -19,13 +19,13 @@ Node search service is made aware of the changes.
 
 Useful documentation for getting started with the ESGF publisher:
 
-  * [ Tutorial ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|CMIP5_publication_tutorial.ppt)
+  * [ Tutorial ](http://esg-pcmdi.llnl.gov/internal/esg-data-node-documentation/CMIP5_publication_tutorial.ppt)
 
   * [ Configuring the publisher for a new project ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Project_Configuration)
 
-  * [ Configuration reference document ](https://github.com/ESGF/esgf.github.io/wiki/|Members|bdrach|.personal|esg-publisher-configuration|)
+  * [ Configuration reference document ](http://www2-pcmdi.llnl.gov/Members/bdrach/.personal/esg-publisher-configuration/)
 
-  * [ Customizing the publisher ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|customizing-the-esg-publisher-with-handlers|)
+  * [ Customizing the publisher ](http://esg-pcmdi.llnl.gov/internal/esg-data-node-documentation/customizing-the-esg-publisher-with-handlers/)
 
 The most complete workflow for publishing data involves using the ESGF
 publishing client to parse data on the local Data Node disk, generate THREDDS
@@ -76,13 +76,13 @@ ESGF truststore (used by tomcat).
     * esglist_datasets AIRS 
     * esgpublish --map ./airs.txt --project AIRS --noscan --thredds --publish --service fileservice 
   * After publishing, you can verify that new metadata has been indexed into the system in a variety of ways: 
-    * Make a direct query through the master Solr instance admin interface running on port 8984: [ http://<HOSTNAME>:8984/solr/admin/ ](https://github.com/ESGF/esgf.github.io/wiki/|solr|admin|) (use _ * _ as your query string) 
+    * Make a direct query through the master Solr instance admin interface running on port 8984: [ http://<HOSTNAME>:8984/solr/admin/ ](http://<HOSTNAME>:8984/solr/admin/) (use _ * _ as your query string) 
 
-    * After the default replication time of 60 seconds, you can make the same query at the slave Solr instance admin interface: [ http://<HOSTNAME>:8983/solr/admin/ ](https://github.com/ESGF/esgf.github.io/wiki/|solr|admin|)
+    * After the default replication time of 60 seconds, you can make the same query at the slave Solr instance admin interface: [ http://<HOSTNAME>:8983/solr/admin/ ](http://<HOSTNAME>:8983/solr/admin/)
 
-    * Check the results returned by the default ESGF Node search services REST URL: [ http://<HOSTNAME>/esg-search/search/ ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search|)
+    * Check the results returned by the default ESGF Node search services REST URL: [ http://<HOSTNAME>/esg-search/search/ ](http://<HOSTNAME>/esg-search/search/)
 
-    * Use the web front end to formulate a specific user query: [ http://<HOSTNAME>/esgf-web-fe/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|)
+    * Use the web front end to formulate a specific user query: [ http://<HOSTNAME>/esgf-web-fe/ ](http://<HOSTNAME>/esgf-web-fe/)
 
 ###  Using the ESGF THREDDS Parser
 
@@ -105,13 +105,13 @@ Solr engine is accessible on _ localhost:8984 _ ) :
 
     * Optionally, the path to a log file can be supplied as the last invocation argument - the log file will keep track of which THREDDS catalogs were published successfully, and which failed. 
     * Example: to publish the full hierarchy of NASA-JPL THREDDS catalogs: 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml) * THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) * THREDDS true /tmp/publishing.log 
 
     * Example: to publish only those catalogs in the NASA-JPL hierarchy that match the regular expression ".*AIRS.*" (note the leading and trailing symbols...): 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml) .*AIRS.* THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) .*AIRS.* THREDDS true /tmp/publishing.log 
 
     * Example: to publish the full hierarchy of PCMDI THREDDS catalogs: 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml) * THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml ](http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml) * THREDDS true /tmp/publishing.log 
 
 ###  Using the esgf-crawl command
 
@@ -122,7 +122,7 @@ publish a hierarchy of THREDDS catalogs, simply run:
 
   * ** esgf-crawl --outdir <log directory> \-- <THREDDS catalog URL> **
 
-    * Example: esgf-crawl -- [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml)
+    * Example: esgf-crawl -- [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml)
 
 You can also run the program by pointing it to a text file containing a list
 of THREDDS catalog URLs, one per line:
@@ -171,9 +171,9 @@ can be run as follows:
 
 For example:
 
-  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib/:../lib/fetched !esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml) * THREDDS false 
+  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib/:../lib/fetched !esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) * THREDDS false 
 
-  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml) .*AIRS.* THREDDS false /tmp/publishing.log 
+  * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) .*AIRS.* THREDDS false /tmp/publishing.log 
 
 The full hierarchy of THREDDS catalogs starting at the supplied URL will be
 parsed and unpublished from the local Index Node, i.e. from the underlying
@@ -197,7 +197,7 @@ To unpublish a hierarchy of THREDDS catalogs, simply run:
 
   * ** esgf-crawl --remove --outdir /tmp -- <THREDDS catalog URL> **
 
-    * Example: esgf-crawl --remove --outdir /tmp -- ' [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](https://github.com/ESGF/esgf.github.io/wiki/|thredds|esgcet|catalog.xml) ' 
+    * Example: esgf-crawl --remove --outdir /tmp -- ' [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) ' 
 
 The same considerations as in the discussion of the [ PublishingServiceMain
 ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) apply.
@@ -218,18 +218,18 @@ neither the THREDDS catalogs, nor the local Postgres database.
 Examples:
 
   * Remove all records from project "CMIP5": 
-    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](https://github.com/ESGF/esgf.github.io/wiki/|solr|datasets|update) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
 
-    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](https://github.com/ESGF/esgf.github.io/wiki/|solr|files|update) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
 
-    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](https://github.com/ESGF/esgf.github.io/wiki/|solr|aggregations|update) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
 
   * Remove ALL records from the local ESGF index: 
-    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](https://github.com/ESGF/esgf.github.io/wiki/|solr|datasets|update) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
 
-    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](https://github.com/ESGF/esgf.github.io/wiki/|solr|files|update) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
 
-    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](https://github.com/ESGF/esgf.github.io/wiki/|solr|aggregations|update) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
 
 ##  Security
 
@@ -272,10 +272,10 @@ cron job, on the same server that the Index Node is running.
 {{{#!/bin/bash
 
 curl -s [ http://localhost:8984/solr/datasets/update?commit=true
-](https://github.com/ESGF/esgf.github.io/wiki/|solr|datasets|update) -H
-"Content-Type:text/xml" --data-binary '<optimize/>'  curl -s [
+](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-
+Type:text/xml" --data-binary '<optimize/>'  curl -s [
 http://localhost:8984/solr/files/update?commit=true
-](https://github.com/ESGF/esgf.github.io/wiki/|solr|files|update) -H "Content-
+](http://localhost:8984/solr/files/update?commit=true) -H "Content-
 Type:text/xml" --data-binary '<optimize/>'  }}}
 
 ##  References
@@ -284,9 +284,9 @@ Type:text/xml" --data-binary '<optimize/>'  }}}
 
   * [ THREDDS Catalogs Harvesting ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_THREDDS_Harvesting)
 
-  * [ ESG Publication Scripts ](https://github.com/ESGF/esgf.github.io/wiki/|Members|bdrach|.personal|esg-publication-scripts|) ESG Publisher documentation at PCMDI 
+  * [ ESG Publication Scripts ](http://www2-pcmdi.llnl.gov/Members/bdrach/.personal/esg-publication-scripts/) ESG Publisher documentation at PCMDI 
 
-  * [ ESG Publisher Configuration ](https://github.com/ESGF/esgf.github.io/wiki/|Members|bdrach|.personal|esg-publisher-configuration|) ESG Publisher documentation at PCMDI 
+  * [ ESG Publisher Configuration ](http://www2-pcmdi.llnl.gov/Members/bdrach/.personal/esg-publisher-configuration/) ESG Publisher documentation at PCMDI 
 
-  * [ Customizing the ESG Publisher ](https://github.com/ESGF/esgf.github.io/wiki/|internal|esg-data-node-documentation|customizing-the-esg-publisher-with-handlers|) ESG Publisher documentation at PCMDI 
+  * [ Customizing the ESG Publisher ](http://esg-pcmdi.llnl.gov/internal/esg-data-node-documentation/customizing-the-esg-publisher-with-handlers/) ESG Publisher documentation at PCMDI 
 

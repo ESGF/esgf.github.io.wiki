@@ -1,3 +1,5 @@
+#  CMIP5 Help Desk Guide
+
 The help-desk system provides a email and
 
   * It is a "footprints" system, which is a commercial issue tracking package used through a web interface. 
@@ -7,24 +9,15 @@ The help-desk system provides a email and
 
 ##  Terminology
 
-Agent
-
+* Agent
   * A person with a login to the footprints system who can categorise queries and respond to them. 
-
-Query
-
+* Query
   * A request for help from a contact. 
-
-Customer
-
+* Customer
   * The user who has the query. This may be different from the submitter if the query was forwarded by an agent. 
-
-Contact
-
+* Contact
   * Another name for the customer. 
-
-Status
-
+* Status
   * Each query has a status which controls who gets emailed when query is updated. 
 
 ##  Anatomy of a Query
@@ -43,44 +36,14 @@ information.
 Every query has a Title, Priority, Status and Customer listed at the top of
 the view.
 
-'''Request'''
 
-A new query yet to be assigned - e.g. new incoming queries.
+'''Request''' | A new query yet to be assigned - e.g. new incoming queries.
+'''Closed''' | Used when you cannot progress the query any further..
+Typical situations. include: the issue has been resolved. Additional information is needed from the user before you can proceed ("theball is in their court") or the issue cannot be resolved orthe issue is nothing to do with the CMIP5 helpdesk
+'''Action''' | this marks queries where you are required to do some work BR (note - this could be as simple as closing the query following the user emailing in to say "thanks" !)
+'''Open''' | this has limited use. You can use this to mark queries that highlight some additional work that could be done, but isn't essential, that you intend to do at some point. BR (do think if you are likely to actually do this, otherwise just close the query.. you could always re-open it at a later date!)
+'''Chasing''' | If you need to follow up on something related to a query then use this status to remind yourself to do so.
 
-'''Closed'''
-
-Used when you cannot progress the query any further.. Typical situations
-include:
-
-the issue has been resolved
-
-additional information is needed from the user before you can proceed ("the
-ball is in their court")
-
-the issue cannot be resolved
-
-the issue is nothing to do with the CMIP5 helpdesk
-
-'''Action'''
-
-this marks queries where you are required to do some work [ BR
-](https://github.com/ESGF/esgf.github.io/wiki/BR) (note - this could be as
-simple as closing the query following the user emailing in to say "thanks" !)
-
-'''Open'''
-
-this has limited use.
-
-You can use this to mark queries that highlight some additional work that
-could be done, but isn't essential, that you intend to do at some point. [ BR
-](https://github.com/ESGF/esgf.github.io/wiki/BR) (do think if you are likely
-to actually do this, otherwise just close the query.. you could always re-open
-it at a later date!)
-
-'''Chasing'''
-
-If you need to follow up on something related to a query then use this status
-to remind yourself to do so.
 
 ###  Query Information
 
@@ -123,7 +86,7 @@ If a query has been created by an agent forwarding an email from a user (e.g.
 if the user emailed esg-support) the query will initially have the agent as
 the contact. NOTE: no notification will have been sent to the user yet. The
 agent should enter the web app and update the query to introduce the user to
-the [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk) .
+the [HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk) .
 
 ###  Procedure
 
@@ -146,7 +109,7 @@ query and check the history. Make sure the user was emailed.
 
 ##  Responding by Email
 
-If the subject line is retained, any replies to  [ cmip5-helpdesk@stfc.ac.uk
+If the subject line is retained, any replies to  [cmip5-helpdesk@stfc.ac.uk
 ](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk) will
 trigger notifications according to the  default emailing rules.
 
@@ -180,7 +143,7 @@ If this is a new request first check that the email "Submitter" is the sender
 of the initial email in the description. It may have been forwarded to
 cmip5-helpdesk by another user.
 
-###  1\. Determine the Gateway where the problem occurred
+###  1. Determine the Gateway where the problem occurred
 
 The ESG Federation infrastructure is composed of number of datanodes around
 the world (approximately 20 as of 2011-10) and a smaller number of Gateways.
@@ -206,169 +169,44 @@ related to search it will be occuring at PCMDI but if  it's related to
 download it is probably be occuring at NCI. If the problem is related  to
 OpenID login it could occur at either BADC or PCMDI.
 
-** Institutes publishing CMIP5 data as of 2011/09/05 **
 
-** Institute **
+** Institutes publishing CMIP5 data as of 2011/09/05 ** 
 
-** Models **
 
-** Gateway **
+** Institute ** | ** Models ** | ** Gateway **
+BCC | BCC-CSM1-1 | PCMDI
+CCCMA | CanCM4, CanESM2, CanAM4 | PCMDI
+CNRM-CERFACS | CNRM-CM5 | PCMDI
+CSIRO-QCCCE | CSIRO-Mk3-6-0 | NCI
+ICHEC | EC-EARTH | BADC
+INM | inmcm4 | PCMDI
+IPSL | IPSL-CM5A-LR | BADC
+MPI-M | MIP-ESM-LR | DKRZ
+MIROC | MIROC4h, MIROC5 | PCMDI
+MOHC | HadCM3, HadGEM2-A, HadGEM2-ES | BADC
+MRI | MRI-CGCM3 | PCMDI
+NASA-GISS | GISS-E2-H, GISS-E2-R | PCMDI
+NCC | NorESM1-M | PCMDI
+GFDL | GFDL-* | PCMDI
 
-BCC
 
-BCC-CSM1-1
-
-PCMDI
-
-CCCMA
-
-CanCM4, CanESM2, CanAM4
-
-PCMDI
-
-CNRM-CERFACS
-
-CNRM-CM5
-
-PCMDI
-
-CSIRO-QCCCE
-
-CSIRO-Mk3-6-0
-
-NCI
-
-ICHEC
-
-EC-EARTH
-
-BADC
-
-INM
-
-inmcm4
-
-PCMDI
-
-IPSL
-
-IPSL-CM5A-LR
-
-BADC
-
-MPI-M
-
-MIP-ESM-LR
-
-DKRZ
-
-MIROC
-
-MIROC4h, MIROC5
-
-PCMDI
-
-MOHC
-
-HadCM3, HadGEM2-A, HadGEM2-ES
-
-BADC
-
-MRI
-
-MRI-CGCM3
-
-PCMDI
-
-NASA-GISS
-
-GISS-E2-H, GISS-E2-R
-
-PCMDI
-
-NCC
-
-NorESM1-M
-
-PCMDI
-
-GFDL
-
-GFDL-*
-
-PCMDI
-
-###  2\. Determine the User's OpenID and/or Home Gateway
+###  2. Determine the User's OpenID and/or Home Gateway
 
 Every user should have an OpenID that they received by registering  with one
 of the ESGF Gateways. The Gateway can be deduced from the  OpenID and vica-
 versa according to the following table.
 
-** Gateway **
 
-** Gateway Home Page **
+** Gateway ** | ** Gateway Home Page ** | ** OpenID Pattern **
+ESG-PCMDI | [http://pcmdi3.llnl.gov/esgcet/ ](http://pcmdi3.llnl.gov/esgcet/) | [https://pcmdi3.llnl.gov/esgcet/myopenid/*](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
+ESG-BADC | [http://cmip-gw.badc.rl.ac.uk/ ](http://cmip-gw.badc.rl.ac.uk/) | [http://ceda.ac.uk/openid/* ](http://ceda.ac.uk/openid/*)
+ESG-DKRZ | [http://ipcc-ar5.dkrz.de/ ](http://ipcc-ar5.dkrz.de/) | [http://ipcc-ar5.dkrz.de/esgcet/myopenid/* ](http://ipcc-ar5.dkrz.de/esgcet/myopenid/*)
+ESG-NCAR | [http://www.earthsystemgrid.org/ ](http://www.earthsystemgrid.org/) | [http://www.earthsystemgrid.org/myopenid/*](http://www.earthsystemgrid.org/myopenid/*)
+ESG-NCI | [http://esg.nci.org.au/esgcet/ ](http://esg.nci.org.au/esgcet/)| [http://esg.nci.org.au/esgcet/myopenid/*](http://esg.nci.org.au/esgcet/myopenid/*) ||
+NASA-JPL | [http://esg-gateway.jpl.nasa.gov/ ](http://esg-gateway.jpl.nasa.gov/) | [http://esg-gateway.jpl.nasa.gov/myopenid/* ](http://esg-gateway.jpl.nasa.gov/myopenid/*)
+ESG-ORNL | [http://esg2-gw.ccs.ornl.gov/ ](http://esg2-gw.ccs.ornl.gov/) | [http://esg2-gw.ccs.ornl.gov/myopenid/*](http://esg2-gw.ccs.ornl.gov/myopenid/*)
+ESG-NERSC | [http://esg.nersc.gov/esgcet/ ](http://esg.nersc.gov/esgcet/) | [http://esg.nersc.gov/esgcet/myopenid/*](http://esg.nersc.gov/esgcet/myopenid/*)
 
-** OpenID Pattern **
-
-ESG-PCMDI
-
-[ http://pcmdi3.llnl.gov/esgcet/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|)
-
-[ https://pcmdi3.llnl.gov/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
-
-ESG-BADC
-
-[ http://cmip-gw.badc.rl.ac.uk/
-](https://github.com/ESGF/esgf.github.io/wiki/|)
-
-[ http://ceda.ac.uk/openid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|openid|*)
-
-ESG-DKRZ
-
-[ http://ipcc-ar5.dkrz.de/ ](https://github.com/ESGF/esgf.github.io/wiki/|)
-
-[ http://ipcc-ar5.dkrz.de/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
-
-ESG-NCAR
-
-[ http://www.earthsystemgrid.org/
-](https://github.com/ESGF/esgf.github.io/wiki/|)
-
-[ http://www.earthsystemgrid.org/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*)
-
-|| ESG-NCI || [ http://esg.nci.org.au/esgcet/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|) || [
-http://esg.nci.org.au/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*) ||
-
-NASA-JPL
-
-[ http://esg-gateway.jpl.nasa.gov/
-](https://github.com/ESGF/esgf.github.io/wiki/|)
-
-[ http://esg-gateway.jpl.nasa.gov/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*)
-
-ESG-ORNL
-
-[ http://esg2-gw.ccs.ornl.gov/
-](https://github.com/ESGF/esgf.github.io/wiki/|)
-
-[ http://esg2-gw.ccs.ornl.gov/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|*)
-
-ESG-NERSC
-
-[ http://esg.nersc.gov/esgcet/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|)
-
-[ http://esg.nersc.gov/esgcet/myopenid/*
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
 
 A user may have created multiple OpenIDs to access different Gateways.  If
 this is the case they should be encouraged to use 1 OpenID  throughout. That
@@ -378,67 +216,29 @@ Experience suggests users successfuly register 1 OpenID with CMIP5  Research
 but may not consistenly use that OpenID. The footprints template "Multiple
 OpenIDs" is designed to explain this to users.
 
-###  3\. Deduce Problem Type
+###  3. Deduce Problem Type
 
 ** Common Queries **
 
-Query
 
-Action
+Query | Action
+User appears to lack download privileges even though they are registered for CMIP5 Research. | User is trying to use multiple OpenIDs. Use "Multiple OpenIDs" template.
+Missing data in Gateway | Assign to searched gateway
+Inconsistent search results in Gateway | Assign to all affected gateways
+Problem using wget scripts or [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) logon | Assign to Stephen Pascoe or Estani Gonzalez + affected Gateway
+User says his account is locked or innactive | Assign to home Gateway. they probably haven't opened the activation email
+Science question not specific to particular data | Assign to Martin Juckes or Karl Taylor
 
-User appears to lack download privileges even though they are registered for
-CMIP5 Research.
-
-User is trying to use multiple OpenIDs. Use "Multiple OpenIDs" template.
-
-Missing data in Gateway
-
-Assign to searched gateway
-
-Inconsistent search results in Gateway
-
-Assign to all affected gateways
-
-Problem using wget scripts or [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) logon
-
-Assign to Stephen Pascoe or Estani Gonzalez + affected Gateway
-
-User says his account is locked or innactive
-
-Assign to home Gateway. they probably haven't opened the activation email
-
-Science question not specific to particular data
-
-Assign to Martin Juckes or Karl Taylor
 
 ** Principal agents for each Gateway **
 
-** Gateway **
 
-** Agents **
+** Gateway ** | ** Agents **
+PCMDI | Bob Drach, Michael Ganzburg
+BADC | Stephen Pascoe, Ag Stephens (MOHC data queries)
+DKRZ | Estani Gonzales
+NCAR | Eric Neinhouse, Nathan Hook
+NCI | Muhammed Atif
+NASA JPL | Luca Cinquini
 
-PCMDI
-
-Bob Drach, Michael Ganzburg
-
-BADC
-
-Stephen Pascoe, Ag Stephens (MOHC data queries)
-
-DKRZ
-
-Estani Gonzales
-
-NCAR
-
-Eric Neinhouse, Nathan Hook
-
-NCI
-
-Muhammed Atif
-
-NASA JPL
-
-Luca Cinquini
 

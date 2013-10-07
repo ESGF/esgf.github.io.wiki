@@ -16,16 +16,16 @@ All filters are configured in the web application deployment descriptor ( _
 WEB-INF/web.xml _ ).
 
 As an example, we will secure the ESGF Dashboard, which is a web application
-available at the URL [ http://<esgf_node>/esgf-dashboard/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-dashboard|) which contains
-restricted functionality that can be run only by the _ local _ root
-administrator. So in this example the user will log in with the _ local _
-rootAdmin openid ( [ https://<esgf-node>/esgf-idp/openid/rootAdmin
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|openid|rootAdmin) )
-through the _ local _ IdP, and will be authorized by the _ local _ AzS. If we
-wanted to secure a different web application, the IdP and AzS components could
-in principle be remote services, not necessarily running on the same ESGF node
-(while the ORP would still need to be running locally).
+available at the URL [ http://<esgf_node>/esgf-dashboard/ ](http://<esgf_node
+>/esgf-dashboard/) which contains restricted functionality that can be run
+only by the _ local _ root administrator. So in this example the user will log
+in with the _ local _ rootAdmin openid ( [ https://<esgf-node>/esgf-
+idp/openid/rootAdmin ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
+idp|openid|rootAdmin) ) through the _ local _ IdP, and will be authorized by
+the _ local _ AzS. If we wanted to secure a different web application, the IdP
+and AzS components could in principle be remote services, not necessarily
+running on the same ESGF node (while the ORP would still need to be running
+locally).
 
 ![Dashboard_Tutorial.png](http://esgf.org/media/images/wiki/ESGF_Tutorial_Secu
 ring_The_Dashboard)
@@ -172,10 +172,10 @@ Denied) response.
 ###  Via The Node Installer
 
 The instructions above have been codified in the [ esgf installer script
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) _ ( [
-esg-node ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer
-|esg-node) ) _ to make things easier for you. Edit your web application's
-web.xml to have this tag in it [towards the beginning of the file of course] :
+](http://esgf.org/esgf-installer-site/) _ ( [ esg-node
+](http://rainbow.llnl.gov/dist/esgf-installer/esg-node) ) _ to make things
+easier for you. Edit your web application's web.xml to have this tag in it
+[towards the beginning of the file of course] :
 
 ** <!--@@esg_security_tokenless_filter_entry@@--> **
 

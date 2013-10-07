@@ -5,7 +5,7 @@
 
   * Previous Releases: [ Version 1.4 ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.4)
 
-  * ** See also: ** [ ESGF Release Page ](https://github.com/ESGF/esgf.github.io/wiki/|releases|)
+  * ** See also: ** [ ESGF Release Page ](http://esgf.org/releases/)
 
 #  ESGF Release Roadmap
 

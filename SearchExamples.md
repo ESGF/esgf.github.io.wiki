@@ -3,49 +3,49 @@
 
 ##  Examples of generic REST query
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/ ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return all documents in the system (files and datasets as separate records), with no constraints 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/ ](http://localhost:8080/esg-search/ws/rest/search/) ' will return all documents in the system (files and datasets as separate records), with no constraints 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) will return all datasets' in the system, with no constraints 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset ](http://localhost:8080/esg-search/ws/rest/search/?type=Dataset) will return all datasets' in the system, with no constraints 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return all files in the system, with no constraints 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File ](http://localhost:8080/esg-search/ws/rest/search/?type=File) ' will return all files in the system, with no constraints 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&text=atmos ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return all datasets in the system matching the string "atmos" 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&text=atmos ](http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&text=atmos) ' will return all datasets in the system matching the string "atmos" 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&experiment=decadal2000 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return all datasets in the system tagged with the facet experiment="decadal2000" 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&experiment=decadal2000 ](http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&experiment=decadal2000) ' will return all datasets in the system tagged with the facet experiment="decadal2000" 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&experiment=decadal2000&cf_variable=Air ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) Temperature' will return all datasets in the system matching the compound facet constraints on experiment and cf_variable 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&experiment=decadal2000&cf_variable=Air ](http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&experiment=decadal2000&cf_variable=Air) Temperature' will return all datasets in the system matching the compound facet constraints on experiment and cf_variable 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&cf_variable=Specific ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) Humidity' will return all files inthe system that contain the variable "Specific Humidity" (provided that information was harvested) 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&cf_variable=Specific ](http://localhost:8080/esg-search/ws/rest/search/?type=File&cf_variable=Specific) Humidity' will return all files inthe system that contain the variable "Specific Humidity" (provided that information was harvested) 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&parent_id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return all files in the system that belong to the dataset with id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&parent_id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon ](http://localhost:8080/esg-search/ws/rest/search/?type=File&parent_id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon) ' will return all files in the system that belong to the dataset with id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&foo=bar ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will not match any datasets in the system, since most likely no dataset has been tagged with a facet "foo" with value "bar". 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&foo=bar ](http://localhost:8080/esg-search/ws/rest/search/?type=Dataset&foo=bar) ' will not match any datasets in the system, since most likely no dataset has been tagged with a facet "foo" with value "bar". 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?text=>$ ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' is a valid query that returns no results (the value of text is escaped) 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?text=>$ ](http://localhost:8080/esg-search/ws/rest/search/?text=>$) ' is a valid query that returns no results (the value of text is escaped) 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?experiment=>$ ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' is an invalid query because the value of the facet "experiment" contains invalid characters (an exception is thrown). 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?experiment=>$ ](http://localhost:8080/esg-search/ws/rest/search/?experiment=>$) ' is an invalid query because the value of the facet "experiment" contains invalid characters (an exception is thrown). 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&tracking_id=e5cbe269-9b03-4b5a-a690-321c64d7b5dd ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return a file with the specific tracking_id, if found 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&tracking_id=e5cbe269-9b03-4b5a-a690-321c64d7b5dd ](http://localhost:8080/esg-search/ws/rest/search/?type=File&tracking_id=e5cbe269-9b03-4b5a-a690-321c64d7b5dd) ' will return a file with the specific tracking_id, if found 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&variable=hus ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' will return all files containing the variable 'hus' 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/search/?type=File&variable=hus ](http://localhost:8080/esg-search/ws/rest/search/?type=File&variable=hus) ' will return all files containing the variable 'hus' 
 
 ##  Examples of REST query by id
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|searchById|) ' will return the one document (a dataset) with the specified id 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon ](http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.NASA-JPL.AQUA.AIRS.mon) ' will return the one document (a dataset) with the specified id 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.* ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|searchById|) ' will return all documents (datasets and files) that have an id starting with "cmip5." 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.* ](http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.*) ' will return all documents (datasets and files) that have an id starting with "cmip5." 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.*&type=File ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|searchById|) ' will return all files that have an id matching "cmip5.*" 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.*&type=File ](http://localhost:8080/esg-search/ws/rest/searchById/?id=obs4cmip5.*&type=File) ' will return all files that have an id matching "cmip5.*" 
 
-  * note: if a more complex query by id is needed, the more generic endpoint /search/ endpoint can be used, for example: ' [ http://localhost:8080/esg-search/ws/rest/search/?text=id:obs4cmip5.*&type=Dataset&experiment=decadal2000 ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|search|) ' 
+  * note: if a more complex query by id is needed, the more generic endpoint /search/ endpoint can be used, for example: ' [ http://localhost:8080/esg-search/ws/rest/search/?text=id:obs4cmip5.*&type=Dataset&experiment=decadal2000 ](http://localhost:8080/esg-search/ws/rest/search/?text=id:obs4cmip5.*&type=Dataset&experiment=decadal2000) ' 
 
 ##  Examples of REST query by time stamp
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=2011-01-01T00:00:001Z ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|searchByTimeStamp|) ' 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=2011-01-01T00:00:001Z ](http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=2011-01-01T00:00:001Z) ' 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=NOW ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|searchByTimeStamp|) ' 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=NOW ](http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=NOW) ' 
 
-  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=NOW&type=Dataset ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|rest|searchByTimeStamp|) ' 
+  * example: ' [ http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=NOW&type=Dataset ](http://localhost:8080/esg-search/ws/rest/searchByTimeStamp/?from=2010-01-01T00:00:00Z&to=NOW&type=Dataset) ' 
 
 ##  Record of type "Dataset" returned as Solr XML
 

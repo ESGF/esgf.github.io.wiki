@@ -1,19 +1,18 @@
+
 ESGF.org Wiki Page
 
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. In order to contribute to this
 body of information you must first [ create an account
-](https://github.com/ESGF/esgf.github.io/wiki/|wiki) , if you already have
-then you may directly [ login
-](https://github.com/ESGF/esgf.github.io/wiki/|wiki) . Send an email with your
-wiki login name to someone within the [ AdminGroup
+](http://esgf.org/wiki?action=newaccount) , if you already have then you may
+directly [ login ](http://esgf.org/wiki?action=login) . Send an email with
+your wiki login name to someone within the [ AdminGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
 rights (essentially adding you to the appropriate group).
 
-![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
+![ESGF small logo](http://esgf.org/media/images/wiki/ESGF_Index)
 
-Also, visit the [ ESGF.org ](https://github.com/ESGF/esgf.github.io/wiki/esgfLogo.png)
-web site.
+Also, visit the [ ESGF.org ](http://esgf.org/) web site.
 
 ** System **
 
@@ -21,8 +20,7 @@ web site.
 
 [ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node)
 
-[ 1.5.0 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|) (Brower
-Park)
+[ 1.5.0 ](http://esgf.org/releases/) (Brower Park)
 
 * * *
 
@@ -77,7 +75,7 @@ Park)
     * ESGF Dashboard 
   * ** Releases ** : 
 
-    * ** [ Software Releases ](https://github.com/ESGF/esgf.github.io/wiki/|releases) ** : listing of components and versions entering each release. 
+    * ** [ Software Releases ](http://esgf.org/releases) ** : listing of components and versions entering each release. 
 
     * ** [ Release Version 1.5 (current) ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5) **
 
@@ -184,14 +182,15 @@ Park)
 
 ##  Other Links
 
-  * [ ESGF Website ](https://github.com/ESGF/esgf.github.io/wiki/|)
+  * [ ESGF Website ](http://esgf.org/)
 
-  * [ ESGF Blog ](https://github.com/ESGF/esgf.github.io/wiki/)
+  * [ ESGF Blog ](http://esgf.wordpress.com)
 
 [ How to use this site?
 ](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage)
 
 * * *
 
-![doe_logo_transparent.png](http://esgf.org/media/images/wiki/DOE-logo.png) ESGF
+![doe_logo_transparent.png](http://esgf.org/media/images/wiki/ESGF_Index) ESGF
 is sponsored by the U.S. Department of Energy
+

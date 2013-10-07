@@ -58,7 +58,7 @@ existing openID. This phase consists of two parts:
 
   * ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) Index nodes periodically crawl THREDDS catalogs on current ESG production data nodes, as before. The test index node on pcmdi9 shows availability of PCMDI CMIP5 datasets on both pcmdi7 and pcmdi9. 
 
-  * ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) A [ node installation guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Node_Only) is available, detailing steps for nodes to reconfigure for P2P publication and transfer existing node databases and catalogs.The transition can be done in either of two ways: install a new P2P node on a separate platform, or upgrade an existing platform to P2P compatibility.The guide describes, among other things, how to structure certificates and truststores on the data node to accomodate publication to either system. 
+  * ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) A [ node installation guide ](http://esgf.org/wiki/ESGF_Data_Node_Only) is available, detailing steps for nodes to reconfigure for P2P publication and transfer existing node databases and catalogs.The transition can be done in either of two ways: install a new P2P node on a separate platform, or upgrade an existing platform to P2P compatibility.The guide describes, among other things, how to structure certificates and truststores on the data node to accomodate publication to either system. 
 
   * ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) User database is periodically transferred from the existing IDP on pcmdi3 to the new IDP on pcmdi9. An IDP transition guide is available, which details steps to transfer existing user accounts. 
 
@@ -90,7 +90,7 @@ changes to configuration files.
 Milestones:
 
   * All data nodes are transitioned to be P2P compatible. The installation guide is leveraged to assist node administrators with building or upgrading to a P2P data node. 
-    * A [ status page ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition_Status) tracks the progress of each data node 
+    * A [ status page ](http://esgf.org/wiki/ESGF_Transition_Status) tracks the progress of each data node 
 
   * All data nodes complete a compatibility checklist, certifying readiness to move to the P2P system. 
   * Production publication to existing gateways continues. P2P data nodes may publish to a P2P index node, in which case their THREDDS catalogs are not scanned. 

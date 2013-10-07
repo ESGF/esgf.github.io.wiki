@@ -6,7 +6,7 @@
 
 Download the following java package:
 
-  * [ http://www.mcs.anl.gov/~neillm/esg/myproxy-java-test-12-06-2010.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|myproxy-java-test-12-06-2010.tar.gz)
+  * [ http://www.mcs.anl.gov/~neillm/esg/myproxy-java-test-12-06-2010.tar.gz ](http://www.mcs.anl.gov/~neillm/esg/myproxy-java-test-12-06-2010.tar.gz)
 
 Untar the package and edit the myproxytester.properties file to contain values
 appropriate to the MyProxy server that you wish to test against. Default

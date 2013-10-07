@@ -26,9 +26,8 @@ A Wiki is a collaborative site, anyone can contribute and share:
 
 To learn more about what a [ WikiWikiWeb
 ](https://github.com/ESGF/esgf.github.io/wiki/WikiWikiWeb) is, read about [
-WhyWikiWorks ](https://github.com/ESGF/esgf.github.io/wiki/|WhyWikiWorks) and
-the [ WikiNature ](https://github.com/ESGF/esgf.github.io/wiki/|WikiNature) .
+WhyWikiWorks ](http://moinmo.in/WhyWikiWorks) and the [ WikiNature
+](http://moinmo.in/WikiNature) .
 
-This wiki is powered by [ MoinMoin
-](https://github.com/ESGF/esgf.github.io/wiki/|) .
+This wiki is powered by [ MoinMoin ](http://moinmo.in/) .
 

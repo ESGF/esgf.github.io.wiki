@@ -11,7 +11,7 @@ To get started on using this, download the following package file (recent as
 of 08/12/2009; based on the globus_4_2_0 tag, meaning it's compatible with the
 globus 4.2.x releases):
 
-  * [ http://rainbow.llnl.gov/dist/globus/gridftp/globus_gss_assist-5.5.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|dist|globus|gridftp|globus_gss_assist-5.5.tar.gz)
+  * [ http://rainbow.llnl.gov/dist/globus/gridftp/globus_gss_assist-5.5.tar.gz ](http://rainbow.llnl.gov/dist/globus/gridftp/globus_gss_assist-5.5.tar.gz)
 
 An example of downloading an applying the patch is shown below:
 

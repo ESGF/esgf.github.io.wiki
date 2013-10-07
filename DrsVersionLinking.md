@@ -180,7 +180,6 @@ are unlikely to find a better solution.
 
 #  References
 
-[1] [ http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf ](
-https://github.com/ESGF/esgf.github.io/wiki/|cmip5|docs|cmip5_data_reference_s
-yntax.pdf)
+[1] [ http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf
+](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf)
 

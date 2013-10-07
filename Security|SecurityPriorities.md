@@ -15,7 +15,7 @@ Page discusses the outstanding tasks and priorities in the security area.
   1. Data download across multiple Gateways: 
     1. [ https://vets.development.ucar.edu/jira/browse/SGF-2029 ](https://github.com/ESGF/esgf.github.io/wiki/|jira|browse|SGF-2029)
 
-    2. [ http://esgf.org/bugzilla/show_bug.cgi?id=12 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi)
+    2. [ http://esgf.org/bugzilla/show_bug.cgi?id=12 ](http://esgf.org/bugzilla/show_bug.cgi?id=12)
 
   2. Plan top 5 priorities for next release, Feb end. 
 
@@ -332,7 +332,7 @@ Update Data node installations to pull down central repository
 
 Gavin
 
-[ 1.0.2 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|)
+[ 1.0.2 ](http://esgf.org/releases/)
 
 DONE
 

@@ -22,7 +22,7 @@ then installs and erases the working dir. Run this as root for proper install
 access:
 
 [ http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh
-](https://github.com/ESGF/esgf.github.io/wiki/|~neillm|esg|install_mkproxy.sh)
+](http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh)
 
 An example of how this can be installed in 2 steps is shown below:
 

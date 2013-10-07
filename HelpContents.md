@@ -23,9 +23,8 @@ available on [ FindPage
 * * *
 
 _ If you find any errors on the help pages, please describe them on [
-HelpErrata ](https://github.com/ESGF/esgf.github.io/wiki/|HelpErrata) . Please
-do not edit or create help pages in other wikis than Moin ** ** Master (see [
-HelpContents ](https://github.com/ESGF/esgf.github.io/wiki/|HelpContents) ),
-because the pages from Moin ** ** Master will overwrite any other changes on
-wiki engine upgrades. Please follow the established structure of help pages if
-you want to change pages in Moin ** ** Master. Before doing any major or
+HelpErrata ](http://moinmo.in/HelpErrata) . Please do not edit or create help
+pages in other wikis than Moin ** ** Master (see [ HelpContents
+](http://master.moinmo.in/HelpContents) ), because the pages from Moin ** **
+Master will overwrite any other changes on wiki engine upgrades. Please follow
+the established structure of help pages if you want to change pages in Moin **

@@ -1,13 +1,11 @@
 
 ##  CMIP5 Gateway
 
-For some great explanation on the Gateway architecture please refer to the [
-ESG Gateway Guide ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgce
-t|ESG+Gateway+Guide) .
+For some great explanation on the Gateway architecture please refer to the [ESG Gateway Guide](https://wiki.ucar.edu/display/esgcet/ESG+Gateway+Guide) .
 
 ##  Downloads
 
-  * [ Releases (Beta/Release candidates) ](https://github.com/ESGF/esgf.github.io/wiki/|nexus|content|repositories|releases|sgf|gateway|)
+  * [ Releases (Beta/Release candidates) ](https://vets.development.ucar.edu/nexus/content/repositories/releases/sgf/gateway/)
 
 ##  Sub pages:
 
@@ -19,5 +17,5 @@ t|ESG+Gateway+Guide) .
 
 ##  Links
 
-  * [ Jira Ticketing System ](https://github.com/ESGF/esgf.github.io/wiki/|jira|secure|Dashboard.jspa)
+  * [ Jira Ticketing System ](https://vets.development.ucar.edu/jira/secure/Dashboard.jspa)
 

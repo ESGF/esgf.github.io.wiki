@@ -27,7 +27,7 @@ Contents
 
 ###  #1: Tuesday June 28th, 2011 @ 9:00am PDT (30 mins)
 
-[ doodle pole ](https://github.com/ESGF/esgf.github.io/wiki/|28vv25qpmbivmhvv)
+[ doodle pole ](http://doodle.com/28vv25qpmbivmhvv)
 
   * Attendees: 
     * Don, Phil, Luca, Gavin, Neill, Rick 

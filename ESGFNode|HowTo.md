@@ -2,9 +2,9 @@
 
 ##  Connect to the data model using SQLAlchemy
 
-You will need your [ SQLAlchemy
-](https://github.com/ESGF/esgf.github.io/wiki/|) database connection URL which
-can be found in your ` ~/.esgcet/esg.ini ` file as the option ` dburl ` .
+You will need your [ SQLAlchemy ](http://www.sqlalchemy.org/) database
+connection URL which can be found in your ` ~/.esgcet/esg.ini ` file as the
+option ` dburl ` .
 
 _ Note this code was run using esgcet-2.0 _
 

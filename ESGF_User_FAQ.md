@@ -63,13 +63,12 @@ If your username was say, "foobar"... on pcmdi3, you should have been assigned
 a new ESGF openid in the form: ** [ https://pcmdi9.llnl.gov/esgf-
 idp/openid/foobar ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
 idp|openid|foobar) ** . The best way to check is to login to the pcmdi9 node (
-[ http://pcmdi9.llnl.gov/esgf-web-fe/login
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|login) ) and put in
-your new ESGF openid, as described above, and you should then be able to enter
-your password and complete the login. If not, please create an account for
-yourself ( [ https://pcmdi9.llnl.gov/esgf-web-fe/createAccount
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|createAccount) )
-and use those credentials where credentials are required.
+[ http://pcmdi9.llnl.gov/esgf-web-fe/login ](http://pcmdi9.llnl.gov/esgf-web-
+fe/login) ) and put in your new ESGF openid, as described above, and you
+should then be able to enter your password and complete the login. If not,
+please create an account for yourself ( [ https://pcmdi9.llnl.gov/esgf-web-
+fe/createAccount ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-
+fe|createAccount) ) and use those credentials where credentials are required.
 
 Please note that it might be necessary to re-register the new "pcmdi9" openid
 for CMIP5 access - please see [ instructions

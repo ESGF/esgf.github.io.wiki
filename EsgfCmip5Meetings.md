@@ -58,7 +58,7 @@ otherwise.
 
   * [ ESGFCmip5Meetings/20111018 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018)
 
-  * [ ESGFCmip5Meetings/20111018_QC ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018_QC) ( [ also here ](https://github.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5-qc|wiki|ESGFCmip5Meetings_20111018QC) ) 
+  * [ ESGFCmip5Meetings/20111018_QC ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018_QC) ( [ also here ](http://redmine.dkrz.de/collaboration/projects/cmip5-qc/wiki/ESGFCmip5Meetings_20111018QC) ) 
 
   * [ ESGFCmip5Meetings/20111005 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111005)
 
@@ -83,7 +83,7 @@ otherwise.
   * [ ESGFCmip5Meetings/20110517 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110517)
 
 A historical record of earlier meetings is available on the [ GO-ESSP CMIP5
-Wiki Page ](https://github.com/ESGF/esgf.github.io/wiki/|go-essp|wiki|CMIP5)
+Wiki Page ](http://proj.badc.rl.ac.uk/go-essp/wiki/CMIP5)
 
 * * *
 

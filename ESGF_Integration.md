@@ -134,8 +134,7 @@ transition window closes, accounts with the gateway openid scheme should be
 wholly and completely purged from the IDP database.  _
 
 _ Alternatively, your organization my just perform the migration and inform
-users of their new openid ( [ http://<idp
-](https://github.com/ESGF/esgf.github.io/wiki/) host>/esgf-
+users of their new openid ( [ http://<idp ](http://<idp) host>/esgf-
 idp/openid/<username>) thus not incurring the cost of post transition window
 clean up and less overall confusion (IMHO). _ -gavin
 

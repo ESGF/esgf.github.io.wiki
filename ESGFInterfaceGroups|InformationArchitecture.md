@@ -43,9 +43,9 @@ information plus a hash of a canonical  serialisation of the body.
 
 The body is serialised according to these rules which are closely based  on
 the canonicalisation descrived at [ http://wiki.laptop.org/go/Canonical_JSON
-](https://github.com/ESGF/esgf.github.io/wiki/|go|Canonical_JSON) :
+](http://wiki.laptop.org/go/Canonical_JSON) :
 
-  1. strict addherance to the grammar at [ http://www.json.org ](https://github.com/ESGF/esgf.github.io/wiki/) (e.g. object keys must be quoted with '"', no trailing commas in members and elements), 
+  1. strict addherance to the grammar at [ http://www.json.org ](http://www.json.org) (e.g. object keys must be quoted with '"', no trailing commas in members and elements), 
 
   2. no whitespace between JSON tokens, 
   3. all map keys are serialised in lexographically sorted order, 

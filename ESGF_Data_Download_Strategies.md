@@ -39,7 +39,7 @@ system, and the values of model, experiment, ensemble, and id (the search _
 facets _ or search categories) for the datasets that match the search
 criteria:
 
-  * [ http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&limit=0&facets=model,experiment,ensemble,variable,id ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
+  * [ http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&limit=0&facets=model,experiment,ensemble,variable,id ](http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&limit=0&facets=model,experiment,ensemble,variable,id)
 
 The above query matches (at the time of this writing) 2852 datasets.  For each
 of the requested facets (the "facets=..." parameter), the returned values and
@@ -60,25 +60,25 @@ easily monitored for successful completion, and restarted in case of failure
 For example, the following query will identify a single dataset with a given
 value of the "id" facet (as retrieved from the previous query):
 
-  * [ http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
+  * [ http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de ](http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de)
 
 and the following query will select all _ files _ that compose that dataset
 (currently, 47 files):
 
-  * [ http://pcmdi9.llnl.gov/esg-search/search?type=File&dataset_id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
+  * [ http://pcmdi9.llnl.gov/esg-search/search?type=File&dataset_id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de ](http://pcmdi9.llnl.gov/esg-search/search?type=File&dataset_id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de)
 
 (Note that typically the query for datasets is really fast, while the query
 for files is slower since the number of files in the system is much larger).
 
 As a possible alternative, the following query:
 
-  * [ http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
+  * [ http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble ](http://pcmdi9.llnl.gov/esg-search/search?type=Dataset&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble)
 
 will find all datasets that match the use case criteria, for the specified
 variable (specific humidity) and model - currently 286 results. The
 corresponding query for files is:
 
-  * [ http://pcmdi9.llnl.gov/esg-search/search?type=File&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|search)
+  * [ http://pcmdi9.llnl.gov/esg-search/search?type=File&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble ](http://pcmdi9.llnl.gov/esg-search/search?type=File&latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble)
 
 which also yields 286 results, because in this case each variable is contained
 in one file only.
@@ -96,9 +96,9 @@ constraints unchanged (the "type=File" constraint is implicit in the
 generation of a wget script). For example, the following URLs will generate
 wget scripts corresponding to the collection of files identified before:
 
-  * [ http://pcmdi9.llnl.gov/esg-search/wget?dataset_id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget)
+  * [ http://pcmdi9.llnl.gov/esg-search/wget?dataset_id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de ](http://pcmdi9.llnl.gov/esg-search/wget?dataset_id=cmip5.output1.MPI-M.MPI-ESM-LR.decadal2010.mon.atmos.Amon.r8i1p1.v20111122%7Cbmbf-ipcc-ar5.dkrz.de)
 
-  * [ http://pcmdi9.llnl.gov/esg-search/wget?latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|wget)
+  * [ http://pcmdi9.llnl.gov/esg-search/wget?latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble ](http://pcmdi9.llnl.gov/esg-search/wget?latest=true&replica=false&realm=atmos&project=CMIP5&experiment_family=Decadal&time_frequency=mon&variable=hus&model=MPI-ESM-LR&limit=1000&facets=experiment,ensemble)
 
 At this point, the user simply needs to run the scripts to download the data
 automatically, assuming he/she has previously registered with one of the ESGF

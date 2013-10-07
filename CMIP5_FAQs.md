@@ -7,9 +7,7 @@
 
   * [ CMIP5ProviderFAQ ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5ProviderFAQ) is a FAQ where data providers can put information about CMIP5 data 
 
-If you have a science-related query about CMIP5 data you can email the [ CMIP5
-Help Desk
-](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk) .
+If you have a science-related query about CMIP5 data you can email the [ CMIP5 Help Desk](https://github.com/ESGF/esgf.github.io/wiki/cmip5-helpdesk@stfc.ac.uk) .
 
 ##  Information for Data Providers
 

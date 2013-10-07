@@ -65,8 +65,8 @@ The value assigned to "replica_root" becomes the prefix for the local
 directory path in the download control files. The tree structure of the
 originating data node will be replicated from this point. (See the
 "skip_count" configuration key in the [ Developers' Documentation
-](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
-for information about trimming the original path strings.)
+](http://www.isi.edu/~cward/esg/replication/epydoc/) for information about
+trimming the original path strings.)
 
 #####  source_gateway
 
@@ -87,19 +87,16 @@ The "log_level" does not need to be set by most users. It can be used,
 however, to increase the verbosity of the logs from replication scripts
 without making all scripts in ESG log at the same level. See the "log_level"
 keyword in the [ Developers' Documentation
-](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
-for more information.
+](http://www.isi.edu/~cward/esg/replication/epydoc/) for more information.
 
 For a complete list of possible key/value pairs and their uses, see the
 "replication.configurationKeys" section of the [ Developers' Documentation
-](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
-.
+](http://www.isi.edu/~cward/esg/replication/epydoc/) .
 
 ####  Installation
 
 Using easy_install (from the [ setuptools
-](https://github.com/ESGF/esgf.github.io/wiki/|pypi|setuptools) python
-package):
+](http://pypi.python.org/pypi/setuptools) python package):
 
     
     
@@ -180,9 +177,9 @@ There are other options available. Use the "--help" option to see a list.
 
 ####  Links
 
-  * [ Developer News ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication)
+  * [ Developer News ](http://www.isi.edu/~cward/esg/replication)
 
-  * [ Developers' Documentation ](https://github.com/ESGF/esgf.github.io/wiki/|~cward|esg|replication|epydoc|)
+  * [ Developers' Documentation ](http://www.isi.edu/~cward/esg/replication/epydoc/)
 
   * [ Replication Testing ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|ReplicationTests)
 
@@ -195,7 +192,7 @@ be installed separately.
 BDM is available [ from LBL
 ](https://github.com/ESGF/esgf.github.io/wiki/Software|BDM|) . The _ globus-
 url-copy _ tool is part of the [ Globus Toolkit
-](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|) .
+](http://www.globus.org/toolkit/) .
 
 ####  Experimental Data Movement Agents
 

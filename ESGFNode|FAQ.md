@@ -69,8 +69,7 @@ Contents
 ###  What's up with the ESGF P2P Release Names?
 
 The release names follow an [ alphabetical list of Brooklyn (NYC)
-neighborhoods ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-
-installer|quo_vadis) .
+neighborhoods ](http://rainbow.llnl.gov/dist/esgf-installer/quo_vadis) .
 
 ###  What operating systems are supported for Node installation?
 
@@ -92,10 +91,10 @@ and ** expat-devel ** as well. Actually the installation of CDAT will install
 the last three libraries, however, GIT is needed to pull down the CDAT
 distribution, hence these are actually prerequisites for building GIT. To
 support the GridFTP installation you will need ** Flex ** and ** Bison ** [
-(see below for details)
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ)
+(see below for details) ](http://esgf.org/wiki/Cmip5DataNode/FAQ
+#GridFTP_Installation_Pre-Requisites)
 
-** NOTE: ** the node will not work with OpenSSL 1.0. See [ Bug 123 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi)
+** NOTE: ** the node will not work with OpenSSL 1.0. See [ Bug 123 ](http://esgf.org/bugzilla/show_bug.cgi?id=123)
 
 ==centos 6.3 (64bit)==
 
@@ -283,7 +282,7 @@ ERROR:
     
     %> keytool -list -v -keystore <path to keystore or truststore> -storepass <password value>
 
-  * 2 - Make sure you have installed the ** openssl-devel ** package on your machine. It is a prerequisite that is not done by the installation script. Openssl is needed when building python (the CDAT portion of the install when python is built which needs to have openssl support). (see: [ bug report ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi) ) 
+  * 2 - Make sure you have installed the ** openssl-devel ** package on your machine. It is a prerequisite that is not done by the installation script. Openssl is needed when building python (the CDAT portion of the install when python is built which needs to have openssl support). (see: [ bug report ](http://esgf.org/bugzilla/show_bug.cgi?id=13) ) 
     
     
     Solution: install openssl-devel
@@ -356,8 +355,8 @@ but the solution is relatively straight forward.
 This will be the case if you are upgrading the esgf node manager from an
 installed version older than 1.0.4.0. The database has to be manually updated.
 As the database admin, run the following script: [ esgf node manager update
-database script ](https://github.com/ESGF/esgf.github.io/wiki/|dist|esg-
-node|db_upgrade|create_access_logging.sql)
+database script ](http://rainbow.llnl.gov/dist/esg-
+node/db_upgrade/create_access_logging.sql)
 
 ###  Postgres will not start: Error regarding /dev/null?
 
@@ -457,9 +456,8 @@ You'll need to restart the node after that.
 
 The best approach I know of is using "jconsole". Here's a description of
 what's need to be done: [
-http://download.oracle.com/javase/1.5.0/docs/guide/management/agent.html ](htt
-ps://github.com/ESGF/esgf.github.io/wiki/|javase|1.5.0|docs|guide|management|a
-gent.html)
+http://download.oracle.com/javase/1.5.0/docs/guide/management/agent.html
+](http://download.oracle.com/javase/1.5.0/docs/guide/management/agent.html)
 
 Basically you need to start tomcat with some extra parameters. The most simple
 one, apparently not viable for production environment because of memory
@@ -486,7 +484,7 @@ probably "unnamed" process. You could check the PID externally to be sure.
 There is good documentation on how to do this using openssl in the official
 Globus Toolkit documentation:
 
-  * [ http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106 ](https://github.com/ESGF/esgf.github.io/wiki/|toolkit|docs|5.2|5.2.0|simpleca|admin|)
+  * [ http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106 ](http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106)
 
 ** (client perspective) **
 
@@ -620,7 +618,7 @@ variables to files that don't exist:
 For more information on MyProxy trustroots, check out the official
 documentation here:
 
-  * [ http://grid.ncsa.illinois.edu/myproxy/trustroots/ ](https://github.com/ESGF/esgf.github.io/wiki/|myproxy|trustroots|)
+  * [ http://grid.ncsa.illinois.edu/myproxy/trustroots/ ](http://grid.ncsa.illinois.edu/myproxy/trustroots/)
 
 ##  GridFTP
 
@@ -631,13 +629,13 @@ Be sure to install these before running installation script...
 Flex v2.5.35
 
 [ http://downloads.sourceforge.net/project/flex/flex/flex-2.5.35/flex-2.5.35.t
-ar.gz ](https://github.com/ESGF/esgf.github.io/wiki/|project|flex|flex|flex-2.
-5.35|flex-2.5.35.tar.gz)
+ar.gz ](http://downloads.sourceforge.net/project/flex/flex/flex-2.5.35/flex-2.
+5.35.tar.gz)
 
 Bison v2.4
 
 [ http://ftp.gnu.org/gnu/bison/bison-2.4.tar.gz
-](https://github.com/ESGF/esgf.github.io/wiki/|gnu|bison|bison-2.4.tar.gz)
+](http://ftp.gnu.org/gnu/bison/bison-2.4.tar.gz)
 
 ###  How do I debug the gridFTP connection?
 
@@ -851,8 +849,8 @@ It looks like a problem with the [ SeLinux
 which (apparently) affect shared library loading. E.g., from
 
 [ http://www.archiware.com/support/index.php?_m=knowledgebase&_a=viewarticle&k
-barticleid=58
-](https://github.com/ESGF/esgf.github.io/wiki/|support|index.php) :
+barticleid=58 ](http://www.archiware.com/support/index.php?_m=knowledgebase&_a
+=viewarticle&kbarticleid=58) :
 
 In case you run a Linux host and get the following error message in the
 logfile when starting PresSTORE: Error: modload:
@@ -1026,7 +1024,7 @@ gateway, it must be republished or somehow that new url must get in there
 ###  I'm still having problems
 
 If you have access to the gateway look at the [ Gateway's publishing FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ) .
+](http://esgf.org/wiki/Cmip5Gateway/FAQ#Publishing) .
 
 * * *
 
@@ -1039,7 +1037,7 @@ following places:
 
   * $X509_CERT_DIR 
   * ${chroot}$X509_CERT_DIR 
-  * ${chroot} + distro dependent (see [ this ](https://github.com/ESGF/esgf.github.io/wiki/|writing|openssl-certs|others.shtml) to know more) 
+  * ${chroot} + distro dependent (see [ this ](http://gagravarr.org/writing/openssl-certs/others.shtml#selfsigned-openssl) to know more) 
 
     * _ Notes _ : 
 
@@ -1129,8 +1127,7 @@ commit?
 
 This happens because of an error while handling file permissions. See this to
 work around it: [ http://superuser.com/questions/204757/git-chmod-problem-
-checkout-screws-exec-bit
-](https://github.com/ESGF/esgf.github.io/wiki/|questions|204757|git-chmod-
+checkout-screws-exec-bit ](http://superuser.com/questions/204757/git-chmod-
 problem-checkout-screws-exec-bit)
 
 * * *

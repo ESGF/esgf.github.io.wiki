@@ -77,7 +77,7 @@ Identity Provider.
 ###  PKI Authentication
 
   1. Every ESG user must have an X.509 certificate from a Certificate Authority trusted by the ESG federation. 
-  2. User X.509 certificates contain the user's OpenID as the certificate Distinguished Name CN field e.g. /O=ESG Org/OU=Climate Modeling Group/CN= [ http://myname.openid.esgorg.ac.uk ](https://github.com/ESGF/esgf.github.io/wiki/) . 
+  2. User X.509 certificates contain the user's OpenID as the certificate Distinguished Name CN field e.g. /O=ESG Org/OU=Climate Modeling Group/CN= [ http://myname.openid.esgorg.ac.uk ](http://myname.openid.esgorg.ac.uk) . 
 
   3. ESG federation resources can be accessed only with certificates from CA trusted by the ESG Federation. 
   4. Issued PKI credentials are stored on the local file system at $HOME/.esg/credentials.pem. 
@@ -629,14 +629,14 @@ default to the "default" value.
 
 ##  References
 
-  1. SAML 2.0 Specification [ http://saml.xml.org/saml-specifications ](https://github.com/ESGF/esgf.github.io/wiki/|saml-specifications)
+  1. SAML 2.0 Specification [ http://saml.xml.org/saml-specifications ](http://saml.xml.org/saml-specifications)
 
-  2. SAML 2.0 Assertion Query Profile [ http://docs.oasis-open.org/security/saml/v2.0/saml-profiles-2.0-os.pdf ](https://github.com/ESGF/esgf.github.io/wiki/|security|saml|v2.0|saml-profiles-2.0-os.pdf)
+  2. SAML 2.0 Assertion Query Profile [ http://docs.oasis-open.org/security/saml/v2.0/saml-profiles-2.0-os.pdf ](http://docs.oasis-open.org/security/saml/v2.0/saml-profiles-2.0-os.pdf)
 
-  3. OpenID 2.0 Specification [ http://wiki.openid.net/OpenID_Authentication_2 ](https://github.com/ESGF/esgf.github.io/wiki/|OpenID_Authentication_2)
+  3. OpenID 2.0 Specification [ http://wiki.openid.net/OpenID_Authentication_2 ](http://wiki.openid.net/OpenID_Authentication_2)
 
-  4. OpenID Attribute Exchange 1.0 Specification [ http://openid.net/specs/openid-attribute-exchange-1_0.html ](https://github.com/ESGF/esgf.github.io/wiki/|specs|openid-attribute-exchange-1_0.html)
+  4. OpenID Attribute Exchange 1.0 Specification [ http://openid.net/specs/openid-attribute-exchange-1_0.html ](http://openid.net/specs/openid-attribute-exchange-1_0.html)
 
-  5. Yadis [ http://yadis.org ](https://github.com/ESGF/esgf.github.io/wiki/)
+  5. Yadis [ http://yadis.org ](http://yadis.org)
 
 ESGF_Wiki: Security/InterfaceControlDocument (last edited 2011-01-17 22:39:26

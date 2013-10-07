@@ -61,9 +61,8 @@ used in the [ PMIP3 project ](https://github.com/ESGF/esgf.github.io/wiki/|)
 
 The users must be able to access the CMIP5 and the PMIP3 data with the same
 OpenID, and the PMIP3 data is distributed with the [ same Terms of Use used
-for CMIP5 data
-](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|terms.html) . Data use
-can be:
+for CMIP5 data ](http://cmip-pcmdi.llnl.gov/cmip5/terms.html) . Data use can
+be:
 
   * limited to non-commercial research and educational purposes 
   * unrestricted 
@@ -104,9 +103,9 @@ The PMIP3 data files supplied by the PMIP3 participants are as similar as
 possible to files prepared for CMIP5
 
   * netcf files following the CF convention, 1 variable per file 
-  * the files sent by the PMIP3 participants should be in a directory hierarchy following the [ CMIP5 Data Reference Syntax (DRS) ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|docs|cmip5_data_reference_syntax.pdf)
+  * the files sent by the PMIP3 participants should be in a directory hierarchy following the [ CMIP5 Data Reference Syntax (DRS) ](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf)
 
-  * in order to comply with the preceding pre-requisites, the files are generated with the [ CMOR2 library ](https://github.com/ESGF/esgf.github.io/wiki/|cmor|) using [ PMIP3 tables ](https://github.com/ESGF/esgf.github.io/wiki/|cmor|tables|copy3_of_cmip5-tables|) (PMIP3 tables are ** very ** similar to CMIP5 tables...). 
+  * in order to comply with the preceding pre-requisites, the files are generated with the [ CMOR2 library ](http://www2-pcmdi.llnl.gov/cmor/) using [ PMIP3 tables ](http://www2-pcmdi.llnl.gov/cmor/tables/copy3_of_cmip5-tables/) (PMIP3 tables are ** very ** similar to CMIP5 tables...). 
 
 ###  Preparing the data files for publication
 
@@ -120,9 +119,9 @@ move them to a DRS directory hierarchy accessible from the Data Node.
 
 Notes:
 
-  * The user moving the files from the _ PMIP3 incoming _ to the _ PMIP3 outgoing _ hierarchy must have write access to both hierarchies, and access to a python where [ drslib/drs_tool ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|) is installed. The _ PMIP3 outgoing _ hierarchy has to be accessible from the Data Node. 
+  * The user moving the files from the _ PMIP3 incoming _ to the _ PMIP3 outgoing _ hierarchy must have write access to both hierarchies, and access to a python where [ drslib/drs_tool ](http://esgf.org/esgf-drslib-site/) is installed. The _ PMIP3 outgoing _ hierarchy has to be accessible from the Data Node. 
 
-  * a correctly configured drslib can handle non-CMIP5 data (as of [ Mon, 19 Mar 2012 ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb|) ). Just in case, it is probably useful to install it in [ develop mode ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|intro.html) and to check [ drslib history ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb|)
+  * a correctly configured drslib can handle non-CMIP5 data (as of [ Mon, 19 Mar 2012 ](http://esgf.org/gitweb/?p=esgf-drslib.git;a=commit;h=70ca4f0dca5c80ca76b3ca14749fe7aab231a618) ). Just in case, it is probably useful to install it in [ develop mode ](http://esgf.org/esgf-drslib-site/intro.html#installing-for-development) and to check [ drslib history ](http://esgf.org/gitweb/?p=esgf-drslib.git;a=summary)
 
   * all the PMIP3 data will go to the ` output ` _ product _ directory, so there is no need to perform any _ product detection _ . 
 
@@ -167,12 +166,10 @@ Install the PMIP3 CMOR tables in /fs/PMIP3/esg/conf/pmip3-cmor-tables
 #####  PMIP3_logging.conf
 
 The configuration file below is mostly copied from [ drslib logging
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-drslib-site|intro.html) .
-More information about logging configuration can be found in [ Logging
-facility for Python
-](https://github.com/ESGF/esgf.github.io/wiki/|library|logging.html) and [
-Logging configuration
-](https://github.com/ESGF/esgf.github.io/wiki/|library|logging.config.html) .
+](http://esgf.org/esgf-drslib-site/intro.html#logging) . More information
+about logging configuration can be found in [ Logging facility for Python
+](http://docs.python.org/library/logging.html) and [ Logging configuration ](h
+ttp://docs.python.org/library/logging.config.html#logging.config.fileConfig) .
 
 The configuration is set up so that the activity of drslib (and drs_tool) will
 be logged to _ /fs/PMIP3/esg/logs/drs_tool.log _ . The error messages will go
@@ -260,8 +257,7 @@ Get the current PMIP3_models_drslib.csv from [ PMIP3_models_drslib.csv
 
 #####  PMIP3_metaconfig.conf
 
-The main [ metaconfig
-](https://github.com/ESGF/esgf.github.io/wiki/|metaconfig|) drslib
+The main [ metaconfig ](http://packages.python.org/metaconfig/) drslib
 configuration file specifies where all the drslib configuration files
 (described above) are located. Its location is specified by the
 METACONFIG_CONF environment variable
@@ -787,8 +783,8 @@ PROCESSING  INFO 2012-04-17 17:32:54,366 Result: SUCCESSFUL
 
 Following can be run by the publishing (non-root) user
 
-esgf-crawl -- [ http://esgf-node.ipsl.fr/thredds/pmip3/catalog.xml
-](https://github.com/ESGF/esgf.github.io/wiki/|thredds|pmip3|catalog.xml)
+esgf-crawl -- [ http://esgf-node.ipsl.fr/thredds/pmip3/catalog.xml ](http
+://esgf-node.ipsl.fr/thredds/pmip3/catalog.xml)
 
 ##  Testing
 

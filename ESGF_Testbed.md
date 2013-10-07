@@ -31,13 +31,13 @@ Currently the ESGF testbed is deployed at PCMDI, ORNL, NASA and NOAA. The
 corresponding web portal URLs (i.e. the web front end applications) can be
 accessed at the following URLs:
 
-  * [ PCMDI ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|)
+  * [ PCMDI ](http://esg-test1.llnl.gov/esgf-web-fe/)
 
-  * [ NASA ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|)
+  * [ NASA ](http://esg-vm.jpl.nasa.gov/esgf-web-fe/)
 
-  * [ ORNL ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|)
+  * [ ORNL ](http://esg.ccs.ornl.gov/esgf-web-fe/)
 
-  * [ NOAA ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-fe|) (currently behind firewall) 
+  * [ NOAA ](http://hydra.esrl.svc/esgf-web-fe/) (currently behind firewall) 
 
 Please note that at this time, the ESGF testbed is only meant for
 demonstration and testing purposes, and does not support any operational

@@ -5,9 +5,9 @@ ESGF.org / CMIP5 Community Wiki
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and work together. In order to help in the
 editing you must first [ create an account
-](https://github.com/ESGF/esgf.github.io/wiki/|wiki) , if you already have
-just [ login ](https://github.com/ESGF/esgf.github.io/wiki/|wiki) . Then send
-an email with your wiki login name to someone within the [ AdminGroup
+](http://esgf.org/wiki?action=newaccount) , if you already have just [ login
+](http://esgf.org/wiki?action=login) . Then send an email with your wiki login
+name to someone within the [ AdminGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
 rights (add you to the appropriate group).
 
@@ -27,7 +27,7 @@ Version (Release)
 
 [ P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node)
 
-[ 1.1.1 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|) (Bay Ridge)
+[ 1.1.1 ](http://esgf.org/releases/) (Bay Ridge)
 
 [ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway)
 
@@ -48,11 +48,11 @@ ies|releases|sgf|gateway|)
 
 ###  Other CMIP5 related sites
 
-  * [ PCMDI CMIP5 Home Page ](https://github.com/ESGF/esgf.github.io/wiki/|cmip5|)
+  * [ PCMDI CMIP5 Home Page ](http://cmip-pcmdi.llnl.gov/cmip5/)
 
   * [ DKRZ CMIP5 Home Page ](https://github.com/ESGF/esgf.github.io/wiki/|collaboration|projects|cmip5|wiki)
 
-  * [ IS-ENES Data infrastructure wiki ](https://github.com/ESGF/esgf.github.io/wiki/|org|enes|dev|datafed|wiki)
+  * [ IS-ENES Data infrastructure wiki ](http://purl.org/org/enes/dev/datafed/wiki)
 
 See the [ ESGF Members
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members) list.

@@ -10,8 +10,7 @@ all resources that are part of _ projectX _ . We will assume that, when
 publishing, all datasets and files that are part of _ projectX _ will be
 assigned an ID that contains _ projectX _ . For example, a typical ID for one
 of these files will be something like _ projectX.roswell_1947.nc _ , and the
-corresponding download URL will be _ [ http://<your
-](https://github.com/ESGF/esgf.github.io/wiki/) data node
+corresponding download URL will be _ [ http://<your ](http://<your) data node
 here>/thredds/projectX/projectX.roswell_1947.nc _ . In order to make these
 files be published and downloaded only by a very, very restricted group of
 people, follow the steps below:

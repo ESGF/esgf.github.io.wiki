@@ -168,10 +168,10 @@ specifics of these properties. Please fill this in as needed.]
             <variable name="rlds" vocabulary_name="surface_downwelling_longwave_flux_in_air" units="W m-2">Surface Downwelling Longwave Radiation</variable>
             [... and many more varaible elements ...]
 
-The < [ metadata ](https://github.com/ESGF/esgf.github.io/wiki/|projects|THRED
-DS|tech|catalog|v1.0.2|InvCatalogSpec.html) > and < [ variables ](https://gith
-ub.com/ESGF/esgf.github.io/wiki/|projects|THREDDS|tech|catalog|v1.0.2|InvCatal
-ogSpec.html) > element are standard THREDDS elements. The are used by ESG to
+The < [ metadata ](http://www.unidata.ucar.edu/projects/THREDDS/tech/catalog/v
+1.0.2/InvCatalogSpec.html#threddsMetadataGroup) > and < [ variables ](http://w
+ww.unidata.ucar.edu/projects/THREDDS/tech/catalog/v1.0.2/InvCatalogSpec.html#v
+ariablesType) > element are standard THREDDS elements. The are used by ESG to
 describe the physical parameters that are contained in the sub-catalog. In
 this case we are describing the collecction as a whole and so this metadata is
 _ not _ inherited by the sub-data sets.
@@ -190,11 +190,11 @@ clarify the use of ` metadata ` tag.
         </metadata>
 
 THREDDS provides a standard way to describe the [ underlying geometry of the
-data ](https://github.com/ESGF/esgf.github.io/wiki/|projects|THREDDS|tech|cata
-log|v1.0.2|InvCatalogSpec.html) and the [ format ](https://github.com/ESGF/esg
-f.github.io/wiki/|projects|THREDDS|tech|catalog|v1.0.2|InvCatalogSpec.html)
-that is used to store the data and the publisher provides there here, but as
-far as I know they will all be the same for CMIP5 data.
+data ](http://www.unidata.ucar.edu/projects/THREDDS/tech/catalog/v1.0.2/InvCat
+alogSpec.html#dataType_descrip) and the [ format ](http://www.unidata.ucar.edu
+/projects/THREDDS/tech/catalog/v1.0.2/InvCatalogSpec.html#dataFormatType) that
+is used to store the data and the publisher provides there here, but as far as
+I know they will all be the same for CMIP5 data.
 
     
     

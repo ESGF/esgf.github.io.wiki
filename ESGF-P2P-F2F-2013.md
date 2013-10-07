@@ -3,26 +3,25 @@
 
 ** DATES: ** Tuesday December 3rd - Thursday December 5th (3 Days) 
 
-** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](https://github.com/ESGF/esgf.github.io/wiki/|maps)
+** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](http://maps.google.com/maps?q=7000+East+Avenue,+Livermore,+CA&hl=en&ll=37.686232,-121.71195&spn=0.07115,0.048022&sll=37.0625,-95.677068&sspn=124.685896,98.349609&vpsrc=6&hnear=7000+East+Ave,+Livermore,+California+94550&t=m&z=15)
 
 ** Goal: ** Review current status of ESGF software, plan future development, discuss infrastructure and collaboration 
 
 The dress code is casual, check the [ weather
-](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550)
+](http://www.weather.com/weather/5-day/94550)
 
 * * *
 
 ##  Visitor Forms
 
-All guests must fill out and return the [ Visitor Form
-](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
-forms|Group_Visitor_Data_Form.pdf)
+All guests must fill out and return the [ Visitor Form ](http://esgf.org
+/visitor-forms/Group_Visitor_Data_Form.pdf)
 
 For non US Citizen, you must complete additional forms. To receive the forms,
 please e-mail: [ esgf-f2f@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
-National Visitor Form ](https://github.com/ESGF/esgf.github.io/wiki/|visitor-
-forms|IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
+National Visitor Form ](http://esgf.org/visitor-
+forms/IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
 
 Please contact the e-mail list: [ esgf-f2f@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [

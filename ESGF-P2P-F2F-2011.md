@@ -6,7 +6,7 @@
 Below is the agenda. It is relatively structured in the beginning (day 1) but
 is intended to morph over time into a more free form forum for discussion and
 development. The dress code is casual, check the [ weather
-](https://github.com/ESGF/esgf.github.io/wiki/|weather|5-day|94550)
+](http://www.weather.com/weather/5-day/94550)
 
 ** Please by at the badge office by 8:00am the latest. One of the hosts (Gavin or Dean) will escort you to the meeting room from there. **
 
@@ -133,13 +133,13 @@ meeting)
 
   * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) . 
 
-  * [ Main ESGF P2P page ](https://github.com/ESGF/esgf.github.io/wiki/)
+  * [ Main ESGF P2P page ](http://esgf.org)
 
-  * [ Developer's page ](https://github.com/ESGF/esgf.github.io/wiki/|developer.html)
+  * [ Developer's page ](http://esgf.org/developer.html)
 
-  * [ Projects ](https://github.com/ESGF/esgf.github.io/wiki/|projects.html)
+  * [ Projects ](http://esgf.org/projects.html)
 
-  * A great [ book on GIT ](https://github.com/ESGF/esgf.github.io/wiki/|book|)
+  * A great [ book on GIT ](http://progit.org/book/)
 
 ##  Contacts
 
@@ -178,25 +178,25 @@ meeting)
 
 ##  Presentations
 
-  * [ Dean: Welcome (keynote) ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_Welcome.pdf)
+  * [ Dean: Welcome (keynote) ](http://esgf.org/presentations/p2p_f2f_2011/ESGF_Welcome.pdf)
 
-  * [ Bob: CMIP5 Publication Tutorial ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|CMIP5_publication_tutorial.pdf)
+  * [ Bob: CMIP5 Publication Tutorial ](http://esgf.org/presentations/p2p_f2f_2011/CMIP5_publication_tutorial.pdf)
 
-  * [ Viji: DML ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|DML_Presentation.pdf)
+  * [ Viji: DML ](http://esgf.org/presentations/p2p_f2f_2011/DML_Presentation.pdf)
 
-  * [ Sandro: Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_Dashboard.pdf)
+  * [ Sandro: Dashboard ](http://esgf.org/presentations/p2p_f2f_2011/ESGF_Dashboard.pdf)
 
-  * [ Charles: UV-CDAT (demo) ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ESGF_UVCDAT_Integration_demo.pdf)
+  * [ Charles: UV-CDAT (demo) ](http://esgf.org/presentations/p2p_f2f_2011/ESGF_UVCDAT_Integration_demo.pdf)
 
-  * [ Alex: ESG Network100 ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Esg2NET100.pdf)
+  * [ Alex: ESG Network100 ](http://esgf.org/presentations/p2p_f2f_2011/Esg2NET100.pdf)
 
-  * [ Estani: Replication ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Replication.pdf)
+  * [ Estani: Replication ](http://esgf.org/presentations/p2p_f2f_2011/Replication.pdf)
 
-  * [ Estani: Scripted Downloads ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|ScriptedDownloads.pdf)
+  * [ Estani: Scripted Downloads ](http://esgf.org/presentations/p2p_f2f_2011/ScriptedDownloads.pdf)
 
-  * [ Estani: ESGF Stager ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Stager.pdf)
+  * [ Estani: ESGF Stager ](http://esgf.org/presentations/p2p_f2f_2011/Stager.pdf)
 
-  * [ John Caron: State of Thredds ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Thredds.pdf)
+  * [ John Caron: State of Thredds ](http://esgf.org/presentations/p2p_f2f_2011/Thredds.pdf)
 
   * John Harney: Web Front End 
   * Sebastien Denvil: IPSL Syncro-Data 
@@ -204,7 +204,7 @@ meeting)
 
 ###  Notes
 
-  * [ Sandro: Notes ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|Notes_Nov30_F2F_P2P_meeting.pdf)
+  * [ Sandro: Notes ](http://esgf.org/presentations/p2p_f2f_2011/Notes_Nov30_F2F_P2P_meeting.pdf)
 
-  * [ Gavin: Notes/Agenda ](https://github.com/ESGF/esgf.github.io/wiki/|presentations|p2p_f2f_2011|esgf-p2p-f2p-day2.pdf)
+  * [ Gavin: Notes/Agenda ](http://esgf.org/presentations/p2p_f2f_2011/esgf-p2p-f2p-day2.pdf)
 

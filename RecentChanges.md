@@ -2,8 +2,8 @@ _ _
 
 _
 
-With ` {{attachment:myfile.png}} ` you can create a link to an attachment (and
-use the link to upload the attachment).
+You may use non-ASCII characters (e.g. aaee&#322;o&#359;u&#241;) on wiki pages and for the
+page names, too.
 
 _
 

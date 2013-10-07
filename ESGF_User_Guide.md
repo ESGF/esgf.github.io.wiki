@@ -46,10 +46,9 @@ find, download, visualize and analyze data across the federation.
 
   * For _ any _ other questions related to using ESGF, please send email to the ESGF user mailing list ( [ esgf-user@lists.llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/esgf-user@lists.llnl.gov) ) 
 
-Step 8 in the quick installation [ HOWTO
-](https://github.com/ESGF/esgf.github.io/wiki/|dist|esgf-installer|HOWTO)
-(from the [ installation page
-](https://github.com/ESGF/esgf.github.io/wiki/|dist|) )
+Step 8 in the quick installation [ HOWTO ](http://rainbow.llnl.gov/dist/esgf-
+installer/HOWTO) (from the [ installation page
+](http://rainbow.llnl.gov/dist/) )
 
     
     
@@ -68,5 +67,5 @@ Step 8 in the quick installation [ HOWTO
 
 Other Resources:
 
-  1. [ ESGF Main Site ](https://github.com/ESGF/esgf.github.io/wiki/)
+  1. [ ESGF Main Site ](http://esgf.org)
 

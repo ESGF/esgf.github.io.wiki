@@ -2,12 +2,8 @@
 #  Client Access to ESGF OPeNDAP Servers
 
 First compile your client with the appropriate OPeNDAP netCDF client libraries
-as described [ here
-](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|netCDF-
-ESGSecurityExtension) . (N.B. this the BADC Wiki point so the Beta release,
-but you should use the [ official release
-](https://github.com/ESGF/esgf.github.io/wiki/|software|netcdf|release-
-notes-4.1.2.html) ).
+as described [here](http://proj.badc.rl.ac.uk/ndg/wiki/Security/netCDF-ESGSecurityExtension). (N.B. this the BADC Wiki point so the Beta release,
+but you should use the [official release](http://www.unidata.ucar.edu/software/netcdf/release-notes-4.1.2.html) ).
 
 Then to access the protected servers you must collect the necessary
 certificates and keys. Phil Kershaw provided the following explanation for
@@ -47,7 +43,7 @@ like this:
 
   1. Use the MyProxyLogon Java WebStart application that is available from the ESGF Web Front end. (see the link in the image below). 
 
-  2. [ Python client ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|MyProxyClient) . Follow the installation instructions and then use the [ console script ](https://github.com/ESGF/esgf.github.io/wiki/|ndg|wiki|Security|MyProxyClient) . 
+  2. [ Python client ](http://proj.badc.rl.ac.uk/ndg/wiki/Security/MyProxyClient) . Follow the installation instructions and then use the [ console script ](http://proj.badc.rl.ac.uk/ndg/wiki/Security/MyProxyClient#ConsoleScript) . 
 
 ####  Using the Java WebStart application:
 
@@ -55,22 +51,21 @@ Get the client running by clicking the "MyProxyLogon" link on the web front
 end in the "Quick Links" section on the right of the page.
 
 ![The MyProxyLogon WebStart link on the Web Front
-End](http://esgf.org/media/images/wiki/quicklink2.png)
+End](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
 
 After the WebStart link has triggered the download of the jar and you have
 accepted any security warning to trust the application and run it, you will
 see a login screen like this:
 
 ![The MyProxyLogon Java Client
-UI](http://esgf.org/media/images/wiki/myproxy2.png)
+UI](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
 
 N.B. All of the details about your OpenID can be found on [ the DKRZ help page
-](https://github.com/ESGF/esgf.github.io/wiki/|help|download-help.htm) . In
-particular there is a table at the bottom in the Troubleshooting MyProxy
-section that spells it our for each MyProxy provider. I reproduced the PCMDI 9
-entry here. N.B. When entering the hostname into the MyProxy client, just use
-the hostname not the [ https://
-](https://github.com/ESGF/esgf.github.io/wiki/) part.
+](http://ipcc-ar5.dkrz.de/help/download-help.htm) . In particular there is a
+table at the bottom in the Troubleshooting MyProxy section that spells it our
+for each MyProxy provider. I reproduced the PCMDI 9 entry here. N.B. When
+entering the hostname into the MyProxy client, just use the hostname not the [
+https:// ](https://github.com/ESGF/esgf.github.io/wiki/) part.
 
 OpenID
 
@@ -109,7 +104,7 @@ attempt to download a data file and then the browser got redirected to a page
 where I could join the group.
 
 ![The group registration
-page.](http://esgf.org/media/images/wiki/GroupRegistrationRequest.png)
+page.](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
 
 ###  Some working examples
 

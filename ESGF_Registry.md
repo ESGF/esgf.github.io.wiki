@@ -40,7 +40,7 @@ _ (receiver/dispatcher) _
 
 _ (state) _
 
-  * The registry component itself, inspects the payload information that describes the state of the upstream peer. This information is codified in an xml document called "registration.xml". This document lives on each node in the specific location under the node manager's application root. (Ex: [ http://esgf-node3.llnl.gov/esgf-node-manager/registration.xml ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-node-manager|registration.xml) ) 
+  * The registry component itself, inspects the payload information that describes the state of the upstream peer. This information is codified in an xml document called "registration.xml". This document lives on each node in the specific location under the node manager's application root. (Ex: [ http://esgf-node3.llnl.gov/esgf-node-manager/registration.xml ](http://esgf-node3.llnl.gov/esgf-node-manager/registration.xml) ) 
 
 ###  Remote Event
 
@@ -69,8 +69,7 @@ _ (payload) _
   * As we have described the [ RemoteEvent ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvent) object is only concerned with the transport level information of peer to peer interactions. However they do carry _ payload _ , which is where the semantic information is stored. The ** payload ** is the semantic data that is being shepherded through the system cloaked inside of [ RemoteEvents ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvents) . For registration in particular the payload is an xml document that follows a specific xml schema, shown below. 
 
 [ http://rainbow.llnl.gov/dist/devel/esgf-node-manager/registration.xsd
-](https://github.com/ESGF/esgf.github.io/wiki/|dist|devel|esgf-node-
-manager|registration.xsd)
+](http://rainbow.llnl.gov/dist/devel/esgf-node-manager/registration.xsd)
 
     
     

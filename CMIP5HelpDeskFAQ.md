@@ -1,8 +1,7 @@
 #  CMIP5 Help Desk FAQ
 
 This FAQ contains some recent questions and answers that were presented to the
-CMIP5 Help Desk. See also [ CMIP5HelpDeskGuide
-](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskGuide)
+CMIP5 Help Desk. See also [CMIP5HelpDeskGuide](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskGuide)
 
 #  User Account and Authentication Issues
 
@@ -13,12 +12,11 @@ User should try creating their account by using Firefox instead of IE
 ###  What can a user do if they forget their password?
 
 (note: the PCMDI ** gateway ** is being retired soon - use the ** ESGF Node **
-[ http://pcmdi9.llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/) )
+[http://pcmdi9.llnl.gov ](http://pcmdi9.llnl.gov) )
 
-Go to the pcmdi gateway: [ http://pcmdi3.llnl.gov/esgcet/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|home.htm) , select the
-Login tab and put in user name then select Forgot PW which will send an e-mail
-back to the user allowing them to reset their password.
+Go to the pcmdi gateway: [http://pcmdi3.llnl.gov/esgcet/home.htm](http://pcmdi3.llnl.gov/esgcet/home.htm) , select the Login tab and put in
+user name then select Forgot PW which will send an e-mail back to the user
+allowing them to reset their password.
 
 ###  I can't login to the pcmdi3.llnl.gov ESG web server because it keeps
 asking to select a certificate to use for identification, do I need to re-
@@ -27,22 +25,16 @@ register?
 Some users see 'Account is locked' when logging into the portal. The problem
 is that the user hasn't clicked the 'confirm registration' link in the emailed
 response, possibly because his system has blocked the email. The solution is
-to send a request to one of our pcmdi3 administrators ( [ drach1@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/drach1@llnl.gov) , [
-ganzberger1@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/ganzberger1@llnl.gov) ) and
+to send a request to one of our pcmdi3 administrators ( [drach1@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/drach1@llnl.gov) , [ganzberger1@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/ganzberger1@llnl.gov) ) and
 request that they resend a confirmation request.
 
 ###  MyProxy authentication failed. Why?
 
     
 
-Begin by referring to the " [ MyProxyLogon
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) " section of the
-following link; [ http://pcmdi3.llnl.gov/esgcet/help/download-help.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|help|download-help.htm)
-. If after following the "Trouble Shooting [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) " steps, contact the
+Begin by referring to the " [MyProxyLogon](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) " section of the
+following link; [http://pcmdi3.llnl.gov/esgcet/help/download-help.htm](http://pcmdi3.llnl.gov/esgcet/help/download-help.htm) . If after following
+the "Trouble Shooting [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) " steps, contact the
 Help Desk.
 
 #  Data Access Issues
@@ -141,8 +133,6 @@ This was true. The corrected data was re-published with version 20110718
 
 No, some use 360 day calendars, others use 365 day calendars, others
 Gregorian. You will need to us the calendar attributes of the NetCDF files to
-understand the calendar used for a particular model (see [ http://cf-
-pcmdi.llnl.gov/documents/cf-conventions/1.6/ch04s04.html#calendar
-](https://github.com/ESGF/esgf.github.io/wiki/|documents|cf-
-conventions|1.6|ch04s04.html) for more details).
+understand the calendar used for a particular model (see [http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/ch04s04.html#calendar ](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/ch04s04.html#calendar) for more
+details).
 

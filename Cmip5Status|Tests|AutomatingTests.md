@@ -9,9 +9,9 @@ starts the process of gathering automated test scripts.
 ##  Selenium
 
 The OpenID login tests can be automated with [ Selenium
-](https://github.com/ESGF/esgf.github.io/wiki/|) . Attached is Selenium test
-suite to login to all test gateways using a CEDA OpenID. The suite will need
-adapting for a particular user and to use the Gateway OpenID provider.
+](http://seleniumhq.org/) . Attached is Selenium test suite to login to all
+test gateways using a CEDA OpenID. The suite will need adapting for a
+particular user and to use the Gateway OpenID provider.
 
   * [ openid_login.tar.gz ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|AutomatingTests)
 

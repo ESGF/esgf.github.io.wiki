@@ -61,7 +61,7 @@ See also
 
   * Notes and examples of automating tests are at [ Automating Tests ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|AutomatingTests) . 
 
-  * GIT repository for bits of automated testing code: [ git://esgf.org/esgf-federation-tools.git ](https://github.com/ESGF/esgf.github.io/wiki/|gitweb|)
+  * GIT repository for bits of automated testing code: [ git://esgf.org/esgf-federation-tools.git ](http://esgf.org/gitweb/?p=esgf-federation-tools.git;a=summary)
 
 #  Key Federation Testing Tasks
 

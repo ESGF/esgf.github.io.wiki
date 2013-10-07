@@ -2,8 +2,7 @@
 Please create your home page with a contact email, so people can contact you
 in case they require editing privileges.
 
-To do that just add their name to this list: [ EditorGroup
-](https://github.com/ESGF/esgf.github.io/wiki/EditorGroup)
+To do that just add their name to this list: [ EditorGroup](https://github.com/ESGF/esgf.github.io/wiki/EditorGroup)
 
 These are people that are trusted to admin this wiki:
 

@@ -30,11 +30,11 @@ NM862A_aCvNZWhLTDZNudmR0QD3h-eXBTqaTZM|edit)
 
 ##  References
 
-  * [ New York Times Articles Search API ](https://github.com/ESGF/esgf.github.io/wiki/|docs|article_search_api)
+  * [ New York Times Articles Search API ](http://developer.nytimes.com/docs/article_search_api)
 
-  * [ Open Search draft specification ](https://github.com/ESGF/esgf.github.io/wiki/|Specifications|OpenSearch|1.1)
+  * [ Open Search draft specification ](http://www.opensearch.org/Specifications/OpenSearch/1.1)
 
-  * [ ESIP usage of Open Search protocol ](https://github.com/ESGF/esgf.github.io/wiki/|index.php|How-To_Guide_for_Implementing_ESIP_Federated_Search_Servers)
+  * [ ESIP usage of Open Search protocol ](http://wiki.esipfed.org/index.php/How-To_Guide_for_Implementing_ESIP_Federated_Search_Servers)
 
-  * [ Twitter Search API ](https://github.com/ESGF/esgf.github.io/wiki/|doc|get|search)
+  * [ Twitter Search API ](http://dev.twitter.com/doc/get/search)
 

@@ -117,8 +117,8 @@ server knows the client is to be trusted. The typical file name in ESG is `
 jssecacerts ` .
 
 See: [ http://java.sun.com/j2se/1.4.2/docs/guide/security/jsse/JSSERefGuide.ht
-ml#Stores ](https://github.com/ESGF/esgf.github.io/wiki/|j2se|1.4.2|docs|guide
-|security|jsse|JSSERefGuide.html)
+ml#Stores ](http://java.sun.com/j2se/1.4.2/docs/guide/security/jsse/JSSERefGui
+de.html#Stores)
 
 ###  How do I check a certificate is in a tomcat truststore?
 
@@ -153,8 +153,7 @@ MUST ** always restart tomcat.
     NOTE: If the node was installed using the esg-node script, it is simple to add a host's certificate to the local truststore.  Simply use the --register flag.  
     Ex %> esg-node --register <hostname of machine you wish to have cert of>
 
-see the [ esgf installer site ](https://github.com/ESGF/esgf.github.io/wiki
-/|esgf-installer-site)
+see the [ esgf installer site ](http://esgf.org/esgf-installer-site)
 
 ###  How do I create an empty keystore?
 
@@ -172,7 +171,7 @@ simply by creating a new keystore and deleting the private key in it.
 This is a little complicated since neither ` keytool ` nor ` openssl ` tools
 can achieve this.  For this you'll need the [ extkeytool
 ](https://github.com/ESGF/esgf.github.io/wiki/|display|SHIB|IdPPKIConfig) from
-the [ Shibboleth ](https://github.com/ESGF/esgf.github.io/wiki/|) project.
+the [ Shibboleth ](http://shibboleth.internet2.edu/) project.
 
   1. You will have to export the key to der (pkcs8) format: 
     
@@ -197,8 +196,8 @@ the [ Shibboleth ](https://github.com/ESGF/esgf.github.io/wiki/|) project.
 If you used the esg-node installation script to setup your node you can import
 certificates, update certificates, create keystores, etc. The above steps are
 all done using the _ \--install-keypair _ option. See the [ installer page
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|) for more
-details on the esg-node script and it's options.
+](http://esgf.org/esgf-installer-site/) for more details on the esg-node
+script and it's options.
 
 _ \--install-keypair _ \- takes as input private key and public cert files and
 installs them. <key> <cert> [<keystore> <alias> <password>]
@@ -278,10 +277,8 @@ java.util.logging.config.file ` , e.g.
     
     java ... -Djava.util.logging.config.file="<path_to_log_props>" ...
 
-Links: [ tomcat 6.0
-](https://github.com/ESGF/esgf.github.io/wiki/|tomcat-6.0-doc|logging.html) ,
-[ (older tomcat 5.5.)
-](https://github.com/ESGF/esgf.github.io/wiki/|tomcat-5.5-doc|logging.html)
+Links: [ tomcat 6.0 ](http://tomcat.apache.org/tomcat-6.0-doc/logging.html) ,
+[ (older tomcat 5.5.) ](http://tomcat.apache.org/tomcat-5.5-doc/logging.html)
 
 2) ** Activate SSL debugging ** : in order to tell tomcat that it should also
 debug connections a special VM argument is also required ` javax.net.debug `
@@ -315,9 +312,8 @@ for debugging JSSE SSL. The values are one of the following:
 If you set it to ` help ` the above message will be displayed and the
 application quited.
 
-Links: [ debugging SSL Java SE 6 ](https://github.com/ESGF/esgf.github.io/wiki
-/|docs|cd|E17409_01|javase|6|docs|technotes|guides|security|jsse|JSSERefGuide.
-html)
+Links: [ debugging SSL Java SE 6 ](http://download.oracle.com/docs/cd/E17409_0
+1/javase/6/docs/technotes/guides/security/jsse/JSSERefGuide.html#Debug)
 
 ***  For Example if you are using eclipse alter the tomcat server start script (probably in ` Run->Run&#160;Configurations...->"Tomcat&#160;vX.X&#160;Server"->Arguments ` ) and add the following VM arguments: 
     
@@ -375,7 +371,7 @@ into this:
 twice. ` additivity="false" ` is apparently forbidding ` some.class ` _
 descendants _ to write to the previous appenders, ` some.class ` itself is not
 being affected by this. (not clear to me, see [ this
-](https://github.com/ESGF/esgf.github.io/wiki/|log4j|1.2|manual.html)
+](http://logging.apache.org/log4j/1.2/manual.html#additivity)
 
 ###  What does "javax.net.ssl.SSLPeerUnverifiedException: Target is not
 trusted" mean?
@@ -543,7 +539,7 @@ certificate/key pair. If you do not have [ ImportKey
 system, you can download it from here:
 
 [ http://www.agentbob.info/agentbob/79-AB.html
-](https://github.com/ESGF/esgf.github.io/wiki/|agentbob|79-AB.html)
+](http://www.agentbob.info/agentbob/79-AB.html)
 
 Download and compile the code as follows:
 
@@ -615,8 +611,7 @@ server. It should match the CN field we carefully added in Step 1 above.
 The esg-truststore.ts file referenced should be the official one available
 from the ESG Certificate page here:
 
-[ http://esgf.org/esg-certs/index.html
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs|index.html)
+[ http://esgf.org/esg-certs/index.html ](http://esgf.org/esg-certs/index.html)
 
 Direct link to truststore:
 
@@ -653,8 +648,7 @@ Node. The script has become a valuable tool for performing various tasks
 associated with installation and maintenance of the node. The following
 describes using the script to perform the tasks described in the previous
 entry in a regimented way.  For info on the installer (esg-node script) goto [
-http://esgf.org/esgf-installer-site/
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-installer-site|)
+http://esgf.org/esgf-installer-site/ ](http://esgf.org/esgf-installer-site/)
 
 Please be sure to copy into a safe location the tomcat truststore, keystore,
 the exisiting pem files you may have, and the hostcert.pem and hostkey.pem

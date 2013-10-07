@@ -77,9 +77,9 @@ Before you begin you will need
 ##  Part 1: THREDDS Data Server
 
 Download the TDS war from the [ THREDDS website
-](https://github.com/ESGF/esgf.github.io/wiki/|projects|THREDDS) and follow
-the installation instructions there. At the end of the process you should be
-able to see TDS serving it's default content by visiting the webapp's URL.
+](http://www.unidata.ucar.edu/projects/THREDDS) and follow the installation
+instructions there. At the end of the process you should be able to see TDS
+serving it's default content by visiting the webapp's URL.
 
 In order for esgpublish to automatically reinitialise TDS after publication an
 administrator password has to be set in tomcat's default authorisation system.
@@ -230,9 +230,9 @@ test deployment guides exist on the web about how to create your own
 certificate/key pair [TODO: link].
 
 Download the ESGF truststore in Java Keystore format from [ http://esgf.org
-/esg-certs ](https://github.com/ESGF/esgf.github.io/wiki/|esg-certs) . This
-truststore contains the public certificate of certificate authorities in the
-federation. You must then add your server's certificate to the truststore.
+/esg-certs ](http://esgf.org/esg-certs) . This truststore contains the public
+certificate of certificate authorities in the federation. You must then add
+your server's certificate to the truststore.
 
 [TODO: creating a keystore from PEM certificate chain and key]
 
@@ -280,8 +280,7 @@ Edit ` <application-dir>/WEB-INF/classes/esg-orp.properties ` setting the
 keystoreFile, keystorePassword and keystoreAlias parameters.
 
 Restart tomcat and navigate to [ http://localhost/OpenidRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/|OpenidRelyingParty) . Try
-loging in with an ESGF OpenID.
+](http://localhost/OpenidRelyingParty) . Try loging in with an ESGF OpenID.
 
 ###  Install TDS security filters
 
