@@ -1,4 +1,3 @@
-
 ESGF.org Wiki Page
 
 The purpose of this wiki is to provide a workspace for people involved in
@@ -11,7 +10,7 @@ wiki login name to someone within the [ AdminGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
 rights (essentially adding you to the appropriate group).
 
-![ESGF small logo](http://esgf.org/media/images/wiki/ESGF_Index)
+![ESGF small logo](http://esgf.org/media/images/wiki/ESGF_Index.png)
 
 Also, visit the [ ESGF.org ](https://github.com/ESGF/esgf.github.io/wiki/|)
 web site.
