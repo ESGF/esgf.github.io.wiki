@@ -368,9 +368,8 @@ oyr | Data not delivered for 1996 for all variables
 
 #####  esmFdbk2
 
-* r1i1p1
-
-
+r1i1p1 | -
+ --- | ---
 day | Data only delivered to 2099-11-30 for all variables
 aero | Data not delivered for February 2017, March 2039, July 2045, December 2053 and January 2054 for all variables (gaps between 2017-01 and 2017-03, 2039-02 and 2039-04, 2045-06 and 2045-08 and 2053-11 and 2054-02)
 amon | Data delivery OK for tasmax and tasmin, but data not delivered for February 2017, March 2039, July 2045, December 2053 and January 2054 for all other variables (gaps between 2017-01 and 2017-03, 2039-02 and 2039-04, 2045-06 and 2045-08 and 2053-11 and 2054-02)
