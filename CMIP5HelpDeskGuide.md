@@ -233,7 +233,8 @@ Science question not specific to particular data | Assign to Martin Juckes or Ka
 ** Principal agents for each Gateway **
 
 
-** Gateway ** | ** Agents **
+**Gateway** | **Agents**
+ --- | ---
 PCMDI | Bob Drach, Michael Ganzburg
 BADC | Stephen Pascoe, Ag Stephens (MOHC data queries)
 DKRZ | Estani Gonzales
