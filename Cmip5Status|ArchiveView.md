@@ -1,4 +1,4 @@
-**![{X}](http://esgf.org/media/images/wiki/icon-error.png)**This page won't be updated anymore since some Gateways are not providing the required information.** 
+![{X}](http://esgf.org/media/images/wiki/icon-error.png) **This page won't be updated anymore since some Gateways are not providing the required information.** 
 You might try [ Cmip5Status/P2PArchiveView](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView) though be warned it's not finished and might contain errors.    
 
 This data reflects the current state of the archive extracted by an automated system. It is helpful to spot problems and gain a general view of it.      
@@ -31,11 +31,11 @@ _Latest version only; no replicas._
 **Model** | **Modeling Center** | **# Experiments** | **# Datasets** | **Last Modification**
  --- | --- | --- | --- | ---
 ACCESS1-0 | CSIRO-BOM | 7 | 100 | 2012-03-29 00:45:01
-ACCESS1-3 | CSIRO-BOM | 6 | 68  | ![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
+ACCESS1-3 | CSIRO-BOM | 6 | 68  | ![/!\\](http://esgf.org/media/images/wiki/alert.png) _Not reported_
 atmos | MERRA | 1 | 1 | 2011-07-11 16:22:22
 bcc-csm1-1 | BCC | 41 | 1998 | 2012-02-08 13:16:24 | bcc-csm1-1-m
-BCC | - | 1 | 16 | ![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
-BNU-ESM | BNU | 15 | 228 | ![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
+BCC | - | 1 | 16 | ![](http://esgf.org/media/images/wiki/alert.png) _Not reported_
+BNU-ESM | BNU | 15 | 228 | ![](http://esgf.org/media/images/wiki/alert.png)_Not reported_
 CanAM4 | CCCma | 4 | 118 | 2012-03-21 06:11:18
 CanCM4 | CCCma | 54 | 7303 | ![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
 CanESM2 | CCCma | 22 | 1498 | 2012-02-07 19:39:40
