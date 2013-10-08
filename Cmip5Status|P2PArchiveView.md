@@ -1,704 +1,116 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
 This data reflects the current state of the archive extracted by an automated
 system. It is helpful to spot problems and gain a general view of it.  
-** Don't use the modeling center names on this page for citation. **   
+ Don't use the modeling center names on this page for citation.    
 For a more general but accurate view of what is available or will be shortly
 see: [ http://cmip-pcmdi.llnl.gov/cmip5/availability.html ](http://cmip-
 pcmdi.llnl.gov/cmip5/availability.html)
 
 #  CMIP5 Archive Status
 
-** Last Update ** : _ Tuesday, 18. June 2013 03:16PM _ (UTC) 
+ Last Update  :Tuesday, 18. June 2013 03:16PM(UTC) 
 
 ##  CMIP5 Federated Archive
 
-  * ** Summary **
-
-_ Modeling centers _
-
-26
-
-_ Models _
-
-51
-
-_ Experiments _
-
-98
-
-_ Data nodes _
-
-20
-
-_ P2P Index _
-
-10
-
-_ Datasets _
-
-44162
-
-_ Size _
-
-1,754.33 TB
-
-_ Files _
-
-3,095,405
+Summary | -
+ --- | ---
+Modeling centers | 26
+Models | 51
+Experiments | 98
+Data nodes | 20
+P2P Index | 10
+Datasets | 44162
+Size | 1,754.33 TB
+Files | 3,095,405
 
 _ Latest version only; no replicas. _
 
 ##  Models & Modeling Centers
 
-** Model **
+Model|Modeling Center|# Experiments|# Datasets|Last Modification 
+---|---|---|---|---
+ACCESS1-0|CSIRO-BOM|7|134|2013-02-28 22:55:50
+ACCESS1-3|CSIRO-BOM|7|149|2013-03-05 10:13:12
+bcc-csm1-1|BCC|80|3429|2013-05-30 22:29:31
+bcc-csm1-1-m|BCC|12|280|2013-04-11 14:42:03
+BNU-ESM|BNU|15|197|2013-05-27 13:19:18
+CanAM4|CCCma|4|79|2013-05-02 20:42:55
+CanCM4|CCCma|54|7955|2013-05-08 15:28:37
+CanESM2|CCCma|22|1263|2013-05-08 06:03:30
+CCSM4|NCAR|41|2314|2013-06-03 08:52:24
+CESM1-BGC|NSF-DOE-NCAR|12|188|2013-04-10 12:34:31
+CESM1-CAM5|NSF-DOE-NCAR|13|165|2013-04-10 12:35:48
+CESM1-CAM5-1-FV2|NSF-DOE-NCAR|7|69|2013-06-07 13:25:59
+CESM1-FASTCHEM|NSF-DOE-NCAR|2|36|2013-04-10 12:33:17
+CESM1-WACCM|NSF-DOE-NCAR|5|99|2013-04-27 00:23:08
+CFSv2-2011|COLA-CFS|17|305|2013-05-30 09:55:56
+CFSv2-2011|NOAA-NCEP|15|540|2013-04-01 14:49:28
+CMCC-CESM|CMCC|3|48|2013-04-17 09:57:47
+CMCC-CM|CMCC|15|519|2013-04-29 07:46:27
+CMCC-CMS|CMCC|4|46|2013-04-15 09:56:15
+CNRM-CM5|CNRM-CERFACS|43|2782|2013-06-04 08:15:31
+CNRM-CM5-2|CNRM-CERFACS|4|83|2013-05-30 13:17:53
+CSIRO-Mk3-6-0|CSIRO-QCCCE|17|1758|2013-03-01 02:55:06
+EC-EARTH|ICHEC|17|1099|2013-05-28 10:06:15
+FGOALS-g2|LASG-CESS|28|899|2013-03-16 01:55:32
+FGOALS-gl|LASG-IAP|1|4|2013-03-16 01:48:00
+FGOALS-s2|LASG-IAP|23|186|2013-03-15 17:03:33
+GEOS-5|NASA-GMAO|45|810|2013-04-09 01:17:13
+GISS-E2-H|NASA-GISS|12|913|2013-05-06 18:30:58
+GISS-E2-H-CC|NASA-GISS|5|49|2013-05-28 16:18:09
+GISS-E2-R|NASA-GISS|16|1450|2013-06-17 16:34:32
+GISS-E2-R-CC|NASA-GISS|5|54|2013-06-04 14:56:34
+HadGEM2-AO|NIMR-KMA|5|25|2013-06-11 21:19:47
+HadGEM2-ES|INPE|1|14|2013-04-10 13:25:37
+inmcm4|INM|12|204|2013-06-13 16:06:18
+IPSL-CM5A-LR|IPSL|42|2875|2013-06-05 10:02:53
+IPSL-CM5A-MR|IPSL|12|380|2013-06-05 10:13:42
+IPSL-CM5B-LR|IPSL|11|204|2013-06-05 10:14:19
+MIROC4h|MIROC|13|692|2013-05-27 16:05:08
+MIROC5|MIROC|71|3700|2013-05-25 03:50:36
+MIROC-ESM|MIROC|17|446|2013-03-30 12:30:31
+MIROC-ESM-CHEM|MIROC|8|164|2013-03-30 05:52:51
+MPI-ESM-LR|MPI-M|78|3654|2013-04-02 23:06:50
+MPI-ESM-MR|MPI-M|35|817|2013-04-03 08:32:57
+MPI-ESM-P|MPI-M|9|139|2013-04-03 09:39:51
+MRI-AGCM3-2H|MRI|2|46|2013-05-31 14:15:39
+MRI-AGCM3-2S|MRI|2|20|2012-08-17 20:04:06
+MRI-CGCM3|MRI|36|2181|2013-05-31 14:18:17
+MRI-ESM1|MRI|5|93|2013-03-09 09:09:02
+NICAM-09|NICAM|3|21|2013-06-04 07:57:42
+NorESM1-M|NCC|18|414|2013-02-05 15:47:03
+NorESM1-ME|NCC|12|166|2012-12-20 16:09:20
+SP-CCSM4|DOE-COLA-CMMAP-GMU|1|5|2013-04-10 20:49:34
 
-** Modeling Center **
-
-** # Experiments **
-
-** # Datasets **
-
-** Last Modification **
-
-ACCESS1-0
-
-CSIRO-BOM
-
-7
-
-134
-
-2013-02-28 22:55:50
-
-ACCESS1-3
-
-CSIRO-BOM
-
-7
-
-149
-
-2013-03-05 10:13:12
-
-bcc-csm1-1
-
-BCC
-
-80
-
-3429
-
-2013-05-30 22:29:31
-
-bcc-csm1-1-m
-
-BCC
-
-12
-
-280
-
-2013-04-11 14:42:03
-
-BNU-ESM
-
-BNU
-
-15
-
-197
-
-2013-05-27 13:19:18
-
-CanAM4
-
-CCCma
-
-4
-
-79
-
-2013-05-02 20:42:55
-
-CanCM4
-
-CCCma
-
-54
-
-7955
-
-2013-05-08 15:28:37
-
-CanESM2
-
-CCCma
-
-22
-
-1263
-
-2013-05-08 06:03:30
-
-CCSM4
-
-NCAR
-
-41
-
-2314
-
-2013-06-03 08:52:24
-
-CESM1-BGC
-
-NSF-DOE-NCAR
-
-12
-
-188
-
-2013-04-10 12:34:31
-
-CESM1-CAM5
-
-NSF-DOE-NCAR
-
-13
-
-165
-
-2013-04-10 12:35:48
-
-CESM1-CAM5-1-FV2
-
-NSF-DOE-NCAR
-
-7
-
-69
-
-2013-06-07 13:25:59
-
-CESM1-FASTCHEM
-
-NSF-DOE-NCAR
-
-2
-
-36
-
-2013-04-10 12:33:17
-
-CESM1-WACCM
-
-NSF-DOE-NCAR
-
-5
-
-99
-
-2013-04-27 00:23:08
-
-CFSv2-2011
-
-COLA-CFS
-
-17
-
-305
-
-2013-05-30 09:55:56
-
-CFSv2-2011
-
-NOAA-NCEP
-
-15
-
-540
-
-2013-04-01 14:49:28
-
-CMCC-CESM
-
-CMCC
-
-3
-
-48
-
-2013-04-17 09:57:47
-
-CMCC-CM
-
-CMCC
-
-15
-
-519
-
-2013-04-29 07:46:27
-
-CMCC-CMS
-
-CMCC
-
-4
-
-46
-
-2013-04-15 09:56:15
-
-CNRM-CM5
-
-CNRM-CERFACS
-
-43
-
-2782
-
-2013-06-04 08:15:31
-
-CNRM-CM5-2
-
-CNRM-CERFACS
-
-4
-
-83
-
-2013-05-30 13:17:53
-
-CSIRO-Mk3-6-0
-
-CSIRO-QCCCE
-
-17
-
-1758
-
-2013-03-01 02:55:06
-
-EC-EARTH
-
-ICHEC
-
-17
-
-1099
-
-2013-05-28 10:06:15
-
-FGOALS-g2
-
-LASG-CESS
-
-28
-
-899
-
-2013-03-16 01:55:32
-
-FGOALS-gl
-
-LASG-IAP
-
-1
-
-4
-
-2013-03-16 01:48:00
-
-FGOALS-s2
-
-LASG-IAP
-
-23
-
-186
-
-2013-03-15 17:03:33
-
-GEOS-5
-
-NASA-GMAO
-
-45
-
-810
-
-2013-04-09 01:17:13
-
-GISS-E2-H
-
-NASA-GISS
-
-12
-
-913
-
-2013-05-06 18:30:58
-
-GISS-E2-H-CC
-
-NASA-GISS
-
-5
-
-49
-
-2013-05-28 16:18:09
-
-GISS-E2-R
-
-NASA-GISS
-
-16
-
-1450
-
-2013-06-17 16:34:32
-
-GISS-E2-R-CC
-
-NASA-GISS
-
-5
-
-54
-
-2013-06-04 14:56:34
-
-HadGEM2-AO
-
-NIMR-KMA
-
-5
-
-25
-
-2013-06-11 21:19:47
-
-HadGEM2-ES
-
-INPE
-
-1
-
-14
-
-2013-04-10 13:25:37
-
-inmcm4
-
-INM
-
-12
-
-204
-
-2013-06-13 16:06:18
-
-IPSL-CM5A-LR
-
-IPSL
-
-42
-
-2875
-
-2013-06-05 10:02:53
-
-IPSL-CM5A-MR
-
-IPSL
-
-12
-
-380
-
-2013-06-05 10:13:42
-
-IPSL-CM5B-LR
-
-IPSL
-
-11
-
-204
-
-2013-06-05 10:14:19
-
-MIROC4h
-
-MIROC
-
-13
-
-692
-
-2013-05-27 16:05:08
-
-MIROC5
-
-MIROC
-
-71
-
-3700
-
-2013-05-25 03:50:36
-
-MIROC-ESM
-
-MIROC
-
-17
-
-446
-
-2013-03-30 12:30:31
-
-MIROC-ESM-CHEM
-
-MIROC
-
-8
-
-164
-
-2013-03-30 05:52:51
-
-MPI-ESM-LR
-
-MPI-M
-
-78
-
-3654
-
-2013-04-02 23:06:50
-
-MPI-ESM-MR
-
-MPI-M
-
-35
-
-817
-
-2013-04-03 08:32:57
-
-MPI-ESM-P
-
-MPI-M
-
-9
-
-139
-
-2013-04-03 09:39:51
-
-MRI-AGCM3-2H
-
-MRI
-
-2
-
-46
-
-2013-05-31 14:15:39
-
-MRI-AGCM3-2S
-
-MRI
-
-2
-
-20
-
-2012-08-17 20:04:06
-
-MRI-CGCM3
-
-MRI
-
-36
-
-2181
-
-2013-05-31 14:18:17
-
-MRI-ESM1
-
-MRI
-
-5
-
-93
-
-2013-03-09 09:09:02
-
-NICAM-09
-
-NICAM
-
-3
-
-21
-
-2013-06-04 07:57:42
-
-NorESM1-M
-
-NCC
-
-18
-
-414
-
-2013-02-05 15:47:03
-
-NorESM1-ME
-
-NCC
-
-12
-
-166
-
-2012-12-20 16:09:20
-
-SP-CCSM4
-
-DOE-COLA-CMMAP-GMU
-
-1
-
-5
-
-2013-04-10 20:49:34
 
 _ Latest version only; no replicas. _
 
 ##  Data nodes
 
-The _ ** Data nodes ** _ listed below are not meant to be accessed directly by
+The Data nodes listed below are not meant to be accessed directly by
 users. To browse and download CMIP5 data.
 
-** Data node **
+###[ adm07.cmcc.it ](http://adm07.cmcc.it/thredds/esgcet/catalog.html)
 
-** Model **
+Model | # Datasets | Size (GB) | # Files | Last Modification 
+---|---|---|---|---
+CMCC-CESM|48|694.53|9,942|2013-04-17 09:57:47
+CMCC-CM|519|91,088.84|130,148|2013-04-23 15:30:55
+CMCC-CMS|46|1,728.73|8,595|2013-03-14 08:34:57
 
-** # Datasets **
 
-** Replica **
+###[ albedo2.dkrz.de ](http://albedo2.dkrz.de/thredds/esgcet/catalog.html)
 
-** Size (GB) **
+ Model | # Datasets | Size (GB) | # Files | Last Modification 
+ ---|---|---|---|---
+ACCESS1-0|27|7,930.28|4,222|2013-02-04 15:52:41
+ACCESS1-3|27|1,640.41|1,650|2013-01-08 11:24:03
+bcc-csm1-1|102|2,576.27|2,616|2012-08-18 00:04:32
+bcc-csm1-1-m|44|2,412.53|2,136|2012-12-11 13:23:57
 
-** # Files **
-
-** Last Modification **
-
-[ adm07.cmcc.it ](http://adm07.cmcc.it/thredds/esgcet/catalog.html)
-
-CMCC-CESM
-
-48
-
-694.53
-
-9,942
-
-2013-04-17 09:57:47
-
-CMCC-CM
-
-519
-
-91,088.84
-
-130,148
-
-2013-04-23 15:30:55
-
-CMCC-CMS
-
-46
-
-1,728.73
-
-8,595
-
-2013-03-14 08:34:57
-
-[ albedo2.dkrz.de ](http://albedo2.dkrz.de/thredds/esgcet/catalog.html)
-
-ACCESS1-0
-
-27
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
-7,930.28
-
-4,222
-
-2013-02-04 15:52:41
-
-ACCESS1-3
-
-27
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
-1,640.41
-
-1,650
-
-2013-01-08 11:24:03
-
-bcc-csm1-1
-
-102
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
-2,576.27
-
-2,616
-
-2012-08-18 00:04:32
-
-bcc-csm1-1-m
-
-44
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
-2,412.53
-
-2,136
-
-2012-12-11 13:23:57
 
 BNU-ESM
 
 118
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 2,089.26
 
@@ -710,10 +122,6 @@ CanCM4
 
 460
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 298.66
 
 4,334
@@ -723,10 +131,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 CanESM2
 
 17
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 165.9
 
@@ -738,10 +142,6 @@ CCSM4
 
 1538
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 58,377.47
 
 78,525
@@ -751,10 +151,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 CESM1-BGC
 
 161
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 12,905.53
 
@@ -766,10 +162,6 @@ CESM1-CAM5
 
 148
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 11,808.78
 
 6,685
@@ -779,10 +171,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 CESM1-CAM5-1-FV2
 
 56
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 2,726.53
 
@@ -794,10 +182,6 @@ CESM1-FASTCHEM
 
 29
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 2,329.15
 
 1,215
@@ -807,10 +191,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 CESM1-WACCM
 
 83
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 2,838.64
 
@@ -822,10 +202,6 @@ CFSv2-2011
 
 305
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 2,085.89
 
 8,415
@@ -835,10 +211,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 CMCC-CM
 
 470
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 87,878.77
 
@@ -850,10 +222,6 @@ CMCC-CMS
 
 38
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 1,387.53
 
 8,076
@@ -863,10 +231,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 CNRM-CM5
 
 58
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 285.02
 
@@ -878,10 +242,6 @@ CSIRO-Mk3-6-0
 
 103
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 1,056.64
 
 2,633
@@ -891,10 +251,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 EC-EARTH
 
 655
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 16,614.74
 
@@ -906,10 +262,6 @@ FGOALS-g2
 
 15
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 465.18
 
 5,041
@@ -919,10 +271,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 FIO-ESM
 
 80
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 2,668.83
 
@@ -934,10 +282,6 @@ GEOS-5
 
 9
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 31.49
 
 138
@@ -947,10 +291,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 GFDL-CM3
 
 2
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 36.06
 
@@ -962,10 +302,6 @@ GFDL-ESM2G
 
 37
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 1,524.01
 
 32,979
@@ -975,10 +311,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 GFDL-ESM2M
 
 50
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 3,680.64
 
@@ -990,10 +322,6 @@ GISS-E2-H
 
 726
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 12,559.59
 
 63,210
@@ -1003,10 +331,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 GISS-E2-H-CC
 
 44
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 757.67
 
@@ -1018,10 +342,6 @@ GISS-E2-R
 
 1039
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 30,061.31
 
 161,864
@@ -1031,10 +351,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 GISS-E2-R-CC
 
 44
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 795.78
 
@@ -1046,10 +362,6 @@ HadGEM2-AO
 
 25
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 383.13
 
 285
@@ -1059,10 +371,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 HadGEM2-CC
 
 27
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 1,212.7
 
@@ -1074,10 +382,6 @@ HadGEM2-ES
 
 12
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 3,666.54
 
 2,080
@@ -1087,10 +391,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 inmcm4
 
 14
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 396.34
 
@@ -1102,10 +402,6 @@ IPSL-CM5A-LR
 
 2274
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 105,071.21
 
 83,282
@@ -1115,10 +411,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 IPSL-CM5A-MR
 
 221
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 24,841.34
 
@@ -1130,10 +422,6 @@ IPSL-CM5B-LR
 
 172
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 8,433.93
 
 5,582
@@ -1143,10 +431,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 MIROC4h
 
 311
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 17,210.24
 
@@ -1158,10 +442,6 @@ MIROC5
 
 589
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 28,072.93
 
 91,078
@@ -1171,10 +451,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 MIROC-ESM
 
 26
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 2,066.64
 
@@ -1186,10 +462,6 @@ MIROC-ESM-CHEM
 
 17
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 1,103.01
 
 3,042
@@ -1199,10 +471,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 MRI-AGCM3-2H
 
 10
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 640.44
 
@@ -1214,10 +482,6 @@ MRI-AGCM3-2S
 
 3
 
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
-
 10,879.93
 
 6,522
@@ -1227,10 +491,6 @@ copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 MRI-CGCM3
 
 346
-
-![http://openiconlibrary.sourceforge.net/gallery2/open_icon_library-
-full/icons/png/22x22/actions/media-optical-
-copy-2.png](http://esgf.org/media/images/wiki/media-optical-copy-2.png)
 
 19,624.97
 
