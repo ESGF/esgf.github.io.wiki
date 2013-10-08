@@ -8,8 +8,8 @@ How do I provide data that is not in the MIP tables or Requested Variables
 list?
 
     
-     (Answer status: draft) 
-     You can provide data not requested by CMIP5, though this data will have limited support by the CMIP5 infrastructure. Here is some guidance on how to handle this non-requested data: 
+(Answer status: draft)      
+You can provide data not requested by CMIP5, though this data will have limited support by the CMIP5 infrastructure. Here is some guidance on how to handle this non-requested data: 
 
   1. Write the data through CMOR (or equivalent). If you elect not to use CMOR then please make the data CF compliant (use [ http://titania.badc.rl.ac.uk/cgi-bin/cf-checker.pl ](http://titania.badc.rl.ac.uk/cgi-bin/cf-checker.pl) to check the data). If you variable does not have a CF standard name consider adding it through the CF mailing list. 
 
