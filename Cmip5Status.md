@@ -24,11 +24,11 @@ high, this should be pretty accurate.
 | DKRZ | [http://ipcc-ar5.dkrz.de](http://ipcc-ar5.dkrz.de) | 1.3.4 | Production Gateway | `<estanislao.gonzalez@zmaw.de>` |
 | NCI | [http://esg.nci.org.au/esgcet](http://esg.nci.org.au/esgcet) | 1.3.2 | Production Gateway |`<muhammad.atif@anu.edu.au>` | 
 | NCAR | [http://www.earthsystemgrid.org](http://www.earthsystemgrid.org) | 2.0.0-RC1 | Production Gateway |`<esg-support@earthsystemgrid.org>` |
-BADC | [http://cmip-gw.badc.rl.ac.uk](http://cmip-gw.badc.rl.ac.uk) | 1.3.2 | Production Gateway |`<Maurizio.Nagni@stfc.ac.uk>` |
-NASA | [http://esg-gateway.jpl.nasa.gov](http://esg-gateway.jpl.nasa.gov) | 1.3.1 | Production Gateway |`<Luca.Cinquini@jpl.nasa.gov>` |
-ORNL | [http://esg2-gw.ccs.ornl.gov](http://esg2-gw.ccs.ornl.gov) | 1.3.2 | Production Gateway |`<rgmiller@ornl.gov>` `<tbarron@ornl.gov>` |
-NERSC | [http://esg.nersc.gov/esgcet](http://esg.nersc.gov/esgcet) | 1.2.0 RC1 | Production Gateway |`<mbalman@lbl.gov>` |
-ANL | [http://www.esg.anl.gov/gateway](http://www.esg.anl.gov/gateway) | 1.3.1 RC1 | Production Gateway |`<neillm@mcs.anl.gov>` |
+| BADC | [http://cmip-gw.badc.rl.ac.uk](http://cmip-gw.badc.rl.ac.uk) | 1.3.2 | Production Gateway |`<Maurizio.Nagni@stfc.ac.uk>` |
+| NASA | [http://esg-gateway.jpl.nasa.gov](http://esg-gateway.jpl.nasa.gov) | 1.3.1 | Production Gateway |`<Luca.Cinquini@jpl.nasa.gov>` |
+| ORNL | [http://esg2-gw.ccs.ornl.gov](http://esg2-gw.ccs.ornl.gov) | 1.3.2 | Production Gateway |`<rgmiller@ornl.gov>` `<tbarron@ornl.gov>` |
+| NERSC | [http://esg.nersc.gov/esgcet](http://esg.nersc.gov/esgcet) | 1.2.0 RC1 | Production Gateway |`<mbalman@lbl.gov>` |
+| ANL | [http://www.esg.anl.gov/gateway](http://www.esg.anl.gov/gateway) | 1.3.1 RC1 | Production Gateway |`<neillm@mcs.anl.gov>` |
 
 
 ##  Datanodes (Operational/Production System)
@@ -75,11 +75,12 @@ The metrics on model documentation have moved:
 
 Where they differ from Gateway hostname on default port (default port is 7512)
 
-** Institute ** | ** Hostname ** | ** Port ** | ** Notes ** 
+ Institute  |  Hostname  |  Port  |  Notes  
+ --- | --- | --- | ---
 PCMDI | pcmdi3.llnl.gov | 2119 
 PCMDI | pcmdi9.llnl.gov | 7512 | PCMDI P2P [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Server
 NCAR | vetswebprod.ucar.edu | 7512
-CEDA / BADC | myproxy.ceda.ac.uk | 7512 | username is BADC username, not the last part of the OpenID
+CEDA | BADC | myproxy.ceda.ac.uk | 7512 | username is BADC username, not the last part of the OpenID
 JPL | jpl-esg.jpl.nasa.gov | 7512
 ANL | www.esg.anl.gov | 7512 | ANL Gateway [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Server
 ANL | dev.esg.anl.gov | 7512 | ANL P2P [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Server
@@ -127,8 +128,8 @@ PCMDI | [http://esg-test1.llnl.gov/thredds](http://esg-test1.llnl.gov/thredds) |
 This table lists the data collections to be harvested by each gateway.
 
 
-** Host Gateway ** | ** Project Identifier ** | ** Gateway OAI URL ** | ** Name (optional) **
- --- | --- | --- | --- | ---
+ Host Gateway  |  Project Identifier  |  Gateway OAI URL  |  Name (optional) 
+ --- | --- | --- | --- 
 ESG-PCMDI | project_cmip5 | [http://pcmdi3.llnl.gov/esgcet/oai/repository](http://pcmdi3.llnl.gov/esgcet/oai/repository) | CMIP5 Model Data 
 ESG-PCMDI | project_obs4mips | [http://pcmdi3.llnl.gov/esgcet/oai/repository](http://pcmdi3.llnl.gov/esgcet/oai/repository) | MERRA Reanalysis Data
 ESG-BADC | project_cmip5 | [http://cmip-gw.badc.rl.ac.uk/oai/repository](http://cmip-gw.badc.rl.ac.uk/oai/repository) | CMIP5 Model data (MOHC & IPSL) 
@@ -177,6 +178,7 @@ ORNL | [http://esg2-sdn1.ccs.ornl.gov/thredds/esgcet/1/ornl.ultrahighres.CESM1.T
 
 
 Institute | address | Comment
+ --- | --- | --- 
 DKRZ | [http://bmbf-ipcc-ar5.dkrz.de/thredds/fileServer/new/](http://bmbf-ipcc-ar5.dkrz.de/thredds/fileServer/new/) | The _ new _ keyword is only for tests. It should be changed to something more appropriate like _ core _ or _ esgf _ .This simplify administration of datasets within the same TDS. _ ESGF Nodes referred to as "data" nodes indicate node installations using the "data" configuration type. _
 
 
@@ -185,7 +187,7 @@ DKRZ | [http://bmbf-ipcc-ar5.dkrz.de/thredds/fileServer/new/](http://bmbf-ipcc-a
 ##  Modeling centers
 
 
-** Abbr. ** | ** Full Name ** | ** Address **
+ Abbr.  |  Full Name  |  Address 
  --- | --- | ---
 CAWCR | Centre for Australian Weather and Climate Research | [http://www.cawcr.gov.au](http://www.cawcr.gov.au)
 CCCMA | Canadian Centre for Climate Modelling and Analysis | [http://www.cccma.ec.gc.ca](http://www.cccma.ec.gc.ca)
@@ -220,7 +222,7 @@ This section links to the CMIP5 status pages of different partner
 institutions.
 
 
-** Institution ** | ** Page **
+ Institution  |  Page 
  --- | --- 
 DKRZ | [https://redmine.dkrz.de/collaboration/projects/cmip5/wiki/Status](https://redmine.dkrz.de/collaboration/projects/cmip5/wiki/Status)
 BADC | [http://proj.badc.rl.ac.uk/mirp/wiki/CMIP5status](http://proj.badc.rl.ac.uk/mirp/wiki/CMIP5status)
