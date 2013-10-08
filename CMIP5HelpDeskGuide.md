@@ -37,8 +37,8 @@ Every query has a Title, Priority, Status and Customer listed at the top of
 the view.
 
 
-'''Request''' | A new query yet to be assigned - e.g. new incoming queries.
-'''Closed''' | Used when you cannot progress the query any further..
+''Request'' | A new query yet to be assigned - e.g. new incoming queries.
+''Closed'' | Used when you cannot progress the query any further..
 Typical situations. include: the issue has been resolved. Additional information is needed from the user before you can proceed ("theball is in their court") or the issue cannot be resolved orthe issue is nothing to do with the CMIP5 helpdesk
 '''Action''' | this marks queries where you are required to do some work BR (note - this could be as simple as closing the query following the user emailing in to say "thanks" !)
 '''Open''' | this has limited use. You can use this to mark queries that highlight some additional work that could be done, but isn't essential, that you intend to do at some point. BR (do think if you are likely to actually do this, otherwise just close the query.. you could always re-open it at a later date!)
