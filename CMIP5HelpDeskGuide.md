@@ -196,14 +196,14 @@ versa according to the following table.
 
 **Gateway** | **Gateway Home Page** | **OpenID Pattern**
  --- | --- | ---
-ESG-PCMDI | [http://pcmdi3.llnl.gov/esgcet/ ](http://pcmdi3.llnl.gov/esgcet/) | [https://pcmdi3.llnl.gov/esgcet/myopenid/*](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|*)
-ESG-BADC | [http://cmip-gw.badc.rl.ac.uk/ ](http://cmip-gw.badc.rl.ac.uk/) | [http://ceda.ac.uk/openid/* ](http://ceda.ac.uk/openid/*)
-ESG-DKRZ | [http://ipcc-ar5.dkrz.de/ ](http://ipcc-ar5.dkrz.de/) | [http://ipcc-ar5.dkrz.de/esgcet/myopenid/* ](http://ipcc-ar5.dkrz.de/esgcet/myopenid/*)
-ESG-NCAR | [http://www.earthsystemgrid.org/ ](http://www.earthsystemgrid.org/) | [http://www.earthsystemgrid.org/myopenid/*](http://www.earthsystemgrid.org/myopenid/*)
-ESG-NCI | [http://esg.nci.org.au/esgcet/ ](http://esg.nci.org.au/esgcet/)| [http://esg.nci.org.au/esgcet/myopenid/*](http://esg.nci.org.au/esgcet/myopenid/*) ||
-NASA-JPL | [http://esg-gateway.jpl.nasa.gov/ ](http://esg-gateway.jpl.nasa.gov/) | [http://esg-gateway.jpl.nasa.gov/myopenid/* ](http://esg-gateway.jpl.nasa.gov/myopenid/*)
-ESG-ORNL | [http://esg2-gw.ccs.ornl.gov/ ](http://esg2-gw.ccs.ornl.gov/) | [http://esg2-gw.ccs.ornl.gov/myopenid/*](http://esg2-gw.ccs.ornl.gov/myopenid/*)
-ESG-NERSC | [http://esg.nersc.gov/esgcet/ ](http://esg.nersc.gov/esgcet/) | [http://esg.nersc.gov/esgcet/myopenid/*](http://esg.nersc.gov/esgcet/myopenid/*)
+ESG-PCMDI | [http://pcmdi3.llnl.gov/esgcet/ ](http://pcmdi3.llnl.gov/esgcet/) | [https://pcmdi3.llnl.gov/esgcet/myopenid/*](https://pcmdi3.llnl.gov/esgcet/myopenid)
+ESG-BADC | [http://cmip-gw.badc.rl.ac.uk/ ](http://cmip-gw.badc.rl.ac.uk/) | [http://ceda.ac.uk/openid/*](http://ceda.ac.uk/openid/)
+ESG-DKRZ | [http://ipcc-ar5.dkrz.de/ ](http://ipcc-ar5.dkrz.de/) | [http://ipcc-ar5.dkrz.de/esgcet/myopenid/* ](http://ipcc-ar5.dkrz.de/esgcet/myopenid/)
+ESG-NCAR | [http://www.earthsystemgrid.org/ ](http://www.earthsystemgrid.org/) | [http://www.earthsystemgrid.org/myopenid/*](http://www.earthsystemgrid.org/myopenid/)
+ESG-NCI | [http://esg.nci.org.au/esgcet/ ](http://esg.nci.org.au/esgcet/)| [http://esg.nci.org.au/esgcet/myopenid/*](http://esg.nci.org.au/esgcet/myopenid/) ||
+NASA-JPL | [http://esg-gateway.jpl.nasa.gov/ ](http://esg-gateway.jpl.nasa.gov/) | [http://esg-gateway.jpl.nasa.gov/myopenid/* ](http://esg-gateway.jpl.nasa.gov/myopenid/)
+ESG-ORNL | [http://esg2-gw.ccs.ornl.gov/ ](http://esg2-gw.ccs.ornl.gov/) | [http://esg2-gw.ccs.ornl.gov/myopenid/*](http://esg2-gw.ccs.ornl.gov/myopenid/)
+ESG-NERSC | [http://esg.nersc.gov/esgcet/ ](http://esg.nersc.gov/esgcet/) | [http://esg.nersc.gov/esgcet/myopenid/*](http://esg.nersc.gov/esgcet/myopenid/)
 
 
 A user may have created multiple OpenIDs to access different Gateways.  If
@@ -239,4 +239,3 @@ DKRZ | Estani Gonzales
 NCAR | Eric Neinhouse, Nathan Hook
 NCI | Muhammed Atif
 NASA JPL | Luca Cinquini
-
