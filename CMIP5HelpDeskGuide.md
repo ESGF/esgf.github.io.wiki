@@ -91,22 +91,17 @@ the [HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk) .
 
 ###  Procedure
 
-1\. Select the query in footprints' initial view.  2\. From the template
-selection dropdown at the very top of the edit window select "Initial
-Response" and click "Use selected template". This will fill out a couple of
-sentances about the helpdesk in the new description box.  3\. View the
-complete description to get the real users name and email. Copy these into the
-"Contact Information" box.  4\. Insert the user's name into the new
-description.  5\. Read the complete description and select a "Problem type" in
-the query information. The query cannot be updated without setting this field.
-Fill out the Gateway and OpenID information if possible.  6\. Decide which
-agents will deal with the query and add them in the Assignees section.  7\.
-Insert any internal comments as necessary to communicate with the agents. Do
-this by clicking "Add Comment ..." and filling out the form.  8\. Add any
-message for the user to the new description.  9\. In "Assignees and
-Notifications" select "Contact" and "Assignees".  10\. Click "Save" at the
-bottom of the page.  11\. If in doubt about who's been emailed reopen the
-query and check the history. Make sure the user was emailed.
+1. Select the query in footprints' initial view.  
+2. From the template selection dropdown at the very top of the edit window select "Initial Response" and click "Use selected template". This will fill out a couple of sentences about the helpdesk in the new description box.  
+3. View the complete description to get the real users name and email. Copy these into the "Contact Information" box.  
+4. Insert the user's name into the new description.  
+5. Read the complete description and select a "Problem type" in the query information. The query cannot be updated without setting this field. Fill out the Gateway and OpenID information if possible.  
+6. Decide which agents will deal with the query and add them in the Assignees section.  
+7. Insert any internal comments as necessary to communicate with the agents. Do this by clicking "Add Comment ..." and filling out the form.  
+8. Add any message for the user to the new description.  
+9. In "Assignees and Notifications" select "Contact" and "Assignees".  
+10. Click "Save" at the bottom of the page.  
+11. If in doubt about who's been emailed reopen the query and check the history. Make sure the user was emailed.
 
 ##  Responding by Email
 
@@ -242,5 +237,4 @@ DKRZ | Estani Gonzales
 NCAR | Eric Neinhouse, Nathan Hook
 NCI | Muhammed Atif
 NASA JPL | Luca Cinquini
-
 
