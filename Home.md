@@ -3,14 +3,7 @@ Welcome to the esgf.github.io wiki!
 The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
 
 The purpose of this wiki is to provide a workspace for people involved in
-ESGF.org to share information and collaborate. In order to contribute to this
-body of information you must first [ create an account
-](https://github.com/ESGF/esgf.github.io/wiki/|wiki) , if you already have
-then you may directly [ login
-](https://github.com/ESGF/esgf.github.io/wiki/|wiki) . Send an email with your
-wiki login name to someone within the [ AdminGroup
-](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
-rights (essentially adding you to the appropriate group).
+ESGF.org to share information and collaborate. 
 
 ![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
 
