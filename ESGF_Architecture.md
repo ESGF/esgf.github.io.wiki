@@ -1,4 +1,3 @@
-
 #  ESGF Architecture
 
 The ESGF architecture is that of a global system of distributed Nodes, which

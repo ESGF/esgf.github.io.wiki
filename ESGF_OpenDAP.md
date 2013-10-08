@@ -52,11 +52,11 @@ web.xml _ . First, make sure that the TDS OpenDAP servlet is enabled:
         <url-pattern>/dodsC/*</url-pattern>
       </servlet-mapping>
 
-Then configure the following filter chain ** in exactly this order ** . Change
+Then configure the following filter chain  in exactly this order  . Change
 the URLs to match the names of the servers hosting your Openid Relying Party
 and Authorization Service applications. The critical piece of configuration
 consists in mapping the Authentication Filter to intercept OpenDAP requests,
-which end in extensions ** .ascii ** , ** .dods ** , ** .das ** , ** .dds ** .
+which end in extensions  .ascii  ,  .dods  ,  .das  ,  .dds  .
 
     
     
@@ -97,7 +97,7 @@ which end in extensions ** .ascii ** , ** .dods ** , ** .das ** , ** .dds ** .
         </init-param>
         <init-param>
           <param-name>trustorePassword</param-name>
-          <param-value>*****</param-value>
+          <param-value>*</param-value>
         </init-param>
         <init-param>
           <param-name>trimURIRegEx</param-name>
@@ -162,11 +162,11 @@ which end in extensions ** .ascii ** , ** .dods ** , ** .das ** , ** .dds ** .
         </init-param>
         <init-param>
           <param-name>db.user</param-name>
-          <param-value>*****</param-value>
+          <param-value>*</param-value>
         </init-param>
         <init-param>
           <param-name>db.password</param-name>
-          <param-value>*****</param-value>
+          <param-value>*</param-value>
         </init-param>
         <init-param>
           <param-name>extensions</param-name>
@@ -178,7 +178,7 @@ which end in extensions ** .ascii ** , ** .dods ** , ** .das ** , ** .dds ** .
         <url-pattern>/*</url-pattern>
       </filter-mapping>
 
-Finally, you need to make sure your TDS ** WEB-INF/lib ** directory is
+Finally, you need to make sure your TDS  WEB-INF/lib  directory is
 configured with the latest version of the ESGF security jars. Specifically,
 the following jars will work:
 
@@ -195,9 +195,9 @@ Once you have configured secure OpenDAP access in the TDS, and published some
 data with OpenDAP endpoints, you should be able to obtain data through OpenDAP
 in one of three possible ways:
 
-* ** Browser HTML form ** . Starting from the TDS top-level catalog ** [ http://hostname/thredds/catalog.html ](http://hostname/thredds/catalog.html) ** , navigate the dataset hierarchy down to the file level. Each file should contain both HTTP and OpenDAP hyperlinks. Make sure you can download the full file via HTTP, then click on the OpenDAP link to be presented with an HTML form to prepare an OpenDAP request. 
+*  Browser HTML form  . Starting from the TDS top-level catalog  [ http://hostname/thredds/catalog.html ](http://hostname/thredds/catalog.html)  , navigate the dataset hierarchy down to the file level. Each file should contain both HTTP and OpenDAP hyperlinks. Make sure you can download the full file via HTTP, then click on the OpenDAP link to be presented with an HTML form to prepare an OpenDAP request. 
 
-* ** wget ** . You can use a _ wget _ client to issue an OpenDAP request to the TDS, making sure to transmit an X509 certificate as part of the request, where the certificate must be obtained through a call to your My-Proxy server of choice. See [ the OpenDAP client access page ](http://esgf.org/wiki/ClientAccessToESGFOPeNDAPServers) for detailed explanations on certificate management and authentification. For example: 
+*  wget  . You can use a _ wget _ client to issue an OpenDAP request to the TDS, making sure to transmit an X509 certificate as part of the request, where the certificate must be obtained through a call to your My-Proxy server of choice. See [ the OpenDAP client access page ](http://esgf.org/wiki/ClientAccessToESGFOPeNDAPServers) for detailed explanations on certificate management and authentification. For example: 
     
     
     myproxy-logon -s jpl-esg.jpl.nasa.gov -l yourusername  -T -o ~/user.pem
@@ -205,5 +205,5 @@ in one of three possible ways:
     wget --certificate ~/user.pem --private-key ~/user.pem \
     http://esg-datanode.jpl.nasa.gov/thredds/dodsC/esg_dataroot/obs4cmip5/observations/atmos/hus/mon/grid/NASA-JPL/AQUA/AIRS/r1i1p1/hus_AQUA_AIRS_L3_RetStd-v5_200209-201006.nc.dods?hus[0:1:0][0:1:0][0:1:0][0:1:0]
 
-* ** Client Toolkit ** . Any client toolkit (like CDAT, CDX, etc.) that has been relinked with the latest NetCDF client library (which includes support for ESGF security) should be able to look for your X509 certificate in a standard location and transmit it to the TDS as part of the HTTP OpenDAP request. 
+*  Client Toolkit  . Any client toolkit (like CDAT, CDX, etc.) that has been relinked with the latest NetCDF client library (which includes support for ESGF security) should be able to look for your X509 certificate in a standard location and transmit it to the TDS as part of the HTTP OpenDAP request. 
 

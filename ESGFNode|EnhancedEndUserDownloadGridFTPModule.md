@@ -1,19 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Enhanced End-User Downloading with the new GridFTP Callout Module ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Requirements (IMPORTANT) ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Downloading the ESG SAML GridFTP Callout Module ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Configuring the ESG SAML GridFTP Callout Module ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Configuring the GridFTP server to use the ESG SAML callout module ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Installing the Additional Plugin for Port information (REQUIRED) ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Logging with the ESG SAML GridFTP Module ](https://github.com/ESGF/esgf.github.io/wiki/)
-    6. [ Enabling Wildcards in the GridMap File (Required for ESG usage) ](https://github.com/ESGF/esgf.github.io/wiki/)
-  3. [ Starting the GridFTP server (command line option) ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Troubleshooting the GridFTP server startup ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Troubleshooting GridFTP run-time problems ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Enhanced End-User Downloading with the new GridFTP Callout Module
 
 This [ GridFTP
@@ -327,4 +311,3 @@ following page to upgrade your [ GridFTP
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP)
 server
 
-ESGF_Wiki: ESGFNode/EnhancedEndUserDownloadGridFTPModule (last edited

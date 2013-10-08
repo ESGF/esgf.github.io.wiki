@@ -1,20 +1,4 @@
-
 #  Why we use symbolic links in drslib
-
-Author
-
-     Stephen Pascoe 
-
-Contents
-
-  1. [ Why we use symbolic links in drslib ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ DRS Directory Structure overview ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Implementation Requirements ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Solution implemented in drslib ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Alternative Implementation ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Conclusion ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 This document explains the reasoning behind one aspect of drslib's
 implementation of  the Data Reference Syntax [1] that has proved
 controvercial,  namely the use of symbolic links to maintain multiple dataset
@@ -180,6 +164,5 @@ are unlikely to find a better solution.
 
 #  References
 
-[1] [ http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf
-](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf)
+[1] *[ http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf)*
 

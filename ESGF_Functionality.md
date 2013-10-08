@@ -1,8 +1,3 @@
-
-Contents
-
-  1. [ ESGF Functionality ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  ESGF Functionality
 
 The following functionality is currently supported by the ESGF Peer To Peer

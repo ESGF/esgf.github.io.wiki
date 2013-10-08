@@ -1,17 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Download ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Tutorials ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ other resources ](https://github.com/ESGF/esgf.github.io/wiki/)
-  3. [ Data Model ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Current Schema ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Version 2 schema ](https://github.com/ESGF/esgf.github.io/wiki/)
-  4. [ THREDDS Catalogues ](https://github.com/ESGF/esgf.github.io/wiki/)
-
-This page gives details of the way the ESG Publisher works.
-
 ##  Download
 
   * [ Repo ](http://www-pcmdi.llnl.gov/dist/externals/) : Find the esgcet packages here 

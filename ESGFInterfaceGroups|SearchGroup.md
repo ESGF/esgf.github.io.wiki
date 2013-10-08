@@ -1,13 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ ESGF Search API Working Group ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Goal ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Specifications ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Meeting Notes ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  ESGF Search API Working Group
 
 ##  Goal

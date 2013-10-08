@@ -98,7 +98,7 @@ Online [ REST API
 ](https://github.com/ESGF/esgf.github.io/wiki/|v0.10|resource_list.html) is
 one of examples.
 
-  * ** http(s)://[hostname]:[port]/[context]/ws/rest/search/?text=[...]&[facet1]=[value1]&[facet2=value2] ** : to execute a generic search for documents matching some text and with one or more facet constraints. 
+  *  http(s)://[hostname]:[port]/[context]/ws/rest/search/?text=[...]&[facet1]=[value1]&[facet2=value2]  : to execute a generic search for documents matching some text and with one or more facet constraints. 
 
     * Any facet key can be specified as an HTTP request parameter, as long as it matches one of the facets harvested into the index at the time of publishing. If a facet key is not found in the index, no results will be returned. (Will an error be returned so the client can distinguish between an empty result set and an invalid facet key? --tpb) Note that facet values are evaluated as-is when finding matching records, i.e. the facet key must match the record field and the facet value must match exactly the record value. If the facet value contains an illegal character, an exception will be thrown. (What will the client see in this case? --tpb) On the other hand, the value of the "text" expression is always escaped, and is compared against the post-processed record metadata. Note a few words cannot be used as facets since they are reserved keywords (see below), and "text" is interpreted not as a facet, but as a free form query. 
     * See [ examples ](https://github.com/ESGF/esgf.github.io/wiki/SearchExamples) of this REST call. 
@@ -116,12 +116,12 @@ http://localhost/resource.html?facet_name=facet_value
 Also, how is content type going to be resolved? Is client content type going
 to be used or extensions or parameter passing going to be used? NCH)
 
-  * ** http(s)://[hostname]:[port]/[context]/ws/rest/searchById/?id=[...] ** : to execute a search for a document matching a specific identifier, or a set of documents with identifier matching a wildcard expression. 
+  *  http(s)://[hostname]:[port]/[context]/ws/rest/searchById/?id=[...]  : to execute a search for a document matching a specific identifier, or a set of documents with identifier matching a wildcard expression. 
 
     * Besides "id", the only other (optional) HTTP parameter accepted by this endpoint is "type", to sub-select the results space in case a wildcard expression is used. (What happens if a client offers some other HTTP parameter? Is it ignored or is an error returned? --tpb) 
     * See [ examples ](https://github.com/ESGF/esgf.github.io/wiki/SearchExamples) of this REST call. 
 
-  * ** http(s)://[hostname]:[port]/[context]/ws/rest/searchByTimeStamp/?from=[YYYY-MM-DDTmm:hh:ssZ]&to=[YYYY-MM-DDTmm:hh:ssZ] ** : to execute a search for all documents that were last modified in a given time interval. 
+  *  http(s)://[hostname]:[port]/[context]/ws/rest/searchByTimeStamp/?from=[YYYY-MM-DDTmm:hh:ssZ]&to=[YYYY-MM-DDTmm:hh:ssZ]  : to execute a search for all documents that were last modified in a given time interval. 
 
     * The interval date and times must be specified in ISO8601 format, or a special valued strings like "NOW", "NOW-1YEAR", etc. The only other (optional) HTTP parameter that can be supplied is "type". 
     * See [ examples ](https://github.com/ESGF/esgf.github.io/wiki/SearchExamples) of this REST call. 
@@ -129,13 +129,13 @@ to be used or extensions or parameter passing going to be used? NCH)
 Note that all HTTP request URLs accept the following optional HTTP parameters
 (which are reserved keywords):
 
-  * ** offset ** =... : offset into the returned results (default: 0) 
+  *  offset  =... : offset into the returned results (default: 0) 
 
-  * ** limit ** =... : maximum number of returned results (default: 10) 
+  *  limit  =... : maximum number of returned results (default: 10) 
 
-  * ** type ** =...: type of returned results (no default, i.e. by default results of all types are returned) 
+  *  type  =...: type of returned results (no default, i.e. by default results of all types are returned) 
 
-  * ** back= ** =...: encoding type for response document (default: Solr XML, which is also the only currently supported return type) 
+  *  back=  =...: encoding type for response document (default: Solr XML, which is also the only currently supported return type) 
 
 ##  Current Response Content
 
@@ -146,36 +146,36 @@ html results? NCH)
 Each response document is composed of zero, one or more matching records. All
 records, irrespective of their type, contain a few common fields:
 
-  * ** id ** : a globally unique identifier (single valued, mandatory) 
+  *  id  : a globally unique identifier (single valued, mandatory) 
 
-  * ** url ** : the main URL the record result should be hyperlinked to (single valued, mandatory) 
+  *  url  : the main URL the record result should be hyperlinked to (single valued, mandatory) 
 
-  * ** timestamp ** : the date and time the record was last updated (single valued, mandatory) 
+  *  timestamp  : the date and time the record was last updated (single valued, mandatory) 
 
-  * ** title ** : a human-readable short description of the record, usable in a summary display of results (single-valued, mandatory) 
+  *  title  : a human-readable short description of the record, usable in a summary display of results (single-valued, mandatory) 
 
-  * ** description ** : a human-readable longer description of the record, suitable for being displayed under the record's title, possibly in a shortened form (multi-valued, optional) 
+  *  description  : a human-readable longer description of the record, suitable for being displayed under the record's title, possibly in a shortened form (multi-valued, optional) 
 
-  * ** type ** : the record's type, which should match the search requested type (single-valued, mandatory) 
+  *  type  : the record's type, which should match the search requested type (single-valued, mandatory) 
 
 Additionally, records may include type-specific information, specifically:
 
-  * Record type= ** Dataset ** : 
+  * Record type=  Dataset  : 
 
-    * ** service ** : any other available access point for the dataset (besides the main ** url ** ), encoded as <service_name|service_type|endpoint> (multi-valued, optional) 
+    *  service  : any other available access point for the dataset (besides the main  url  ), encoded as <service_name|service_type|endpoint> (multi-valued, optional) 
 
-    * ** size ** : the total size of the dataset, sum of the composing file sizes (single-valued, optional) 
+    *  size  : the total size of the dataset, sum of the composing file sizes (single-valued, optional) 
 
     * The values of all the other metadata fields associated with the dataset, in the form of (name,value) pairs (multi-valued, optional) 
     * [ Example ](https://github.com/ESGF/esgf.github.io/wiki/SearchExamples) of Dataset record encoded as Solr XML. 
 
-  * Record type= ** File ** : 
+  * Record type=  File  : 
 
-    * ** parent_id ** : the id of the enclosing dataset 
+    *  parent_id  : the id of the enclosing dataset 
 
-    * ** service ** : any other available access point for the file (besides the main ** url ** ), encoded as <service_name|service_type|endpoint> (multi-valued, optional) 
+    *  service  : any other available access point for the file (besides the main  url  ), encoded as <service_name|service_type|endpoint> (multi-valued, optional) 
 
-    * ** size ** : the file size in bytes (single-valued, optional) 
+    *  size  : the file size in bytes (single-valued, optional) 
 
     * The values of all the other metadata fields associated with the file, in the form of (name,value) pairs (multi-valued, optional) 
     * [ Example ](https://github.com/ESGF/esgf.github.io/wiki/SearchExamples) of File record encoded as Solr XML. 

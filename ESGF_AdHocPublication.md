@@ -1,10 +1,3 @@
-
-Contents
-
-  1. [ Ad-Hoc Publication Guide ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Bundler: Publishing data to a remote Data Node ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ PubSvc: Enabling Ad-Hoc Publication on your Data Node ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Ad-Hoc Publication Guide
 
 _ Ad-Hoc Publication _ is a term used loosely to describe allowing an

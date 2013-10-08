@@ -1,11 +1,3 @@
-
-Contents
-
-  1. [ Setup Globus Online Account For Use With ESGF ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Watch Account Setup On YouTube ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Detailed Description of Account Setup ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Connecting Globus Online and ESG Identities ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Setup Globus Online Account For Use With ESGF
 
 ###  Watch Account Setup On YouTube

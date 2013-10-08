@@ -1,17 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ ESG Usage Parser Introduction and Requirements ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Starting GridFTP to log usage data ](https://github.com/ESGF/esgf.github.io/wiki/)
-  3. [ Installing the esg_usage_parser Package ](https://github.com/ESGF/esgf.github.io/wiki/)
-  4. [ Configuring the esg_usage_parser Program ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Configuration Variables Explained ](https://github.com/ESGF/esgf.github.io/wiki/)
-  5. [ Testing the esg_usage_parser Program ](https://github.com/ESGF/esgf.github.io/wiki/)
-  6. [ Checking the Database contents ](https://github.com/ESGF/esgf.github.io/wiki/)
-  7. [ Configuring the ESG Usage Parser with Cron ](https://github.com/ESGF/esgf.github.io/wiki/)
-  8. [ Troubleshooting / FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  ESG Usage Parser Introduction and Requirements
 
 This page describes the ** esg_usage_parser ** program that is used to pull [

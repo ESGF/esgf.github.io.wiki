@@ -1,4 +1,3 @@
-
 ##  ESGF Web Front End: Browser Support
 
 The ESGF web portal interface makes use of newer browser technologies to
@@ -9,12 +8,12 @@ fairly recent version (optimally, the latest version available).
 
 ###  Supported Browsers
 
-  * ** Firefox 7+ **
+  *  Firefox 7+ 
 
-  * ** Safari 5+ **
+  *  Safari 5+ 
 
     * Please note that Safari has a known bug that prevents it from sending too many certificates when interacting over SSL. This results in some ESGF sites failing to display the login page. If you encounter such a problem, please use Firefox or Chrome. 
-  * ** Chrome 16+ **
+  *  Chrome 16+ 
 
 Please note that we currently do _ not _ support Internet Explorer.
 

@@ -1,14 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Thredds / Publishing Group ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Syntactic description of ESG THREDDS XML ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ The Master Catalog ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ A Sub-Catalog ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Known issues, grey areas and inconsistencies ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Group Roadmap ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  Thredds / Publishing Group
 
 Definition of an ESGF THREDDS profile is in development as the document

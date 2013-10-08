@@ -1,11 +1,3 @@
-
-Contents
-
-  1. [ Using Globus Online in ESGF ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Moving Data From ESG To My Desktop/Workstation ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ What is Globus Connect, and do I need it? ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Using Globus Online and Globus Connect ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Using Globus Online in ESGF
 
 Assuming that you have logged into an ESGF P2P node, and have already located

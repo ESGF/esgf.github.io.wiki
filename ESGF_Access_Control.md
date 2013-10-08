@@ -1,4 +1,3 @@
-
 ##  Configuring Access Control for Publishing and Downloading Data
 
 Access control in ESGF is based on regular-expressions: a class of resources,

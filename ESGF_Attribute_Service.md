@@ -1,4 +1,3 @@
-
 #  ESGF Attribute Service
 
 ##  Overview
@@ -149,16 +148,12 @@ a list of trusted clients (a _ white list _ ). To do so, you must do two
 things: establish mutual trust between the ATS and the client, and configure
 the ATS to recognize the client Distinguished Name. Specifically, you must:
 
-  * Configure Tomcat to listen on a secure SSL port ( _ <Connector port="8443"... _ ) 
-
-  * Configure Tomcat to use a java key store to send its certificate to the client ( _ keystoreFile="..." keystorePass="..." alias="..." _ ) 
-
-  * Configure Tomcat to accept a certificate from the client, if it is presented ( _ clientAuth="want" _ ) 
-
-  * Configure Tomcat to use a trust-store that must contain the CA that issued the client certificate ( _ truststoreFile="..." truststorePass="..." _ ) 
-
-  * Configure the client to trust Tomcat's certificate (the way you do this will depend on the client you are using) 
-  * Finally, enable the "whiteList" property in the Spring configuration file, and populate the whiteList content with the identity of the client 
+    * Configure Tomcat to listen on a secure SSL port ( _ <Connector port="8443"... _ ) 
+    * Configure Tomcat to use a java key store to send its certificate to the client ( _ keystoreFile="..." keystorePass="..." alias="..." _ ) 
+    * Configure Tomcat to accept a certificate from the client, if it is presented ( _ clientAuth="want" _ ) 
+    * Configure Tomcat to use a trust-store that must contain the CA that issued the client certificate ( _ truststoreFile="..." truststorePass="..." _ ) 
+    * Configure the client to trust Tomcat's certificate (the way you do this will depend on the client you are using) 
+    * Finally, enable the "whiteList" property in the Spring configuration file, and populate the whiteList content with the identity of the client 
 
 In the [ demo example Spring configuration file
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples)

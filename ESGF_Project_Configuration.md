@@ -13,11 +13,11 @@ publication reference ](http://www2-pcmdi.llnl.gov/Members/bdrach/.personal
 
 First a few definitions:
 
-  * ** Files ** : physical data files, typically in a self-describing format such as netCDF 
+  *  Files  : physical data files, typically in a self-describing format such as netCDF 
 
-  * ** Datasets ** : collections of related files 
+  *  Datasets  : collections of related files 
 
-  * ** Variables ** : multidimensional array data together with associated attributes. For example: sea level pressure for dataset foo.bar. The data associated with a variable may be contained in several files, typically organized by simulation time. 
+  *  Variables  : multidimensional array data together with associated attributes. For example: sea level pressure for dataset foo.bar. The data associated with a variable may be contained in several files, typically organized by simulation time. 
 
 Configuring a new project for ESGF involves specifying:
 
@@ -26,12 +26,12 @@ Configuring a new project for ESGF involves specifying:
   * What is the source of the metadata 
   * How the data organized 
 
-The configuration file is a text file, ** /esg/config/esgcet/esg.ini ** .
+The configuration file is a text file,  /esg/config/esgcet/esg.ini  .
 
 ##  Project identification
 
 A project is identified by an alphanumeric name. The name appears in two
-places in ** esg.ini ** :
+places in  esg.ini  :
 
   * In the [DEFAULT] section, option project_options lists all configured projects:   
 
@@ -70,7 +70,7 @@ hfrequency: h0
 
 It's standard practice for the project identifer to be the leading component
 of dataset identifiers. The configuration option that defines the dataset
-identifier is ** dataset_id ** :
+identifier is  dataset_id  :
 
     
     
@@ -89,7 +89,7 @@ interface:
 The metadata items collected by ESGF are called _ categories _ . These are the
 items presented for search in the ESGF Web Portal. We have already seen some
 examples in the previous section: project, model, etc. Every ESGF project has
-at least the categories ** project, model, and experiment ** .
+at least the categories  project, model, and experiment  .
 
 Most projects will define more than just the minimum categories. For CSSEF,
 the components of the dataset ID will all be categories. In general there will
@@ -109,7 +109,7 @@ be additional categories not contained in the dataset ID.
 Each line defines one category: _ name | category_type | is_mandatory |
 is_thredds_property | display_order _
 
-For example, the ** subexperiment ** category is an enumerated value, is
+For example, the  subexperiment  category is an enumerated value, is
 mandatory (must always be defined), and will be represented as a property
 element in the corresponding THREDDS catalog. The display order is only used
 by the publisher GUI.
@@ -158,15 +158,15 @@ data is published, the scanned values for these categories is validated
 against the database, and an exception is raised if the value is not found. To
 add new values:
 
-  * Add projects to ** project_options ** , experiments to ** experiment_options ** , and models to ** model_options ** as described above. 
+  * Add projects to  project_options  , experiments to  experiment_options  , and models to  model_options  as described above. 
 
-  * Also, add model descriptions to the file ** esgcet_models_table.txt ** . This file is usually located in the same directory as esg.ini, but may be explicitly defined by option ** initial_models_table ** in the ** [initialize] ** section of esg.ini. The format of each line is:   
+  * Also, add model descriptions to the file  esgcet_models_table.txt  . This file is usually located in the same directory as esg.ini, but may be explicitly defined by option  initial_models_table  in the  [initialize]  section of esg.ini. The format of each line is:   
 _ project | model_id | URL | description _
 
-  * Run ** 'esginitialize -c ** ' to store the options. 
+  * Run  'esginitialize -c  ' to store the options. 
 
 For a category to be searchable in the ESGF Web Portal, it must be defined in
-** /esg/config/facets.properties ** ** on the index node ** .
+ /esg/config/facets.properties   on the index node  .
 
 ##  Metadata sources
 
@@ -181,25 +181,25 @@ Metadata can be derived from a number of sources:
 The publisher has two mutually-exclusive modes of scanning metadata, for the
 purpose of generating dataset identifiers:
 
-  * ** read-directories ** : metadata for dataset identification is derived from the directory structure of the data files. The publisher assumes that in any given leaf directory, all files belong to the same dataset. This orresponds to the ** \--read-directories ** option of esgpublish. 
+  *  read-directories  : metadata for dataset identification is derived from the directory structure of the data files. The publisher assumes that in any given leaf directory, all files belong to the same dataset. This orresponds to the  \--read-directories  option of esgpublish. 
 
-  * ** read-files ** : dataset ID metadata is derived by opening and reading metadata from each data file.This corresponds to the ** \--read-files ** publisher option. 
+  *  read-files  : dataset ID metadata is derived by opening and reading metadata from each data file.This corresponds to the  \--read-files  publisher option. 
 
 For example, the CSSEF data is laid out in the following directory structure:
 
 /data/project/institute/model/experiment/subexperiment/submodel/hfrequency
 
-The corresponding configuration option is ** directory_format ** :
+The corresponding configuration option is  directory_format  :
 
     
     
     directory_format = /data/%(project)s/%(institute)s/%(model)s/%(experiment)s/%(subexperiment)s/%(submodel)s/%(hfrequency)s
 
 When the data is scanned in read-directories mode, the directory names are
-pattern-matched against ** directory_format ** to generate dataset
+pattern-matched against  directory_format  to generate dataset
 identifiers. Any directories that do not match the pattern are ignored.
 
-By contrast, in read-files mode the ** directory_format ** is ignored. The
+By contrast, in read-files mode the  directory_format  is ignored. The
 publisher opens each file to determing the values needed for dataset
 identification. If the information is missing or doesn't match an enumerated
 list, an exception is raised.
@@ -208,7 +208,7 @@ list, an exception is raised.
 
 Project handlers are the components of the publisher responsible for opening
 and extracting metadata from files. Even in read-directories mode, files are
-opened and scanned during publication. The ** project_handler_name ** defines
+opened and scanned during publication. The  project_handler_name  defines
 the handler to be used:
 
     
@@ -217,11 +217,11 @@ the handler to be used:
 
 The following handlers are built in:
 
-  * ** basic_builtin ** : Generic project handler. No assumptions are made about file-level attributes. Reads attributes title, Conventions, source, and history if present. Also generates creation_time and format attributes. Use this one unless your data resembles CMIP3 or CMIP5 data. 
+  *  basic_builtin  : Generic project handler. No assumptions are made about file-level attributes. Reads attributes title, Conventions, source, and history if present. Also generates creation_time and format attributes. Use this one unless your data resembles CMIP3 or CMIP5 data. 
 
-  * ** ipcc4_builtin ** : CMIP3 
+  *  ipcc4_builtin  : CMIP3 
 
-  * ** ipcc5_builtin ** : CMIP5 
+  *  ipcc5_builtin  : CMIP5 
 
 What if your project data has important metadata that is not extracted by any
 of the built-in handlers? In that case an option is to write a [ customized
@@ -239,7 +239,7 @@ UV-CDAT and LAS:
     
     variable_per_file = true
 
-The default is ** false ** , meaning the publisher assumes that each file
+The default is  false  , meaning the publisher assumes that each file
 contains multiple variables to be published. No aggregations will be
 generated.
 

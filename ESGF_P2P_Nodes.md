@@ -1,7 +1,7 @@
 
 ##  ESGF P2P Index Nodes, by group
 
-  * ** esgf-prod **
+  *  esgf-prod 
 
     * adm07.cmcc.it 
     * pcmdi9.llnl.gov 
@@ -13,7 +13,7 @@
     * esgf-node.ipsl.fr 
     * esgf.nccs.nasa.gov 
     * esgf-data.dkrz.de 
-  * ** esgf-test **
+  *  esgf-test 
 
     * esgf-node1.llnl.gov 
     * esgf-node2.llnl.gov 
@@ -21,7 +21,7 @@
     * test-datanode.jpl.nasa.gov 
     * esgf-dev.dkrz.de 
     * cmip-dn1.badc.rl.ac.uk (For whitelisting purposes we may use hosts cmip-dn, cmip-dn1 and/or cmip-dn2 in the future) 
-  * ** CMIP5 Gateways **
+  *  CMIP5 Gateways 
 
     * ipcc-ar5.dkrz.de 
     * cmip-gw.badc.rl.ac.uk 

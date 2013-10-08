@@ -7,52 +7,52 @@ Any ESGF site allows the user to search for data through any combination of
 two operations:
 
   * Entering arbitrary words in a free text area 
-  * Using the pre-defined search categories (a.k.a. ** facets ** ) and selecting any number of options 
+  * Using the pre-defined search categories (a.k.a.  facets  ) and selecting any number of options 
 
-The search always returns matching results found at ** all ESGF sites **
+The search always returns matching results found at  all ESGF sites 
 throughout the federation. If a site happens to be unavailable, the search
 automatically skips it.
 
-The returned results are always ** datasets ** , i.e. abstract data containers
-which, in the most common case, contain ** files ** . To download individual
-files, add the datasets to your ** Data Cart ** , and then click on the HTTP
-links to download files individually, or ask the site to generate a ** wget
-script ** to download all files at once. Alternatively, expert users can
+The returned results are always  datasets  , i.e. abstract data containers
+which, in the most common case, contain  files  . To download individual
+files, add the datasets to your  Data Cart  , and then click on the HTTP
+links to download files individually, or ask the site to generate a  wget
+script  to download all files at once. Alternatively, expert users can
 bypass the search interface and generate a wget script directly by typing a
 URL that contains the desired search constraints - this is described in detail
 [ here ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_scripting) .
 
 ###  Free Text Search
 
-** Syntax **
+ Syntax 
 
   * Enter one or more words. By default multiple words are combined as logical _ OR _ . 
 
-  * Use the explicit operators ** AND ** , ** OR ** (in upper case) to request that all of the words, or any of the words be present in the metadata. 
+  * Use the explicit operators  AND  ,  OR  (in upper case) to request that all of the words, or any of the words be present in the metadata. 
 
-  * Words are searched for in all metadata fields. To request that a word be found in a specific metadata field, use the notation ** field:word **
+  * Words are searched for in all metadata fields. To request that a word be found in a specific metadata field, use the notation  field:word 
 
-  * You can use the wildcard ** * ** to match a portion of a word, in all fields or a specific field. 
+  * You can use the wildcard  *  to match a portion of a word, in all fields or a specific field. 
 
-** Examples **
+ Examples 
 
-  * ** * ** (search for all datasets, no constraints) 
+  *  *  (search for all datasets, no constraints) 
 
-  * ** ocean ** (search for all datasets that contains the word _ ocean _ in any of its metadata fields) 
+  *  ocean  (search for all datasets that contains the word _ ocean _ in any of its metadata fields) 
 
-  * ** air temperature ** (search for datasets that contain the word _ air _ or the word _ temperature _ , possibly both) 
+  *  air temperature  (search for datasets that contain the word _ air _ or the word _ temperature _ , possibly both) 
 
-  * ** air OR temperature ** (same as _ air temperature _ \- words are combined in logical OR by default) 
+  *  air OR temperature  (same as _ air temperature _ \- words are combined in logical OR by default) 
 
-  * ** "air temperature" ** (match the exact phrase _ air temperature _ ) 
+  *  "air temperature"  (match the exact phrase _ air temperature _ ) 
 
-  * ** air AND temperature ** (search for datasets that contain both words _ air _ and _ temperature _ , but not necessarily in that order, and not necessarily in the same metadata field) 
+  *  air AND temperature  (search for datasets that contain both words _ air _ and _ temperature _ , but not necessarily in that order, and not necessarily in the same metadata field) 
 
-  * ** project:CMIP5 AND variable:hus ** (search for datasets that are part of the _ cmip5 _ project and contain the variable _ hus _ ) 
+  *  project:CMIP5 AND variable:hus  (search for datasets that are part of the _ cmip5 _ project and contain the variable _ hus _ ) 
 
-  * ** cloud AND project:CMIP5 AND variable:hus ** (restrict the previous search to datasets that contain the word _ cloud _ , anywhere in the metadata) 
+  *  cloud AND project:CMIP5 AND variable:hus  (restrict the previous search to datasets that contain the word _ cloud _ , anywhere in the metadata) 
 
-  * ** id:*IPSL* AND variable:hus* ** (search using wildcards in the two metadata fields _ id _ and _ variable _ ) 
+  *  id:*IPSL* AND variable:hus*  (search using wildcards in the two metadata fields _ id _ and _ variable _ ) 
 
 ###  Faceted Search
 

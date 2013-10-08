@@ -1,4 +1,3 @@
-
 #  ESGF Data Publishing and Un-publishing
 
 Data can be published (or unpublished) from an ESGF Node in multiple ways. The
@@ -99,7 +98,7 @@ Solr engine is accessible on _ localhost:8984 _ ) :
 
   * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. [ PublishingServiceMain ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) <TDS catalog URL> <filter regular expression> THREDDS true [optional log file] 
 
-    * _ filter _ is a regular expression that is used to publish/unpublish only those catalogs that match it. To apply no filtering, i.e. publish all catalogs, use the special values ** * ** or ** ALL ** . 
+    * _ filter _ is a regular expression that is used to publish/unpublish only those catalogs that match it. To apply no filtering, i.e. publish all catalogs, use the special values  *  or  ALL  . 
 
     * _ true _ is used for publishing, _ false _ for unpublishing the same catalog hierarchy 
 
@@ -115,19 +114,19 @@ Solr engine is accessible on _ localhost:8984 _ ) :
 
 ###  Using the esgf-crawl command
 
-The ** esgf-crawl ** command, which is installed as part of the standard ESGF
+The  esgf-crawl  command, which is installed as part of the standard ESGF
 installation, provides a handy shortcut to running the [ PublishingServiceMain
 ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) . To
 publish a hierarchy of THREDDS catalogs, simply run:
 
-  * ** esgf-crawl --outdir <log directory> \-- <THREDDS catalog URL> **
+  *  esgf-crawl --outdir <log directory> \-- <THREDDS catalog URL> 
 
     * Example: esgf-crawl -- [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml)
 
 You can also run the program by pointing it to a text file containing a list
 of THREDDS catalog URLs, one per line:
 
-  * ** esgf-crawl --outdir <log directory> \--file <path to file with THREDDS catalog URLs> **
+  *  esgf-crawl --outdir <log directory> \--file <path to file with THREDDS catalog URLs> 
 
     * Example: esgf-crawl --outdir /tmp --file /usr/home/cinquini/workspace-esg/scripts/catalogs.txt 
 
@@ -141,13 +140,13 @@ not distinguish between the id of a dataset and its version, the ESGF Node
 will unpublish all local datasets that match that "master_id" or
 "instance_id". For example;
 
-  * ** esgunpublish --database-delete obs4MIPs.NASA-JPL.AIRS.mon.v1 ** will delete a specific dataset version (since no "master_id" matches the given string) 
+  *  esgunpublish --database-delete obs4MIPs.NASA-JPL.AIRS.mon.v1  will delete a specific dataset version (since no "master_id" matches the given string) 
 
-  * ** esgunpublish --database-delete obs4MIPs.NASA-JPL.AIRS.mon ** will delete all dataset versions with the supplied "master_id" (since no "instance_id" matches that string) 
+  *  esgunpublish --database-delete obs4MIPs.NASA-JPL.AIRS.mon  will delete all dataset versions with the supplied "master_id" (since no "instance_id" matches that string) 
 
-  * ** esgunpublish --database-delete --map <path to dataset map file> ** will delete all datasets with "master_id" contained in the given map file (because the ESGF publisher parses the map file for the unversioned ids, and requests their deletion). 
+  *  esgunpublish --database-delete --map <path to dataset map file>  will delete all datasets with "master_id" contained in the given map file (because the ESGF publisher parses the map file for the unversioned ids, and requests their deletion). 
 
-In all cases, the ** esgunpublish ** command has the following effects:
+In all cases, the  esgunpublish  command has the following effects:
 
   * It removes the metadata records (datasets and files) from the Solr index, so they cannot be found any more by a search. 
   * It deletes the corresponding THREDDS catalogs, so the data cannot be downloaded any more 
@@ -190,12 +189,12 @@ Please note the following:
 
 ###  Using the esgf-crawl command
 
-The ** esgf-crawl ** command can be used for unpublishing data as well, as a
+The  esgf-crawl  command can be used for unpublishing data as well, as a
 handy alternative to running the [ PublishingServiceMain
 ](https://github.com/ESGF/esgf.github.io/wiki/PublishingServiceMain) directly.
 To unpublish a hierarchy of THREDDS catalogs, simply run:
 
-  * ** esgf-crawl --remove --outdir /tmp -- <THREDDS catalog URL> **
+  *  esgf-crawl --remove --outdir /tmp -- <THREDDS catalog URL> 
 
     * Example: esgf-crawl --remove --outdir /tmp -- ' [ http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://test-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) ' 
 

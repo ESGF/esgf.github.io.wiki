@@ -1,4 +1,3 @@
-
 ##  ESGF Access Control Filters
 
 Following is the recommended configuration for the ESGF access control filters

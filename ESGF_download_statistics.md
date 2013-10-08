@@ -1,4 +1,3 @@
-
 #  Site level data download statistics
 
 The site level statistics are stored into the esgf_dashboard.finaldw table.  
@@ -42,8 +41,7 @@ to the CMIP5 experiment.
 
 #  Federation-level data download statistics (beta)
 
-** _ [This functionality is still under test]   
-_ **
+[This functionality is still under test]   
 
 The federation level statistics are stored into the
 esgf_dashboard.federationdw table.  
@@ -99,44 +97,36 @@ related to the CMIP5 experiment.
 
 #  Notes
 
-1) The back-end of the site and federation level statistics comes with the
-esgf-dashboard v1.3.1.  
-This part relates to the C module (information provider) installed under
-/usr/local/esgf-dashboard-ip (default folder).  
-
+1. The back-end of the site and federation level statistics comes with the esgf-dashboard v1.3.1. This part relates to the C module (information provider) installed under /usr/local/esgf-dashboard-ip (default folder).  
 The front-end is included into the esgf-desktop module and it is written in
 Java/JS.  
 By default it is installed under /usr/local/tomcat/webapp/esgf-desktop  
-
-2) The reconciliation and aggregation processes are by default triggered once
+2. The reconciliation and aggregation processes are by default triggered once
 every hour.  
 This default can be changed by setting (in the esgf.properties) the following
 property:  
 
   * _ esgf.ip.downdatarefresh.hour   
-_
 
 to a different number of hours.  
-
 For instance, if you want to trigger the reconciliation and aggregation
 processes once every day you must set the esgf.ip.downdatarefresh.hour
 property as in the following example:  
 
-  * _ esgf.ip.downdatarefresh.hour = 24   
-_
+ * _ esgf.ip.downdatarefresh.hour = 24   
 
-3) A restart of the node (esg-node restart) automatically triggers a new
+3. A restart of the node (esg-node restart) automatically triggers a new
 reconciliation process followed by an aggregation process.  
 This can avoid to wait for the synchronous (hourly-based by default)
 aggregation and reconciliation processes, when some changes are applied to
 the:  
 
-  * \- _ esgf_dashboard.reconciliation_process _ and   
-\- _ esgf_dashboard.aggregation_process _ ,  
+* esgf_dashboard.reconciliation_process _ and   
+* esgf_dashboard.aggregation_process _ ,  
 
 tables.  
 
-4) Please note that the first time a new machine is inserted into the
+4. Please note that the first time a new machine is inserted into the
 esgf_dashboard.aggregation_process table, the aggregation process can take
 from some seconds/minutes to some hours depending on the total number of
 entries in the esgf_node_manager.access_logging table that have to be
@@ -144,10 +134,10 @@ aggregated... and on the resources available on the involved machines.
 After that, the incremental updates work only on the delta statistics and
 generally take just few seconds.
 
-5) For performance reasons, the next versions of the esgf-dashboard will build
+5. For performance reasons, the next versions of the esgf-dashboard will build
 several data marts (starting from the two datawarehouses (local and
 federated)) to separately manage the different dimensions and provide higher
 responsive on-line analytics capabilities from the front-end point of view.
 
-6) The federated statistics are still under test.
+6. The federated statistics are still under test.
 

@@ -1,15 +1,3 @@
-
-##  ESGF P2P Node
-
-Contents
-
-  1. [ ESGF P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Sub pages: ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Sub Projects ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Links ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Tutorials ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Contact ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ###  Sub pages:
 
   * [ Peer To Peer Node Documentation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) (newer) 

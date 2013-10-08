@@ -1,78 +1,48 @@
-
 #  ESGF P2P F2F* 2012 Developers' Workshop
-
-** DATES: ** Tuesday November 27th - Thursday November 29th (3 Days) 
-
-** Location: ** [ Lawrence Livermore National Laboratory, Livermore CA ](http://maps.google.com/maps?q=7000+East+Avenue,+Livermore,+CA&hl=en&ll=37.686232,-121.71195&spn=0.07115,0.048022&sll=37.0625,-95.677068&sspn=124.685896,98.349609&vpsrc=6&hnear=7000+East+Ave,+Livermore,+California+94550&t=m&z=15)
-
-** Goal: ** Review current status of ESGF software, plan future development, discuss infrastructure and collaboration 
-
+ DATES:  Tuesday November 27th - Thursday November 29th (3 Days) 
+ Location:  [ Lawrence Livermore National Laboratory, Livermore CA ](http://maps.google.com/maps?q=7000+East+Avenue,+Livermore,+CA&hl=en&ll=37.686232,-121.71195&spn=0.07115,0.048022&sll=37.0625,-95.677068&sspn=124.685896,98.349609&vpsrc=6&hnear=7000+East+Ave,+Livermore,+California+94550&t=m&z=15)
+ Goal:  Review current status of ESGF software, plan future development, discuss infrastructure and collaboration 
 The dress code is casual, check the [ weather
 ](http://www.weather.com/weather/5-day/94550)
-
 * * *
-
 ##  Visitor Forms
-
 All guests must fill out and return the [ Visitor Form ](http://esgf.org
 /visitor-forms/Group_Visitor_Data_Form.pdf)
-
 For non US Citizen, you must complete additional forms. To receive the forms,
 please e-mail: [ esgf-f2f@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
 National Visitor Form ](http://esgf.org/visitor-
 forms/IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
-
 Please contact the e-mail list: [ esgf-f2f@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [
 gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) &
 [ williams13@llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) for
 required forms by October 8th!!  This is to start the paper work rolling to
-get you on site.  You may also fax the required forms to us at **
-+1-925-422-7675 ** . Please have a cover page that indicates this is for the
-ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
-
+get you on site.  You may also fax the required forms to us at 
++1-925-422-7675  . Please have a cover page that indicates this is for the
+ESGF workshop in care of  Dean Williams / Gavin Bell  .
 * * *
-
 ##  Agenda
-
-  * ** Day 1: Tuesday, November 27th, AM **
-
-    * ** 8:30-8:45: Introduction ** (Dean Williams) 
-
+  *  Day 1: Tuesday, November 27th, AM 
+    *  8:30-8:45: Introduction  (Dean Williams) 
       * [ Welcome, goals and logistics ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Dean Williams) 
-
-    * ** 8:45-10:30: Presentations ** . Presentations on new development only, including status updates. Each presentation should last no more than 20 minutes, including 5 minutes for questions. 
-
+    *  8:45-10:30: Presentations  . Presentations on new development only, including status updates. Each presentation should last no more than 20 minutes, including 5 minutes for questions. 
       * [ ESGF Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Dean Williams) 
-
       * [ The ESGF Computing Platform ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Gavin Bell) 
-
       * [ The Next Generation of ESGF Publishing Services ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Luca Cinquini) 
-
       * [ EZPub ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Mike Ganzberger.) 
-
         * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](http://code.google.com/p/scigest/downloads/list) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( [ tbarron@ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/tbarron@ornl.gov) ). 
-
       * Web Portal UI update and future directions (John Harney) 
-    * ** 10:45-11:00: Break **
-
-    * ** 11:00-12:30: Presentations **
-
+    *  10:45-11:00: Break 
+    *  11:00-12:30: Presentations 
       * [ LAS-ESGF integration ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Roland Schweitzer) 
-
       * [ UV-CDAT and integration with ESGF ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Charles) 
-
       * [ Dashboard & Desktop capabilities and update ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Sandro) 
-
       * [ Overview of the current status for the deep storage access in ESGF ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Alex Sim) 
-
       * Overview of Installation script and process (Gavin) 
-  * ** Day 1: November 27th, PM **
-
-    * ** 13:30-15:00, 15:15-16:45: Open Discussion **
-
+  *  Day 1: November 27th, PM 
+    *  13:30-15:00, 15:15-16:45: Open Discussion 
       * Publishing Framework 
         * Can we publish additional resources that are not NetCDf files of THREDDS catalogs ? 
         * Can we make the publication process easier (i.e. been able to publish datasets from any laptop via ESGF-Lite) 
@@ -98,73 +68,54 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
       * APIs 
         * Should each module be accessed through a RESTful API by the other modules ? 
         * Creation of language specific wrapper API to services 
-  * ** Day 2: Wednesday, November 28th, AM **
-
-    * ** 8:30-10:30: Presentations ** . Each presentation should be 15 minutes, + 5 minutes for questions. 
-
+  *  Day 2: Wednesday, November 28th, AM 
+    *  8:30-10:30: Presentations  . Each presentation should be 15 minutes, + 5 minutes for questions. 
       * Provenance (Eric Stephen) 
       * [ Open Climate GIS ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Ben Koziol) 
-
       * [ Regional Climate Modeling Toolkit ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Andrew Hart) 
-
       * [ Support for observations ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Misha) 
-
       * [ NASA observational data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) [ sandy.mov ](http://esgf.org/presentations/f2f_2012/sandy.mov) (Jerry) 
-
-    * ** 10:30-10:45: Break **
-
-    * ** 10:45-12:30: Open Discussion **
-
+    *  10:30-10:45: Break 
+    *  10:45-12:30: Open Discussion 
       * GIS 
       * Suport for Observational Data 
       * Provenance workflow 
       * Data mining and machine learning 
       * Big data and Cloud Computing 
       * Ontologies 
-  * ** Day 2: November 28th, PM **
-
-    * ** 13:30-14:00: Governance ** . Present ESGF governance, answer questions. 
-
+  *  Day 2: November 28th, PM 
+    *  13:30-14:00: Governance  . Present ESGF governance, answer questions. 
       * Presentation by Dean 
       * Scheduling and Holding Meetings: 
         * Teleconferences 
         * In-person meetings 
         * Meeting requirements (posted minutes, etc...) 
       * Open slot / Mistery speaker 
-    * ** 14:00-14:30: Infrastructure ** : discuss what is working on what isn't of the current support infrastructure, decide on methodologies and conventions. Gavin to moderate the discussion. 
-
+    *  14:00-14:30: Infrastructure  : discuss what is working on what isn't of the current support infrastructure, decide on methodologies and conventions. Gavin to moderate the discussion. 
       * Guiding principles (Occam's Razor) 
       * Project strutcture and layout 
       * Developer Tools ( [ skeleton outline ](http://esgf.org/developer.html) ) 
-
       * [ GitHub ](http://github.com/ESGF)
-
       * Ticket system 
       * User support 
       * Documentation 
       * Prioritization 
-    * ** 14:30-15:00: Release Process ** : discuss how we can improve our release process. Gavin to moderate the discussion. 
-
+    *  14:30-15:00: Release Process  : discuss how we can improve our release process. Gavin to moderate the discussion. 
       * Define formal procedure for: 
         * Code freeze 
         * Testing 
         * Deploying 
         * Documenting 
       * Should we have fixed major and minor releases ? 
-    * ** 15:00-15:15: Break **
-
-    * ** 15:15-16:45: Demos ** . Each demo scheduled for 20 minutes. 
-
+    *  15:00-15:15: Break 
+    *  15:15-16:45: Demos  . Each demo scheduled for 20 minutes. 
       * ESGF UI Group Registration etc... (Matthew) 
       * UV-CDAT (Charles) 
       * Dashboard and Desktop (Sandro) 
       * ESGF Shell (Gavin) 
     * [open invite to evening dinner @ 6:30pm [ Tera Mia ](http://www.terramialivermore.com/) ] 
-
-  * ** Day 3: Thursday, November 29th, AM **
-
-    * ** 8:30-11:00: Code Sprints ** : possible code sprints include: 
-
+  *  Day 3: Thursday, November 29th, AM 
+    *  8:30-11:00: Code Sprints  : possible code sprints include: 
       * Install and use the python search API 
       * Build a web UI to Open Climate GIS services 
       * Define a new structure for THREDDS catalogs 
@@ -172,78 +123,47 @@ ESGF workshop in care of ** Dean Williams / Gavin Bell ** .
       * Review and provide feedback for the administrator web portal UI 
       * Define a schema for the ESGF search controlled vocabulary 
       * Define a high level API for the ESGF security functionality 
-    * ** 11:00-11:15: Break **
-
-    * ** 11:15-12:30: Conclusions and Final Remarks, Discussion **
-
-  * ** Day 3: November 29th, PM **
-
-    * ** 13:30-16:45: Code Sprints continued ** (depending on attendance) 
-
+    *  11:00-11:15: Break 
+    *  11:15-12:30: Conclusions and Final Remarks, Discussion 
+  *  Day 3: November 29th, PM 
+    *  13:30-16:45: Code Sprints continued  (depending on attendance) 
 * * *
-
-** Software Requisites **
-
+ Software Requisites 
   * Required 
     * [ GIT ](http://git-scm.com/)
-
     * [ JAVA ](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-
     * GCC (Ex: i686-apple-darwin10-gcc-4.2.1 (GCC) 4.2.1) 
     * [ ANT ](http://ant.apache.org/)
-
     * [ VMWare ](https://github.com/ESGF/esgf.github.io/wiki/|web|vmware|downloads) (for macs - Fusion) - not the "player" with clean CentOS/RH 5 or 6 installed (bridged network configuration) 
-
   * Good to have 
     * [ GPG ](http://www.gnupg.org/)
-
     * [ Amazon EC2 account ](http://aws.amazon.com/ec2/)
-
 For installation be sure your VM has the [ requisite software
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ)
-
 * * *
-
 ##  Quo Vadis?
-
 (Discuss how we address our day to day participation, communication,
 collaboration et. al. in the ESGF P2P system... The dev cycle and the 'web of
 trust' model, etc...)
-
-See you at next year's ESGF P2P F2F ** 2013! **
+See you at next year's ESGF P2P F2F  2013! 
 ![:-\)](http://esgf.org/media/images/wiki/smile.png)
-
 ##  Resources
-
   * [ Notes ](http://esgf.org/presentations/f2f_2012/ESGF_F2F_WORKSHOP_NOTES.pdf)
-
 (please look over the website and these resources in preparation for this
 meeting)
-
   * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) . 
-
   * [ Main ESGF P2P page ](http://esgf.org)
-
   * [ Developer's page ](http://esgf.org/developer.html)
-
   * [ Projects ](http://esgf.org/projects.html)
-
   * A great [ book on GIT ](http://progit.org/book/)
-
 ##  Contacts
-
   * Hosts 
     * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) 
-
     * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) ) 
-
   * Admins 
     * Angela E. Jefferson ( [ jefferson9@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/jefferson9@llnl.gov) ) 
-
     * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov) ) 
-
 ##  Attendees
-
   * Alexander Sim - Lawrence Berkeley National Laboratory 
   * Andrew Hart - Jet Propulsion Laboratory 
   * Bob Drach - Lawrence Livermore National Security 
@@ -267,7 +187,6 @@ meeting)
   * Nathan Hook - National Center for Atmospheric Research 
   * Neil Miller - University of Chicago/Argonne National Laboratory 
   * Renata [ McCoy ](https://github.com/ESGF/esgf.github.io/wiki/McCoy) \- Lawrence Livermore National Security 
-
   * Roland Schweitzer - Weathertop Consulting, LLC 
   * Sandro Fiore - Center for Climate Change (CMCC) 
   * Sebastien Denvil - Centre National de la Recherche Scientifique/Institut Pierre-Simon Laplace 
@@ -279,8 +198,5 @@ meeting)
   * Zhenhai Guo - Institute of Atmospheric Physics, Chinese Academy of Sciences 
   * Zhenya Song - The First Institute of Oceanography, SOA 
   * ... 
-
 * * *
-
 *f2f - face to face 
-

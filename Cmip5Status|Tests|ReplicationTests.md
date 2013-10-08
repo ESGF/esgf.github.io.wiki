@@ -1,6 +1,3 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|ReplicationTests)
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
 ##  Replication Tests
 
 A test compliance matrix is populated for each gateway pair A, B where

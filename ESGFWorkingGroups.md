@@ -1,17 +1,13 @@
-
 #  Working Groups
-
-Contents
-
-  1. [ Working Groups ](https://github.com/ESGF/esgf.github.io/wiki/)
+1. [ Working Groups ](https://github.com/ESGF/esgf.github.io/wiki/)
 
 ESGF Working Groups are groups of interested contributors focused on
 specifying, designing and coding features and solutions that further the
 ESGF.org project mission. Working groups are the organizational unit behind
 the orchestration of new features. Working groups provide a purpose driven
 consensus based mechanism for organizing and executing tasks. Working groups
-have a ** goal ** , ** defined tasks ** , ** timelines ** (they are not open-
-ended) and ** deliverables ** . Working groups must produce a report
+have a  goal  ,  defined tasks  ,  timelines  (they are not open-
+ended) and  deliverables  . Working groups must produce a report
 (documentation) on their work which is to be included in the overall ESGF.org
 website/wiki literature. The working groups consists of interested individuals
 and a _ Project Leader _ who is the point person for coordinating the
@@ -37,9 +33,9 @@ project to adapt quickly, be effective and build consensus early. Oh and yes,
 it keeps things fun and you get to working interesting, smart and enthusiastic
 people like yourself!!! ![:-\)](http://esgf.org/media/images/wiki/smile.png)
 
-** Working Groups **
+ Working Groups 
 
-** Lead/Convener **
+ Lead/Convener 
 
 [ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGr
 oups|RegistryGroup)

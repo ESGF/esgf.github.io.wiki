@@ -1,14 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Information Architecture (Data Model) Group ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ ESGF Catalog Proposal ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ General encoding and format ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Document template ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Document Example ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Tools Required ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  Information Architecture (Data Model) Group
 
 ##  ESGF Catalog Proposal

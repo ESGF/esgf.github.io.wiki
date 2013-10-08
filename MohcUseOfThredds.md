@@ -14,36 +14,36 @@ Some of the assumptions/rules we rely on may be safer than others.
 
 Here are the assumptions I'm aware that we have made:
 
-1\. Each data node has a root catalogue (or master catalogue) at `
+1. Each data node has a root catalogue (or master catalogue) at `
 http://<servername>/thredds/esgcet/catalog.xml ` . In addition each node can
 have an (optional second) root catalogue at `
 http://<servername>/thredds/<project>/catalog.xml `
 
-2\. Each catalogRef element in the root/master catalogue is has an xlink:title
+2. Each catalogRef element in the root/master catalogue is has an xlink:title
 attribute which, if it begins with cmip5 or tamip, is the full DRS publication
 version id, and an xlink:link attribute that points to the data set catalogue
 (sub catalogue?) for that publication version dataset. (We ignore datasets
 with titles not beginning with cmip5 or tamip - though this is configurable)
 
-3\. The publication version data set has a list of files and aggregations
+3. The publication version data set has a list of files and aggregations
 contained within <dataset><dataset> </dataset></dataset> tags.
 
-4\. Any aggregations have a dataset ID attribute that  ends in 'aggregation'.
+4. Any aggregations have a dataset ID attribute that  ends in 'aggregation'.
 (we ignore these as we deal only with files)
 
-5\. A file can be fetched from the url `
+5. A file can be fetched from the url `
 http://<servername>/thredds/fileServer ` \+ the file_url attribute of the
 dataset.
 
-6\. Every file dataset has size (in bytes) and tracking_id expressed as
+6. Every file dataset has size (in bytes) and tracking_id expressed as
 THREDDS  <property name= value=> elements. The size should be reliable, and
 the tracking_id the same as the one in the file (though in practice we only
 use tracking_id to understand which of our _ own _ data has made it into ESG)
 
-7\. There are optional (at the moment) 'checksum' and 'checksum_type'
+7. There are optional (at the moment) 'checksum' and 'checksum_type'
 expressed as THREDDS property elements. The checksum should be reliable.
 
-8\. The file name inferred from the 'file_url' attribute is as described by
+8. The file name inferred from the 'file_url' attribute is as described by
 the DRS document, in particular the variable name is the first thing before a
 '_'.
 

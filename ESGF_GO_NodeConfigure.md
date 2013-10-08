@@ -1,8 +1,3 @@
-
-Contents
-
-  1. [ Configuring Your Node For Globus Online ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Configuring Your Node For Globus Online
 
 This guide helps you to make sure that you ESGF P2P node is ready for use with

@@ -1,17 +1,3 @@
-
-Contents
-
-  1. [ A Technical Guide To ESGF (P2P System) User and Group Management ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Starting ESGF Shell ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Creating a New User ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Setting a User Password ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Creating a New Group ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Exiting the ESGF Shell ](https://github.com/ESGF/esgf.github.io/wiki/)
-    6. [ Group/Role Management of Existing Users ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Method 1: The ESGF Shell ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Method 2: The Web Front End ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Method 3: Direct Database Manipulation ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  A Technical Guide To ESGF (P2P System) User and Group Management
 
 ##  Starting ESGF Shell

@@ -29,18 +29,18 @@ interpreted by the search service to control the fundamental nature of a
 search request: where to issue the request to, how many results to return,
 etc.
 
-The following ** keywords ** are currently used by the system - see below for
+The following  keywords  are currently used by the system - see below for
 usage examples:
 
-  * ** facets= ** to return facet values and counts 
+  *  facets=  to return facet values and counts 
 
-  * ** shards= ** to specify an explicit list of shards to be queried 
+  *  shards=  to specify an explicit list of shards to be queried 
 
-  * ** offset= ** , ** limit= ** to paginate through the available results (default: offset=0, limit=10) 
+  *  offset=  ,  limit=  to paginate through the available results (default: offset=0, limit=10) 
 
-  * ** fields= ** to return only specific metadata fields for each matching result (default: fields=*) 
+  *  fields=  to return only specific metadata fields for each matching result (default: fields=*) 
 
-  * ** format= ** to specify the response document output format 
+  *  format=  to specify the response document output format 
 
 ###  Core Facets
 
@@ -50,67 +50,67 @@ facets are metadata fields (single valued or multi-valued) that are stored for
 each search record. The search service will select records for which the
 metadata field values match the corresponding facet constraints.
 
-The following facets are ** core system facets ** , and their names are
+The following facets are  core system facets  , and their names are
 reserved in the system. These facets can be used as valid query parameters at
 _ all _ sites in the federation.
 
-  * ** query= ** for free text searches (default: query=*) 
+  *  query=  for free text searches (default: query=*) 
 
-  * ** distrib=true ** to execute a distributed query, ** distrib=false ** to execute a local query (default: distrib=true) 
+  *  distrib=true  to execute a distributed query,  distrib=false  to execute a local query (default: distrib=true) 
 
-  * ** id ** , ** master_id ** , ** instance_id ** : core record identifiers carrying different semantics - see later for detailed explanation. 
+  *  id  ,  master_id  ,  instance_id  : core record identifiers carrying different semantics - see later for detailed explanation. 
 
-  * ** title ** : record (short) title 
+  *  title  : record (short) title 
 
-  * ** description ** : record (longer) description 
+  *  description  : record (longer) description 
 
-  * ** type ** : denotes the intrinsic type of the record. Currently supported values: Dataset, File, Aggregation (default: Dataset) 
+  *  type  : denotes the intrinsic type of the record. Currently supported values: Dataset, File, Aggregation (default: Dataset) 
 
-  * ** replica ** : indicates wether the record is the "master" copy, or a replica. Use ** replica=false ** to return only originals, ** replica=true ** to return only replicas (default: no replica flag specified, i.e. return both replicas and originals) 
+  *  replica  : indicates wether the record is the "master" copy, or a replica. Use  replica=false  to return only originals,  replica=true  to return only replicas (default: no replica flag specified, i.e. return both replicas and originals) 
 
-  * ** latest ** : indicates wether the record is the latest available version, or a previous version. Use ** latest=true ** to return only the latest version of all records, ** latest=false ** to return previous versions (default: no latest flag specified, i.e. return all versions) 
+  *  latest  : indicates wether the record is the latest available version, or a previous version. Use  latest=true  to return only the latest version of all records,  latest=false  to return previous versions (default: no latest flag specified, i.e. return all versions) 
 
-  * ** data_node ** : indicates the Data Node where the data is stored 
+  *  data_node  : indicates the Data Node where the data is stored 
 
-  * ** index_node ** : the Index Node where the data is published 
+  *  index_node  : the Index Node where the data is published 
 
-  * ** version ** : the record version (a string) 
+  *  version  : the record version (a string) 
 
-  * ** timestamp ** : the date and time when the record was last modified 
+  *  timestamp  : the date and time when the record was last modified 
 
-  * ** url ** : specific URL(s) to access the record 
+  *  url  : specific URL(s) to access the record 
 
-  * ** access ** : high level access capability available for a record 
+  *  access  : high level access capability available for a record 
 
-  * ** xlink ** : reference to external record documentation, such as technical notes 
+  *  xlink  : reference to external record documentation, such as technical notes 
 
-  * ** size ** : record size (for Datasets or Files) 
+  *  size  : record size (for Datasets or Files) 
 
-  * ** checksum ** , ** checksum_type ** : file checksum value and type 
+  *  checksum  ,  checksum_type  : file checksum value and type 
 
-  * ** number_of_files ** : number of files contained in a dataset 
+  *  number_of_files  : number of files contained in a dataset 
 
-  * ** number_of_aggregations ** : number of aggregations in a dataset 
+  *  number_of_aggregations  : number of aggregations in a dataset 
 
-  * ** dataset_id ** : the "id" value of the enclosing dataset (Files and Aggregations only) 
+  *  dataset_id  : the "id" value of the enclosing dataset (Files and Aggregations only) 
 
-  * ** tracking_id ** : the UUID assigned to a File by some special publication software, if available 
+  *  tracking_id  : the UUID assigned to a File by some special publication software, if available 
 
-  * ** drs_id ** : a templated string assigned to a Dataset by some special publication software, if available. Note: this field is ** deprecated ** . 
+  *  drs_id  : a templated string assigned to a Dataset by some special publication software, if available. Note: this field is  deprecated  . 
 
-  * ** start= ** , ** end= ** to execute a temporal range query 
+  *  start=  ,  end=  to execute a temporal range query 
 
-  * ** bbox=[west,south,east,north] ** to execute a spatial coverage query 
+  *  bbox=[west,south,east,north]  to execute a spatial coverage query 
 
-  * ** from= ** , ** to= ** to execute a query based on the record last update date and time 
+  *  from=  ,  to=  to execute a query based on the record last update date and time 
 
 ###  Custom Facets
 
 Additionally, each ESGF Index Node can harvest and make available additional
-** custom facets ** that are relevant to its projects and users.  For example,
-most Index Nodes support the set of ** CMIP5 facets ** , plus others. These
-custom facets are configured by the Node administrator in the file **
-/esgf/config/facets.properties ** and can be discovered by the user through
+ custom facets  that are relevant to its projects and users.  For example,
+most Index Nodes support the set of  CMIP5 facets  , plus others. These
+custom facets are configured by the Node administrator in the file 
+/esgf/config/facets.properties  and can be discovered by the user through
 the following query:
 
     
@@ -126,33 +126,33 @@ Example:
 The following set of facets is supported by most ESGF Index Nodes in the
 federation, and can be used to discover/query/retrieve CMIP5 data.  (the fa
 
-  * CF Standard Name: ** cf_standard_name **
+  * CF Standard Name:  cf_standard_name 
 
-  * Ensemble: ** ensemble **
+  * Ensemble:  ensemble 
 
-  * Experiment: ** experiment **
+  * Experiment:  experiment 
 
-  * Experiment Family: ** experiment_family **
+  * Experiment Family:  experiment_family 
 
-  * Institute: ** institute **
+  * Institute:  institute 
 
-  * MIP Table: ** cmor_table **
+  * MIP Table:  cmor_table 
 
-  * Model: ** model **
+  * Model:  model 
 
-  * Project: ** project **
+  * Project:  project 
 
-  * Product: ** product **
+  * Product:  product 
 
-  * Realm: ** realm **
+  * Realm:  realm 
 
-  * Time Frequency: ** time_frequency **
+  * Time Frequency:  time_frequency 
 
-  * Variable: ** variable **
+  * Variable:  variable 
 
-  * Variable Long Name: ** variable_long_name **
+  * Variable Long Name:  variable_long_name 
 
-  * Instrument: ** source_id **
+  * Instrument:  source_id 
 
 Example:
 
@@ -173,7 +173,7 @@ Example:
 
 ###  Free Text Queries
 
-The keyword parameter ** query= ** can be specified to execute a query that
+The keyword parameter  query=  can be specified to execute a query that
 matches the given text _ anywhere _ in the records metadata fields. The
 parameter value can be any expression following the Apache Lucene query syntax
 (because it is passed "as-is" to the back-end Solr query), and must be URL-
@@ -201,21 +201,21 @@ Examples:
 
 A request to the search service can be constrained to return only those
 records that match specific values for one or more facets. Specifically, a
-facet constraint is expressed through the general form: **
-<facet_name>=<facet_value> ** , where <facet_name> is chosen from the
+facet constraint is expressed through the general form: 
+<facet_name>=<facet_value>  , where <facet_name> is chosen from the
 controlled vocabulary of facet names configured at each site, and
 <facet_value> must match _ exactly _ one of the possible values for that
 particular facet.
 
-When specifying more than one facet constraint in the request, ** multiple
+When specifying more than one facet constraint in the request,  multiple
 values for the same facet are combined with a logical OR, while multiple
-values for different facets are combined with a logical AND ** . For example,
+values for different facets are combined with a logical AND  . For example,
 _ experiment=decadal2000&variable=hus _ will return all records that match _
 experiment=decadal2000 _ AND variable= _ hus _ , while _
 variable=hus&variable=ta _ will return all records that match variable= _ hus
 _ OR variable= _ ta _ .
 
-A facet constraint can be negated by using the ** != ** operator. For example,
+A facet constraint can be negated by using the  !=  operator. For example,
 _ model!=CCSM _ searches for all items that do NOT match the CCSM model. Note
 that all negative facets are combined in logical AND, for example _
 model!=CCSM&model!=HadCAM _ searches for all items that do not match _ CCSM _
@@ -233,9 +233,9 @@ If facet counts is requested, facet values are sorted alphabetically
 (facet.sort=lex) , and all facet values are returned (facet.limit=-1),
 provided they match one or more records (facet.mincount=1)
 
-The facet ** type ** must be always specified as part of any request to the
+The facet  type  must be always specified as part of any request to the
 ESGF search services, so that the appropriate records can be examined and
-returned. If not specified explicitly, the default value is ** type=Dataset **
+returned. If not specified explicitly, the default value is  type=Dataset 
 .
 
 Examples:
@@ -260,7 +260,7 @@ Examples:
 
 ##  Temporal Coverage Queries
 
-The keyword parameters ** start= ** and/or ** end= ** can be used to query for
+The keyword parameters  start=  and/or  end=  can be used to query for
 data with temporal coverage that _ overlaps _ the specified range. The
 parameter values can either be date-times in the format "YYYY-MM-DDTHH:MM:SSZ"
 (UTC ISO 8601 format), or special values supported by the Solr [ DateMath
@@ -274,7 +274,7 @@ Examples:
 
 ##  Spatial Coverage Queries
 
-The keyword parameter ** bbox=[west, south, east, north] ** can be used to
+The keyword parameter  bbox=[west, south, east, north]  can be used to
 query for data with spatial coverage that _ overlaps _ the given bounding box.
 
 Examples:
@@ -283,7 +283,7 @@ Examples:
 
 ##  Timestamp (aka ''last update'') Queries
 
-The keyword parameters ** from= ** and/or ** to= ** can be used to query for
+The keyword parameters  from=  and/or  to=  can be used to query for
 data that was last updated in a given time range. These queries are executed
 against the "timestamp" field of the Solr records, which represents the date
 and time when the record was last modified. Note that if the timestamp cannot
@@ -313,7 +313,7 @@ Examples:
 
 ##  Distributed Queries
 
-The keyword parameter ** distrib= ** can be used to control whether the query
+The keyword parameter  distrib=  can be used to control whether the query
 is executed versus the local Index Noe only, or distributed to all other Nodes
 in the federation. If not specified, the default value distrib=true is
 assumed.
@@ -328,7 +328,7 @@ Examples:
 
 By default, a distributed query ( _ distrib=true _ ) targets all ESGF Nodes in
 the current peer group, i.e. all nodes that are listed in the local
-configuration file ** /esg/config/esgf_shards.xml ** , which is continuously
+configuration file  /esg/config/esgf_shards.xml  , which is continuously
 updated by the local node manager to reflect the latest state of the
 federation. It is possible to execute a distributed search that targets only
 one or more specific nodes, by specifying them in the _ shards _ parameter, as
@@ -375,7 +375,7 @@ Examples:
 By default, a query to the ESGF search services will return all versions of
 the matching records (Datasets or Files). To only return the very last, up-to-
 date version include _ latest=true _ . To return a specific version, use _
-version=<specific version> _ . Using _ latest=false _ will return ** only **
+version=<specific version> _ . Using _ latest=false _ will return  only 
 datasets that were _ superseded _ by newer versions.
 
 Examples:
@@ -391,7 +391,7 @@ Examples:
 By default, a query to the search service will return the first 10 records
 matching the given constraints. The offset into the returned results, and the
 total number of returned results, can be changed through the keyword
-parameters ** limit= ** and ** offset= ** . The system imposes a maximum value
+parameters  limit=  and  offset=  . The system imposes a maximum value
 of limit <= 10,000.
 
 Examples:
@@ -403,7 +403,7 @@ Examples:
 ##  Sorting
 
 By default, the results returned by a search are unsorted. The query parameter
-** sort=true ** can be used to sort the returned results in inverse order of
+ sort=true  can be used to sort the returned results in inverse order of
 last modification time, i.e. to return the most up to date records first.
 
 Example:
@@ -412,7 +412,7 @@ Example:
 
 ##  Output Format
 
-The keyword parameter ** output= ** can be used to request results in a
+The keyword parameter  output=  can be used to request results in a
 specific output format. Currently the only available options are Solr/XML (the
 default) and Solr/JSON.
 
@@ -425,7 +425,7 @@ Examples:
 ##  Returned Metadata Fields
 
 By default, all available metadata fields are returned for each result. The
-keyword parameter ** fields= ** can be used to limit the number of fields
+keyword parameter  fields=  can be used to limit the number of fields
 returned in the response document, for each matching result. The list must be
 comma-separated, and white spaces are ignored. Use _ fields=* _ to return all
 fields (same as not specifiying it, since it is the default). Note that the
@@ -442,17 +442,17 @@ Examples:
 Each search record in the system is assigned the following identifiers (all of
 type string):
 
-  * ** id ** : universally unique for each record across the federation, i.e. specific to each dataset or file, version and replica (and the data node storing the data). It is intended to be "opaque", i.e. it should not be parsed by clients to extract any information. 
+  *  id  : universally unique for each record across the federation, i.e. specific to each dataset or file, version and replica (and the data node storing the data). It is intended to be "opaque", i.e. it should not be parsed by clients to extract any information. 
 
     * Example: id=obs4MIPs.CNES.AVISO.mon.v1|esg-datanode.jpl.nasa.gov 
-  * ** master_id ** : same for all replicas and versions across the federation. When parsing THREDDS catalogs, it is extracted from the properties "dataset_id" or "file_id". 
+  *  master_id  : same for all replicas and versions across the federation. When parsing THREDDS catalogs, it is extracted from the properties "dataset_id" or "file_id". 
 
     * Example: obs4MIPs.CNES.AVISO.mon 
-  * ** instance_id ** : same for all replicas across federation, but specific to each version. When parsing THREDDS catalogs, it is extracted from ID attribute of <dataset> tag in THREDDS (for both Datasets and Files). 
+  *  instance_id  : same for all replicas across federation, but specific to each version. When parsing THREDDS catalogs, it is extracted from ID attribute of <dataset> tag in THREDDS (for both Datasets and Files). 
 
     * Example: obs4MIPs.CNES.AVISO.mon.v1 
 
-Note also that the record ** version ** is the same for all replicas of that
+Note also that the record  version  is the same for all replicas of that
 record, but different across versions. Examples:
 
   * version=20120201 
@@ -461,8 +461,8 @@ record, but different across versions. Examples:
 ##  Access URLs
 
 In the returned Solr XML output document, URLs that are access points for
-Datasets and Files are encoded as 3-tuple of the form ** url|mime type|service
-name ** , where the fields are separated by the _ | _ character, and the _
+Datasets and Files are encoded as 3-tuple of the form  url|mime type|service
+name  , where the fields are separated by the _ | _ character, and the _
 mime type _ and _ service name _ are chosen from the ESGF controlled
 vocabulary.
 
@@ -494,11 +494,11 @@ exposes the following URL for generating wget scripts:
 where again <base_search_URL> is the base URL of the search service at a given
 Index Node. The only syntax differences with respect to the search URL are:
 
-  * The keyword parameter _ type= _ is not allowed, as the wget URL always assumes ** type=File ** . 
+  * The keyword parameter _ type= _ is not allowed, as the wget URL always assumes  type=File  . 
 
-  * The keyword parameter _ format= _ is not allowed, as the wget URL always returns a ** shell script ** as response document. 
+  * The keyword parameter _ format= _ is not allowed, as the wget URL always returns a  shell script  as response document. 
 
-  * The keyword parameter _ limit= _ is assigned a default value of ** limit=1000 ** (and must still be limit < 10,000). 
+  * The keyword parameter _ limit= _ is assigned a default value of  limit=1000  (and must still be limit < 10,000). 
 
   * The keyword parameter _ download_structure= _ is used for defining a relative directory structure for the download by using the facets value (i.e. of Files and not Datasets) 
 

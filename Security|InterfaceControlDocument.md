@@ -1,44 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-#  ESGF Security Interface Control Document
-
-Contents
-
-  1. [ ESGF Security Interface Control Document ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Authentication Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ OpenID Authentication ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ PKI Authentication ](https://github.com/ESGF/esgf.github.io/wiki/)
-        1. [ PKI/HTTPS Authentication for HTTP Services ](https://github.com/ESGF/esgf.github.io/wiki/)
-        2. [ Authentication Assertion ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Attribute Exchange ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
-        1. [ Site Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
-        2. [ VO Attribute Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
-        3. [ VO Attribute Value Agreements ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Attribute Service Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Attribute Propagation Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
-        1. [ OpenID Propagation of attributes ](https://github.com/ESGF/esgf.github.io/wiki/)
-        2. [ PKI Propagation of Attributes ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Identity Service Discovery ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Authorization Service Protocol ](https://github.com/ESGF/esgf.github.io/wiki/)
-    6. [ User Registration Interface ](https://github.com/ESGF/esgf.github.io/wiki/)
-    7. [ Data Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/)
-    8. [ Publisher Service ](https://github.com/ESGF/esgf.github.io/wiki/)
-    9. [ Replication ](https://github.com/ESGF/esgf.github.io/wiki/)
-    10. [ Federation Metadata Interface ](https://github.com/ESGF/esgf.github.io/wiki/)
-    11. [ Appendix ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ OpenID Attribute Propagation ](https://github.com/ESGF/esgf.github.io/wiki/)
-        1. [ Example ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Attribute Service Request/Response ](https://github.com/ESGF/esgf.github.io/wiki/)
-        1. [ Example Request ](https://github.com/ESGF/esgf.github.io/wiki/)
-        2. [ Example Attribute Service Response ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Example Authorization Service Request ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ Example Authorization Service Response ](https://github.com/ESGF/esgf.github.io/wiki/)
-    12. [ Document data ](https://github.com/ESGF/esgf.github.io/wiki/)
-    13. [ Questions ](https://github.com/ESGF/esgf.github.io/wiki/)
-    14. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Introduction
 
 This document outlines the protocol and interfaces used across the ESG
@@ -140,49 +99,15 @@ In addition to the attributes mentioned above, some attributes are used for
 access control in ESGF. The federation has agreed to attribute namespaces and
 owners, and are listed in the following table:
 
-|| Number || Namespace || Owner ||
-
-1
-
-urn:esgf:ncar
-
-NCAR
-
-2
-
-urn:esgf:pcmdi
-
-PCMDI
-
-3
-
-urn:esgf:nasa:jpl
-
-JPL
-
-4
-
-urn:esgf:badc
-
-BADC
-
-5
-
-urn:esgf:dkrz
-
-DKRZ
-
-6
-
-urn:esgf:ornl
-
-ORNL
-
-7
-
-urn:esgf:nersc
-
-NERSC
+ Number | Namespace | Owner
+---|---|---
+1|urn:esgf:ncar|NCAR
+2|urn:esgf:pcmdi|PCMDI
+3|urn:esgf:nasa:jpl|JPL
+4|urn:esgf:badc|BADC
+5|urn:esgf:dkrz|DKRZ
+6|urn:esgf:ornl|ORNL
+7|urn:esgf:nersc|NERSC
 
 The following attribute is used by many of the federation sites:
 
@@ -190,29 +115,10 @@ The following attribute is used by many of the federation sites:
 
 Examples of the above attributes, with values, and ownership:
 
-Number
-
-Attribute Name
-
-Attribute Value
-
-Owner
-
-1
-
-urn:esgf:pcmdi:grouprole
-
-CMIP5:admin
-
-PCMDI
-
-2
-
-urn:esgf:ncar:grouprole
-
-testgroup:admin
-
-NCAR
+Number |Attribute Name|Attribute Value|Owner
+---|---|---|---
+1|urn:esgf:pcmdi:grouprole|CMIP5:admin|PCMDI
+2|urn:esgf:ncar:grouprole|testgroup:admin|NCAR
 
 Note that each user may be assigned more than one role within the same access
 control group, resulting in multiple (Group, Role) attribute combinations.
@@ -638,5 +544,3 @@ default to the "default" value.
   4. OpenID Attribute Exchange 1.0 Specification [ http://openid.net/specs/openid-attribute-exchange-1_0.html ](http://openid.net/specs/openid-attribute-exchange-1_0.html)
 
   5. Yadis [ http://yadis.org ](http://yadis.org)
-
-ESGF_Wiki: Security/InterfaceControlDocument (last edited 2011-01-17 22:39:26

@@ -1,11 +1,3 @@
-
-Contents
-
-  1. [ ESG Gateway and ESGF p2p Node Interoperability ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Gateway -> P2P User Migration ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Preparation ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Using The Migration Tool ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  ESG Gateway and ESGF p2p Node Interoperability
 
 The ESGF p2p Node is an evolution of the ESG Data Node based on an improved

@@ -1,13 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Introduction ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Requirements ](https://github.com/ESGF/esgf.github.io/wiki/)
-  3. [ Downloading the appropriate Globus Toolkit Source ](https://github.com/ESGF/esgf.github.io/wiki/)
-  4. [ Building GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
-  5. [ Upgrading GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Introduction
 
 There are many ways to install GridFTP, and this document outlines doing it

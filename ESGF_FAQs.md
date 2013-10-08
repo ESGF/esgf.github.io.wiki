@@ -3,8 +3,6 @@
 
 Contents
 
-  1. [ FAQs ](https://github.com/ESGF/esgf.github.io/wiki/)
-
   * [ User FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_FAQ)
 
   * [ General / Installation FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ)

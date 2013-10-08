@@ -1,13 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Members ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Topics ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Meetings ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ #1: Tuesday June 28th, 2011 @ 9:00am PDT (30 mins) ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  Registry Group
 
 [ ESGF Registry ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Registry)

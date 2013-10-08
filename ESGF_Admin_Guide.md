@@ -1,4 +1,3 @@
-
 #  ESGF Administrator Guide
 
 The following instructions describe the process of installing, configuring and

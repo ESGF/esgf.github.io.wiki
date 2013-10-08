@@ -30,8 +30,7 @@ Version (Release)
 
 [ Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway)
 
-[ 1.3.5 ](https://github.com/ESGF/esgf.github.io/wiki/|nexus|content|repositor
-ies|releases|sgf|gateway|)
+[ 1.3.5 ](https://github.com/ESGF/esgf.github.io/wiki/|nexus|content|repositories|releases|sgf|gateway|)
 
   * [ Peer To Peer Node Documentation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) ( [ P2P Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) ) 
 
@@ -53,9 +52,7 @@ ies|releases|sgf|gateway|)
 
   * [ IS-ENES Data infrastructure wiki ](http://purl.org/org/enes/dev/datafed/wiki)
 
-See the [ ESGF Members
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members) list.
+See the [ ESGF Members](https://github.com/ESGF/esgf.github.io/wiki/ESGF%20Members) list.
 
-[ How to use this site?
-](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage)
+[ How to use this site?](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage)
 

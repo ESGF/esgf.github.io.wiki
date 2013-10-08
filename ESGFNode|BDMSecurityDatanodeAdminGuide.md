@@ -1,14 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ BDM Security for Datanode Administrators Overview ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Requirements (IMPORTANT) ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Download and Installation of BDM Security Module ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Creating and Editing the Configuration File ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Starting the GridFTP Server with BDM Security ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Troubleshooting ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  BDM Security for Datanode Administrators Overview
 
 As a Data Node administrator, the tasks that are required are (in short),

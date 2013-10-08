@@ -33,14 +33,14 @@ TODO: sign the XML request and response documents.
 
 The XML registration request document contains the following mandatory fields:
 
-  * ** user ** : a unique identifier for the user requesting registration (typically, the user's OpenID). If no record for that user is found at the node, a new record must be created by the Registration Service (in the cases that registration is granted). 
+  *  user  : a unique identifier for the user requesting registration (typically, the user's OpenID). If no record for that user is found at the node, a new record must be created by the Registration Service (in the cases that registration is granted). 
 
-  * ** group ** : the globally unique name of the requested access control group. It must already be known to the Registration Service. 
+  *  group  : the globally unique name of the requested access control group. It must already be known to the Registration Service. 
 
-  * ** role ** : the specific role that the user is requesting. It must already be known to the Registration Service. 
+  *  role  : the specific role that the user is requesting. It must already be known to the Registration Service. 
 
-The XML registration request _ must _ be submitted through an ** HTTP POST **
-request, as the value of the HTTP parameter named ** xml ** .
+The XML registration request _ must _ be submitted through an  HTTP POST 
+request, as the value of the HTTP parameter named  xml  .
 
 Example [ registration request ](https://github.com/ESGF/esgf.github.io/wiki/E
 SGF_Registration_Service_Examples)
@@ -52,19 +52,19 @@ Or should they be retrieved through the user's Attribute Service ?
 
 The XML registration response contains the following mandatory field:
 
-  * ** result ** : status code of type string representing the outcome of the registration request. Valid result values are: 
+  *  result  : status code of type string representing the outcome of the registration request. Valid result values are: 
 
-    * ** EXISTING ** : the user was already approved to be in the requested group with the requested role 
+    *  EXISTING  : the user was already approved to be in the requested group with the requested role 
 
-    * ** SUCCESS ** : the user was registered in the requested group with the requested role 
+    *  SUCCESS  : the user was registered in the requested group with the requested role 
 
-    * ** PENDING ** : the user registration request was submitted, but required administrator approval 
+    *  PENDING  : the user registration request was submitted, but required administrator approval 
 
-    * ** DENIED ** : the user registration request was denied 
+    *  DENIED  : the user registration request was denied 
 
-    * ** UNKNOWN ** : the result of the operation is unknown 
+    *  UNKNOWN  : the result of the operation is unknown 
 
-  * ** message ** : optional feedback message sent to the client 
+  *  message  : optional feedback message sent to the client 
 
 In case an error arises on the server side, the Registration Service must send
 an HTTP response with status code = 500 ("Internal Server Error").

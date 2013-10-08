@@ -1,35 +1,3 @@
-
-#  ESGF User FAQ
-
-Contents
-
-  1. [ ESGF User FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Is this a User Guide? ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Data Download FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Cannot download CCSM4 and CESM1 data ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Registration FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ I have not received any email to confirm my registration. How can I download the data ? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ pcmdi3 and pcmdi9 openids ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Internal Server Error when registering for CMIP5 access ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ OpenID FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Cannot resolve openid... ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Search FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ There seems to be data missing from the new P2P system ](https://github.com/ESGF/esgf.github.io/wiki/)
-    6. [ wget FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ How can I create a wget script that contains only the files for some selected variables ? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ ERROR 403: Forbidden ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ use --no-check-certificate ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ use --no-check-certificate 2 ](https://github.com/ESGF/esgf.github.io/wiki/)
-      5. [ Md5 fails or File gets downloaded over and over again ](https://github.com/ESGF/esgf.github.io/wiki/)
-      6. [ Error: MyProxy get failed. [Caused by: Authentication failed [Caused by: Failure unspecified at GSS-API level [Caused by: Unknown CA]]] ](https://github.com/ESGF/esgf.github.io/wiki/)
-      7. [ Retrieving Credentials...MyProxy get failed. [Caused by: Authentication failed [Caused by: org.ietf.jgss.GSSException, major code: 11, minor code: 0 ](https://github.com/ESGF/esgf.github.io/wiki/)
-      8. [ "Connection time out" or "Connection refused" when retrieving certificate through wget script or MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/)
-      9. [ "getcert.jar" cannot be retrieved ](https://github.com/ESGF/esgf.github.io/wiki/)
-      10. [ ERROR: The certificate of 'rainbow.llnl.gov' is not trusted ](https://github.com/ESGF/esgf.github.io/wiki/)
-      11. [ Error 401 on MacOS 10.7 ](https://github.com/ESGF/esgf.github.io/wiki/)
-      12. [ ERROR: "java.security.NoSuchAlgorithmException: algorithm RSA/ECB/PKCS1Padding is not available from provider Cryptix" ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Other ESGF FAQs ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  Is this a User Guide?
 
 No, this is just the FAQ section; a guide to the most common problems and

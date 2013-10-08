@@ -1,4 +1,3 @@
-
 #  ESGF Attribute Service Examples
 
 ##  Example Spring configuration file for demo Attribute Service

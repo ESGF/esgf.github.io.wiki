@@ -1,24 +1,3 @@
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig)
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Upgrade MyProxy to latest 4.x version available ](https://github.com/ESGF/esgf.github.io/wiki/)
-  3. [ Setup and configure SimpleCA. ](https://github.com/ESGF/esgf.github.io/wiki/)
-  4. [ Generating a Host Certificate/Key ](https://github.com/ESGF/esgf.github.io/wiki/)
-  5. [ Configuring the basic MyProxy functionality ](https://github.com/ESGF/esgf.github.io/wiki/)
-  6. [ Configuring the Certificate Mapapp Callout piece with MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/)
-  7. [ Using Postgresql as the backend username/password DB with Myproxy ](https://github.com/ESGF/esgf.github.io/wiki/)
-  8. [ Configuring postgresql with our MyProxy installation ](https://github.com/ESGF/esgf.github.io/wiki/)
-  9. [ Configuring the External Attribute Callout piece with MyProxy (ExtApp) ](https://github.com/ESGF/esgf.github.io/wiki/)
-  10. [ Testing the MyProxy installation ](https://github.com/ESGF/esgf.github.io/wiki/)
-  11. [ Testing the MyProxy Attribute Callout functionality ](https://github.com/ESGF/esgf.github.io/wiki/)
-  12. [ Programatically extracting the Extension data ](https://github.com/ESGF/esgf.github.io/wiki/)
-  13. [ Working with the ESG Test Database ](https://github.com/ESGF/esgf.github.io/wiki/)
-  14. [ Troubleshooting: PAM Debugging ](https://github.com/ESGF/esgf.github.io/wiki/)
-  15. [ Troubleshooting: Misc (deprecated item) ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  MyProxy Installation and Configuration
 
 This document more or less documents my experience setting up [ MyProxy
@@ -710,4 +689,4 @@ make sure BOTH lines are present in the file (and not just the first):
     auth    required        pam_userdb.so  db=/usr/local/gt4.2.0/userpass
     account    required        pam_userdb.so  db=/usr/local/gt4.2.0/userpass
 
-ESGF_Wiki: ESGFNode/IDP/MyProxyWithAttributeCalloutConfig (last edited
+

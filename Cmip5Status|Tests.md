@@ -1,22 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-Contents
-
-  1. [ Objective ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Methodology ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Identify a Baseline ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Testing Approach ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Key Federation Testing Tasks ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Communication ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Integration Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Cross Cutting Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Interface Level Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ Replication Tests ](https://github.com/ESGF/esgf.github.io/wiki/)
-    6. [ Notes regarding tests ](https://github.com/ESGF/esgf.github.io/wiki/)
-    7. [ Gateway endpoints ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ WDCC Gateways ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ NASA/JPL Gateway ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  Objective
 
 The objective of this plan is to verify a working ESG Gateways and Data Nodes

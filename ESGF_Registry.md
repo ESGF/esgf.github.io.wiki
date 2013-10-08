@@ -1,13 +1,3 @@
-
-Contents
-
-  1. [ The ESGF P2P Registry ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Registry ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Node Manager Service Component ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Registry Component ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Remote Event ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ Registration Schema ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 #  The ESGF P2P Registry
 
 ##  Registry

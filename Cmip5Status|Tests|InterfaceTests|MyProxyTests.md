@@ -1,8 +1,4 @@
-  * [ Info ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|InterfaceTests|MyProxyTests)
-  * [ Attachments ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|Tests|InterfaceTests|MyProxyTests)
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-#  MyProxy Automated Tests
+ #  MyProxy Automated Tests
 
 Download the following java package:
 

@@ -174,93 +174,28 @@ cdms2.Cdunif is available to handlers for file I/O. As part of cdms2, Cdunif
 provides access to the formats that CDMS supports, including netCDF and
 GrADS/GRIB.
 
-** Function **
-
-** Description **
-
-` from&#160;cdms2&#160;import&#160;Cdunif ` ` f&#160;=&#160;Cdunif.CdunifFile(path,&#160;mode) `
-
-Create or open a file. mode = 'r' (read), 'r+ (read-write), 'a' (read/write,
-possibly existing), 'w' (new)
-
-` dir(f) `
-
-Global attributes
-
-` f.someatt `
-
-Read global attribute 'someatt'.
-
-` f.someatt&#160;=&#160;'New&#160;value' `
-
-Write a global attribute.
-
-` f.dimensions `
-
-Dictionary of dimension lengths.
-
-` f.variables `
-
-Dictionary of file variables.
-
-` d&#160;=&#160;f.createDimension(name,&#160;len) `
-
-Create a dimension. 'name' is the name of the dimension, 'len' is the length,
-or None for an unlimited dimension
-
-` v&#160;=&#160;f.createVariable(name,&#160;type,&#160;dimensions `
-
-Create a new variable in the file. 'name' is the name of the variable. 'type'
-is a string type identifier. 'dimensions' is a tuple of dimensions created by
-createDimension.
-
-` f.sync() `
-
-Sync modifications to the file
-
-` f.close() `
-
-Close the file
-
-` v&#160;&#160;=&#160;f.variables['name'] `
-
-Get a variable object
-
-` dir(v) `
-
-Get variable attributes
-
-` v.someatt `
-
-Read variable attribute 'someatt'
-
-` v.someatt&#160;=&#160;'New&#160;value' `
-
-Write a variable attribute
-
-` ar&#160;=&#160;v[i:j,&#160;k:l] `
-
-Read variable data
-
-` v[i:j,&#160;k:l]&#160;=&#160;ar `
-
-Write variable data
-
-` ar&#160;=&#160;v.getValue() `
-
-Read the entire variable data array
-
-` v.assignValue(ar) `
-
-Write the entire variable data array
-
-` v.shape `
-
-Variable dimension lengths
-
-` v.typecode() `
-
-Variable type (string)
+ Function | Description 
+---|---
+`from&#160;cdms2&#160;import&#160;Cdunif ` ` f&#160;=&#160;Cdunif.CdunifFile(path,&#160;mode) ` |Create or open a file. mode = 'r' (read), 'r+ (read-write), 'a' (read/write, possibly existing), 'w' (new)
+` dir(f) ` | Global attributes
+` f.someatt `|Read global attribute 'someatt'.
+` f.someatt&#160;=&#160;'New&#160;value' `|Write a global attribute.
+` f.dimensions `|Dictionary of dimension lengths.
+` f.variables `|Dictionary of file variables.
+` d&#160;=&#160;f.createDimension(name,&#160;len) `|Create a dimension. 'name' is the name of the dimension, 'len' is the length, or None for an unlimited dimension
+` v&#160;=&#160;f.createVariable(name,&#160;type,&#160;dimensions `|Create a new variable in the file. 'name' is the name of the variable. 'type' is a string type identifier. 'dimensions' is a tuple of dimensions created by createDimension.
+` f.sync() `|Sync modifications to the file
+` f.close() `|Close the file
+` v&#160;&#160;=&#160;f.variables['name'] `|Get a variable object
+` dir(v) `|Get variable attributes
+` v.someatt `|Read variable attribute 'someatt'
+` v.someatt&#160;=&#160;'New&#160;value' `|Write a variable attribute
+` ar&#160;=&#160;v[i:j,&#160;k:l] `|Read variable data
+` v[i:j,&#160;k:l]&#160;=&#160;ar `|Write variable data
+` ar&#160;=&#160;v.getValue() `|Read the entire variable data array
+` v.assignValue(ar) `|Write the entire variable data array
+` v.shape `|Variable dimension lengths
+` v.typecode() `|Variable type (string)
 
 ###  FormatHandler Interface
 
@@ -309,8 +244,8 @@ handlers are:
 
   * ` IPCC4Handler ` : CMIP3 handler 
 
-Project handlers encapsulate an important data structure, the ** project
-context ** . The context is a dictionary of name-value pairs that contains the
+Project handlers encapsulate an important data structure, the  project
+context  . The context is a dictionary of name-value pairs that contains the
 file metadata discovered at any given point in processing. The metadata may be
 obtained from:
 
@@ -333,8 +268,8 @@ reads standard netCDF header information:
 
     
     
-        def getContext(self, **context):
-            ProjectHandler.getContext(self, **context)
+        def getContext(self, context):
+            ProjectHandler.getContext(self, context)
             if self.context.get('creation_time', '')=='':
                 self.context['creation_time'] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
             if self.context.get('format', '')=='':

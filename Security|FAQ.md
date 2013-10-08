@@ -1,43 +1,3 @@
-  * More Actions:  Raw Text  Print View  Delete Cache  \------------------------  Check Spelling  Like Pages  Local Site Map  \------------------------  Rename Page  Delete Page  \------------------------  Subscribe User  \------------------------  Remove Spam  Revert to this revision  Package Pages  Sync Pages  \------------------------  Load  Save  SlideShow 
-
-#  Security FAQ
-
-Contents
-
-  1. [ Security FAQ ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ General ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ This fact shows commands that refers to variables. What do they mean? ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Java Truststore/Keystore + Tomcat ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Truststore/keystore? What's the difference? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ How do I check a certificate is in a tomcat truststore? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ How do I add a public certificate to a tomcat truststore? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      4. [ How do I create an empty keystore? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      5. [ How do I import my own .pem certificate and private key into a keystore? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      6. [ How do I change an key-/truststore password? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      7. [ How do I export a certificate from the truststore? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      8. [ How do I debug tomcat SSL connection? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      9. [ I might be debugging... but I get a lot of: log4j:ERROR Attempted to append to closed appender named [xxxx]. ](https://github.com/ESGF/esgf.github.io/wiki/)
-      10. [ What does "javax.net.ssl.SSLPeerUnverifiedException: Target is not trusted" mean? ](https://github.com/ESGF/esgf.github.io/wiki/)
-      11. [ How do I regenerate my node's certificate? (Manually) ](https://github.com/ESGF/esgf.github.io/wiki/)
-        1. [ Step 1: Locate Java's keytool program ](https://github.com/ESGF/esgf.github.io/wiki/)
-        2. [ Step 2: Generate a new CSR (Certificate Signing Request) using OpenSSL ](https://github.com/ESGF/esgf.github.io/wiki/)
-        3. [ Step 3: Ship the CSR to your CA ](https://github.com/ESGF/esgf.github.io/wiki/)
-        4. [ Step 4: Get the signed Certificate back from the CA ](https://github.com/ESGF/esgf.github.io/wiki/)
-        5. [ Step 5: Convert the PEM formatted Certificate/Key to DER format ](https://github.com/ESGF/esgf.github.io/wiki/)
-        6. [ Step 6: Use ImportKey tool to create a new keystore ](https://github.com/ESGF/esgf.github.io/wiki/)
-        7. [ Step 7: Rename and reset the keystore password(s) ](https://github.com/ESGF/esgf.github.io/wiki/)
-        8. [ Step 8: Import our new Certificate to our esg-truststore.ts ](https://github.com/ESGF/esgf.github.io/wiki/)
-        9. [ Step 9: Update your $CATALINA_HOME/conf/server.xml ](https://github.com/ESGF/esgf.github.io/wiki/)
-      12. [ How do I regenerate my node's certificate? (Automated: via the esg-node script) ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ X509 ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ How do I view/retrieve a remote certificate from a SSL connection? (e.g. to https://pcmdi3.llnl.gov) ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ How do I export a server x509 certificate? ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ OpenId ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ How do I know the openId really exists? ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ gridFTP ](https://github.com/ESGF/esgf.github.io/wiki/)
-    6. [ Others ](https://github.com/ESGF/esgf.github.io/wiki/)
-  2. [ Other FAQs ](https://github.com/ESGF/esgf.github.io/wiki/)
-
 ##  General
 
 ###  This fact shows commands that refers to variables. What do they mean?
@@ -46,35 +6,12 @@ To simplify the cut & paste of commands we have listed all used variables here
 along with their default values. Setting up your local environment once is
 easier than altering every line of code showed at this FAQ.
 
-** Variable **
-
-** Purpose **
-
-** Example/default value **
-
-server
-
-remote server name (gateway)
-
-pcmdi3.llnl.gov
-
-port
-
-port to the remote SSL connection
-
-443
-
-truststore_path
-
-location of tomcat's truststore
-
-/usr/local/tomcat/conf/esg-truststore.ts
-
-store_pass
-
-password for the truststore
-
-changeit
+ Variable | Purpose | Example/default value 
+---|---|---
+server|remote server name (gateway)|pcmdi3.llnl.gov
+port|port to the remote SSL connection|443
+truststore_path|location of tomcat's truststore|/usr/local/tomcat/conf/esg-truststore.ts
+store_pass|password for the truststore|changeit
 
 The default values for the following commands are (you may copy & paste this,
 altering them as required):
@@ -94,7 +31,7 @@ Also assure the ` keytool ` app is in the current path (it's part of the JDK).
 
 In reality none. But for the ESG security there is.
 
-The ** keystore ** holds the private key which will be used for signing
+The  keystore  holds the private key which will be used for signing
 outgoing SSL trafic (the server certificate). This ensures the client the
 traffic will come always from the contacted server and will be encrypted. In
 order for the client to assure the server is really the one he tried to
@@ -106,7 +43,7 @@ Normally this happens with the CAs, whose self-signed certificates are pre-
 installed in browsers, distros or even by the JVM. The typical file name in
 ESG is ` keystore-tomcat ` .
 
-The ** trustore ** , on the contrary, holds certificates for client
+The  trustore  , on the contrary, holds certificates for client
 authentication. These are used to guarantee the server that clients are those
 _ trusted _ . While relying on [ MyProxy
 ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) , the trustore must
@@ -145,8 +82,8 @@ in&#160;use ` error message, you should just change the alias parameter to
 something else (e.g. ` -alias&#160;${server}-1 ` ). The alias is only used to avoid
 referring to the certificate by its real name (aka. the fingerprint).
 
-After altering the truststore (or the keystore for what it matters) you **
-MUST ** always restart tomcat.
+After altering the truststore (or the keystore for what it matters) you 
+MUST  always restart tomcat.
 
     
     
@@ -191,7 +128,7 @@ the [ Shibboleth ](http://shibboleth.internet2.edu/) project.
     
         keytool -v -list -keystore empty.ks
 
-** OR **
+ OR 
 
 If you used the esg-node installation script to setup your node you can import
 certificates, update certificates, create keystores, etc. The above steps are
@@ -220,8 +157,8 @@ installs them. <key> <cert> [<keystore> <alias> <password>]
     # with this command you can change the password of the store itself.
     keytool -storepasswd -keystore keystore.ks -storepass $store_pass -new <new_pass>
 
-The password of the keystore and that from the private key saved in it ** MUST
-** be the same  (see [ this
+The password of the keystore and that from the private key saved in it  MUST
+ be the same  (see [ this
 ](https://github.com/ESGF/esgf.github.io/wiki/|bugzilla|show_bug.cgi) )
 
 ###  How do I export a certificate from the truststore?
@@ -251,7 +188,7 @@ anything file is in java keystore format.
 
 There are two steps to perform:
 
-1) ** Activate Tomcat general logging ** : This depends on the logging
+1)  Activate Tomcat general logging  : This depends on the logging
 procedure selected; and the default one depends on the tomcat version.
 Assuming Tomcat 6.x, the default logging framework is ` java.util.logging `
 (you can change it to be log4j, but this would require tampering with the
@@ -280,7 +217,7 @@ java.util.logging.config.file ` , e.g.
 Links: [ tomcat 6.0 ](http://tomcat.apache.org/tomcat-6.0-doc/logging.html) ,
 [ (older tomcat 5.5.) ](http://tomcat.apache.org/tomcat-5.5-doc/logging.html)
 
-2) ** Activate SSL debugging ** : in order to tell tomcat that it should also
+2)  Activate SSL debugging  : in order to tell tomcat that it should also
 debug connections a special VM argument is also required ` javax.net.debug `
 for debugging JSSE SSL. The values are one of the following:
 
@@ -315,7 +252,7 @@ application quited.
 Links: [ debugging SSL Java SE 6 ](http://download.oracle.com/docs/cd/E17409_0
 1/javase/6/docs/technotes/guides/security/jsse/JSSERefGuide.html#Debug)
 
-***  For Example if you are using eclipse alter the tomcat server start script (probably in ` Run->Run&#160;Configurations...->"Tomcat&#160;vX.X&#160;Server"->Arguments ` ) and add the following VM arguments: 
+*  For Example if you are using eclipse alter the tomcat server start script (probably in ` Run->Run&#160;Configurations...->"Tomcat&#160;vX.X&#160;Server"->Arguments ` ) and add the following VM arguments: 
     
     
     -Djava.util.logging.config.file="<absolute_path_to_log_props>" -Djavax.net.debug=ssl,handshake,verbose ...
@@ -427,7 +364,7 @@ the system wide file, it will match the esg required truststore.
 
 If the issue persists, the next thing to check is that the certificate on your
 datanode has a valid CN parameter. No matter how you generated the
-certificate, it is ** REQUIRED ** that the CN parameter exactly matches your
+certificate, it is  REQUIRED  that the CN parameter exactly matches your
 datanode's fully qualified domain name. For example, if your hostname is
 foo.bar.com, the certificate must report that the CN=foo.bar.com. To verify
 this, run the following command to output information about your host
@@ -478,11 +415,11 @@ like this,
     
     Common Name (eg, YOUR name) []:
 
-you ** MUST ** enter your machine's fully qualified hostname. This step also
+you  MUST  enter your machine's fully qualified hostname. This step also
 generates a new private key file. While you don't use it right now, "keep it
 secret, keep it safe".
 
-** NOTE ** : If you know which CA you plan to send this certificate to for signing, be sure to check with them on what their signing policy is. There may be specific values required that you should enter above (other than the Common Name we pointed out). 
+ NOTE  : If you know which CA you plan to send this certificate to for signing, be sure to check with them on what their signing policy is. There may be specific values required that you should enter above (other than the Common Name we pointed out). 
 
 ####  Step 3: Ship the CSR to your CA
 
@@ -727,9 +664,9 @@ certificates for testing purposes)
 
 Just point your browser to your openID. There are three outcomes I'm aware of:
 
-** Result **
+ Result 
 
-** Meaning **
+ Meaning 
 
 You get an xrds(xml) file
 
