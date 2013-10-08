@@ -107,197 +107,26 @@ The_**Data nodes**_listed below are not meant to be accessed directly by
 users. To browse and download CMIP5 data, users should go to one of the
 following main CMIP5 Data Portals (or gateways):
 
-PCMDI: [ http://pcmdi3.llnl.gov/esgcet/home.htm
-](http://pcmdi3.llnl.gov/esgcet/home.htm)  
-BADC: [ http://cmip-gw.badc.rl.ac.uk/home.htm ](http://cmip-
-gw.badc.rl.ac.uk/home.htm)  
-DKRZ: [ http://ipcc-ar5.dkrz.de/home.htm ](http://ipcc-ar5.dkrz.de/home.htm)  
-NCI: [ http://esg.nci.org.au/esgcet/home.htm
-](http://esg.nci.org.au/esgcet/home.htm)
+* PCMDI: [ http://pcmdi3.llnl.gov/esgcet/home.htm](http://pcmdi3.llnl.gov/esgcet/home.htm)  
+* BADC: [ http://cmip-gw.badc.rl.ac.uk/home.htm ](http://cmip-gw.badc.rl.ac.uk/home.htm)  
+* DKRZ: [ http://ipcc-ar5.dkrz.de/home.htm ](http://ipcc-ar5.dkrz.de/home.htm)  
+* NCI: [ http://esg.nci.org.au/esgcet/home.htm](http://esg.nci.org.au/esgcet/home.htm)
 
-**Data node**
 
-**Model**
+**Data node** | **Model** | **# Datasets** | **Size (GB)** | **# Files** | **Last Modification** | **HTTP** | **GridFTP** | **OPeNDAP**
+--- |--- | --- | --- | --- | --- | --- | --- | ---  
+[adm07.cmcc.it](http://adm07.cmcc.it/thredds/esgcet/catalog.html) | CMCC-CESM | 11 | 97.22 | 992 | ![](http://esgf.org/media/images/wiki/alert.png) _Not reported_ | ![](http://esgf.org/media/images/wiki/checkmark.png) | ![](http://esgf.org/media/images/wiki/icon-error.png) | ![](http://esgf.org/media/images/wiki/icon-error.png)
+[adm07.cmcc.it](http://adm07.cmcc.it/thredds/esgcet/catalog.html) | CMCC-CM | 287 | 74,057.06 | 100,838 | 2012-03-30 10:26:42 | ![](http://esgf.org/media/images/wiki/checkmark.png) | ![](http://esgf.org/media/images/wiki/icon-error.png) | ![](http://esgf.org/media/images/wiki/icon-error.png) 
+[adm07.cmcc.it](http://adm07.cmcc.it/thredds/esgcet/catalog.html) | CMCC-CMS | 42 | 1,728.71 | 8,583 | ![](http://esgf.org/media/images/wiki/alert.png) _Not reported_ | ![](http://esgf.org/media/images/wiki/checkmark.png) | ![](http://esgf.org/media/images/wiki/icon-error.png) | ![](http://esgf.org/media/images/wiki/icon-error.png)
+[bcccsm.cma.gov.cn](http://bcccsm.cma.gov.cn/thredds/esgcet/catalog.html) | bcc-csm1-1 | 1998 | 20,561.6 | 28,452 | 2012-02-08 13:16:24 | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![{X}](http://esgf.org/media/images/wiki/icon-error.png) | ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
+[ bcccsm.cma.gov.cn ](http://bcccsm.cma.gov.cn/thredds/esgcet/catalog.html) | bcc-csm1-1-m | 16 | 993.4 | 745 | ![/!\\](http://esgf.org/media/images/wiki/alert.png) _Not reported_ | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![{X}](http://esgf.org/media/images/wiki/icon-error.png) | ![{X}](http://esgf.org/media/images/wiki/icon-error.png)
+[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-ar5.dkrz.de/thredds/esgcet/catalog.html) | MPI-ESM-LR | 3293 | 30,183.71 | 101,011 | 2012-08-06 12:52:36 | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
+[bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-ar5.dkrz.de/thredds/esgcet/catalog.html) | MPI-ESM-MR | 803 | 35,311.1 | 76,510 | 2012-08-01 16:05:33 | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
+[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-ar5.dkrz.de/thredds/esgcet/catalog.html) | MPI-ESM-P | 139 | 6,678.6 | 14,319 | 2012-08-06 10:28:28 | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) 
+[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-ar5.dkrz.de/thredds/esgcet/catalog.html) | NorESM1-M | 351 | 20,543.37 | 26,566 | 2012-06-08 12:06:04 | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png) | ![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
-**# Datasets**
 
-**Size (GB)**
 
-**# Files**
-
-**Last Modification**
-
-**HTTP**
-
-**GridFTP**
-
-**OPeNDAP**
-
-[ adm07.cmcc.it ](http://adm07.cmcc.it/thredds/esgcet/catalog.html)
-
-CMCC-CESM
-
-11
-
-97.22
-
-992
-
-![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-[ adm07.cmcc.it ](http://adm07.cmcc.it/thredds/esgcet/catalog.html)
-
-CMCC-CM
-
-287
-
-74,057.06
-
-100,838
-
-2012-03-30 10:26:42
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-[ adm07.cmcc.it ](http://adm07.cmcc.it/thredds/esgcet/catalog.html)
-
-CMCC-CMS
-
-42
-
-1,728.71
-
-8,583
-
-![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-[ bcccsm.cma.gov.cn ](http://bcccsm.cma.gov.cn/thredds/esgcet/catalog.html)
-
-bcc-csm1-1
-
-1998
-
-20,561.6
-
-28,452
-
-2012-02-08 13:16:24
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-[ bcccsm.cma.gov.cn ](http://bcccsm.cma.gov.cn/thredds/esgcet/catalog.html)
-
-bcc-csm1-1-m
-
-16
-
-993.4
-
-745
-
-![/!\\](http://esgf.org/media/images/wiki/alert.png)_Not reported_
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-![{X}](http://esgf.org/media/images/wiki/icon-error.png)
-
-[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-
-ar5.dkrz.de/thredds/esgcet/catalog.html)
-
-MPI-ESM-LR
-
-3293
-
-30,183.71
-
-101,011
-
-2012-08-06 12:52:36
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-
-ar5.dkrz.de/thredds/esgcet/catalog.html)
-
-MPI-ESM-MR
-
-803
-
-35,311.1
-
-76,510
-
-2012-08-01 16:05:33
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-
-ar5.dkrz.de/thredds/esgcet/catalog.html)
-
-MPI-ESM-P
-
-139
-
-6,678.6
-
-14,319
-
-2012-08-06 10:28:28
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-[ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-
-ar5.dkrz.de/thredds/esgcet/catalog.html)
-
-NorESM1-M
-
-351
-
-20,543.37
-
-26,566
-
-2012-06-08 12:06:04
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
-
-![\(./\)](http://esgf.org/media/images/wiki/checkmark.png)
 
 [ bmbf-ipcc-ar5.dkrz.de ](http://bmbf-ipcc-
 ar5.dkrz.de/thredds/esgcet/catalog.html)
