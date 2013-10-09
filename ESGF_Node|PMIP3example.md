@@ -12,7 +12,7 @@ used in the [ PMIP3 project ](https://github.com/ESGF/esgf.github.io/wiki/|)
 
     * non-CMIP5 paleo experiments ( _ plioMIP _ , _ last Interglacial _ , _ Holocene _ experiments) 
 
-** Data Access ** and ** Terms of Use **
+ Data Access  and  Terms of Use 
 
 The users must be able to access the CMIP5 and the PMIP3 data with the same
 OpenID, and the PMIP3 data is distributed with the [ same Terms of Use used
@@ -60,7 +60,7 @@ possible to files prepared for CMIP5
   * netcf files following the CF convention, 1 variable per file 
   * the files sent by the PMIP3 participants should be in a directory hierarchy following the [ CMIP5 Data Reference Syntax (DRS) ](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf)
 
-  * in order to comply with the preceding pre-requisites, the files are generated with the [ CMOR2 library ](http://www2-pcmdi.llnl.gov/cmor/) using [ PMIP3 tables ](http://www2-pcmdi.llnl.gov/cmor/tables/copy3_of_cmip5-tables/) (PMIP3 tables are ** very ** similar to CMIP5 tables...). 
+  * in order to comply with the preceding pre-requisites, the files are generated with the [ CMOR2 library ](http://www2-pcmdi.llnl.gov/cmor/) using [ PMIP3 tables ](http://www2-pcmdi.llnl.gov/cmor/tables/copy3_of_cmip5-tables/) (PMIP3 tables are  very  similar to CMIP5 tables...). 
 
 ###  Preparing the data files for publication
 
@@ -334,7 +334,7 @@ why the data files in the incoming directory were rejected...
     ... [WARNING] drslib.drs_tree: FILTERED OUT: ...  'midHolocene' != 'past1000'
     
 
-Note about the numbers displayed by 'drs_tool list': ** 36:49242847488 ** .
+Note about the numbers displayed by 'drs_tool list':  36:49242847488  .
 It's just the number of netcdf files retained for a given dataset, and their
 total size (in bytes)
 
@@ -566,9 +566,9 @@ Get the current PMIP3 models' list from [ PMIP3_models_table.txt
     $ cp esg.ini esg.pmip3.ini
     
 
-  * Notes about the ** [DEFAULT] ** section of _ esg.pmip3.ini _
+  * Notes about the  [DEFAULT]  section of _ esg.pmip3.ini _
 
-** Don't remove anything from thredds_dataset_roots ** , just add what you need. The publisher will dump catalogs from all missing entries while restarting the TDS if you do 
+ Don't remove anything from thredds_dataset_roots  , just add what you need. The publisher will dump catalogs from all missing entries while restarting the TDS if you do 
     
     
     [DEFAULT]
@@ -596,7 +596,7 @@ Get the current PMIP3 models' list from [ PMIP3_models_table.txt
     thredds_url = http://esgf-node.ipsl.fr/thredds/pmip3
     
 
-  * Notes about the ** [project:pmip3] ** section of _ esg.pmip3.ini _ . This section must be updated each time we add new experiments ( _ experiment_options _ ) or new institutes ( _ institute_map _ and _ institute_options _ ) 
+  * Notes about the  [project:pmip3]  section of _ esg.pmip3.ini _ . This section must be updated each time we add new experiments ( _ experiment_options _ ) or new institutes ( _ institute_map _ and _ institute_options _ ) 
     
     
     [project:pmip3]

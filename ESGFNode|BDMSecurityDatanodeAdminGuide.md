@@ -17,8 +17,8 @@ consult this page:
 ###  Download and Installation of BDM Security Module
 
 Assuming that the GridFTP server is already installed on the Data Node (via
-Gavin's installation script), we first need to download and install the **
-authz_bdm_callout ** module. The download link is provided below:
+Gavin's installation script), we first need to download and install the 
+authz_bdm_callout  module. The download link is provided below:
 
   * [ http://rainbow.llnl.gov/dist/globus/gridftp/BDM/authz_bdm_callout-12-17-2009.tar.gz ](http://rainbow.llnl.gov/dist/globus/gridftp/BDM/authz_bdm_callout-12-17-2009.tar.gz)
 
@@ -89,11 +89,11 @@ default for 64 bit systems.
     [root@vm-125-67 source]# cat /etc/grid-security/gsi-authz.conf
     globus_mapping libglobus_authz_bdm_callout_gcc64dbg.so globus_gsi_authz_bdm_gridmap_callout
 
-If you are running a 32 bit system, edit the file and change the ** gcc64dbg
-** part to be ** gcc32dbg ** .
+If you are running a 32 bit system, edit the file and change the  gcc64dbg
+ part to be  gcc32dbg  .
 
 If you need to use another location other than /etc/grid-security/gsi-
-authz.conf, set the environment variable ** GSI_AUTHZ_CONF ** to the
+authz.conf, set the environment variable  GSI_AUTHZ_CONF  to the
 appropriate location.
 
 Now you can move on to the next section of creating/editing the module's

@@ -3,28 +3,28 @@
 The following functionality is currently supported by the ESGF Peer To Peer
 software stack:
 
-  * ** Metadata Searching **
+  *  Metadata Searching 
 
     * Free text and faceted searching 
     * Geospatial and temporal querying 
     * Consistent search across all P2P Nodes in the federation 
     * Web user interface for browser-based searches 
     * REST API for interacting directly with the search service, across all Nodes, datasets and files 
-  * ** Data Download **
+  *  Data Download 
 
     * Download of single files from web browser 
     * Generation of PKI based wget script for multiple files download 
-  * ** Notification **
+  *  Notification 
 
     * RSS feeds notifying users of any data publication event 
-  * ** Analysis and Visualization **
+  *  Analysis and Visualization 
 
     * Integration with Live Access Server 
-  * ** User Management **
+  *  User Management 
 
     * User registration 
     * Administrator interface for managing users in groups 
-  * ** Security **
+  *  Security 
 
     * Identity Provider 
     * Single-Sign-On for browser based access based on OpenID 
@@ -34,19 +34,19 @@ software stack:
     * Policy service 
     * Registry service 
     * Remote group registration service 
-  * ** Registry **
+  *  Registry 
 
     * Dynamic advertisement and detection of services available at each P2P Node 
-  * ** Installation **
+  *  Installation 
 
     * Scripted installation of full software stack, configurable as four different flavors: _ data _ , _ index _ , _ compute _ and _ idp _
 
-  * ** Clients support **
+  *  Clients support 
 
     * Reusable wget scripts 
     * Data Mover Light 
     * UV-CDAT 
-  * ** CLI **
+  *  CLI 
 
     * ESGF REPL - take advantage of a shell interface and ability to load a growing library of available, community contributed commands; written in any of 5 languages! 
 

@@ -7,13 +7,13 @@ infrastructure makes adding new facets extremely simple. In short, two things
 need to happen:
 
   * The desired facet name and values need to be included in the THREDDS catalogs as property tags: 
-    * For example, to add a new facet called "continent", publish THREDDS catalogs with property tags such as ** <property name="continent" value="Antartica"/> **
+    * For example, to add a new facet called "continent", publish THREDDS catalogs with property tags such as  <property name="continent" value="Antartica"/> 
 
   * The new facet needs to be configured as a new allowed search category in the ESGF web portal: 
     * For the search back-end services, the facet key needs to be entered in the property file /usr/local/tomcat/webapps/esg-search/WEB-INF/classes/esg/search/config/facets.properties 
     * For the search web portal user interface, you must add a _ facet name:facet label _ pair to the properties file /usr/local/tomcat/webapps/esgf-web-fe/WEB-INF/classes/longnames.properties 
 
-      * For example, add the following to the end of the longnames.properties file: ** continent:Earth Continent ** (preceding with a _ ; _ to separate from previous entries). 
+      * For example, add the following to the end of the longnames.properties file:  continent:Earth Continent  (preceding with a _ ; _ to separate from previous entries). 
 
 After restarting Tomcat, the new facet is available for searching and for
 wget-scripting.

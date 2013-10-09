@@ -29,9 +29,9 @@ esgf_node_manager_initialize below):
 
     
     
-      <!-- **************************************** -->
+      <!--  -->
       <!-- web.xml entry for the esg node filter    -->
-      <!-- **************************************** -->
+      <!--  -->
       <filter>
         <filter-name>AccessLoggingFilter</filter-name>
         <filter-class>esg.node.filters.AccessLoggingFilter</filter-class>

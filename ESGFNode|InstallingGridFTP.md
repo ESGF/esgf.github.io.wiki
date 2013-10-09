@@ -44,7 +44,7 @@ In this example, "/GLOBUS/LOCATION" should be a path on your system where
 Globus should be installed. An actual example might be "/usr/local/globus", or
 "/data/gt4.2.1".
 
-For ESG, the next section on upgrading GridFTP is ** required ** .
+For ESG, the next section on upgrading GridFTP is  required  .
 
 ##  Upgrading GridFTP
 

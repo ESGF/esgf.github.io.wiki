@@ -7,9 +7,9 @@ pcmdi9.llnl.gov to download data (via http). ||
 
 ###  Accessing the Server
 
-ftp to cmip5.llnl.gov, and enter you ESG username and password. ** The account
+ftp to cmip5.llnl.gov, and enter you ESG username and password.  The account
 must be obtained from pcmdi3 or pcmdi9, and must belong to the 'CMIP5
-Research' group. ** If you do not have an ESG account, or your existing
+Research' group.  If you do not have an ESG account, or your existing
 account is from a different server, see the next section. Do not use your
 openid for login.
 

@@ -56,7 +56,7 @@ operations between a p2p Node and a Gateway.
 
 With every installation of and IDP P2P Node there is a small tool that allows
 for the migration of users from the Gateway to the ESGF (IDP) P2P Node. The
-tool is a script named ** esgf-user-migrate ** located in /usr/local/bin.
+tool is a script named  esgf-user-migrate  located in /usr/local/bin.
 
 * * *
 
@@ -68,9 +68,9 @@ Gateway postgres database ( _ source _ ). To make sure your Gateway database
 is available to be connected to, make sure you have the following entries in
 the following postgres configuration files:
 
-** 1) Allow connections to the database from IDP host... **
+ 1) Allow connections to the database from IDP host... 
 
-Postgres configuration file ** pg_hba.conf ** (usu. found in
+Postgres configuration file  pg_hba.conf  (usu. found in
 /usr/local/psql/data/). Create an entry for the IP address of the ESGF P2P IDP
 Node - to allow ingress connections.
 
@@ -86,11 +86,11 @@ Node - to allow ingress connections.
 Also be sure you have an account on the source (gateway) database that allows
 read access to the tables in the database "gateway-esg".
 
-** 2) Bind the postgres server to an IP address accessible from the IDP node **
+ 2) Bind the postgres server to an IP address accessible from the IDP node 
 
-Postgres configuration file ** postgres.conf ** (usu. found in
-/usr/local/psql/data/). Create an entry for the IP address ** of the gateway's
-available IP address ** .
+Postgres configuration file  postgres.conf  (usu. found in
+/usr/local/psql/data/). Create an entry for the IP address  of the gateway's
+available IP address  .
 
     
     
@@ -101,7 +101,7 @@ available IP address ** .
     #listen_addresses = 'localhost,198.128.145.243' 
     #port = 5432                            # (change requires restart)
 
-** NOTE: ** The corresponding files on the P2P node should ** NOT ** be edited! There are serious security implications that may render the node's host vulnerable! 
+ NOTE:  The corresponding files on the P2P node should  NOT  be edited! There are serious security implications that may render the node's host vulnerable! 
 
 Okay, now your gateway's database is able to be connected to from the ESGF P2P
 IDP node! ![:-\)](http://esgf.org/media/images/wiki/smile.png)
@@ -223,7 +223,7 @@ Then finally permissions are migrated:
     Migrated Permission #181: [seonhwa] [CMIP5 Research] [default]
     [INFO] esg.node.util.migrate.UserMigrationTool: Migrated [181] permission records
 
-All the OpenIDs now reference this new host you are currently on.  **
-Passwords are preserved ** . Users don't have to change their passwords.  Also
+All the OpenIDs now reference this new host you are currently on.  
+Passwords are preserved  . Users don't have to change their passwords.  Also
 registrants to groups won't have to re-register.
 

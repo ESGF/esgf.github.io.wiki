@@ -14,7 +14,7 @@ here>/thredds/projectX/projectX.roswell_1947.nc _ . In order to make these
 files be published and downloaded only by a very, very restricted group of
 people, follow the steps below:
 
-  * Create a new user group in the database, for example named _ Area_51 _ . You can either do so by logging in as rootAdmin in the web front end (recommended), using the esgf shell CLI interface _ (esgf-sh) _ or by issuing SQL statements directly to your database (not recommended!). All access control groups within ESGF are _ exported _ by the P2P node manager from the individual databases to the common federation registry, and are written on each node into the local file ** /esg/config/esgf_ats.xml ** . After creating your new group, you can verify that (within a few minutes) the group shows up in this file, together with an attribute service and a registration service endpoint. For example, the entry for the _ Area_51 _ group will look something like: 
+  * Create a new user group in the database, for example named _ Area_51 _ . You can either do so by logging in as rootAdmin in the web front end (recommended), using the esgf shell CLI interface _ (esgf-sh) _ or by issuing SQL statements directly to your database (not recommended!). All access control groups within ESGF are _ exported _ by the P2P node manager from the individual databases to the common federation registry, and are written on each node into the local file  /esg/config/esgf_ats.xml  . After creating your new group, you can verify that (within a few minutes) the group shows up in this file, together with an attribute service and a registration service endpoint. For example, the entry for the _ Area_51 _ group will look something like: 
     
     
     <attribute type="Area_51"
@@ -22,7 +22,7 @@ people, follow the steps below:
                attributeService="https://<your data node here>/esgf-security/saml/soap/secure/attributeService.htm"
                registrationService="https://<your data node here>/esgf-security/secure/registrationService.htm" />
 
-  * You must edit the file ** /esg/config/esgf_policies_local.xml ** to contain the following instructions, which will grant download privileges (aka _ Read _ ) to members of the _ Area_51 _ group with role=user (the default), and publishing privileges (aka _ Write _ ) to members of the same group that are granted the special role=publisher. 
+  * You must edit the file  /esg/config/esgf_policies_local.xml  to contain the following instructions, which will grant download privileges (aka _ Read _ ) to members of the _ Area_51 _ group with role=user (the default), and publishing privileges (aka _ Write _ ) to members of the same group that are granted the special role=publisher. 
     
     
       <policy resource=".*projectX.*" attribute_type="Area_51" attribute_value="user" action="Read"/>
@@ -33,7 +33,7 @@ people, follow the steps below:
 
     * "role" => "attribute_value" 
 
-  * The file ** esg/config/esgf_policies_common.xml ** is also used by the access control system, but it contains policy statements that are _ not _ node-specific, and therefore should _ not _ be edited by the local administrator. The file _ esgf_policies_common.xml _ will be overridden by the installation script if a new version is available, while the file _ esgf_policies_local.xml _ is left untouched so that local policies can be preserved throughout software upgrades. 
+  * The file  esg/config/esgf_policies_common.xml  is also used by the access control system, but it contains policy statements that are _ not _ node-specific, and therefore should _ not _ be edited by the local administrator. The file _ esgf_policies_common.xml _ will be overridden by the installation script if a new version is available, while the file _ esgf_policies_local.xml _ is left untouched so that local policies can be preserved throughout software upgrades. 
 
   * Finally, you must assign the users you want to authorize to the _ Area_51 _ group, granting them role=user to download the data, and role=publisher' if you want them to be able to publish data. Note that at this time, users can be assigned to a group with role=user through the web interface, but in order to grant them role=publisher you need to issue a SQL statement like (substitute the correct values from your database where appropriate): 
 

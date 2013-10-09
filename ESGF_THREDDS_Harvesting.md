@@ -17,7 +17,7 @@ esg.search.publish.impl. [ PublishingServiceMain
 the command line. The following considerations apply:
 
   * Harvesting can be limited to a single catalog, or it can extend to parse the full hierarchy of catalogs with one single commands. 
-  * When parsing a catalog, a single record of type _ "Dataset" _ will be created for the top-level dataset in the THREDDS catalog, while no records will be created for all enclosed (i.e. child) datasets. In other words, the catalog represents the unity of discovery for the system, so data providers should pay attention to creating catalogs with the same granularity that they want to be exposed to users when searching. Metadata associated with the top-level dataset will be harvested and ingested into the ESGS Solr system. Special metadata fields associated with the dataset need to be included in the catalog as ** (name,value) properties ** (see example), and can later be chosen as _ search facets _ in the ESGF web portal interface. A snippet of a THREDDS catalog for a top-level dataset is shone below. 
+  * When parsing a catalog, a single record of type _ "Dataset" _ will be created for the top-level dataset in the THREDDS catalog, while no records will be created for all enclosed (i.e. child) datasets. In other words, the catalog represents the unity of discovery for the system, so data providers should pay attention to creating catalogs with the same granularity that they want to be exposed to users when searching. Metadata associated with the top-level dataset will be harvested and ingested into the ESGS Solr system. Special metadata fields associated with the dataset need to be included in the catalog as  (name,value) properties  (see example), and can later be chosen as _ search facets _ in the ESGF web portal interface. A snippet of a THREDDS catalog for a top-level dataset is shone below. 
     
     
       <dataset name="obs4MIPs NASA-JPL AIRS L3 Monthly Data" ID="obs4MIPs.NASA-JPL.AIRS.mon.v1" restrictAccess="esg-user">
@@ -53,7 +53,7 @@ the command line. The following considerations apply:
   * A record of type "File" will be created for each single file preset in the catalog. All these _ "File" _ records are associated with the single top-level dataset for that catalog, and be assigned the exact same fields possessed by the _ Dataset _ (i.e. metadata.is inherited top-to-bottom), unless those fields already exist at the File level. In other words, metadata is inherited from the Dataset to the Files, but not overridden. This model allows searching files by any available facet such as _ experiment _ , _ model _ , and do execute file-specific searches. 
 
 Note that because THREDDS does not distinguish between Datasets and Files, the
-ESGF software relies on the presence of at the attribute ** file_id= ** to
+ESGF software relies on the presence of at the attribute  file_id=  to
 recognize a file.
 
   * Records are ingested into Solr as a bulk operation that involves all records generated from the catalog (i.e. the top-lel Datset record and all File records). If anything fails during the processing of a catalog, no records from that catalog will be ingested. 

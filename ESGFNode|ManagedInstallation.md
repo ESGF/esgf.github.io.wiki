@@ -8,7 +8,7 @@
     
     -gavin m bell
 
-** Work in Progress ** : See ** TODO ** sections for places that need expanding. 
+ Work in Progress  : See  TODO  sections for places that need expanding. 
 
 Contents
 
@@ -94,7 +94,7 @@ user with both of these roles. E.g.
       <user username="dnode_user" password="<password-hash>" roles="tdsConfig"/>
     </tomcat-users>
 
-** TODO: ** Are both these roles needed? 
+ TODO:  Are both these roles needed? 
 
 The ` <password-hash> ` value above should be generated using the ` digest.sh
 ` script provided by Tomcat:
@@ -167,7 +167,7 @@ Generate an example esg.ini file using the esgsetup command:
     
     $ esgsetup --config
 
-** NOTE: ** you cant set the destination esg.ini file with the ` $ESGINI ` environment variable. 
+ NOTE:  you cant set the destination esg.ini file with the ` $ESGINI ` environment variable. 
 
 Edit ` $HOME/.esgcet/esg.ini ` . At a minimum you should set  the ` dburl `
 option to refer to your database. You may also  want to configure the `
@@ -210,7 +210,7 @@ and password set in ` tomcat-users.xml ` .
     
     $ esgsetup --thredds
 
-** TODO:test-thredds-generation **
+ TODO:test-thredds-generation 
 
 ##  Part 3: ESGF Security
 
@@ -355,16 +355,16 @@ servlet:
        <load-on-startup>2</load-on-startup>
     </servlet>
 
-** TODO: OPeNDAP url patterns **
+ TODO: OPeNDAP url patterns 
 
-** TODO: details on each item below **
+ TODO: details on each item below 
 
   1. Install TDS security filters 
   2. Install [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient)
 
 ##  References
 
-** TODO: resolve references **
+ TODO: resolve references 
 
 [NETCDF4]
 

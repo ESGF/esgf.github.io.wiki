@@ -89,7 +89,7 @@ Wiki Page ](http://proj.badc.rl.ac.uk/go-essp/wiki/CMIP5)
 
 ###  Next Meeting Suggestions
 
-** (candidate topics) **
+ (candidate topics) 
 
   * THREDDS/SOLr Identifiers and controlled vocabularies. 
     * deprecating drs_id in favour of instance_id/master_id 

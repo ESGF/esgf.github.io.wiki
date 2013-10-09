@@ -52,14 +52,14 @@ installed (which likely doesn't exist yet; for this example, it will be
     # required on some systems: adjust your LD_LIBRARY_PATH env var
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$GLOBUS_LOCATION/lib
 
-_ ** NOTE: Before moving on, you MUST make sure that the myProxy-server binary
+_  NOTE: Before moving on, you MUST make sure that the myProxy-server binary
 that was installed has PAM support built in. To test this, run
 '$GLOBUS_LOCATION/sbin/myproxy-server -V' and you should see a mention of PAM
-** _
+ _
 
 ##  Upgrade MyProxy to latest 4.x version available
 
-** VERY IMPORTANT MYPROXY UPDATE ** : 
+ VERY IMPORTANT MYPROXY UPDATE  : 
 
 The [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) software
 included with gt4.2.0 is version 4.2. That was sufficient for the time of the
@@ -155,7 +155,7 @@ The output of this command should look something like this:
     setup-ssl-utils: Configuring ssl-utils package
     Running setup-ssl-utils-sh-scripts...
     
-    ***************************************************************************
+    *
     
     Note: To complete setup of the GSI software you need to run the
     following script as root to configure your security configuration
@@ -168,11 +168,11 @@ The output of this command should look something like this:
     the default, and -nonroot can be used on systems where root access is
     not available.
     
-    ***************************************************************************
+    *
     
     setup-ssl-utils: Complete
 
-** NOTE ** : To modify the CA's Subject, you should use the following syntax when prompted (Using ANL as the example Gateway organization): 
+ NOTE  : To modify the CA's Subject, you should use the following syntax when prompted (Using ANL as the example Gateway organization): 
     
     
     cn=ANL Gateway CA, ou=www.esg.anl.gov, ou=ESG-ANL, o=ESG
@@ -344,7 +344,7 @@ NOTE: You can download a copy of this file to avoid typing it out here:
   * ( [ http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp ](http://www.mcs.anl.gov/~neillm/esg/myproxy-certificate-mapapp) ) 
 
 This file now contains site specific information that will need to be modified
-for ** each ** Gateway. As you can see, the -g option in the JAVA_CMD line
+for  each  Gateway. As you can see, the -g option in the JAVA_CMD line
 requires the db access and gateway name, and for example , we use ESG-NCAR
 above. Also, you must configure the _ ESG_OPENID_RETRIEVER_DIR _ variable to
 contain the path to the !ESGOpenIDRetriever java program (link provided
@@ -519,12 +519,12 @@ If everything is configured properly, you should see something like this:
     Enter MyProxy pass phrase:
     A credential has been received for user root in /tmp/x509up_u0.
 
-_ ** NOTE: If the [ MyProxy
+_  NOTE: If the [ MyProxy
 ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is on a machine
 with an already populated /etc/grid-security/ directory and you wish not to
 overwrite the certificates in there, you can use the following environment
 variables to make sure that the MyProxy server uses the proper certs that
-we've generated ** _ :
+we've generated  _ :
 
     
     
@@ -676,7 +676,7 @@ this:
 
 ##  Troubleshooting: Misc (deprecated item)
 
-** NOTE: This answer is deprecated and no longer is an acceptable solution ** . It remains here for reference, however. 
+ NOTE: This answer is deprecated and no longer is an acceptable solution  . It remains here for reference, however. 
 
 If it seems that all user accounts in the db file MUST actually exist on the
 filesystem (for example user accounts must be created for all users in it.

@@ -19,8 +19,8 @@ instructions.
 ###  PubSvc: Enabling Ad-Hoc Publication on your Data Node
 
 This second part is for a system administrator that wants to allow ad-hoc
-publication on their data node. In short, we describe how to configure a **
-Publication Platform ** . This requires that an ESGF Data node has already
+publication on their data node. In short, we describe how to configure a 
+Publication Platform  . This requires that an ESGF Data node has already
 been installed and configured.
 
 Please follow the [ PubSvcSetupGuide

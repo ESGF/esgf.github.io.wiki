@@ -4,7 +4,7 @@
 
   * [ General FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) : A FAQ for providing help on pretty much everything relating to the ESGF P2P Node. 
 
-  * [ IDP FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ) : A FAQ for providing help on the ESGF ** IDP ** P2P Node. 
+  * [ IDP FAQ ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|FAQ) : A FAQ for providing help on the ESGF  IDP  P2P Node. 
 
   * [ Installation procedure ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallationProcedure) *: A description of what the install script is doing. 
 

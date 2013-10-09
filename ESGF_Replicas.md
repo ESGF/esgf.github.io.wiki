@@ -3,9 +3,9 @@
 
 The ESGF P2P system fully support the notion of _ replicas _ \- identical
 copies of the same entity published at separate locations. To be precise, the
-first copy of a Dataset or File to be published is called the ** master ** ,
-while all sub-sequent copies published somewhere else are called ** replicas
-** .
+first copy of a Dataset or File to be published is called the  master  ,
+while all sub-sequent copies published somewhere else are called  replicas
+ .
 
 ##  Thredds Catalogs
 
@@ -26,7 +26,7 @@ When Thredds catalogs are ingested into the Solr index, the properties above
 are used to flag the records as replicas or masters, if found. Specifically,
 for each record the following fields are stored in the Solr index:
 
-  * ** master ** record: 
+  *  master  record: 
 
     * _ id _ : exactly as found in the Thredds catalog (from the _ dataset_id _ or _ file_id _ field) 
 
@@ -34,7 +34,7 @@ for each record the following fields are stored in the Solr index:
 
     * _ master_id _ : set equal to the record id 
 
-  * ** replica ** record: 
+  *  replica  record: 
 
     * _ id _ : built as the composition of the master id and the replica hostname, separated by a colon: _ master_id:replica_node _
 

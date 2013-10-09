@@ -10,7 +10,7 @@ Currently, this UI can be customized through the following techniques.
 Some level of customization (text and pictures) can be achieved by overriding
 the default values contained in the file _ webapps/WEB-
 INF/classes/messages.properties _ that is included in the web-front-end
-distribution. To do so, create a file ** /esg/config/messages.properties **
+distribution. To do so, create a file  /esg/config/messages.properties 
 and override any message value you wish to change. At startup, the application
 will first look for each message value in _ /esg/config/messages.properties _
 , and if not found it will default to the value contained in the file _
@@ -36,14 +36,14 @@ each successive CSS will override any style defined in a previous one:
     * Note: this CSS must be heavily re-factored and made simpler 
     * Suggestion: we should focus on overriding the standard HTML tags such as <h1>, <h2> etc and providing some other generic CSS classes such as _ error_text _ or similar - but not too many! 
 
-  * ** /styles/esgf-node.css ** : this CSS is empty by default, and is provided as a facility for each ESGF Node to define its own look and feel 
+  *  /styles/esgf-node.css  : this CSS is empty by default, and is provided as a facility for each ESGF Node to define its own look and feel 
 
 ##  JSP Overriding
 
 Any of the JSP pages that are included as part of the esg-web-fe war file can
 off course be overridden in each specific deployment. The current model
-involves creating a web content directory structure under ** /esg/webapps/web-
-front-end ** that contains all the files that need to be overridden, or added,
+involves creating a web content directory structure under  /esg/webapps/web-
+front-end  that contains all the files that need to be overridden, or added,
 to a specific ESGF node deployment, and recursively copy this directory onto _
 /usr/local/tomcat/webapps/esgf-web-fe _ after the war file has been deployed
 and expanded. In the future, this operation will be automatically performed by

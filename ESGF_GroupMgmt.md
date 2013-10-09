@@ -7,7 +7,7 @@ the ESGF Shell. You will need the node's administrator password. _ NOTE: This
 password is the ESGF adminstrator password, not the host machine's
 administrator password (i.e. not the 'Unix' password for root) _ .
 
-Start the shell by running ** esgf-sh ** (or ** esg-node --shell ** ) and view
+Start the shell by running  esgf-sh  (or  esg-node --shell  ) and view
 a sample session as a quick reference:
 
     
@@ -20,7 +20,7 @@ a sample session as a quick reference:
     Loading ESGF Builtin Shell Commands .............
     Loading ESGF Contrib Shell Commands .
     root@dev:[esgf-sh]> su
-    password> ********
+    password> 
     
     rootAdmin@dev:[esgf-sh]:[admin]> 
 
@@ -128,7 +128,7 @@ called ' [ TestGroup ](https://github.com/ESGF/esgf.github.io/wiki/TestGroup)
 
 ##  Exiting the ESGF Shell
 
-To exit the shell, simply type ** exit ** twice. We enter it twice because the
+To exit the shell, simply type  exit  twice. We enter it twice because the
 first time exits the 'su'/admin mode, and the second time exits the shell.
 
     
@@ -147,9 +147,9 @@ database directly) - it is _ NOT advised _ .
 
 ###  Method 1: The ESGF Shell
 
-In order to add user " _ permissions _ " you need to ** associate ** a tuple
+In order to add user " _ permissions _ " you need to  associate  a tuple
 of 3 values; the user, the group and the role.  The permission is this
-associated triple. The esgf-sh command is ** associate ** .  For any esgf-sh
+associated triple. The esgf-sh command is  associate  .  For any esgf-sh
 command you can use the _ \--help _ flag to see the help information.
 
     
@@ -241,7 +241,7 @@ _ esgcet _ :
     esgcet=#
 
 Once logged in, we need to issue a few queries to find out some pieces of
-information. Of particular interest are the ** id ** fields of the user and
+information. Of particular interest are the  id  fields of the user and
 group that you're working with. For example, if we want to make our user
 'johnsmith' a member of ' [ TestGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/TestGroup) ', we need the id of
@@ -290,8 +290,8 @@ finally put that all together in the following query:
     esgcet=# insert into esgf_security.permission values(14,5,4,'t');
     INSERT 0 1
 
-The values being inserted into this table are in the order of: ** user_id,
-group_id, role_id, approved ** . So the above query said that we are adding
+The values being inserted into this table are in the order of:  user_id,
+group_id, role_id, approved  . So the above query said that we are adding
 user id 14 (johnsmith) to group id 5 ( [ TestGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/TestGroup) ) with the role of id
 4 (publisher) and that they're automatically approved. If we wanted to allow _

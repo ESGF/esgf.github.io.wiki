@@ -36,5 +36,5 @@ Version 2 will support full CRUD operations and versioning.
 
 ##  THREDDS Catalogues
 
-** TODO: ** detail the format of the THREDDS catalogues created by ` esgpublish ` . 
+ TODO:  detail the format of the THREDDS catalogues created by ` esgpublish ` . 
 

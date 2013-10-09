@@ -210,13 +210,13 @@
     
     import esg.security.common.SAMLUnknownPrincipalException;
     
-    /**
+    /
      * Factory to generate a {@link SAMLAttributes} object for a given system user.
      * Concrete implementations of this class represent the link to a specific users domain model.
      */
     public interface SAMLAttributeFactory {
     
-            /**
+            /
              * Factory method to lookup a user by identifier and extract the attributes into a {@link SAMLAttributes} object.
              * @param identifier : system specific identifier.
              * @return : object populated with user attributes.
@@ -224,7 +224,7 @@
              */
             SAMLAttributes newInstance(final String identifier) throws SAMLUnknownPrincipalException;
             
-            /**
+            /
              * Method to return the authority that is issuing the attributes.
              * @return
              */

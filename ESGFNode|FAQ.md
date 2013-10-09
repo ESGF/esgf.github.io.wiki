@@ -11,7 +11,7 @@ neighborhoods ](http://rainbow.llnl.gov/dist/esgf-installer/quo_vadis) .
 
 ###  What operating systems are supported for Node installation?
 
-Currently we test and build on ** CentOS/RedHat 5 ** . There are installations
+Currently we test and build on  CentOS/RedHat 5  . There are installations
 that have been successfully done on Ubuntu and [ SuSe
 ](https://github.com/ESGF/esgf.github.io/wiki/SuSe) . I suspect most LINUX
 distributions are supported with little or no modifications necessary. The
@@ -22,17 +22,17 @@ is a sufficient demand for mac support).
 
 ###  What do I need on my system before I install?
 
-The system should have ** gcc ** , ** gcc-c++ ** , ** openssl-devel ** as well
-the ** X11-devel ** headers installed before you begin the Node installation.
-Additionally you may need to install ** zlib-devel ** , ** gettext-devel **
-and ** expat-devel ** as well. Actually the installation of CDAT will install
+The system should have  gcc  ,  gcc-c++  ,  openssl-devel  as well
+the  X11-devel  headers installed before you begin the Node installation.
+Additionally you may need to install  zlib-devel  ,  gettext-devel 
+and  expat-devel  as well. Actually the installation of CDAT will install
 the last three libraries, however, GIT is needed to pull down the CDAT
 distribution, hence these are actually prerequisites for building GIT. To
-support the GridFTP installation you will need ** Flex ** and ** Bison ** [
+support the GridFTP installation you will need  Flex  and  Bison  [
 (see below for details) ](http://esgf.org/wiki/Cmip5DataNode/FAQ
 #GridFTP_Installation_Pre-Requisites)
 
-** NOTE: ** the node will not work with OpenSSL 1.0. See [ Bug 123 ](http://esgf.org/bugzilla/show_bug.cgi?id=123)
+ NOTE:  the node will not work with OpenSSL 1.0. See [ Bug 123 ](http://esgf.org/bugzilla/show_bug.cgi?id=123)
 
 ==centos 6.3 (64bit)==
 
@@ -220,7 +220,7 @@ ERROR:
     
     %> keytool -list -v -keystore <path to keystore or truststore> -storepass <password value>
 
-  * 2 - Make sure you have installed the ** openssl-devel ** package on your machine. It is a prerequisite that is not done by the installation script. Openssl is needed when building python (the CDAT portion of the install when python is built which needs to have openssl support). (see: [ bug report ](http://esgf.org/bugzilla/show_bug.cgi?id=13) ) 
+  * 2 - Make sure you have installed the  openssl-devel  package on your machine. It is a prerequisite that is not done by the installation script. Openssl is needed when building python (the CDAT portion of the install when python is built which needs to have openssl support). (see: [ bug report ](http://esgf.org/bugzilla/show_bug.cgi?id=13) ) 
     
     
     Solution: install openssl-devel
@@ -233,7 +233,7 @@ variable at the command line or in your environment and they don't seem to be
 taking affect (i.e. the value is not being changed accordingly) - first thing
 to do is to check if the environment variable is already being set in
 /etc/esg.env. Key variables are set in the /etc/esg.env file. This file is
-sourced as the ** last ** environment sourcing sequence, which means that it
+sourced as the  last  environment sourcing sequence, which means that it
 supercedes variables set at the command line or in the shell environment. This
 file is chmod'ed 644 to prevent anyone except the node administrator setting
 these values.
@@ -312,7 +312,7 @@ however when it is time to start postgres you get:
 This is because there was already a postgres user on your system and it is set
 to /dev/null in /etc/passwd.  For using the command line postgres commands you
 need the postgres user to have a real shell.  Edit the /etc/passwd file and
-change the entry for ** postgres ** to use the shell /bin/bash.
+change the entry for  postgres  to use the shell /bin/bash.
 
 or run this sed command:
 
@@ -424,7 +424,7 @@ Globus Toolkit documentation:
 
   * [ http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106 ](http://www.globus.org/toolkit/docs/5.2/5.2.0/simpleca/admin/#id2483106)
 
-** (client perspective) **
+ (client perspective) 
 
 ###  Where can I get more MyProxy help?
 
@@ -446,12 +446,12 @@ Try to connect manually and see what is causing the error:
 
 Where:
 
-** variable **
+ variable 
 
-** default   
-(for tests, this will change) **
+ default   
+(for tests, this will change) 
 
-** Meaning **
+ Meaning 
 
 gateway_host.domain
 
@@ -461,7 +461,7 @@ The gateway where the MyProxy server is running
 
 user
 
-** Expected "=" to follow "no_default" **
+ Expected "=" to follow "no_default" 
 
 The user name of the gateway account. This is the one used for publishing
 
@@ -515,7 +515,7 @@ will solve the issue.
 
 The next two errors are different than the above, and are somewhat related.
 The errors are shown below, but the solution in both cases is generally the
-same. ** Don't run myproxy-logon as root ** .
+same.  Don't run myproxy-logon as root  .
 
     
     
@@ -723,7 +723,7 @@ There are two things you should note here:
 
   1. The _ saml:AuthzDecisionStatement Decision="Indeterminate" _ means the access request was not granted (you should se a _ Decision="PERMIT" _ if it where). 
 
-  2. The requested resource was _ Resource="gsiftp://cmip1.dkrz.de:2811/test.nc" _ this entry should be ** verbatim ** equal with that from the gateway DB in the metadata.file_accesess_point table. At the time the publisher is wrongly publishing files as (in our example) _ gsiftp://cmip1.dkrz.de:2811//test.nc _ , so you have to access that file exactly as in this case (i.e. doubling the slashes before the file name). 
+  2. The requested resource was _ Resource="gsiftp://cmip1.dkrz.de:2811/test.nc" _ this entry should be  verbatim  equal with that from the gateway DB in the metadata.file_accesess_point table. At the time the publisher is wrongly publishing files as (in our example) _ gsiftp://cmip1.dkrz.de:2811//test.nc _ , so you have to access that file exactly as in this case (i.e. doubling the slashes before the file name). 
 
 ###  Virtual Host or alias
 
@@ -1038,7 +1038,7 @@ specifically:
 
 There is the type "all" which is the sum of these values, namely:
 
-  * ALL_BIT=$((DATA_BIT+INDEX_BIT+IDP_BIT+COMPUTE_BIT)) which gives you a sum of ** 60 ** . -> "all" type 
+  * ALL_BIT=$((DATA_BIT+INDEX_BIT+IDP_BIT+COMPUTE_BIT)) which gives you a sum of  60  . -> "all" type 
 
 FYI the other bits are used to determine the setting of the script execution,
 specifically:

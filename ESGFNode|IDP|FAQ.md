@@ -51,7 +51,7 @@ If you can't visit the page [ http://localhost/esgf-node-manager/
 
 #  MyProxy
 
-** (server perspective) **
+ (server perspective) 
 
 ##  Where can I get more MyProxy help?
 
@@ -128,7 +128,7 @@ trick for me.
 
 Just be sure the DN is the proper one! If you are regenerating an expired
 certificate assure it's just like the old one, if you are creating a new one,
-you might be sure that the CN is ** host/myserver.somewhere.com ** (replace _
+you might be sure that the CN is  host/myserver.somewhere.com  (replace _
 myserver.somewhere.com _ with the proper domain name, but leave the _ host/ _
 prefix unless you know what aou are doing.
 
@@ -184,7 +184,7 @@ it is working, check the firewall configuration with:
     
     iptables-save
 
-In case no port 7512 is open add it with something like: ( _ ** warning ** _
+In case no port 7512 is open add it with something like: ( _  warning  _
 you should know what this does before executing it! Your system might have a
 different setup.)
 
@@ -230,13 +230,13 @@ This error indicates that the [ MyProxy
 ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is unable to
 find/use the pam_pgsql modules on your system.
 
-** Step 1 ** : Most probably the postgres library is missing (e.g. ` libpq.so* ` ). First check that the libpq.so.* files exist in /lib (or sometimes /lib64 on your system). If they do not, be sure to copy them over. For example, using the install scripts, they may be located in /usr/local/pgsql/lib/, so you can run the following to make sure that they are usable by the system: 
+ Step 1  : Most probably the postgres library is missing (e.g. ` libpq.so* ` ). First check that the libpq.so.* files exist in /lib (or sometimes /lib64 on your system). If they do not, be sure to copy them over. For example, using the install scripts, they may be located in /usr/local/pgsql/lib/, so you can run the following to make sure that they are usable by the system: 
     
     
     ln -s /usr/local/pgsql/lib/libpq.so.* /lib
     ln -s /usr/local/pgsql/lib/libpq.so.* /lib64
 
-** Step 2 ** : Next, be sure that the pam_pgsql modules exist in your system's /lib/security (or /lib64/security) directory. If you need to manually build pam_pgsql from source, the default installation places them in /usr/local/lib/security/, so they must be copied over. 
+ Step 2  : Next, be sure that the pam_pgsql modules exist in your system's /lib/security (or /lib64/security) directory. If you need to manually build pam_pgsql from source, the default installation places them in /usr/local/lib/security/, so they must be copied over. 
 
 In any case check which libraries are used at ` /etc/pam.d/myproxy ` and
 assure these exists and are accesible from the paths listed in `
@@ -257,7 +257,7 @@ not found.
 
 If the certificate from [ MyProxy
 ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) has a subject like
-(notice the ** null ** ):
+(notice the  null  ):
 
     
     
@@ -274,14 +274,14 @@ properly some environment variables (like running ` esg-gway&#160;\--myproxy&#16
 simpleca ` without the ` \--type&#160;cet ` parameters). Check especially that the
 JAVA_CMD there is properly filled with all required information.
 
-** For the subject: **
+ For the subject: 
 
   * See ` [/usr/local/globus/share/myproxy/]myproxy-certificate-mapapp ` . 
     
     
     JAVA_CMD="java ESGOpenIDRetriever -h @@postgress_host@@:@@postgress_port@@ -u @@postgress_user@@ -p @@pg_sys_acct_passwd@@ -d @@gateway_db_name@@ -g @@gateway_name@@ -U"
 
-** For the extension: **
+ For the extension: 
 
   * See ` [/usr/local/globus/bin/]esg_attribute_callout_app ` . 
     
@@ -334,7 +334,7 @@ If it is not there, add it:
     
     keytool -importcert -file ~/.globus/simpleCA/cacert.pem -keystore /usr/local/tomcat/conf/jssecacerts -alias $(hostname -f)
 
-** OR ** !!! 
+ OR  !!! 
 
 If you are using the esg-node install script you can do the following:
 
@@ -384,7 +384,7 @@ site/) for more information on the esg-node script.
 You have to restart the server if you change any truststore, they are loaded
 only once at startup.
 
-** OR ** !!! 
+ OR  !!! 
 
 If you are sure that the truststore on the Gateway side already has the CA
 certificate loaded into it using the above methods, there's a chance that you
@@ -396,9 +396,9 @@ parameters:
         <Connector port="443" protocol="HTTP/1.1" SSLEnabled="true"
                maxThreads="150" scheme="https" secure="true"
                truststoreFile="/usr/local/gateway-home/certs/esg-truststore.ts"
-               truststorePass="***"
+               truststorePass="*"
                keystoreFile="/usr/local/gateway-home/certs/esg-keystore.jks"
-               keystorePass="***"
+               keystorePass="*"
                clientAuth="want" sslProtocol="TLS" />
 
 What this does is explicitly references the truststore on the Gateway side,

@@ -28,9 +28,9 @@ described in the [ ESGF Data Download Guide
 We encourage all users that are currently registered with the "pcmdi3" server
 to start using a new "pcmdi9" openid, as the pcmdi3 server has been retired.
 If your username was say, "foobar"... on pcmdi3, you should have been assigned
-a new ESGF openid in the form: ** [ https://pcmdi9.llnl.gov/esgf-
+a new ESGF openid in the form:  [ https://pcmdi9.llnl.gov/esgf-
 idp/openid/foobar ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-idp|openid|foobar) ** . The best way to check is to login to the pcmdi9 node (
+idp|openid|foobar)  . The best way to check is to login to the pcmdi9 node (
 [ http://pcmdi9.llnl.gov/esgf-web-fe/login ](http://pcmdi9.llnl.gov/esgf-web-
 fe/login) ) and put in your new ESGF openid, as described above, and you
 should then be able to enter your password and complete the login. If not,
@@ -124,7 +124,7 @@ server is not configured to allow access to CMIP5 Research users.
 The wget script does not trust the certificate of the server.
 
   * Solution: the script needs to be run with the -i option 
-  * ** certificate unknown ** : signals that the server does not trust the certificate issued by the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) CA 
+  *  certificate unknown  : signals that the server does not trust the certificate issued by the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) CA 
 
     * Example error message: 
         
@@ -166,7 +166,7 @@ The md5 checksum does not match
           md5 failed!
       re-downloading...Downloading 
 
-  * Solution: use ** -p ** to _ preserve _ the file even if the md5 checksum doesn't match. Some institutions are known to alter the files after publication without updating their metadata, e.g. the checksum. In those cases it's impossible to know if the file was downloaded correctly. The _ -p _ flag does check the md5 and provides the result of that comparison, though it leaves the file as it was downloaded. We can't do anything else, you'll have to contact the author and ask for the checksum or blindly _ trust _ what you've downloaded. 
+  * Solution: use  -p  to _ preserve _ the file even if the md5 checksum doesn't match. Some institutions are known to alter the files after publication without updating their metadata, e.g. the checksum. In those cases it's impossible to know if the file was downloaded correctly. The _ -p _ flag does check the md5 and provides the result of that comparison, though it leaves the file as it was downloaded. We can't do anything else, you'll have to contact the author and ask for the checksum or blindly _ trust _ what you've downloaded. 
 
 ###  Error: MyProxy get failed. [Caused by: Authentication failed [Caused by:
 Failure unspecified at GSS-API level [Caused by: Unknown CA]]]
@@ -225,7 +225,7 @@ server and port you are trying to connect to). (see [ node port matrix
     
         No ESG Credentials found in /Users/daniele/.esg/credentials.pem
     OpenSSL 1.0.1c 10 May 2012
-    ** WARNING: ESGF Host certificate checking might not be compatible with OpenSSL 1.0+
+     WARNING: ESGF Host certificate checking might not be compatible with OpenSSL 1.0+
     Retrieving Federation Certificates...mv: /Users/daniele/.esg/esg_trusted_certificates: No such file or directory
     done!
     Please give your OpenID (hit ENTER to accept default) [https://myserver/example/username]? https://pcmdi9.llnl.gov/esgf-idp/openid/.....

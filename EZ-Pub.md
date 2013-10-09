@@ -67,27 +67,27 @@ Or if you're using the csh shell:
     
       $ source ./env-setup.csh
 
-Run the bundler (user responses are ** bold-faced ** ):
+Run the bundler (user responses are  bold-faced  ):
 
 $ bundler  
 Please type or paste your ESGF openid []  
-** ` https://esg.ccs.ornl.gov/esgf-idp/openid/tbarron ` **   
+ ` https://esg.ccs.ornl.gov/esgf-idp/openid/tbarron `    
 Password:  
 auth was successful  
 Please type your Globus Online username.  
-** tbarron **   
+ tbarron    
 Please type your Globus Online password.  
   
 Please type the local path to your data.  
-** ~/prj/esg/testdata/nc/two **   
+ ~/prj/esg/testdata/nc/two    
 If you'd like to specify a project, you may. If you just hit  
 Return, your data will be published under project 'CSSEF'.  
-** CSSEF-ADHOC **   
+ CSSEF-ADHOC    
 If you'd like to specify a model, you may.  
 The default model is 'generic'.  
   
 Please specify an institution.  
-** ORNL **   
+ ORNL    
 If you'd like to specify a time frequency, you may.  
 The default time frequency is 'unspecified'.  
   

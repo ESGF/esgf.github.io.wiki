@@ -111,7 +111,7 @@ Keyword parameters are query parameters that have reserved names, and are
 interpreted by the search engine for special purposes. The following keyword
 parameters are recognized at this time:
 
-  * ** query ** (default: *): used to pass a free text constraint to the search engine, to match one or more fields 
+  *  query  (default: *): used to pass a free text constraint to the search engine, to match one or more fields 
 
     * The search engine is free to apply that constraint any way it is appropriate to its back-end and holdings. For example, "query=cmip5" may be used by a search engine to match any of the metadata fields, or maybe just the _ title _ and _ description _ fields. 
 
@@ -119,30 +119,30 @@ parameters are recognized at this time:
 
     * It is also highly recommended that the search engine parse the query value and reject requests that contain dangerous characters such as ">","<","$" etc. 
 
-  * ** type ** (default: all types): the type of the returned record. The value of _ type _ must be chosen from the ESGF controlled vocabulary - currently the only allowed types are: Dataset, File and Aggregation. 
+  *  type  (default: all types): the type of the returned record. The value of _ type _ must be chosen from the ESGF controlled vocabulary - currently the only allowed types are: Dataset, File and Aggregation. 
 
-  * ** format ** (default: site specific): the format of the returned response document, encoded as the document mime type 
+  *  format  (default: site specific): the format of the returned response document, encoded as the document mime type 
 
     * Each search engine is free to return documents in its default format of choice, if a format is not explicitly requested 
     * If a search engine cannot support a requested format, a 501 HTTP response ("Not Implemented") should be returned 
     * Examples: format=application/atom+xml, format=application/solr+xml, format=application/esgf+json 
-  * ** offset ** (default: 0): the starting index for the returned results 
+  *  offset  (default: 0): the starting index for the returned results 
 
-  * ** limit ** (default: site specific): the maximum number of returned results. The search engine is also free to override this value with a maximum number of records it is willing to serve for each request. 
+  *  limit  (default: site specific): the maximum number of returned results. The search engine is also free to override this value with a maximum number of records it is willing to serve for each request. 
 
-  * ** lat ** , ** lon ** , ** bbox ** , ** location ** , ** radius ** , ** polygon ** (default: none): these parameters are used to perform a geo-spatial search according to the [ Open Search Geo extension ](http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_1) specification. 
+  *  lat  ,  lon  ,  bbox  ,  location  ,  radius  ,  polygon  (default: none): these parameters are used to perform a geo-spatial search according to the [ Open Search Geo extension ](http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_1) specification. 
 
-  * ** start ** , ** end ** (default: none): these parameters are used to perform a temporal query according to the [ Open Search Time extension ](http://www.opensearch.org/Specifications/OpenSearch/Extensions/Time/1.0/Draft_1) specification. 
+  *  start  ,  end  (default: none): these parameters are used to perform a temporal query according to the [ Open Search Time extension ](http://www.opensearch.org/Specifications/OpenSearch/Extensions/Time/1.0/Draft_1) specification. 
 
     * The date and time values must be encoded in the format "YYYY-MM-DDTHH:mm:ssZ". 
 
     * The _ start _ , _ end _ parameters refer to the data temporal coverage, not the metadata last update time stamp. 
 
-  * ** from ** , ** to ** (default: none): used as lower and upper limit of the last update time stamp for each record, for example to return only the newest records. 
+  *  from  ,  to  (default: none): used as lower and upper limit of the last update time stamp for each record, for example to return only the newest records. 
 
     * The values must be encoded in the format "YYYY-MM-DDTHH:mm:ssZ". 
 
-  * ** facets ** (default: site specific): comma separated list of facets to be returned in the response. For each requested facet, the engine should return all the possible values and counts (if available) for that facet _ across all the records matching the query _ (not just the records returned in the current response document). 
+  *  facets  (default: site specific): comma separated list of facets to be returned in the response. For each requested facet, the engine should return all the possible values and counts (if available) for that facet _ across all the records matching the query _ (not just the records returned in the current response document). 
 
     * Example: "query=co2&facets=experiment&offset=0&limit=10" will instruct the search engine to include in the response document all the possible values and counts of the field "experiment" for _ all _ records matching "co2" (not just the first 10 records). 
 
@@ -150,13 +150,13 @@ parameters are recognized at this time:
 
     * Each engine is free to implement its default behavior for the case when the _ facets _ parameter is not specified: return no facets, return all facets, or a selected set of facets. 
 
-  * ** fields ** (default: site specific): used to specify which metadata fields should be included for each returned result, if available. 
+  *  fields  (default: site specific): used to specify which metadata fields should be included for each returned result, if available. 
 
-  * ** distrib ** (default: true): specifies if the search should be done in a distributed manner or only locally (if set to false). 
+  *  distrib  (default: true): specifies if the search should be done in a distributed manner or only locally (if set to false). 
 
-  * ** replica ** (default: unset): Specifies if the search should return replicas *only*(true) or *only* originals (false). Unset to return both. 
+  *  replica  (default: unset): Specifies if the search should return replicas *only*(true) or *only* originals (false). Unset to return both. 
 
-  * ** latest ** (default: unset): Specifies if the search should return the latest version *only* (true) or older versions *only* (false). Unset to return both. 
+  *  latest  (default: unset): Specifies if the search should return the latest version *only* (true) or older versions *only* (false). Unset to return both. 
 
 In addition to the standard keyword parameters, each engine is free to
 implement and process additional keyword parameters.
@@ -195,11 +195,11 @@ The result of a search request is a response document that is encoded in the
 format specified by the request parameter _ format _ . Independently of the
 format, the response document always contains the following logical sections:
 
-  * ** Header ** : contains all of the parameters used in the request, so that the same response document can be re-produced 
+  *  Header  : contains all of the parameters used in the request, so that the same response document can be re-produced 
 
-  * ** Results ** : contains zero or more records that match the search criteria, each with associated metadata. 
+  *  Results  : contains zero or more records that match the search criteria, each with associated metadata. 
 
-  * ** Facets ** : contains the values and counts of the requested facets. May be empty or non-present if no facets are requested. 
+  *  Facets  : contains the values and counts of the requested facets. May be empty or non-present if no facets are requested. 
 
 ###  Metadata Fields
 
@@ -218,21 +218,21 @@ response documents are as follows:
     * fields=* may be used to include all available metadata fields 
   3. Each search engine is allowed to define its default behavior, provided it complies with the previous rules. For example, the default behavior of a search engine can be to return only the common metadata fields, or all of the available fields. 
 
-The following table lists the ** standard metadata fields ** , i.e. those
+The following table lists the  standard metadata fields  , i.e. those
 fields that represent the minimum amount of metadata that is common to records
 of all types, and that must always be returned as part of each result record.
 
-** Field Name **
+ Field Name 
 
-** Description **
+ Description 
 
-** Multi-Valued? **
+ Multi-Valued? 
 
-** Mandatory? **
+ Mandatory? 
 
-** Applicable Record Type **
+ Applicable Record Type 
 
-** id **
+ id 
 
 Globally unique record identifier
 
@@ -242,7 +242,7 @@ true
 
 all
 
-** title **
+ title 
 
 Human-readable short description of the record, usable in a summary display of
 results
@@ -253,7 +253,7 @@ true
 
 all
 
-** description **
+ description 
 
 A human-readable longer description of the record, suitable for being
 displayed under the record's title, possibly in a shortened form
@@ -264,7 +264,7 @@ false
 
 all
 
-** type **
+ type 
 
 The record's type, which should match the search requested type (if provided)
 
@@ -274,7 +274,7 @@ true
 
 all
 
-** timestamp **
+ timestamp 
 
 The date and time when the record was last updated
 
@@ -284,7 +284,7 @@ true
 
 all
 
-** url **
+ url 
 
 A URL that can be used to access the record, must include a descriptive name
 and the content/mime type
@@ -295,7 +295,7 @@ true
 
 all
 
-** size **
+ size 
 
 The file size, or total dataset size (sum of all files)
 
@@ -305,7 +305,7 @@ true
 
 Dataset, File
 
-** dataset_id **
+ dataset_id 
 
 The identifier of the containing dataset
 
@@ -315,7 +315,7 @@ true
 
 File
 
-** checksum **
+ checksum 
 
 The file checksum, if available
 
@@ -325,7 +325,7 @@ true
 
 File
 
-** checksum_type **
+ checksum_type 
 
 The file checksum type, if available
 
@@ -344,7 +344,7 @@ Notes:
 
     * url= [ http://myhostname/gridftp/file_aaa.nc ](http://myhostname/gridftp/file_aaa.nc) , type=application/gridftp, name=GridFTP Server 
 
-  * For simplicity, a search should return only one single version (the latest) of each matching record. If available, each record may contain an optional ** version ** field that is part of its descriptive metadata. The versioning schema may be completely arbitrary, being dependent on the record type, the publishing agent, etc., and should not be used for any other purposes than visual inspection of the record. 
+  * For simplicity, a search should return only one single version (the latest) of each matching record. If available, each record may contain an optional  version  field that is part of its descriptive metadata. The versioning schema may be completely arbitrary, being dependent on the record type, the publishing agent, etc., and should not be used for any other purposes than visual inspection of the record. 
 
 ###  Response Formats
 
@@ -357,17 +357,17 @@ any unusual circumstance in processing as an HTTP response with the
 appropriate HTTP status code. In particular, the following status code can be
 returned:
 
-  * ** HTTP 400 ("Bad Request") **
+  *  HTTP 400 ("Bad Request") 
 
     * if any of the HTTP parameter names or values contain illegal characters 
     * if the _ facets= _ parameter contains an illegal facet 
 
     * if the _ fields= _ parameter contains an illegal field 
 
-  * ** HTTP 500 ("Internal Server Error") **
+  *  HTTP 500 ("Internal Server Error") 
 
     * if a generic server error takes place 
-  * ** HTTP 501 ("Not Implemented") **
+  *  HTTP 501 ("Not Implemented") 
 
     * in response to a valid value of _ format= _ which is not yet supported by the search engine 
 

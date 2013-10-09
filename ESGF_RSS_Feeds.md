@@ -25,23 +25,23 @@ a replica.
 
 RSS feeds contain the following metadata:
 
-  * The ** <title> ** element is composed of the record _ title _ or _ id _ , and the record _ version _ , so that an RSS application will display that item as _ new _ when the title changes. 
+  * The  <title>  element is composed of the record _ title _ or _ id _ , and the record _ version _ , so that an RSS application will display that item as _ new _ when the title changes. 
 
-  * The ** <description> ** element contains additional information about each item. 
+  * The  <description>  element contains additional information about each item. 
 
-  * The ** <link> ** element always references the HTML page of the corresponding THREDDS catalog, for a given dataset or file. This element is displayed as the main hyperlink by all RSS client applications. 
+  * The  <link>  element always references the HTML page of the corresponding THREDDS catalog, for a given dataset or file. This element is displayed as the main hyperlink by all RSS client applications. 
 
-  * The ** <source> ** element always reference the XML THREDDS catalog, for a given dataset or file. This element is typically not displayed by RSS applications, but it could be used by a custom RSS parser. 
+  * The  <source>  element always reference the XML THREDDS catalog, for a given dataset or file. This element is typically not displayed by RSS applications, but it could be used by a custom RSS parser. 
 
-  * The (zero, one or more) ** <enclosure> ** elements are populated as follows: 
+  * The (zero, one or more)  <enclosure>  elements are populated as follows: 
 
     * For dataset-level feeds, each dataset item references the corresponding file-level feed, so that all files could be retrieved 
     * For file-level feeds, each file item references all available access URLs for that file. 
-  * The ** <category> ** element contains additional information for the item, obtained from the dataset or file facets, including replica information (the replica flag and master_id). 
+  * The  <category>  element contains additional information for the item, obtained from the dataset or file facets, including replica information (the replica flag and master_id). 
 
-  * The ** <guid> ** element contains the unique dataset or file identifier 
+  * The  <guid>  element contains the unique dataset or file identifier 
 
-  * The ** <pubDate> ** element contains the record last update date and time 
+  * The  <pubDate>  element contains the record last update date and time 
 
 ###  Examples of RSS items
 

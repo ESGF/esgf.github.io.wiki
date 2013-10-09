@@ -2,7 +2,7 @@
 ##  Static List of ESGF IdPs
 
 For the time being, it is recommended that all data node managers install the
-following file ** /esg/config/esgf_idp_static.xml ** on their system:
+following file  /esg/config/esgf_idp_static.xml  on their system:
 
 This is a temporary solution available in only the latest release candidate
 version. The federation is designed to be dynamic, however, at this time we

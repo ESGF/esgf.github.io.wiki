@@ -1,6 +1,6 @@
 ##  January 24th, 2012 (@ 8:00am PDT)
 
-** How to join the web-ex meeting **
+ How to join the web-ex meeting 
 
   1. Go to: [ mymeetings.com ](http://mymeetings.com)
 

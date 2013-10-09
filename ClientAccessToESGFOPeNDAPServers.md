@@ -220,8 +220,8 @@ Authentication and Authorization filters. For example:
     < Date: Wed, 18 Jan 2012 21:30:33 GMT
     <
     * Connection #0 to host pcmdi9.llnl.gov left intact
-     *** NOTE: Units on axis "plev" are not recognized: Pa
-     *** NOTE: They will not be convertible:
+     * NOTE: Units on axis "plev" are not recognized: Pa
+     * NOTE: They will not be convertible:
     yes? show data/all
          currently SET data sets:
         1> http://pcmdi9.llnl.gov/thredds/dodsC/cmip5.output1.INM.inmcm4.amip.mon.atmos.Amon.r1i1p1.zg.20111201.aggregation  (default)

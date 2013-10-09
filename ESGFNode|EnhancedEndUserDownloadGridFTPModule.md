@@ -19,13 +19,13 @@ consult this page:
 
   * [ Installing GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP)
 
-If GridFTP is already installed, it is still ** required ** that the GridFTP
+If GridFTP is already installed, it is still  required  that the GridFTP
 server be upgraded to at least version 3.24. If you're unsure if you have that
 version, please upgrade by following the simple upgrade instructions here:
 
   * [ Upgrading GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallingGridFTP)
 
-** NOTE ** : This module also ** requires ** the libglobus_adq C library, so it's a pre-requisite that you follow the instructions at the following page BEFORE attempting anything on this page: 
+ NOTE  : This module also  requires  the libglobus_adq C library, so it's a pre-requisite that you follow the instructions at the following page BEFORE attempting anything on this page: 
 
   * [ SAML Authz Client Instructions ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|SAMLAuthzClientInstructions)
 
@@ -102,7 +102,7 @@ transfer the file or not.
 
 Note: Should the _ /etc/grid-security/esgsaml_auth.conf _ file not exist at
 run-time, the module checks an alternate location specified by the environment
-variable ** ESGSAML_AUTH_CONFIG_FILE ** . If neither is found, the module
+variable  ESGSAML_AUTH_CONFIG_FILE  . If neither is found, the module
 attempts to use hardcoded defaults (which likely will not yield good results).
 
 ###  Configuring the GridFTP server to use the ESG SAML callout module
@@ -135,7 +135,7 @@ authz_esgsaml_callout/source/authz_callouts_esgsaml.cfg _ , included with the
 distributed package.
 
 If you need to use another location other than /etc/grid-security/gsi-
-authz.conf, set the environment variable ** GSI_AUTHZ_CONF ** to the
+authz.conf, set the environment variable  GSI_AUTHZ_CONF  to the
 appropriate location.
 
 ###  Installing the Additional Plugin for Port information (REQUIRED)

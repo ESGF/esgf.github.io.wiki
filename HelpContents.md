@@ -24,7 +24,7 @@ available on [ FindPage
 
 _ If you find any errors on the help pages, please describe them on [
 HelpErrata ](http://moinmo.in/HelpErrata) . Please do not edit or create help
-pages in other wikis than Moin ** ** Master (see [ HelpContents
-](http://master.moinmo.in/HelpContents) ), because the pages from Moin ** **
+pages in other wikis than Moin   Master (see [ HelpContents
+](http://master.moinmo.in/HelpContents) ), because the pages from Moin  
 Master will overwrite any other changes on wiki engine upgrades. Please follow
-the established structure of help pages if you want to change pages in Moin **
+the established structure of help pages if you want to change pages in Moin 

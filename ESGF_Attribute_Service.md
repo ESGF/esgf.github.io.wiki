@@ -19,8 +19,8 @@ carried over HTTP (see [ example request
 
 The ATS has an extension mechanism such that it can retrieve the user
 information from a pluggable back-end metadata storage (for example, a
-database). All that needs to be done is to implement a Java class (an **
-attribute factory ** ) that creates objects holding the user attributes, from
+database). All that needs to be done is to implement a Java class (an 
+attribute factory  ) that creates objects holding the user attributes, from
 the information contained in the back-end storage.
 
 ![ESGF_Attribute_Service.png](http://esgf.org/media/images/wiki/ESGF_Attribute
@@ -29,7 +29,7 @@ _Service)
 ##  Download, Installation and Configuration
 
 Normally, the ATS is installed via the standard ESGF Node installation script,
-when specified with the ** \--idp ** flag. Nevertheless, the ATS can also be
+when specified with the  \--idp  flag. Nevertheless, the ATS can also be
 installed and configured as a standalone web application.
 
 Check out the "esgf-security" module from the GIT distribution, and compile
@@ -55,7 +55,7 @@ favorite process, for example:
 Don't start Tomcat yet! By default, the ESGF ATS is configured to connect to
 the ESGF Node database, and reads the database connection properties (host,
 username and password) from the file /esg/config/esgf.properties. To test the
-system, you may want to start by running the ATS in ** demo mode ** , by
+system, you may want to start by running the ATS in  demo mode  , by
 connecting it to a fake pool of users that is stored in an XML configuration
 file  (see [ ESGFusers.xml
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples)
@@ -71,7 +71,7 @@ demo users XML file:
     cp application-context-specific.xml application-context-specific.xml-orig
     cp application-context-specific-demo.xml application-context-specific.xml 
 
-In a production environment, it is also ** strongly ** recommended to expose
+In a production environment, it is also  strongly  recommended to expose
 the ATS only through the SSL protocol: this will require editing the Tomcat
 server.xml file and define a secure port (typically, 8443 or 443) that
 references a java keystore (and a truststore for client authentication, if
@@ -84,14 +84,14 @@ needed, see later discussion on white listing), for example:
                    enableLookups="false" disableUploadTimeout="true"
                    acceptCount="100" scheme="https" secure="true"
                    clientAuth="want" sslProtocol="TLS"
-                   truststoreFile="/esg/certificates/esg-truststore.ts" truststorePass="*****"
-                   keystoreFile="/esg/certificates/esg-datanode-rapidssl.ks" keystorePass="*****" alias="tomcat"/>
+                   truststoreFile="/esg/certificates/esg-truststore.ts" truststorePass="*"
+                   keystoreFile="/esg/certificates/esg-datanode-rapidssl.ks" keystorePass="*" alias="tomcat"/>
 
 ##  Testing
 
 After starting Tomcat, the ATS becomes available at the following URL:
 
-** http(s)://<hostname:port>/esgf-security/saml/soap/secure/attributeService.htm ** (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/saml/soap/secure/attributeService.htm ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm) ). 
+ http(s)://<hostname:port>/esgf-security/saml/soap/secure/attributeService.htm  (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/saml/soap/secure/attributeService.htm ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm) ). 
 
 Clicking on the link above in a browser will actually result in an HTTP 500
 error, because the service URL can only be invoked via a POST request that
@@ -104,7 +104,7 @@ can be used to submit valid requests to the ATS, and thus verify that it is
 working properly (see Figure below). This user interface is made available at
 the base URL of the web application:
 
-** http(s)://<hostname:port>/esgf-security/ ** (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|) ) 
+ http(s)://<hostname:port>/esgf-security/  (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|) ) 
 
 ![ESGF_ATS_form.png](http://esgf.org/media/images/wiki/ESGF_Attribute_Service)
 

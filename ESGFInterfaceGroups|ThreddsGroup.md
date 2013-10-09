@@ -70,7 +70,7 @@ how the gridFTP or SRM services will be used.).
       </service>
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) ** TODO: **
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) )  TODO: 
 Define semantics of ` requires_authorization ` . The above says LAS and
 OPeNDAP does not require authorization. Is this right?  > ( [ StephenPascoe
 ](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) What is the
@@ -166,9 +166,9 @@ this case we are describing the collecction as a whole and so this metadata is
 _ not _ inherited by the sub-data sets.
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) ** NOTE: **
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) )  NOTE: 
 Current ESGF THREDDS catalogs do not put the ` variables ` element inside `
-metadata ` , it is a child of the top-level ` dataset ` element. ** TODO: **
+metadata ` , it is a child of the top-level ` dataset ` element.  TODO: 
 clarify the use of ` metadata ` tag.
 
     
@@ -199,10 +199,10 @@ initialize an LAS UI and give the user access to all of the variables in this
 data set container.
 
 > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) ** NOTE: **
+](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) )  NOTE: 
 Current ESGF THREDDS catalogs only use the ` access ` elements for LAS
 endpoints. They use a ` @urlPath ` attribute on the ` dataset ` element and
-declare a ` service ` element for file datasets and aggregations. ** TODO: **
+declare a ` service ` element for file datasets and aggregations.  TODO: 
 clarify when ` access ` is allowed in the ESGF profile.
 
 Finally, a collection of netCDF files that contain a particular varaible are
@@ -320,9 +320,9 @@ ESGF THREDDS catalogs are now being consumed by a wide variety of tools:
 This section gathers together the experience of these tools in keeping
 compatible with ESGF THREDDS catalogs
 
-** Issue **
+ Issue 
 
-** Reported by **
+ Reported by 
 
 Catalogs can contain files labeled "*.nc_0", "*.nc_1" etc. This was unexpected
 and broke scripts

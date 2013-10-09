@@ -51,6 +51,6 @@ You can see that it now contains a short regex (i.e. "^.*$") accepting all DNs
 and mapping them to the local account "neillm". This is the syntax of the
 supported regex matches for this feature.
 
-Restart the ** globus-gridftp-server ** and the wildcard mappings should work
+Restart the  globus-gridftp-server  and the wildcard mappings should work
 correctly!
 

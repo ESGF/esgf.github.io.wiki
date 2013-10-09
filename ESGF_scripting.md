@@ -6,7 +6,7 @@
 One of the most powerful features of the Earth System Grid Federation (ESGF)
 is the capability to generate scripts to download files for arbitrary query
 parameters, that work across all sites in the federation. Currently, these
-scripts are based on the ** 'wget ** ' command, which is typically installed
+scripts are based on the  'wget  ' command, which is typically installed
 by default on all modern laptops and desktops. Before downloading the data,
 the script will prompt the user for their OpenID and password, which will be
 used to retrieve a short-lifetime digital certificate from the ESGF site where
@@ -22,15 +22,15 @@ described below.
 Before being able to execute a wget download script, the following pre-
 requistes must be satisfied:
 
-  * ** The user must have the wget application (version 1.12 or later) installed on their computer compiled with the OpenSSL libraries (normally it is) and java 1.5+, and available in their execution PATH **
+  *  The user must have the wget application (version 1.12 or later) installed on their computer compiled with the OpenSSL libraries (normally it is) and java 1.5+, and available in their execution PATH 
 
     * Note: on a Unix system, you can typically type the following instruction at the command line to check the availability and version of wget: _ wget --version _
 
-  * ** The user must have registered with one of the sites (a.k.a. _ Nodes _ ) in the ESGF **
+  *  The user must have registered with one of the sites (a.k.a. _ Nodes _ ) in the ESGF 
 
     * To register with an ESGF Node, simply use a browser to access the site's home page, and follow the _ Create Account _ hyperlink 
 
-  * ** The user must have been authorized to access the desired data **
+  *  The user must have been authorized to access the desired data 
 
     * At this time, the easiest way to request authorization to download a dataset is to try to download one file from a web browser. If the dataset is restricted, you will be prompted to request membership in the proper access control group. Depending on the group, this process may be automatic (i.e. your membership is granted immediately) or might require approval from an administrator. Once you are notified that your membership has been granted (through the site itself, or via email), try to download that file again from the web, to make sure everything is working. 
 
@@ -122,8 +122,8 @@ Note: the (default) files created and/or managed by the script are:
 ###  Appendix
 
 Alternatively, to obtain a short-term certificate prior to running the wget
-script, simply click on the MyProxyLogon link on the home page of ** the ESGF
-site where you registered ** . A MyProxy logon application will pop-up, where
+script, simply click on the MyProxyLogon link on the home page of  the ESGF
+site where you registered  . A MyProxy logon application will pop-up, where
 you need to enter the _ username _ and _ password _ that you chose during the
 registration process (this is why you _ must _ start from the ESGF Node where
 you registered). Upon clicking the _ Logon _ button, a new short-term

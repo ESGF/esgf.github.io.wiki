@@ -15,26 +15,26 @@ find the most complete view of what we have delivered.
 A summary of our deliveries is presented below (no. of ensemble elements in
 parenthesis)
 
-** HadGEM2-ES **   
+ HadGEM2-ES    
 piControl; historical (4); historicalExt (3); midHolocene; rcp45 (4); rcp85
 (4); rcp26 (4); rcp60 (4); esmControl; esmHistorical; esmrcp85; esmFixedClim1;
 esmFixedClim2; esmFdbk1; esmFdbk2; 1pctCO2; abrupt4xCO2 (12); historicalNat
 (4); historicalGHG (4)
 
-** HadGEM2-CC ** (hi-top 60 level model)   
+ HadGEM2-CC  (hi-top 60 level model)   
 piControl, historical (3), rcp45, rcp85 (3)
 
-** HadGEM2-A ** (atmosphere only model)   
+ HadGEM2-A  (atmosphere only model)   
 amip (6), sstClim, sstClim4xCO2, sstClimAerosol, sstClimSulphate, amip4xCO2,
 amipFuture, amip4K, aquaControl, aqua4xCO2, aqua4K.
 
-** HadCM3 **   
+ HadCM3    
 decadal_anomaly ensembles (10) and decadal_fullfield ensembles (10) starting
 on 1 November for each year between 1960 and 2009; historical ensemble (10);
 rcp45 ensemble (10)
 
-In addition data for the ** GeoMIP experiments ** G1; G2 (3); G3 (3); G4 (3);
-and the ** TAMIP2 experiments ** have been delivered to the CMIP5 archive.
+In addition data for the  GeoMIP experiments  G1; G2 (3); G3 (3); G4 (3);
+and the  TAMIP2 experiments  have been delivered to the CMIP5 archive.
 
 * * *
 

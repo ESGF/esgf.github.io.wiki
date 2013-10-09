@@ -11,7 +11,7 @@ User should try creating their account by using Firefox instead of IE
 
 ###  What can a user do if they forget their password?
 
-(note: the PCMDI ** gateway ** is being retired soon - use the ** ESGF Node **
+(note: the PCMDI  gateway  is being retired soon - use the  ESGF Node 
 [http://pcmdi9.llnl.gov ](http://pcmdi9.llnl.gov) )
 
 Go to the pcmdi gateway: [http://pcmdi3.llnl.gov/esgcet/home.htm](http://pcmdi3.llnl.gov/esgcet/home.htm) , select the Login tab and put in
@@ -98,7 +98,7 @@ being worked on concerning blank webpage. I have this problem too
   2. Log on to the Gateway you accessed previously with the OpenID, i.e. the one in which you registered for CMIP5 data. 
   3. Select your data as before. 
 
-** or **
+ or 
 
   4. Do not select the button "Download Files", instead double click on the dataset you want then follow the screens selections and double click on the "Download Files" under the Summary Tab. There appears to be a bug with the "Download Files" button that occurs from time to time. This is exclusive to the ESG Gateway not P2P. 
 

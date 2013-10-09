@@ -64,7 +64,7 @@ Here you configure who will be emailed when  you save the query. The defaults
 are configured in the system  depending on the query Status so saving may or
 may not automatically  email the contact and the assignees.
 
-  * *VERY IMPORTANT**: Always check the "Send Email To" field before saving  a query. Will the Customer be emailed? Do you want them to be? See the screenshot at the bottom of this page. 
+  * *VERY IMPORTANT: Always check the "Send Email To" field before saving  a query. Will the Customer be emailed? Do you want them to be? See the screenshot at the bottom of this page. 
 
 You can also CC other people from here.
 
@@ -166,10 +166,10 @@ download it is probably be occuring at NCI. If the problem is related  to
 OpenID login it could occur at either BADC or PCMDI.
 
 
-** Institutes publishing CMIP5 data as of 2011/09/05 ** 
+ Institutes publishing CMIP5 data as of 2011/09/05  
 
 
-**Institute** | **Models** | **Gateway**
+Institute | Models | Gateway
 --- | --- | ---
 BCC | BCC-CSM1-1 | PCMDI
 CCCMA | CanCM4, CanESM2, CanAM4 | PCMDI
@@ -194,7 +194,7 @@ of the ESGF Gateways. The Gateway can be deduced from the  OpenID and vica-
 versa according to the following table.
 
 
-**Gateway** | **Gateway Home Page** | **OpenID Pattern**
+Gateway | Gateway Home Page | OpenID Pattern
  --- | --- | ---
 ESG-PCMDI | [http://pcmdi3.llnl.gov/esgcet/ ](http://pcmdi3.llnl.gov/esgcet/) | [https://pcmdi3.llnl.gov/esgcet/myopenid/*](https://pcmdi3.llnl.gov/esgcet/myopenid)
 ESG-BADC | [http://cmip-gw.badc.rl.ac.uk/ ](http://cmip-gw.badc.rl.ac.uk/) | [http://ceda.ac.uk/openid/*](http://ceda.ac.uk/openid/)
@@ -216,7 +216,7 @@ OpenIDs" is designed to explain this to users.
 
 ###  3. Deduce Problem Type
 
-** Common Queries **
+ Common Queries 
 
 
 Query | Action
@@ -228,10 +228,10 @@ User says his account is locked or innactive | Assign to home Gateway. they prob
 Science question not specific to particular data | Assign to Martin Juckes or Karl Taylor
 
 
-** Principal agents for each Gateway **
+ Principal agents for each Gateway 
 
 
-**Gateway** | **Agents**
+Gateway | Agents
  --- | ---
 PCMDI | Bob Drach, Michael Ganzburg
 BADC | Stephen Pascoe, Ag Stephens (MOHC data queries)

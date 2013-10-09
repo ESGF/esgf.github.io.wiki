@@ -1,9 +1,9 @@
 ##  ESGF Access Control Filters
 
 Following is the recommended configuration for the ESGF access control filters
-in the THREDDS deployment descriptor WEB-INF/web.xml. Please note that ** the
-order of the filters is of critical importance ** . Also, it is important to
-use the latest jars of the ** esgf-security ** and ** esg-orp ** modules in
+in the THREDDS deployment descriptor WEB-INF/web.xml. Please note that  the
+order of the filters is of critical importance  . Also, it is important to
+use the latest jars of the  esgf-security  and  esg-orp  modules in
 the webapps/thredds/WEB-INF/lib directory, currently:
 
   * esgf-security-1.5.4.jar 
@@ -82,7 +82,7 @@ ESGF policy configuration files.
         </init-param>
         <init-param>
           <param-name>trustorePassword</param-name>
-          <param-value>*******</param-value>
+          <param-value>*</param-value>
         </init-param>
       </filter>
       <filter-mapping>

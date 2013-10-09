@@ -278,7 +278,7 @@ service may also return a decision of Denied when access to the resource is
 denied, or Undetermined when an authorization decision cannot be established
 (for example, if the resource is unknown).
 
-** SOAP/SAML Request **
+ SOAP/SAML Request 
 
 The [ AuthzDecisionQuery
 ](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) request must
@@ -293,7 +293,7 @@ employed. This is the standard namespace to use for federated access but it
 does not preclude organizations from using other namespaces for access to
 their local resources.
 
-** SOAP/SAML Response **
+ SOAP/SAML Response 
 
 The [ AuthzDecisionStatement
 ](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) response

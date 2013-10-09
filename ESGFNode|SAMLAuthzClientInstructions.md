@@ -12,7 +12,7 @@ objects in response. The skeleton code was automatically generated from WSDL,
 which saved a lot of time that could have been used addressing the many
 details involved from scratch.
 
-This package is named ** libglobus_adq ** , which for lack of a better name,
+This package is named  libglobus_adq  , which for lack of a better name,
 stands for (libglobus_ [ AuthzDecisionQuery
 ](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) ).
 
@@ -86,8 +86,8 @@ following:
 Since a shared library is built but it's not explicitly in your system's
 library path, you must set the LD_LIBRARY_PATH variable so that it can be
 located before running programs that use it. Alternatively, you can google
-some instructions on how to use ** ldconfig ** and update the appropriate **
-ld.so.conf ** file for your distribution.
+some instructions on how to use  ldconfig  and update the appropriate 
+ld.so.conf  file for your distribution.
 
 Running the libglobus_adq_client as-is, should yield a result like this:
 
@@ -182,7 +182,7 @@ This section addresses an error such as the following:
 
 ###  Method 1: Certificate verification resolution (Preferred)
 
-The preferred way to resolve this error is to set the ** X509_CERT_DIR **
+The preferred way to resolve this error is to set the  X509_CERT_DIR 
 environment variable to point to the directory location of where the
 certificates are stored. Or if that variable is already set, be sure that a
 copy of the remote machine's certificate is in that location. By default, the
@@ -232,8 +232,8 @@ a log above, then we grep it for the piece of information that we want.
 The last line of this shows the "certs" directory that is being checked is _
 /usr/lib/ssl/certs/ _ and the certificate with the hash that it's looking for
 is _ f6442908.0 _ . Assuming you have access to that certificate (if not,
-contact the site administrator), copy that certificate into the **
-/usr/lib/ssl/certs/ ** directory (or whatever it is on your system).
+contact the site administrator), copy that certificate into the 
+/usr/lib/ssl/certs/  directory (or whatever it is on your system).
 
 Once complete, the command should work properly!
 

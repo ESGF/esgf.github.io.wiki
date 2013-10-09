@@ -2,17 +2,17 @@
 
 ##  Authentication
 
-** Type **
+ Type 
 
-** Requirement **
+ Requirement 
 
-** Status **
+ Status 
 
-** Timeline **
+ Timeline 
 
-** Notes **
+ Notes 
 
-** Gateway **
+ Gateway 
 
 Implementation
 
@@ -59,7 +59,7 @@ Functioning cross-federation OpenID authentication at Gateways
 
 Some recent bug-fixes to the Gateway code have yet to propergate to PCMDI.
 
-** Node **
+ Node 
 
 Implementation
 
@@ -114,17 +114,17 @@ NO
 
 ##  Authorization
 
-** Type **
+ Type 
 
-** Requirement **
+ Requirement 
 
-** Status **
+ Status 
 
-** Timeline **
+ Timeline 
 
-** Notes **
+ Notes 
 
-** Gateway **
+ Gateway 
 
 Implementation
 
@@ -166,7 +166,7 @@ Functioning cross-federation authorisation at Gateways
 
 NO
 
-** Node **
+ Node 
 
 Implementation
 

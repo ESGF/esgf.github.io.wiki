@@ -168,7 +168,7 @@ yielding 36 results with a wildcard search.
 
 ![Distributed1.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
 
-When the user clicks the ** Turn on Distributed Search ** button, the search
+When the user clicks the  Turn on Distributed Search  button, the search
 results increase to 248. Note that projects from other institutions (such as
 CMIP5 from PCMDI) have been added.
 

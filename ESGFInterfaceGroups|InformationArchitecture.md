@@ -179,7 +179,7 @@ which has a sha1-hash of
     $ sha1hash example.json
     6127d07cbbb4464ace675b21835da3c5070e592b  example.json
 
-** TODO ** : why no tracking_id? 
+ TODO  : why no tracking_id? 
 
 ##  Tools Required
 

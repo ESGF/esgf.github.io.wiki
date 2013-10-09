@@ -48,7 +48,7 @@ See also
 
 ##  Communication
 
-The mailing list " ** esgf-federation-testing ** " focuses on all things
+The mailing list "  esgf-federation-testing  " focuses on all things
 related to federation testing:  To join the mailing list send email to [
 majordomo@lists.llnl.gov
 ](https://github.com/ESGF/esgf.github.io/wiki/majordomo@lists.llnl.gov) .  In

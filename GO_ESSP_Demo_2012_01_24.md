@@ -8,7 +8,7 @@ Demo sites:
 
   * [ http://esg-datanode.jpl.nasa.gov/ ](http://esg-datanode.jpl.nasa.gov/) (beta version of web portal UI, includes additional functionality still under testing) 
 
-** Searching from the web portal UI **
+ Searching from the web portal UI 
 
   * From the home page, searching for "*" will return all datasets within the federation (no replicas, latest version only) 
   * Searching for "cmip5" will return all datasets that match "cmip5" in any metadata field 
@@ -26,7 +26,7 @@ Demo sites:
   * When available, search results hyperlink directly to LAS visualization (for example, search for project=obs4MIPs) 
   * When available, search results hyperlink to download of technical notes and other documentation (for example search for project=obs4MIPs at JPL) 
 
-** Downloading data through the Data Cart **
+ Downloading data through the Data Cart 
 
   * Science use case: compare "Air Temperature" between models and observations. Search for text="air temperature", Model=Obs-AIR or Model=INM-CM4, add one dataset each to the data cart, click on "Data Cart" tab. 
   * Data cart functionality: 
@@ -37,7 +37,7 @@ Demo sites:
     * Generate wget scripts across datasets and sites 
   * The wget script can be interrupted and will restart from the last point, and will valid the checksums if available. 
 
-** Searching, wget-scripting via REST API **
+ Searching, wget-scripting via REST API 
 
   * _ Note: all system functionality for searching and generating wget scripts is exposed through RESTful APIs - can be coded and scripted by power users. _
 
@@ -62,7 +62,7 @@ Demo sites:
 
     * [ ESGF Search Service Implementation ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Service)
 
-** Replicas and Versions **
+ Replicas and Versions 
 
   * The JPL beta portal UI allows to return a count of all the dataset replicas and versions in the system by checking the "All Replicas", "All Versions" checkboxes 
   * _ Note: the default search behavior is to find the latest version of all datasets matching the search constraints across all nodes, but excluding replicas. Versions and replicas will be displayed on demand, and will be automatically detected when a dataset is added to the data cart. _
@@ -70,7 +70,7 @@ Demo sites:
   * Execute a text search for "cmip5.output1.MPI-M.MPI-ESM-P.abrupt4xCO2.mon.ocean.Omon.r1i1p1": checking the "All Versions" box shows two versions. If needed, the older version can be added to the data cart and downloaded. 
   * Execute a text search for "cmip5.output1.NCC.NorESM1-M.historicalExt.6hr.atmos.6hrLev.r2i1p1": checking the "All Replicas" box will identify a master and a replica. If needed, the replica can be added to the data cart and downloaded. 
 
-** Other functionality to be demoed at another time **
+ Other functionality to be demoed at another time 
 
   * Access to CMIP5/Metafor model metadata 
   * Administrator dashboard 

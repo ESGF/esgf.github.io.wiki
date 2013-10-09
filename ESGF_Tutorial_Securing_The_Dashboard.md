@@ -177,7 +177,7 @@ The instructions above have been codified in the [ esgf installer script
 easier for you. Edit your web application's web.xml to have this tag in it
 [towards the beginning of the file of course] :
 
-** <!--@@esg_security_tokenless_filter_entry@@--> **
+ <!--@@esg_security_tokenless_filter_entry@@--> 
 
 The installer will *see this tag and replace it with the entries show above
 and replace the necessary values resulting in a secured esgf p2p node webapp!

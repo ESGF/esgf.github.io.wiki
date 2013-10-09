@@ -1,7 +1,7 @@
 ##  Using the Bundler to Publish Data
 
-The client side tool used to enable _ Ad-Hoc Publication _ is called the **
-Bundler ** . This document covers how to download the required software,
+The client side tool used to enable _ Ad-Hoc Publication _ is called the 
+Bundler  . This document covers how to download the required software,
 configure it, and run it. It also contains a section on troubleshooting should
 you run into any errors.
 

@@ -56,7 +56,7 @@ for inter node transport.
 
 _ (payload) _
 
-  * As we have described the [ RemoteEvent ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvent) object is only concerned with the transport level information of peer to peer interactions. However they do carry _ payload _ , which is where the semantic information is stored. The ** payload ** is the semantic data that is being shepherded through the system cloaked inside of [ RemoteEvents ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvents) . For registration in particular the payload is an xml document that follows a specific xml schema, shown below. 
+  * As we have described the [ RemoteEvent ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvent) object is only concerned with the transport level information of peer to peer interactions. However they do carry _ payload _ , which is where the semantic information is stored. The  payload  is the semantic data that is being shepherded through the system cloaked inside of [ RemoteEvents ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvents) . For registration in particular the payload is an xml document that follows a specific xml schema, shown below. 
 
 [ http://rainbow.llnl.gov/dist/devel/esgf-node-manager/registration.xsd
 ](http://rainbow.llnl.gov/dist/devel/esgf-node-manager/registration.xsd)
