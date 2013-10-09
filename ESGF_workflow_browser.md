@@ -21,6 +21,5 @@ that the user has previously registered with one of the ESGF sites.
   11. Upon receiving a POST request, the ORP registration endpoint submits a request, on behalf of the user, for registration in the requested group, with the requested role. The ESGF Registration Service processes the request and sends back a result code to the ORP. The ORP displays a page with the registration result to the user. 
   12. Assuming the user registration took effect immediately, the ORP page contains a direct link to the original data URL. The user clicks on the link to download the data. 
 
-![ESGF_workflow_browser.png](http://esgf.org/media/images/wiki/ESGF_workflow_b
-rowser)
+![ESGF_workflow_browser.png](http://esgf.org/media/images/wiki/ESGF_workflow_browser.png)
 

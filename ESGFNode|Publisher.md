@@ -26,13 +26,13 @@ these diagrams is available on request from [ StephenPascoe
 
 ###  Current Schema
 
-![ESG Publisher v1 DB schema](http://esgf.org/media/images/wiki/Publisher)
+![ESG Publisher v1 DB schema](http://esgf.org/media/images/wiki/Publisher_ERD.png)
 
 ###  Version 2 schema
 
 Version 2 will support full CRUD operations and versioning.
 
-![ESG Publisher v2 DB schema](http://esgf.org/media/images/wiki/Publisher)
+![ESG Publisher v2 DB schema](http://esgf.org/media/images/wiki/Publisher_ERD_v2.png)
 
 ##  THREDDS Catalogues
 

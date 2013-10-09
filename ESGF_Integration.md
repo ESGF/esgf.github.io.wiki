@@ -11,8 +11,7 @@ Federation:
 
   * Users can register at either a p2p Node or a Gateway, and through mutual trust and white-listing, they can use their assigned OpenID to log-in at any other site in the federation, including Data Nodes running an OpenID Relying Party to secure data. 
 
-![ESGF_Interoperability_2.png](http://esgf.org/media/images/wiki/ESGF_Integrat
-ion)
+![ESGF_Interoperability_2.png](http://esgf.org/media/images/wiki/ESGF_Interoperability_2.png)
 
   * A data provider can publish data simultaneously to a Gateway and a Node, thus allowing a user to start a search at either interface. _ Double publishing _ can be accomplished in two ways: 
 
@@ -21,8 +20,7 @@ ion)
 As a consequence, a single Data Node can serve data that has been published to
 a Gateway and/or a p2p Node, in any combination.
 
-![ESGF_Interoperability_1.png](http://esgf.org/media/images/wiki/ESGF_Integrat
-ion)
+![ESGF_Interoperability_1.png](http://esgf.org/media/images/wiki/ESGF_Interoperability_1.png)
 
   * Note: at this time, there is no direct exchanged of metadata records between Gateways and p2p Nodes: metadata must be published to both systems independently. In the future, metadata exchange mechanisms can be built if necessary, for example based on a modular OAI component. 
   * Both the Node and the Gateway use the same ESGF software module ("esgf-security") for the Attribute and Authorization Services, meaning that the services deployed at a Node can query (through SAML/SOAP) the services deployed at a Gateway, and vice-versa. This guarantees that the same data can be accessed from a Node wether a user has registered at a Node or a Gateway, with the proper access control, and recording the proper usage. In particular, the following use cases are possible: 
@@ -41,14 +39,13 @@ discussed previously are not exclusive: a single Data Node can enforce access
 control to different collections via all of the previous workflows
 simultaneously.
 
-![ESGF_Interoperability_3.png](http://esgf.org/media/images/wiki/ESGF_Integrat
-ion)
+![ESGF_Interoperability_3.png](http://esgf.org/media/images/wiki/ESGF_Interoperability_3.png)
 
   * Both a Node and a Gateway publish their configuration information to a federation wide registry, and query the same registry to import information about their peers. 
 
 The following diagram summarizes the interoperability of services and
 operations between a p2p Node and a Gateway.
-![ESGF_Integration.png](http://esgf.org/media/images/wiki/ESGF_Integration)
+![ESGF_Integration.png](http://esgf.org/media/images/wiki/ESGF_Integration.png)
 
 * * *
 

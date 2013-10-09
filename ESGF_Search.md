@@ -13,7 +13,7 @@ exposing the search functionality to clients through a fixed search API.
   3. The back-end engine processes the request and creates a response. 
   4. On output, the engine specific handler takes care of transforming the engine response in the format requested by the client. Currently, the only supported format is XML (specifically, the Solr XML dialect), but others such as JSON can be added in the future. 
 
-![ESGF Search Architecture.png](http://esgf.org/media/images/wiki/ESGF_Search)
+![ESGF Search Architecture.png](http://esgf.org/media/images/wiki/ESGF+Search+Architecture.png)
 
 Figure: The current ESGF search service architecture. Transparent boxes
 indicate components that have been planned, but not yet implemented.

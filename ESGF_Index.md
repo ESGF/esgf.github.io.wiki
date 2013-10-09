@@ -10,7 +10,7 @@ your wiki login name to someone within the [ AdminGroup
 ](https://github.com/ESGF/esgf.github.io/wiki/AdminGroup) to give you edit
 rights (essentially adding you to the appropriate group).
 
-![ESGF small logo](http://esgf.org/media/images/wiki/ESGF_Index)
+![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
 
 Also, visit the [ ESGF.org ](http://esgf.org/) web site.
 
@@ -191,6 +191,6 @@ Also, visit the [ ESGF.org ](http://esgf.org/) web site.
 
 * * *
 
-![doe_logo_transparent.png](http://esgf.org/media/images/wiki/ESGF_Index) ESGF
+![doe_logo_transparent.png](http://esgf.org/media/images/wiki/DOE-logo.png) ESGF
 is sponsored by the U.S. Department of Energy
 

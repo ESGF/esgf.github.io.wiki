@@ -49,8 +49,7 @@ Note that for scaling capabilities, one ESGF site can setup multiple Data
 Nodes, all attached to a single full P2P Node that provides the IdP and Index
 services.
 
-![Data_Node_Architecture.png](http://esgf.org/media/images/wiki/ESGF_Data_Node
-_Only)
+![Data_Node_Architecture.png](http://esgf.org/media/images/wiki/Data_Node_Architecture.png)
 
 Figure: Architecture of a Data Node interacting with external IdP and Index
 Nodes.

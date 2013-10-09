@@ -845,19 +845,17 @@ Find out which group membership is required.
 
 Go to the parent project and select the "Administration" tab.
 
-![alt Project view](http://esgf.org/media/images/wiki/FAQ)
+![alt Project view](http://esgf.org/media/images/wiki/esg_project.png)
 
 Login to the gateway and go to ` Account->"List&#160;current&#160;Membership" ` (see
 picture above)
 
-![alt Login to the gateway and in Account->"List current
-Membership"](http://esgf.org/media/images/wiki/FAQ)
+![alt Login to the gateway and in Account->"List currentMembership"](http://esgf.org/media/images/wiki/esg_account2.png)
 
 check that the account is member of the proper group and has the special role
 of _ Data Publisher _
 
-![alt check that the account is member of the proper group and has the special
-role of Data Publisher](http://esgf.org/media/images/wiki/FAQ)
+![alt check that the account is member of the proper group and has the special role of Data Publisher](http://esgf.org/media/images/wiki/esg_membership2.png)
 
 ###  Got Error: raise "FOO" / TypeError: exceptions must be old-style classes
 or derived from BaseException, not str

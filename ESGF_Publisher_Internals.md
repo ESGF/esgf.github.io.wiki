@@ -23,8 +23,7 @@ the esgcet package.
 
 ##  Data Model
 
-![dataset_illus.png](http://esgf.org/media/images/wiki/ESGF_Publisher_Internal
-s)
+![dataset_illus.png](http://esgf.org/media/images/wiki/dataset_illus.png)
 
 Also reference the publisher [ database schema ](http://www-
 pcmdi.llnl.gov/esgcet/esgcet_schema.png) .
@@ -72,8 +71,7 @@ pcmdi.llnl.gov/esgcet/doc) .
 
 ##  Workflow
 
-![publisher_workflow.png](http://esgf.org/media/images/wiki/ESGF_Publisher_Int
-ernals)
+![publisher_workflow.png](http://esgf.org/media/images/wiki/publisher_workflow.png)
 
 The above diagram shows the workflow when a dataset is published. Unpublishing
 essentially follows the reverse direction.

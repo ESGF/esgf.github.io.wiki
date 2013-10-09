@@ -27,8 +27,7 @@ and AzS components could in principle be remote services, not necessarily
 running on the same ESGF node (while the ORP would still need to be running
 locally).
 
-![Dashboard_Tutorial.png](http://esgf.org/media/images/wiki/ESGF_Tutorial_Secu
-ring_The_Dashboard)
+![Dashboard_Tutorial.png](http://esgf.org/media/images/wiki/Dashboard_Tutorial.png)
 
 Figure: Software components involved in securing the Dashboard web
 application. In this case, all components are running within the same Tomcat

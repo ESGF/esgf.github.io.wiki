@@ -23,8 +23,7 @@ database). All that needs to be done is to implement a Java class (an
 attribute factory  ) that creates objects holding the user attributes, from
 the information contained in the back-end storage.
 
-![ESGF_Attribute_Service.png](http://esgf.org/media/images/wiki/ESGF_Attribute
-_Service)
+![ESGF_Attribute_Service.png](http://esgf.org/media/images/wiki/ESGF_Attribute_Service.png)
 
 ##  Download, Installation and Configuration
 
@@ -106,7 +105,7 @@ the base URL of the web application:
 
  http(s)://<hostname:port>/esgf-security/  (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|) ) 
 
-![ESGF_ATS_form.png](http://esgf.org/media/images/wiki/ESGF_Attribute_Service)
+![ESGF_ATS_form.png](http://esgf.org/media/images/wiki/ESGF_ATS_form.png)
 
 The form text field is used to input a valid user openid, i.e. the openid of a
 user that is found in the back-end metadata storage (in the demo case, in the

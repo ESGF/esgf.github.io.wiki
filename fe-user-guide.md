@@ -32,7 +32,7 @@ to quickly navigate to a particular function.
   4. Admin, administrator's page (only displayed when admins have logged in). 
   5. Accounts, display of information about the user who is currently logged into the system. 
 
-![NavBar.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![NavBar.PNG](http://esgf.org/media/images/wiki/NavBar.PNG)
 
 ##  Home Page
 
@@ -47,15 +47,13 @@ This is the quick search box present on the homepage, which allows users to do
 free text search. Upon clicking on search button, it will navigate to the full
 search page and present the search results.
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=193_2m-nsOzKI0gmgtg6VRbI-
-jGxPnBc](http://esgf.org/media/images/wiki/pubimage)
+![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=193_2m-nsOzKI0gmgtg6VRbI-jGxPnBc](http://esgf.org/media/images/wiki/pubimage)
 
 ###  Institution Info
 
 Institutions may add descriptions about their activities in this section.
 
-![Description.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![Description.PNG](http://esgf.org/media/images/wiki/Description.PNG)
 
 ###  Resources
 
@@ -63,7 +61,7 @@ Various resources to external services are linked in this section. Links to
 other participating institutions are presented, including an rss subscribe
 option to obtain the latest published datasets.
 
-![Resources.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![Resources.PNG](http://esgf.org/media/images/wiki/Resources.PNG)
 
 ##  Search Page
 
@@ -71,7 +69,7 @@ The search page provides the user with a variety of search options. It is a
 unified, ajax-style interface, where all search services can be viewed and
 used in a single page.
 
-![SearchPage.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![SearchPage.PNG](http://esgf.org/media/images/wiki/SearchPage.PNG)
 
   1. free text in the search box 
   2. facets, selected through either facet browsing or facet navigation side bar 
@@ -89,7 +87,7 @@ Each result or record is presented with three primary block of information:
   4. Add to Cart: select the dataset for further operations, and you can see the current selection through "data cart" tab. Noted that upon selection, the hyperlink is changed to "Remove from cart", which allow you to undo this operation if needed. You can accomplish the same (remove operation) while you navigate to the "data cart". 
   5. Visualize and Analyze: display of the dataset in the LAS analytical software suite (opened in a separate tab). 
 
-![SearchResults.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![](SearchResults.PNG)
 
 ###  Autocomplete Text Search
 
@@ -97,9 +95,7 @@ Based on the the facets defined in the system, as you type in the serach box,
 the autocomplete feature will show you a list of the matching entries as well
 as the number of dataset within.
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1yVxoIotmvXC7tyNmXB1NHBARA9Qv_Dk](http://esgf.org/media
-/images/wiki/pubimage)
+![](https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1yVxoIotmvXC7tyNmXB1NHBARA9Qv_Dk)
 
 ###  Current Selection
 
@@ -109,26 +105,22 @@ the criteria: you can either remove one of them, or all of them. Noted that
 the search results page will be refreshed with the latest search results based
 on your selection.
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1s9BBBgQ1NLumZzVRdGM4E0pl2cetb8M](http://esgf.org/media
-/images/wiki/pubimage)
+![](https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1s9BBBgQ1NLumZzVRdGM4E0pl2cetb8M)
 
 ###  Facet Sidebar Navigation
 
-![FacetSidebar.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![FacetSidebar.PNG](http://esgf.org/media/images/wiki/FacetSidebar.PNG)
 
 ###  Facet/Category Browser
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1Toqtzz7E9Ndx4l65GghC_UzHbva2MqY](http://esgf.org/media
-/images/wiki/pubimage)
+![](https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1Toqtzz7E9Ndx4l65GghC_UzHbva2MqY)
 
 ###  Metadata Summary
 
 Clicking on a search result will give a summary of metadata associated with
 the dataset.
 
-![MetadataSummary.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![MetadataSummary.PNG](http://esgf.org/media/images/wiki/MetadataSummary.PNG)
 
 ###  Geospatial Search
 
@@ -138,9 +130,7 @@ the dataset.
   2. All inclusive search (encloses) 
   3. Partial inclusive search (overlaps) 
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1zk5YZogfpF1U02mo4TxQBuMqGj8cuOI](http://esgf.org/media
-/images/wiki/pubimage)
+![](https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1zk5YZogfpF1U02mo4TxQBuMqGj8cuOI)
 
 ####  Centroid-based search
 
@@ -148,15 +138,11 @@ LDs3KNsFhgqBQ&image_id=1zk5YZogfpF1U02mo4TxQBuMqGj8cuOI](http://esgf.org/media
   2. All inclusive search (encloses) 
   3. Partial inclusive search (overlaps) 
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1exCdDiSmFDuCyT-
-YBpLtf1VgPQhyVa4](http://esgf.org/media/images/wiki/pubimage)
+![](https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1exCdDiSmFDuCyT-YBpLtf1VgPQhyVa4)
 
 ###  Temporal Search
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1gZtTym8a6Hp1EVNCdzeudl6PMvzpTPw](http://esgf.org/media
-/images/wiki/pubimage)
+![]([https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1gZtTym8a6Hp1EVNCdzeudl6PMvzpTPw)
 
 ###  Distributed Search
 
@@ -166,13 +152,13 @@ search" button and the search expands to include datasets from other
 institutions. For example, the figure below illustrates a simple local search,
 yielding 36 results with a wildcard search.
 
-![Distributed1.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![Distributed1.PNG](http://esgf.org/media/images/wiki/Distributed1.PNG)
 
 When the user clicks the  Turn on Distributed Search  button, the search
 results increase to 248. Note that projects from other institutions (such as
 CMIP5 from PCMDI) have been added.
 
-![Distributed2.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![Distributed2.PNG](http://esgf.org/media/images/wiki/Distributed2.PNG)
 
 ###  Data Selection and Download
 
@@ -184,28 +170,28 @@ preparation for checkout.
 Users may view their dataset selections in the data cart simply by navigating
 over to the data cart tab. The user will see
 
-![DataCartAddition.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![DataCartAddition.PNG](http://esgf.org/media/images/wiki/DataCartAddition.PNG)
 
 Users may view individual files associated with a dataset by clicking the
 "expand" link.
 
-![DataCartAdditionExpand.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![DataCartAdditionExpand.PNG](http://esgf.org/media/images/wiki/DataCartAdditionExpand.PNG)
 
 Note that users may download individual files via http by navigating to that
 file and clicking the download link. For bulk downloads, we have an option for
 creating a wget script. The user need only click the wget link and a bash
 script is sent to the end user's local machine.
 
-![WGET.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![WGET.PNG](http://esgf.org/media/images/wiki/WGET.PNG)
 
 Note: In using the script, please refer to the myproxy logon documentation for
 certification information.
 
 ###  Data Analysis Integration (LAS)
 
-![LAS1.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![LAS1.PNG](http://esgf.org/media/images/wiki/LAS1.PNG)
 
-![LAS2.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![LAS2.PNG](http://esgf.org/media/images/wiki/LAS2.PNG)
 
 ##  Administration
 
@@ -214,21 +200,19 @@ pre-determined admins to manage user accounts and specified groups.
 
 ###  User Management
 
-![UserManagement.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![UserManagement.PNG](http://esgf.org/media/images/wiki/UserManagement.PNG)
 
-![EditUserManagement.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![EditUserManagement.PNG](http://esgf.org/media/images/wiki/EditUserManagement.PNG)
 
 ###  Group Management
 
-![ManageGroups.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![ManageGroups.PNG](http://esgf.org/media/images/wiki/ManageGroups.PNG)
 
-![AddUser2Group.PNG](http://esgf.org/media/images/wiki/fe-user-guide)
+![AddUser2Group.PNG](http://esgf.org/media/images/wiki/AddUser2Group.PNG)
 
 ##  Login and User Registration
 
-![https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOt
-LDs3KNsFhgqBQ&image_id=1AiJbTPj7oUKVrZ2FwNR9ha5pGHhsKk0](http://esgf.org/media
-/images/wiki/pubimage)
+![](https://docs.google.com/document/pubimage?id=1j6Ehu79nnh85QI5X9gMt2Kh5cc4NOtLDs3KNsFhgqBQ&image_id=1AiJbTPj7oUKVrZ2FwNR9ha5pGHhsKk0)
 
 Oak Ridge National Laboratory Last update: October 17, 2011
 

@@ -24,8 +24,7 @@ data throughout the federation.  (see [ ESGF Architecture
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Architecture) for more
 details.)
 
-![ESGF Architecture
-201105.png](http://esgf.org/media/images/wiki/ESGF_Overview)
+![ESGF Architecture201105.png](http://esgf.org/media/images/wiki/ESGF+Architecture+201105.png)
 
 At each Node, the ESGF software stack is the result of the integration of
 multiple applications and servers, either developed by some of the ESGF

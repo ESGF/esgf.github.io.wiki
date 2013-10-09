@@ -50,15 +50,13 @@ like this:
 Get the client running by clicking the "MyProxyLogon" link on the web front
 end in the "Quick Links" section on the right of the page.
 
-![The MyProxyLogon WebStart link on the Web Front
-End](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+![The MyProxyLogon WebStart link on the Web FrontEnd](http://esgf.org/media/images/wiki/quicklink2.png)
 
 After the WebStart link has triggered the download of the jar and you have
 accepted any security warning to trust the application and run it, you will
 see a login screen like this:
 
-![The MyProxyLogon Java Client
-UI](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+![The MyProxyLogon Java Client UI](http://esgf.org/media/images/wiki/myproxy2.png)
 
 N.B. All of the details about your OpenID can be found on [ the DKRZ help page
 ](http://ipcc-ar5.dkrz.de/help/download-help.htm) . In particular there is a
@@ -103,8 +101,7 @@ service. The only way I could figure out how to get into that group was to
 attempt to download a data file and then the browser got redirected to a page
 where I could join the group.
 
-![The group registration
-page.](http://esgf.org/media/images/wiki/ClientAccessToESGFOPeNDAPServers)
+![The group registrationpage.](http://esgf.org/media/images/wiki/GroupRegistrationRequest.png)
 
 ###  Some working examples
 

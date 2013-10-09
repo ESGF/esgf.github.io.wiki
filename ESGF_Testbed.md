@@ -21,7 +21,7 @@ architecture is currently composed of the following applications (see Figure
   * The ESGF publishing client, which is run by the data provider to list and parse the data stored on disk, and to generate THREDDS XML metadata catalogs. 
   * One or more Thredds Data Server (TDS), which serves the THREDDS metadata catalogs and serves the referenced data via a variety of access protocols (HTTP, OpenDAP, WCS etc.) 
 
-![ESGF_1st_testbed.png](http://esgf.org/media/images/wiki/ESGF_Testbed)
+![ESGF_1st_testbed.png](http://esgf.org/media/images/wiki/ESGF_1st_testbed.png)
 
 Figure 1: architecture of the 1st ESGF testbed.
 

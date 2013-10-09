@@ -1,50 +1,34 @@
-./Cmip5Status|ArchiveView.md
-./Cmip5Status|CMIP5NodeStatus.md
-./Cmip5Status|P2PArchiveView.md
-./ESGF-P2P-F2F-2011.md
-./ESGF-P2P-F2F-2012.md
-./ESGF-P2P-F2F-2013.md
-./ESGF_Access_Control.md
-./ESGF_Access_Control_Filters.md
-./ESGF_Architecture.md
-./ESGF_Attribute_Service.md
-./ESGF_Attribute_Service_Examples.md
-./ESGF_Data_Node_Only.md
-./ESGF_Data_Publishing.md
-./ESGF_Functionality.md
-./ESGF_GO_AccountSetup.md
-./ESGF_GroupMgmt.md
-./ESGF_IdPs.md
-./ESGF_Index.md
-./ESGF_Integration.md
-./ESGF_New_Facets.md
-./ESGF_Node|LUCIDexample.md
-./ESGF_Node|PMIP3example.md
-./ESGF_OpenDAP.md
-./ESGF_Overview.md
-./ESGF_Publisher_Internals.md
-./ESGF_Registry.md
-./ESGF_Search.md
-./ESGF_Search_API_Obsolete.md
-./ESGF_Search_REST_API.md
-./ESGF_Search_Shards.md
-./ESGF_Testbed.md
-./ESGF_Transition.md
-./ESGF_Tutorial_Securing_The_Dashboard.md
-./ESGF_UI_Customization.md
-./ESGF_User_FAQ.md
-./ESGF_workflow_browser.md
-./EsgfCmip5Meetings.md
-./ESGFInterfaceGroups|InformationArchitecture.md
-./ESGFNode|SAMLAuthzClientInstructions.md
-./ESGFWorkingGroups.md
-./fe-user-guide.md
-./Gavin.md
-./HelpContents.md
-./Home.md
-./P2P_Status.md
-./RecentChanges.md
-./Security|FAQ.md
-./TdsToLasLinks.md
-./TitleIndex.md
-./WordIndex.md
+###Files with images
+
+* ClientAccessToESGFOPeNDAPServers.md
+* Cmip5Status.md
+* Cmip5Status|CMIP5NodeStatus.md
+* ESGF-P2P-F2F-2011.md
+* ESGF-P2P-F2F-2012.md
+* ESGF_Architecture.md
+* ESGF_Attribute_Service.md
+* ESGF_Data_Node_Only.md
+* ESGF_GO_AccountSetup.md
+* ESGF_Index.md
+* ESGF_Integration.md
+* ESGF_Node|PMIP3example.md
+* ESGF_Overview.md
+* ESGF_Publisher_Internals.md
+* ESGF_Search.md
+* ESGF_Testbed.md
+* ESGF_Transition.md
+* ESGF_Tutorial_Securing_The_Dashboard.md
+* ESGF_User_FAQ.md
+* ESGF_workflow_browser.md
+* ESGFInterfaceGroups|RegistryGroup.md
+* ESGFNode|FAQ.md
+* ESGFNode|Publisher.md
+* ESGFWorkingGroups.md
+* fe-user-guide.md
+* HelpContents.md
+* Home.md
+* P2P_Status.md
+* Security|FAQ.md
+* TdsToLasLinks.md
+* TitleIndex.md
+* WordIndex.md

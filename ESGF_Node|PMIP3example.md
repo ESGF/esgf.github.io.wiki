@@ -31,8 +31,7 @@ and he selects a CMIP5 experiment, he will be showed models having performed
 this experiment, both in the _ CMIP5 _ and the _ PMIP3 _ database/projects
 (see example below)
 
-[ ![attachment:BADC_PMIP3_1pctCO2_enhanced.png](http://esgf.org/media/images/w
-iki/PMIP3example)
+[ ![attachment:BADC_PMIP3_1pctCO2_enhanced.png](http://esgf.org/media/images/wiki/BADC_PMIP3_1pctCO2_enhanced.png)
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example)
 
 ##  HOWTO add another new model...

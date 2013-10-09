@@ -54,8 +54,7 @@ needs to be completed once.
   * In particular, we're ONLY interested in the first section starting with "BEGIN CERTIFICATE" and ending with "END CERTIFICATE". Copy that entire block (including the "END CERTIFICATE" line). Be careful NOT to copy any of the section start with the "BEGIN RSA PRIVATE KEY" line. 
   * Now, switch back to the Globus Online website and Select "Add X.509 Certificate" near the middle of the screen. 
 
-![http://www.mcs.anl.gov/~neillm/esg/go-esg-
-ss3.jpg](http://esgf.org/media/images/wiki/go-esg-ss3.jpg)
+![http://www.mcs.anl.gov/~neillm/esg/go-esg-ss3.jpg](http://esgf.org/media/images/wiki/go-esg-ss3.jpg)
 
   * Type any name you'd like to refer to this key, and paste the copied certificate into the section asking for it. 
 

@@ -17,8 +17,7 @@ main characteristics that make ESGF a peer-to-peer system:
 
 These two characteristics are described in more detail below.
 
-![ESGF Peer To Peer
-Architecture.png](http://esgf.org/media/images/wiki/ESGF_Architecture)
+![ESGF Peer To Peer Architecture.png](http://esgf.org/media/images/wiki/Architecture.png)
 
 ##  The ESGF Software Stack
 
@@ -63,7 +62,7 @@ can be installed:
 
     *  ESGF Dashboard  . The ESGF Dashboard is a web application intended for system administrators to monitor the status of all services deployed at each Node. 
 
-![ESGFNodetypes-19.jpg](http://esgf.org/media/images/wiki/ESGF_Architecture)
+![ESGFNodetypes-19.jpg](http://esgf.org/media/images/wiki/ESGFNodetypes-19.jpg)
 
 ##  The ESGF Federation Protocols
 
