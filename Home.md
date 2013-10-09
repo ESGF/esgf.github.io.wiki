@@ -7,7 +7,7 @@ ESGF.org to share information and collaborate.
 
 ![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
 
-Also, visit the [ ESGF.org ](https://esgf.org)
+Also, visit the [ ESGF.org ](http://esgf.org)
 web site.
 
  System 
