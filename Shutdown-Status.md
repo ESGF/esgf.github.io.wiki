@@ -52,7 +52,7 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [anl]:          http://dev.esg.anl.gov
 [badc]:         http://esgf-index1.ceda.ac.uk
 [badc1]:        http://cmip-dn1.badc.rl.ac.uk
-[bcc]:          
+[bcc]:          http://
 [bnu]:          http://esg.bnu.edu.cn
 [cccma]:        http://dapp2p.cccma.ec.gc.ca
 [cea]:          http://dods1.extra.cea.fr
@@ -64,32 +64,32 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [dkrz3]:        http://cmip3.dkrz.de 
 [dkrz-cmip5]:   http://esgf-data.dkrz.de/esgf-web-fe
 [dmi]:          http://cordexesg.dmi.dk
-[ec-earth]: 
-[fio]: 
-[gcess]: 
+[ec-earth]:     http://
+[fio]:          http://
+[gcess]:        http://
 [ipsl]:         http://esgf-node.ipsl.fr/esgf-web-fe 
 [ipsl1]:        http://vesg.ipsl.fr
-[lasg-cess]: 
-[lasg-iap]:
+[lasg-cess]:    http://
+[lasg-iap]:     http://
 [liu]:          http://esg-dn1.nsc.liu.se  
 [llnl9]:        http://pcmdi9.llnl.gov    
 [llnl11]:       http://pcmdi11.llnl.gov
-[miroc]:  
-[mpi/dkrz]: 
-[nasa-giss]: 
-[nasa-gmao-cola]: 
+[miroc]:        http://
+[mpi/dkrz]:     http://
+[nasa-giss]:    http://
+[nasa-gmao-cola]: http://
 [nasa-gsfc]:    http://esgdata1.nccs.nasa.gov   
-[nasa-jpl]:    
-[ncc]:        
-[ncep]:      
-[ncdc/nomads]:  
+[nasa-jpl]:     http://
+[ncc]:          http://
+[ncep]:         http://
+[ncdc/nomads]:  http://
 [nci]:          http://esg2.nci.org.au/esgf-web-fe         
 [nersc]:        http://sg01.nersc.gov/esgf-web-fe      
-[nimr/kma]:   
-[noaa-esrl]:  
+[nimr/kma]:     http://
+[noaa-esrl]:    http://
 [noaa-gfdl]:    http://esgdata.gfdl.noaa.gov 
-[nsc-liu]:   
-[nsf-doe-ncar]:  
+[nsc-liu]:      http://
+[nsf-doe-ncar]: http:// 
 [ornl]:         http://esg.ccs.ornl.gov/esgf-web-fe         
 [pik]:          http://esg.pik-potsdam.de         
 [smhi-liu-nsc]: http://esg-dn1.nsc.liu.se/esgf-web-fe
@@ -97,4 +97,3 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [askbot]:       http://askbot.esgf.org       
 [site]:         http://esgf.org        
 [wiki]:         https://github.com/ESGF/esgf.github.io/wiki
-
