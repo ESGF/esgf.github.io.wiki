@@ -36,4 +36,4 @@ PIK | esg.pik-potsdam.de | Matthias Büchner |
 
 question | anwser
  --- | ---
-Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could NOT successfully restart if rainbow was down as the federation trust certs are pulled from there. | Do this and you are safe to restart your node at will `esg-node --set-auto-fetch-certs false`
+Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could NOT successfully restart if rainbow was down as the federation trust certs are pulled from there. | Do this and you will be safe to restart your node at will `esg-node --set-auto-fetch-certs false`
