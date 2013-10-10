@@ -4,7 +4,7 @@ ANL | dev.esg.anl.gov | | up
 BADC | esgf-index1.ceda.ac.uk | Stephen Pascoe | up
 BCC | | Min Wei | 
 BNU | esg.bnu.edu.cn/esgf-web-fe | Qizhong Wu | up
-CCCma | | John Scinocca |
+CCCma | dapp2p.cccma.ec.gc.ca | John Scinocca |
 CMCC| adm07.cmcc.it/esgf-web-fe | | up
 CNRM | | Eric Gerbier | 
 DKRZ | euclipse1.dkrz.de/esgf-web-fe | Stephan Kindermann | up
