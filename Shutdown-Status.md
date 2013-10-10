@@ -3,7 +3,7 @@ Node | URL | Admin | Status
 ANL | [http://dev.esg.anl.gov][anl] | | up
 BADC | [http://esgf-index1.ceda.ac.uk][badc] | Stephen Pascoe | up
 BADC | [http://cmip-dn1.badc.rl.ac.uk][badc1] | Stephen Pascoe | up
-BCC | [][bcc]| Min Wei | 
+BCC | [][bcc] | Min Wei | 
 BNU | [http://esg.bnu.edu.cn][bnu] | Qizhong Wu | up
 CCCma | [http://dapp2p.cccma.ec.gc.ca][cccma]| John Scinocca |
 CEA | [http://dods1.extra.cea.fr][cea] | | 
@@ -97,6 +97,4 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [askbot]:       http://askbot.esgf.org       
 [site]:         http://esgf.org        
 [wiki]:         https://github.com/ESGF/esgf.github.io/wiki
-=======
-Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could NOT successfully restart if rainbow was down as the federation trust certs are pulled from there. | Do this and you will be safe to restart your node at will `esg-node --set-auto-fetch-certs false`
->>>>>>> bd8db22561d8f9219697b9ad49832ecfd69f10f2
+
