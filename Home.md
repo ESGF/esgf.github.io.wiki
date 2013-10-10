@@ -12,7 +12,7 @@ web site.
 
  System |  Version  (Release) 
  --- | ---
-[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) | [ 1.5.0 ](https://github.com/ESGF/esgf.github.io/wiki/|releases|) (Brower Park)
+[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) | [1.5.0](https://github.com/ESGF/esgf.github.io/wiki/releases) (Brower Park)
 
 * * *
 
