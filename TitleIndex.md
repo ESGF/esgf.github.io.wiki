@@ -20,7 +20,7 @@
   * [ Cmip5Gateway/FAQ ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|FAQ)
   * [ Cmip5Gateway/Install ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|Install)
   * [ Cmip5Gateway/Install/Pitfalls ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway|Install|Pitfalls)
-  * [ CMIP5HelpDeskFAQ ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskFAQ) [
+  * [ CMIP5HelpDeskFAQ ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskFAQ)
   * [ CMIP5HelpDeskGuide ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5HelpDeskGuide)
   * [ CMIP5ProviderFAQ ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5ProviderFAQ)
   * [ Cmip5ReplicatedData ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5ReplicatedData) 
