@@ -16,7 +16,7 @@ DKRZ | [http://cmip3.dkrz.de][dkrz3] | |
 DKRZ CMIP5 | [http://esgf-data.dkrz.de/esgf-web-fe][dkrz-cmip5] | | up
 DMI | [http://cordexesg.dmi.dk][dmi] | |
 EC-EARTH | [][ec-earth]| Alastair McKinstry | 
-FIO | [][fio]| Zhenya Song | 
+FIO | [http://cmip5.fio.org.cn][fio]| Zhenya Song | up
 GCESS | [][gcess]| Qizhong Wu | 
 IPSL | [http://esgf-node.ipsl.fr/esgf-web-fe][ipsl] | Sebastien Denvil | up
 IPSL | [http://vesg.ipsl.fr][ipsl1] | Sebastien Denvil | up
