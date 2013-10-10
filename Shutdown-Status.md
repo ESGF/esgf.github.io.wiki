@@ -1,6 +1,6 @@
 Node | URL | Admin | Status 
 --- | --- | --- | ---
-ANL | [http://dev.esg.anl.gov][anl] | | up
+ANL | [http://dev.esg.anl.gov][anl] | Eric Blau | up
 BADC | [http://esgf-index1.ceda.ac.uk][badc] | Stephen Pascoe | up
 BADC | [http://cmip-dn1.badc.rl.ac.uk][badc1] | Stephen Pascoe | up
 BCC | [][bcc] | Min Wei | 
