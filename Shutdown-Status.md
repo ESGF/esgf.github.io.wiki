@@ -31,9 +31,9 @@ LASG-CESS | | Kangjun Chen |
 GCESS | | Qizhong Wu | 
 NIMR/KMA | | Young Hwa Byun | 
 PIK | esg.pik-potsdam.de | Matthias Büchner |
-askbot | ask.esgf.org | mattben | up
-site | esgf.org | mattben | up
-wiki | github.com/ESGF/esgf.github.io/wiki | mattben | up
+ASKBOT | ask.esgf.org | mattben | up
+SITE | esgf.org | mattben | up
+WIKI | github.com/ESGF/esgf.github.io/wiki | mattben | up
 
 ##Shutdown Issues
 
