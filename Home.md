@@ -1,5 +1,11 @@
 Welcome to the ESGF wiki!
 
+---
+
+#[Shutdown Status](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Status)
+
+---
+
 The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
 
 The purpose of this wiki is to provide a workspace for people involved in
