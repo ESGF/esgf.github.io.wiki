@@ -179,9 +179,9 @@ Park)
 
 ##  Other Links
 
-  * [ ESGF Website ](https://esgf.org/)
+  * [ ESGF Website ](http://esgf.org/)
 
-  * [ ESGF Blog ](https://github.com/ESGF/esgf.github.io/wiki/)
+  * [ ESGF Blog ](http://esgf.wordpress.com)
 
 [ How to use this site?
 ](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage)
