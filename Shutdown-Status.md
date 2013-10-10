@@ -19,7 +19,7 @@ NCDC/NOMADS | | | down
 DKRZ | | Stephan Kindermann |
 BADC | | Stephen Pascoe | 
 NSC-LIU | | Prashanth Dwarakanath | 
-NASA-JPL | | Luca Cinquini | 
+NASA-JPL | | Luca Cinquini | up
 NOAA-ESRL | | Luca Cinquini | down
 NASA-GISS | | Laura Carriere | down
 NASA-GMAO-COLA | | Laura Carriere | down
