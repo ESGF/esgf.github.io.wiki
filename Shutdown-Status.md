@@ -1,4 +1,3 @@
-
 Node | URL | Admin | Status 
 --- | --- | --- | ---
 PCMDI9 | pcmdi9.llnl.gov | Gavin Bell | up
@@ -16,7 +15,7 @@ MIROC | | Toshihiro Nemoto |
 NCC | | Ingo Bethke | 
 NOAA-GFDL | | Serguei Nikonov | 
 ORNL | | John Harney |
-NCDC/NOMADS | | | not up at this time
+NCDC/NOMADS | | | down
 DKRZ | | Stephan Kindermann |
 BADC | | Stephen Pascoe | 
 NSC-LIU | | Prashanth Dwarakanath | 
