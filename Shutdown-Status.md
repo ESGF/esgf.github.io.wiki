@@ -1,70 +1,19 @@
-Node | Admin | Status
+Node | URL | Admin | Status
 --- | --- | ---
-PCMDI9 | Gavin Bell</a>
-* <a href="mailto:#" target="_blank">Dean Williams</a>
-* <a href="mailto:#" target="_blank">Tony Hoang</a>
-* <a href="mailto:#" target="_blank">Michael Ganzberger</a>
-* <a href="mailto:#" target="_blank">Charles Doutriaux</a>
-* <a href="mailto:#" target="_blank">Matthew Harris</a>
-* <a href="mailto:#" target="_blank">Karl Taylor</a>
-* <a href="mailto:#" target="_blank">Ben Carlsson</a>
+PCMDI9 | [http://pcmdi9.llnl.gov][pcmdi] | Gavin Bell | up
+BNU | | Qizhong Wu | 
+MPI/DKRZ | | Stephan Kidermann | 
+IPSL | | Sebastien Denvil |
+NCI | | Ben Evans | 
+BCC | | Min Wei | 
+CCCma | | John Scinocca |
+CNRM | | Eric Gerbier | 
+EC-EARTH | | Alastair McKinstry | 
+FIO | | Zhenya Song | 
+NASA-GSFC | | Zed Pobre | 
+MIROC | | Toshihiro Nemoto | 
+NCC | | Ingo Bethke | 
 
-### BNU
-
-* <a href="mailto:#" target="_blank">Qizhong Wu</a>
-
-### MPI/DKRZ
-
-* <a href="mailto:#" target="_blank">Stephan Kidermann</a>
-* <a href="mailto:#" target="_blank">Stephanie Legutke</a>
-* <a href="mailto:#" target="_blank">Katharina Berger</a>
-* <a href="mailto:#" target="_blank">Carsten Ehbrecht</a>
-* <a href="mailto:#" target="_blank">Hans Ramthun</a>
-
-### IPSL
-
-* <a href="mailto:#" target="_blank">Sebastien Denvil</a>
-* <a href="mailto:#" target="_blank">Nicolas Carenton</a>
-
-### NCI
-
-* <a href="mailto:#" target="_blank">Ben Evans</a>
-* <a href="mailto:#" target="_blank">Mark Collier</a>
-* <a href="mailto:#" target="_blank">Peter Uhe</a>
-
-### BCC
-
-* <a href="mailto:#" target="_blank">Min Wei</a>
-* <a href="mailto:#" target="_blank">Li Zhang</a>
-
-### CCCma
-
-* <a href="mailto:#" target="_blank">John Scinocca</a>
-
-### CNRM
-
-* <a href="mailto:#" target="_blank">Eric Gerbier</a>
-
-### EC-EARTH
-
-* <a href="mailto:#" target="_blank">Alastair McKinstry</a>
-
-### FIO
-
-* <a href="mailto:#" target="_blank">Zhenya Song</a>
-
-### NASA-GSFC
-
-* <a href="mailto:#" target="_blank">Zed Pobre</a>
-* <a href="mailto:#" target="_blank">Laura Carriere</a>
-
-### MIROC
-
-* <a href="mailto:#" target="_blank">Toshihiro Nemoto</a>
-
-### NCC
-
-* <a href="mailto:#" target="_blank">Ingo Bethke</a>
 * <a href="mailto:#" target="_blank">Thierry Toutain</a>
 
 ### NOAA-GFDL
