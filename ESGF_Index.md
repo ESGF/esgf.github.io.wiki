@@ -1,4 +1,3 @@
-
 ESGF.org Wiki Page
 
 The purpose of this wiki is to provide a workspace for people involved in
@@ -14,13 +13,9 @@ rights (essentially adding you to the appropriate group).
 
 Also, visit the [ ESGF.org ](http://esgf.org/) web site.
 
- System 
-
- Version  (Release) 
-
-[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node)
-
-[ 1.5.0 ](http://esgf.org/releases/) (Brower Park)
+ System |  Version  (Release) 
+ --- | ---
+[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) | [1.5.0](https://github.com/ESGF/esgf.github.io/wiki/releases) (Brower Park)
 
 * * *
 
@@ -193,4 +188,3 @@ Also, visit the [ ESGF.org ](http://esgf.org/) web site.
 
 ![doe_logo_transparent.png](http://esgf.org/media/images/wiki/DOE-logo.png) ESGF
 is sponsored by the U.S. Department of Energy
-
