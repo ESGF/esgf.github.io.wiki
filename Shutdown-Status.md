@@ -30,14 +30,14 @@ MPI/DKRZ | [][mpi/dkrz]| Stephan Kidermann |
 NASA-GISS | [][nasa-giss]| Laura Carriere | down
 NASA-GMAO-COLA | [][nasa-gmao-cola]| Laura Carriere | down
 NASA-GSFC | [http://esgdata1.nccs.nasa.gov][nasa-gsfc]| Zed Pobre | down
-NASA-JPL | [][nasa-jpl]| Luca Cinquini | up
+NASA-JPL | [http://esg-datanode.jpl.nasa.gov][nasa-jpl]| Luca Cinquini | up
 NCC | [][ncc]| Ingo Bethke | 
 NCEP | [][ncep]| Laura Carriere | 
 NCDC/NOMADS | [][ncdc/nomads]| | down
 NCI | [http://esg2.nci.org.au/esgf-web-fe][nci] | Ben Evans | up
 NERSC | [http://sg01.nersc.gov/esgf-web-fe][nersc] | | up
 NIMR/KMA | [][nimr/kma]| Young Hwa Byun | 
-NOAA-ESRL | [][noaa-esrl]| Luca Cinquini | down
+NOAA-ESRL | [http://hydra.fsl.noaa.gov/][noaa-esrl]| Luca Cinquini | down
 NOAA-GFDL | [http://esgdata.gfdl.noaa.gov][noaa-gfdl]| Serguei Nikonov | down
 NSC-LIU | [][nsc-liu]| Prashanth Dwarakanath | 
 NSF-DOE-NCAR | [][nsf-doe-ncar]| Shreyas Cholia | 
