@@ -26,7 +26,7 @@ NCC | | Ingo Bethke |
 NCEP | | Laura Carriere | 
 NCDC/NOMADS | | | down
 NCI | esg2.nci.org.au/esgf-web-fe | Ben Evans | up
-NERSC | sg01.nersc.gov/esgf-web-fe | | up
+NERSC | esg01.nersc.gov/esgf-web-fe | | up
 NIMR/KMA | | Young Hwa Byun | 
 NOAA-ESRL | | Luca Cinquini | down
 NOAA-GFDL | | Serguei Nikonov | down
