@@ -1,4 +1,4 @@
-Welcome to the esgf.github.io wiki!
+Welcome to the ESGF wiki!
 
 The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
 
