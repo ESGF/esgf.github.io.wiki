@@ -1,35 +1,36 @@
 Node | URL | Admin | Status 
 --- | --- | --- | ---
-LLNL | pcmdi9.llnl.gov | Gavin Bell | up
-BNU | | Qizhong Wu | 
-MPI/DKRZ | | Stephan Kidermann | 
-IPSL | | Sebastien Denvil |
-NCI | | Ben Evans | 
+ANL | dev.esg.anl.gov | | up
+BADC | esgf-index1.ceda.ac.uk | Stephen Pascoe | up
 BCC | | Min Wei | 
+BNU | esg.bnu.edu.cn/esgf-web-fe | Qizhong Wu | up
 CCCma | | John Scinocca |
 CNRM | | Eric Gerbier | 
+DKRZ | | Stephan Kindermann |
 EC-EARTH | | Alastair McKinstry | 
 FIO | | Zhenya Song | 
-NASA-GSFC | | Zed Pobre | down
+GCESS | | Qizhong Wu | 
+IPSL | | Sebastien Denvil |
+LASG-CESS | | Kangjun Chen |
+LASG-IAP | | Kangjun Chen |
+LLNL | pcmdi9.llnl.gov | Gavin Bell | up
 MIROC | | Toshihiro Nemoto | 
-NCC | | Ingo Bethke | 
-NOAA-GFDL | | Serguei Nikonov | down
-ORNL | | John Harney |
-NCDC/NOMADS | | | down
-DKRZ | | Stephan Kindermann |
-BADC | | Stephen Pascoe | 
-NSC-LIU | | Prashanth Dwarakanath | 
-NASA-JPL | | Luca Cinquini | up
-NOAA-ESRL | | Luca Cinquini | down
+MPI/DKRZ | | Stephan Kidermann | 
 NASA-GISS | | Laura Carriere | down
 NASA-GMAO-COLA | | Laura Carriere | down
+NASA-GSFC | | Zed Pobre | down
+NASA-JPL | | Luca Cinquini | up
+NCC | | Ingo Bethke | 
 NCEP | | Laura Carriere | 
+NCDC/NOMADS | | | down
+NCI | | Ben Evans | 
+NIMR/KMA | | Young Hwa Byun | 
+NOAA-ESRL | | Luca Cinquini | down
+NOAA-GFDL | | Serguei Nikonov | down
+NSC-LIU | | Prashanth Dwarakanath | 
 NSF-DOE-NCAR | esgf01.nersc.gov | Shreyas Cholia |
 NSF-DOE-NCAR | tds.ucar.edu | Gary Strand |
-LASG-IAP | | Kangjun Chen |
-LASG-CESS | | Kangjun Chen |
-GCESS | | Qizhong Wu | 
-NIMR/KMA | | Young Hwa Byun | 
+ORNL | | John Harney |
 PIK | esg.pik-potsdam.de | Matthias Büchner |
 ASKBOT | ask.esgf.org | mattben | up
 SITE | esgf.org | mattben | up
