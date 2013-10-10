@@ -179,7 +179,7 @@ Park)
 
 ##  Other Links
 
-  * [ ESGF Website ](https://github.com/ESGF/esgf.github.io/wiki/|)
+  * [ ESGF Website ](https://github.com/ESGF/esgf.github.io/wiki/)
 
   * [ ESGF Blog ](https://github.com/ESGF/esgf.github.io/wiki/)
 
