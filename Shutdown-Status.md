@@ -1,3 +1,9 @@
+###Node Down?
+If you are here because your normal node (pcmdi9) is down, any node below should have replicas of the data.
+1. We are recommending [nasa-jpl](http://esg-datanode.jpl.nasa.gov)
+2. Create an account (you must have a nasa-jpl account)
+3. Once on the Search page be sure to click "Show All Replicas" 
+
 Node | URL | Admin | Status 
 --- | --- | --- | ---
 ANL | [http://dev.esg.anl.gov][anl] | Eric Blau | up
