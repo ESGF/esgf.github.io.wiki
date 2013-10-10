@@ -37,7 +37,7 @@ NCDC/NOMADS | [][ncdc/nomads]| | down
 NCI | [http://esg2.nci.org.au/esgf-web-fe][nci] | Ben Evans | up
 NERSC | [http://sg01.nersc.gov/esgf-web-fe][nersc] | | up
 NIMR/KMA | [][nimr/kma]| Young Hwa Byun | 
-NOAA-ESRL | [http://hydra.fsl.noaa.gov/][noaa-esrl]| Luca Cinquini | down
+NOAA-ESRL | [http://hydra.fsl.noaa.gov][noaa-esrl]| Luca Cinquini | down
 NOAA-GFDL | [http://esgdata.gfdl.noaa.gov][noaa-gfdl]| Serguei Nikonov | down
 NSC-LIU | [][nsc-liu]| Prashanth Dwarakanath | 
 NSF-DOE-NCAR | [][nsf-doe-ncar]| Shreyas Cholia | 
@@ -85,14 +85,14 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [nasa-giss]:    http://
 [nasa-gmao-cola]: http://
 [nasa-gsfc]:    http://esgdata1.nccs.nasa.gov   
-[nasa-jpl]:     http://
+[nasa-jpl]:     http://esg-datanode.jpl.nasa.gov
 [ncc]:          http://
 [ncep]:         http://
 [ncdc/nomads]:  http://
 [nci]:          http://esg2.nci.org.au/esgf-web-fe         
 [nersc]:        http://sg01.nersc.gov/esgf-web-fe      
 [nimr/kma]:     http://
-[noaa-esrl]:    http://
+[noaa-esrl]:    http://hydra.fsl.noaa.gov
 [noaa-gfdl]:    http://esgdata.gfdl.noaa.gov 
 [nsc-liu]:      http://
 [nsf-doe-ncar]: http:// 
