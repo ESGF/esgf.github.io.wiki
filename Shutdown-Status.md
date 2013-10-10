@@ -10,7 +10,11 @@ CEA | [http://dods1.extra.cea.fr][cea] | |
 CMCC| [http://adm07.cmcc.it/esgf-web-fe][cmcc] | | up
 CNRM | [http://esg.cnrm-game-meteo.fr][cnrm]| Eric Gerbier | 
 DKRZ | [http://euclipse1.dkrz.de/esgf-web-fe][dkrz] | Stephan Kindermann | up
+DKRZ | [http://albedo2.dkrz.de][dkrz1] | |
+DKRZ | [http://bmbf-ipcc-ar5.dkrz.de][dkrz2] | |
+DKRZ | [http://cmip3.dkrz.de][dkrz3] | |
 DKRZ CMIP5 | [http://esgf-data.dkrz.de/esgf-web-fe][dkrz-cmip5] | | up
+DMI | [http://cordexesg.dmi.dk][dmi] | |
 EC-EARTH | [][ec-earth]| Alastair McKinstry | 
 FIO | [][fio]| Zhenya Song | 
 GCESS | [][gcess]| Qizhong Wu | 
@@ -18,6 +22,7 @@ IPSL | [http://esgf-node.ipsl.fr/esgf-web-fe][ipsl] | Sebastien Denvil | up
 IPSL | [http://vesg.ipsl.fr][ipsl1] | Sebastien Denvil | up
 LASG-CESS | [][lasg-cess]| Kangjun Chen |
 LASG-IAP | [][lasg-iap]| Kangjun Chen |
+LIU | [http://esg-dn1.nsc.liu.se][liu] | |
 LLNL | [http://pcmdi9.llnl.gov][llnl9] | Gavin Bell | up
 LLNL | [http://pcmdi11.llnl.gov][llnl11] | Gavin Bell | up
 MIROC | [][miroc]| Toshihiro Nemoto | 
@@ -39,6 +44,7 @@ NSF-DOE-NCAR | [][nsf-doe-ncar]| Shreyas Cholia |
 ORNL | [http:esg.ccs.ornl.gov/esgf-web-fe][ornl] | John Harney | up
 PIK | [http://esg.pik-potsdam.de][pik] | Matthias Büchner | up
 SMHI-LIU-NSC | [http://esg-dn1.nsc.liu.se/esgf-web-fe][smhi-liu-nsc] | | up
+UIO | [http://noresg.norstore.uio.no][uio] | |
 ASKBOT | [http://ask.esgf.org][askbot] | mattben | up
 SITE | [http://esgf.org][site] | mattben | up
 WIKI | [https://github.com/ESGF/esgf.github.io/wiki][wiki] | mattben | up
