@@ -20,9 +20,9 @@ DKRZ | | Stephan Kindermann |
 BADC | | Stephen Pascoe | 
 NSC-LIU | | Prashanth Dwarakanath | 
 NASA-JPL | | Luca Cinquini | 
-NOAA-ESRL | | Luca Cinquini | 
-NASA-GISS | | Laura Carriere | 
-NASA-GMAO-COLA | | Laura Carriere | 
+NOAA-ESRL | | Luca Cinquini | down
+NASA-GISS | | Laura Carriere | down
+NASA-GMAO-COLA | | Laura Carriere | down
 NCEP | | Laura Carriere | 
 NSF-DOE-NCAR | esgf01.nersc.gov | Shreyas Cholia |
 NSF-DOE-NCAR | tds.ucar.edu | Gary Strand |
