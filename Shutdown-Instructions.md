@@ -1,7 +1,9 @@
 ###[Shutdown Status](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Status)
 
 During the US Government shutdown, the following actions should be taken by **all** Data Node administrators:
+
 **Display Shutdown Notification(Index nodes only)**
+
 Display notification about the US Government Shutdown and a link to this resource on the Web-FrontEnd.
 
 1. Backup /usr/local/tomcat/esgf-web-fe/WEB-INF/views/common/banner.jsp
