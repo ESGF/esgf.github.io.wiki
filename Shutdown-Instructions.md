@@ -1,5 +1,11 @@
 During the US Government shutdown, the following actions should be taken by **all** Data Node administrators:
 
+** No truststore download **
+
+Prevent your server from re-downloading the ESGF trust-store from the PCMDI server by issuing the following command ar root:
+
+esg-node --set-auto-fetch-certs false
+
 **Attribute Service**
 
 Use the BADC Attribute Service for CMIP5 access control (instead of the usual PCMDI Attribute Service).
@@ -25,4 +31,3 @@ Backup /usr/local/tomcat/webapps/esg-search/WEB-INF/wget-template
 Replace it with http://esgf-data.dkrz.de/public/wget-template
 
 Restart your node
-
