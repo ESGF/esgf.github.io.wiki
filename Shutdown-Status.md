@@ -64,6 +64,7 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [anl]:          http://dev.esg.anl.gov
 [badc]:         http://esgf-index1.ceda.ac.uk
 [badc1]:        http://cmip-dn1.badc.rl.ac.uk
+[badc2]:        http://esgf-data1.ceda.ac.uk
 [bcc]:          http://
 [bnu]:          http://esg.bnu.edu.cn
 [cccma]:        http://dapp2p.cccma.ec.gc.ca
