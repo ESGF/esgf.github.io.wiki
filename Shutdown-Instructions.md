@@ -2,7 +2,7 @@
 
 During the US Government shutdown, the following actions should be taken by **all** Data Node administrators:
 
-**Display Shutdown Notification(Index nodes only)**
+**Display Shutdown Notification (Index nodes only)**
 
 Display notification about the US Government Shutdown and a link to this resource on the Web-FrontEnd.
 
