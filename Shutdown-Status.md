@@ -48,10 +48,10 @@ NCDC/NOMADS | | | down
 NCI | http://esg2.nci.org.au/esgf-web-fe/| Ben Evans | up
 NERSC | http://sg01.nersc.gov/esgf-web-fe/ | | up
 NIMR/KMA | | Young Hwa Byun | 
-NOAA-ESRL | http://hydra.fsl.noaa.gov Luca Cinquini | down
+NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | down
 NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | down
 NSF-DOE-NCAR | | Shreyas Cholia | 
-ORNL | http:esg.ccs.ornl.gov/esgf-web-fe/| John Harney | up
+ORNL | http://esg.ccs.ornl.gov/esgf-web-fe/| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se/esgf-web-fe/ | Prashanth Dwarakanath | up
 UIO | http://noresg.norstore.uio.no | |
