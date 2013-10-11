@@ -10,7 +10,7 @@ If you are here because your normal node (pcmdi9) is down, any node below should
 ###Node Status
 Node | URL | Admin | Status 
 --- | --- | --- | ---
-ANL | [http://dev.esg.anl.gov][anl] | Eric Blau | up
+ANL | http://dev.esg.anl.gov | Eric Blau | up
 BADC | [http://esgf-index1.ceda.ac.uk][badc] | Stephen Pascoe | up
 BADC | [http://cmip-dn1.badc.rl.ac.uk][badc1] | Stephen Pascoe | up
 BADC | [http://esgf-data1.ceda.ac.uk][badc2] | Stephen Pascoe | up
