@@ -9,13 +9,13 @@ If you are here because your normal node (e.g. pcmdi9) is down, any node below s
 4. If you have have previously generated a wget script you may need to create a new one before downloading.
 
 ###Node Status
-Node | URL | Admin | Status 
+Node | URL | Admin | Status
 --- | --- | --- | ---
 ANL | http://dev.esg.anl.gov| Eric Blau | up
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
-BCC | | Min Wei | 
+BCC | | Min Wei | down
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up
@@ -26,38 +26,38 @@ DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up
 DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up
 DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up
 DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up
-DMI | http://cordexesg.dmi.dk| |
-EC-EARTH | | Alastair McKinstry | 
+DMI | http://cordexesg.dmi.dk| | up
+EC-EARTH | | Alastair McKinstry | down
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up
-GCESS | | Qizhong Wu | 
+GCESS | | Qizhong Wu | down
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
-LASG-CESS | | Kangjun Chen |
-LASG-IAP | | Kangjun Chen |
-LIU | http://esg-dn1.nsc.liu.se | |
+LASG-CESS | | Kangjun Chen | down
+LASG-IAP | | Kangjun Chen | down
+LIU | http://esg-dn1.nsc.liu.se | | up
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up
-MIROC | | Toshihiro Nemoto | 
+MIROC | | Toshihiro Nemoto | down
 NASA-GISS | | Laura Carriere | down
 NASA-GMAO-COLA | | Laura Carriere | down
 NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down
 NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up
-NCC | | Ingo Bethke | 
-NCEP | | Laura Carriere | 
+NCC | | Ingo Bethke | down
+NCEP | | Laura Carriere | down
 NCDC/NOMADS | | | down
 NCI | http://esg2.nci.org.au| Ben Evans | up
-NERSC | http://sg01.nersc.gov | | up
-NIMR/KMA | | Young Hwa Byun | 
-NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | down
+NERSC | http://sg01.nersc.gov | | down
+NIMR/KMA | | Young Hwa Byun | down
+NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up
 NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | down
-NSF-DOE-NCAR | | Shreyas Cholia | 
-ORNL | http://esg.ccs.ornl.gov| John Harney | up
+NSF-DOE-NCAR | | Shreyas Cholia | down
+ORNL | http://esg.ccs.ornl.gov| John Harney | down
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up
-UIO | http://noresg.norstore.uio.no | |
+UIO | http://noresg.norstore.uio.no | | up
 
 ###Questions ([question-forum](http://askbot.esgf.org/questions/))
 question | answer
- --- | ---
+--- | ---
 Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could NOT successfully restart if rainbow was down as the federation trust certs are pulled from there. | Do this and you will be safe to restart your node at will `esg-node --set-auto-fetch-certs false`
