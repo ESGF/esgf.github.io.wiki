@@ -5,6 +5,7 @@ If you are here because your normal node (pcmdi9) is down, any node below should
 2. Create an account (you must have a nasa-jpl account)
 3. Once on the Search page be sure to click "Show All Replicas" 
 
+###Node Status
 Node | URL | Admin | Status 
 --- | --- | --- | ---
 ANL | [http://dev.esg.anl.gov][anl] | Eric Blau | up
@@ -56,8 +57,9 @@ ASKBOT | [http://ask.esgf.org][askbot] | Matthew Harris | up
 SITE | [http://esgf.org][site] | Matthew Harris | up
 WIKI | [https://github.com/ESGF/esgf.github.io/wiki][wiki] | Matthew Harris | up
 
-##Shutdown Issues
+###[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
 
+###Questions (also see [question-forum][askbot]
 question | anwser
  --- | ---
 Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could NOT successfully restart if rainbow was down as the federation trust certs are pulled from there. | Do this and you will be safe to restart your node at will `esg-node --set-auto-fetch-certs false`
