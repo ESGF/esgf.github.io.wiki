@@ -109,6 +109,6 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [pik]:          http://esg.pik-potsdam.de         
 [smhi-liu-nsc]: http://esg-dn1.nsc.liu.se/esgf-web-fe/
 [uio]:          http://noresg.norstore.uio.no  
-[askbot]:       http://askbot.esgf.org       
+[askbot]:       http://askbot.esgf.org/questions/       
 [site]:         http://esgf.org        
 [wiki]:         https://github.com/ESGF/esgf.github.io/wiki
