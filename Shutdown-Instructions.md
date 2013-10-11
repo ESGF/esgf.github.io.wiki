@@ -18,9 +18,8 @@ registrationService="https://esgf-index1.ceda.ac.uk/esgf-idp/secure/registration
 
 Also, make sure that the file /esg/config/esgf_ats.xml does **NOT** contain any CMIP5 references, and is **NOT** automagically updated to contain them.
 
-**wget Script Template**
+**wget Script Template (Index Nodes Only)**
 
-On every index node:
 Backup /usr/local/tomcat/webapps/esg-search/WEB-INF/wget-template
 
 Replace it with http://forge.ipsl.jussieu.fr/prodiguer/attachment/wiki/docs/wget-template
