@@ -33,7 +33,6 @@ LIU | [http://esg-dn1.nsc.liu.se][liu] | |
 LLNL | [http://pcmdi9.llnl.gov][llnl9] | Gavin Bell | up
 LLNL | [http://pcmdi11.llnl.gov][llnl11] | Gavin Bell | up
 MIROC | [][miroc]| Toshihiro Nemoto | 
-MPI/DKRZ | [][mpi/dkrz]| Stephan Kidermann | up
 NASA-GISS | [][nasa-giss]| Laura Carriere | down
 NASA-GMAO-COLA | [][nasa-gmao-cola]| Laura Carriere | down
 NASA-GSFC | [http://esgdata1.nccs.nasa.gov][nasa-gsfc]| Zed Pobre | down
