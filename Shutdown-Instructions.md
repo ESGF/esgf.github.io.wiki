@@ -13,7 +13,7 @@ Display notification about the US Government Shutdown and a link to this resourc
 
 Prevent your server from re-downloading the ESGF trust-store from the PCMDI server by issuing the following command ar root:
 
-esg-node --set-auto-fetch-certs false
+    $ esg-node --set-auto-fetch-certs false
 
 **Attribute Service**
 
@@ -33,12 +33,11 @@ Edit the file /esg/config/esgf_ats_static.xml. Remove all current references to 
       <description="Users of CMIP5 data for commercial purposes"
       <registrationService="https://esgf-index1.ceda.ac.uk/esgf-idp/secure/registrationService.htm"/
     </ats_whitelist>
+
 Also, make sure that the file /esg/config/esgf_ats.xml does **NOT** contain any CMIP5 references, and is **NOT** automagically updated to contain them.
 
 **wget Script Template (Index Nodes Only)**
 
-Backup /usr/local/tomcat/webapps/esg-search/WEB-INF/wget-template
-
-Replace it with http://esgf-data.dkrz.de/public/wget-template
-
-Restart your node
+1. Backup /usr/local/tomcat/webapps/esg-search/WEB-INF/wget-template
+2. Replace it with http://esgf-data.dkrz.de/public/wget-template
+3. Restart your node
