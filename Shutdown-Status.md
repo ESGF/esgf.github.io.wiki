@@ -16,11 +16,11 @@ CCCma | [http://dapp2p.cccma.ec.gc.ca][cccma]| John Scinocca |
 CEA | [http://dods1.extra.cea.fr][cea] | | 
 CMCC| [http://adm07.cmcc.it/esgf-web-fe][cmcc] | | up
 CNRM | [http://esg.cnrm-game-meteo.fr][cnrm]| Eric Gerbier | 
-DKRZ | [http://euclipse1.dkrz.de/esgf-web-fe][dkrz] | Stephan Kindermann | up
-DKRZ | [http://albedo2.dkrz.de][dkrz1] | |
-DKRZ | [http://bmbf-ipcc-ar5.dkrz.de][dkrz2] | |
-DKRZ | [http://cmip3.dkrz.de][dkrz3] | |
-DKRZ CMIP5 | [http://esgf-data.dkrz.de/esgf-web-fe][dkrz-cmip5] | | up
+DKRZ | [http://euclipse1.dkrz.de/esgf-web-fe][dkrz] | Hans Ramthun | up
+DKRZ (replica) | [http://albedo2.dkrz.de][dkrz1] | Stephan Kindermann | up
+DKRZ (MPI)| [http://bmbf-ipcc-ar5.dkrz.de][dkrz2] | Stephan Kindermann | up
+DKRZ (replica)| [http://cmip3.dkrz.de][dkrz3] | Stephan Kindermann | up
+DKRZ CMIP5 | [http://esgf-data.dkrz.de/esgf-web-fe][dkrz-cmip5] | Stephan Kindermann | up
 DMI | [http://cordexesg.dmi.dk][dmi] | |
 EC-EARTH | [][ec-earth]| Alastair McKinstry | 
 FIO | [http://cmip5.fio.org.cn][fio]| Zhenya Song | up
@@ -33,7 +33,7 @@ LIU | [http://esg-dn1.nsc.liu.se][liu] | |
 LLNL | [http://pcmdi9.llnl.gov][llnl9] | Gavin Bell | up
 LLNL | [http://pcmdi11.llnl.gov][llnl11] | Gavin Bell | up
 MIROC | [][miroc]| Toshihiro Nemoto | 
-MPI/DKRZ | [][mpi/dkrz]| Stephan Kidermann | 
+MPI/DKRZ | [][mpi/dkrz]| Stephan Kidermann | up
 NASA-GISS | [][nasa-giss]| Laura Carriere | down
 NASA-GMAO-COLA | [][nasa-gmao-cola]| Laura Carriere | down
 NASA-GSFC | [http://esgdata1.nccs.nasa.gov][nasa-gsfc]| Zed Pobre | down
