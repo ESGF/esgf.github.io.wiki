@@ -56,9 +56,6 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up
 UIO | http://noresg.norstore.uio.no | |
-ASKBOT | http://askbot.esgf.org/questions/ | Matthew Harris | up
-SITE | http://esgf.org | Matthew Harris | up
-WIKI | https://github.com/ESGF/esgf.github.io/wiki | Matthew Harris | up
 
 ###Questions ([question-forum](http://askbot.esgf.org/questions/))
 question | answer
