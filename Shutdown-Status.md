@@ -18,18 +18,18 @@ BCC | [][bcc] | Min Wei |
 BNU | [http://esg.bnu.edu.cn][bnu] | Qizhong Wu | up
 CCCma | [http://dapp2p.cccma.ec.gc.ca][cccma]| John Scinocca |
 CEA (IPSL) | [http://dods1.extra.cea.fr][cea] | Sebastien Denvil | up
-CMCC| [http://adm07.cmcc.it/esgf-web-fe][cmcc] | | up
+CMCC| [http://adm07.cmcc.it/esgf-web-fe/][cmcc] | | up
 CNRM | [http://esg.cnrm-game-meteo.fr][cnrm]| Eric Gerbier | up
-DKRZ | [http://euclipse1.dkrz.de/esgf-web-fe][dkrz] | Hans Ramthun | up
+DKRZ | [http://euclipse1.dkrz.de/esgf-web-fe/][dkrz] | Hans Ramthun | up
 DKRZ (replica) | [http://albedo2.dkrz.de][dkrz1] | Stephan Kindermann | up
 DKRZ (MPI)| [http://bmbf-ipcc-ar5.dkrz.de][dkrz2] | Stephan Kindermann | up
 DKRZ (replica)| [http://cmip3.dkrz.de][dkrz3] | Stephan Kindermann | up
-DKRZ CMIP5 | [http://esgf-data.dkrz.de/esgf-web-fe][dkrz-cmip5] | Stephan Kindermann | up
+DKRZ CMIP5 | [http://esgf-data.dkrz.de/esgf-web-fe/][dkrz-cmip5] | Stephan Kindermann | up
 DMI | [http://cordexesg.dmi.dk][dmi] | |
 EC-EARTH | [][ec-earth]| Alastair McKinstry | 
 FIO | [http://cmip5.fio.org.cn][fio]| Zhenya Song | up
 GCESS | [][gcess]| Qizhong Wu | 
-IPSL | [http://esgf-node.ipsl.fr/esgf-web-fe][ipsl] | Sebastien Denvil | up
+IPSL | [http://esgf-node.ipsl.fr/esgf-web-fe/][ipsl] | Sebastien Denvil | up
 IPSL | [http://vesg.ipsl.fr][ipsl1] | Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
 LASG-CESS | [][lasg-cess]| Kangjun Chen |
@@ -45,17 +45,17 @@ NASA-JPL | [http://esg-datanode.jpl.nasa.gov][nasa-jpl]| Luca Cinquini | up
 NCC | [][ncc]| Ingo Bethke | 
 NCEP | [][ncep]| Laura Carriere | 
 NCDC/NOMADS | [][ncdc/nomads]| | down
-NCI | [http://esg2.nci.org.au/esgf-web-fe][nci] | Ben Evans | up
-NERSC | [http://sg01.nersc.gov/esgf-web-fe][nersc] | | up
+NCI | [http://esg2.nci.org.au/esgf-web-fe/][nci] | Ben Evans | up
+NERSC | [http://sg01.nersc.gov/esgf-web-fe/][nersc] | | up
 NIMR/KMA | [][nimr/kma]| Young Hwa Byun | 
 NOAA-ESRL | [http://hydra.fsl.noaa.gov][noaa-esrl]| Luca Cinquini | down
 NOAA-GFDL | [http://esgdata.gfdl.noaa.gov][noaa-gfdl]| Serguei Nikonov | down
 NSF-DOE-NCAR | [][nsf-doe-ncar]| Shreyas Cholia | 
-ORNL | [http:esg.ccs.ornl.gov/esgf-web-fe][ornl] | John Harney | up
+ORNL | [http:esg.ccs.ornl.gov/esgf-web-fe/][ornl] | John Harney | up
 PIK | [http://esg.pik-potsdam.de][pik] | Matthias Büchner | up
-SMHI-LIU-NSC | [http://esg-dn1.nsc.liu.se/esgf-web-fe][smhi-liu-nsc] | Prashanth Dwarakanath | up
+SMHI-LIU-NSC | [http://esg-dn1.nsc.liu.se/esgf-web-fe/][smhi-liu-nsc] | Prashanth Dwarakanath | up
 UIO | [http://noresg.norstore.uio.no][uio] | |
-ASKBOT | [http://ask.esgf.org][askbot] | Matthew Harris | up
+ASKBOT | [http://askbot.esgf.org/questions/][askbot] | Matthew Harris | up
 SITE | [http://esgf.org][site] | Matthew Harris | up
 WIKI | [https://github.com/ESGF/esgf.github.io/wiki][wiki] | Matthew Harris | up
 
@@ -72,18 +72,18 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [bnu]:          http://esg.bnu.edu.cn
 [cccma]:        http://dapp2p.cccma.ec.gc.ca
 [cea]:          http://dods1.extra.cea.fr
-[cmcc]:         http://adm07.cmcc.it/esgf-web-fe 
+[cmcc]:         http://adm07.cmcc.it/esgf-web-fe/ 
 [cnrm]:         http://esg.cnrm-game-meteo.fr
-[dkrz]:         http://euclipse1.dkrz.de/esgf-web-fe
+[dkrz]:         http://euclipse1.dkrz.de/esgf-web-fe/
 [dkrz1]:        http://albedo2.dkrz.de 
 [dkrz2]:        http://bmbf-ipcc-ar5.dkrz.de 
 [dkrz3]:        http://cmip3.dkrz.de 
-[dkrz-cmip5]:   http://esgf-data.dkrz.de/esgf-web-fe
+[dkrz-cmip5]:   http://esgf-data.dkrz.de/esgf-web-fe/
 [dmi]:          http://cordexesg.dmi.dk
 [ec-earth]:     http://
 [fio]:          http://
 [gcess]:        http://
-[ipsl]:         http://esgf-node.ipsl.fr/esgf-web-fe 
+[ipsl]:         http://esgf-node.ipsl.fr/esgf-web-fe/ 
 [ipsl1]:        http://vesg.ipsl.fr
 [lasg-cess]:    http://
 [lasg-iap]:     http://
@@ -99,15 +99,15 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [ncc]:          http://
 [ncep]:         http://
 [ncdc/nomads]:  http://
-[nci]:          http://esg2.nci.org.au/esgf-web-fe         
-[nersc]:        http://sg01.nersc.gov/esgf-web-fe      
+[nci]:          http://esg2.nci.org.au/esgf-web-fe/         
+[nersc]:        http://sg01.nersc.gov/esgf-web-fe/      
 [nimr/kma]:     http://
 [noaa-esrl]:    http://hydra.fsl.noaa.gov
 [noaa-gfdl]:    http://esgdata.gfdl.noaa.gov 
 [nsf-doe-ncar]: http:// 
-[ornl]:         http://esg.ccs.ornl.gov/esgf-web-fe         
+[ornl]:         http://esg.ccs.ornl.gov/esgf-web-fe/         
 [pik]:          http://esg.pik-potsdam.de         
-[smhi-liu-nsc]: http://esg-dn1.nsc.liu.se/esgf-web-fe
+[smhi-liu-nsc]: http://esg-dn1.nsc.liu.se/esgf-web-fe/
 [uio]:          http://noresg.norstore.uio.no  
 [askbot]:       http://askbot.esgf.org       
 [site]:         http://esgf.org        
