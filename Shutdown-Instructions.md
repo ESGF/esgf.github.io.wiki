@@ -2,6 +2,13 @@
 
 During the US Government shutdown, the following actions should be taken by **all** Data Node administrators:
 
+**Display Shutdown Notification(Index nodes only)**
+
+Display notification about the US Government Shutdown and a link to this resource on the Web-FrontEnd.
+
+1. Backup /usr/local/tomcat/esgf-web-fe/WEB-INF/views/common/banner.jsp
+2. Download http://esg-dn1.nsc.liu.se/dist/shutdown-notice, rename the file as banner.jsp and copy in place of the file mentioned above.
+
 **No truststore download**
 
 Prevent your server from re-downloading the ESGF trust-store from the PCMDI server by issuing the following command ar root:
