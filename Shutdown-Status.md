@@ -59,8 +59,8 @@ WIKI | [https://github.com/ESGF/esgf.github.io/wiki][wiki] | Matthew Harris | up
 
 ###[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
 
-###Questions (also see [question-forum][askbot]
-question | anwser
+###Questions ([question-forum][askbot])
+question | answer
  --- | ---
 Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could NOT successfully restart if rainbow was down as the federation trust certs are pulled from there. | Do this and you will be safe to restart your node at will `esg-node --set-auto-fetch-certs false`
 
