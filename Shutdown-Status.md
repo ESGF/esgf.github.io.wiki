@@ -1,3 +1,5 @@
+###[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
+
 ###Node Down?
 If you are here because your normal node (pcmdi9) is down, any node below should have replicas of the data.
 
@@ -56,8 +58,6 @@ UIO | [http://noresg.norstore.uio.no][uio] | |
 ASKBOT | [http://ask.esgf.org][askbot] | Matthew Harris | up
 SITE | [http://esgf.org][site] | Matthew Harris | up
 WIKI | [https://github.com/ESGF/esgf.github.io/wiki][wiki] | Matthew Harris | up
-
-###[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
 
 ###Questions ([question-forum][askbot])
 question | answer
