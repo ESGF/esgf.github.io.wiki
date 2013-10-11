@@ -10,6 +10,7 @@ Node | URL | Admin | Status
 ANL | [http://dev.esg.anl.gov][anl] | Eric Blau | up
 BADC | [http://esgf-index1.ceda.ac.uk][badc] | Stephen Pascoe | up
 BADC | [http://cmip-dn1.badc.rl.ac.uk][badc1] | Stephen Pascoe | up
+BADC | [http://esgf-data1.ceda.acuk][badc2] | Stephen Pascoe | up
 BCC | [][bcc] | Min Wei | 
 BNU | [http://esg.bnu.edu.cn][bnu] | Qizhong Wu | up
 CCCma | [http://dapp2p.cccma.ec.gc.ca][cccma]| John Scinocca |
