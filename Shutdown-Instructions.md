@@ -19,10 +19,8 @@ Prevent your server from re-downloading the ESGF trust-store from the PCMDI serv
 
 Use the BADC Attribute Service for CMIP5 access control (instead of the usual PCMDI Attribute Service).
 
-Edit the file /esg/config/esgf_ats_static.xml. Remove all current references to CMIP5 endpoints, and replace them with the following endpoints (~~within XML brackets - not shown because of wiki limitations~~ hope I edited it correctly...):
+Edit the file /esg/config/esgf_ats_static.xml. Remove all current references to CMIP5 endpoints, and replace them with these lines (if you have other endpoints, they remain unchanged)
 
-    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <ats_whitelist xmlns="http://www.esgf.org/whitelist">  
       <attribute type="CMIP5 Research"
       <attributeService="https://esgf-index1.ceda.ac.uk/esgf-idp/saml/soap/secure/attributeService.htm"
       <description="Users of CMIP5 data for non-commercial research purposes only"
@@ -32,8 +30,7 @@ Edit the file /esg/config/esgf_ats_static.xml. Remove all current references to 
       <attributeService="https://esgf-index1.ceda.ac.uk/esgf-idp/saml/soap/secure/attributeService.htm"
       <description="Users of CMIP5 data for commercial purposes"
       <registrationService="https://esgf-index1.ceda.ac.uk/esgf-idp/secure/registrationService.htm"/
-    </ats_whitelist>
-
+    
 Also, make sure that the file /esg/config/esgf_ats.xml does **NOT** contain any CMIP5 references, and is **NOT** automagically updated to contain them.
 
 **wget Script Template (Index Nodes Only)**
