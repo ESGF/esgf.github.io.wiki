@@ -1,11 +1,12 @@
 ###[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
 
 ###Node Down?
-If you are here because your normal node (pcmdi9) is down, any node below should have replicas of the data.
+If you are here because your normal node (e.g. pcmdi9) is down, any node below should have replicas of the data.
 
-1. We are recommending [nasa-jpl](http://esg-datanode.jpl.nasa.gov)
-2. Create an account (you must have a nasa-jpl account)
-3. Once on the Search page be sure to click "Show All Replicas" 
+1. Owners of a non-pcmdi9 OpenID should be able to download any data that is replicated or served directly from another node.
+2. Owners of a pcmdi9 OpenID will have to create a new account at another node and re-register for the group required to download the data.  We are recommending the [NASA JPL node](http://esg-datanode.jpl.nasa.gov) for US users.
+3. When searching for data be sure to click "Show All Replicas".
+4. If you have have previously generated a wget script you may need to create a new one before downloading.
 
 ###Node Status
 Node | URL | Admin | Status 
