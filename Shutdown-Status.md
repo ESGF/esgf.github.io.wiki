@@ -16,7 +16,7 @@ BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
 BCC | | Min Wei | 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up
-CCCma | http://dapp2p.cccma.ec.gc.ca John Scinocca |
+CCCma | http://dapp2p.cccma.ec.gc.ca | John Scinocca |
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up
 CMCC| http://adm07.cmcc.it/esgf-web-fe/ | | up
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up
@@ -24,7 +24,7 @@ DKRZ | http://euclipse1.dkrz.de/esgf-web-fe/ | Hans Ramthun | up
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up
 DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up
 DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up
-DKRZ CMIP5 | http://esgf-data.dkrz.de/esgf-web-fe/| Stephan Kindermann | up
+DKRZ CMIP5 | http://esgf-data.dkrz.de/esgf-web-fe/ | Stephan Kindermann | up
 DMI | http://cordexesg.dmi.dk| |
 EC-EARTH | | Alastair McKinstry | 
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up
