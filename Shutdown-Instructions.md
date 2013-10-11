@@ -22,6 +22,8 @@ Also, make sure that the file /esg/config/esgf_ats.xml does **NOT** contain any 
 
 On every index node:
 Backup /usr/local/tomcat/webapps/esg-search/WEB-INF/wget-template
+
 Replace it with http://forge.ipsl.jussieu.fr/prodiguer/attachment/wiki/docs/wget-template
+
 Restart your node
 
