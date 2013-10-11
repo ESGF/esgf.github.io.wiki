@@ -12,3 +12,5 @@ Edit the file /esg/config/esgf_ats_static.xml. Remove all current references to 
             attributeService="https://esgf-index1.ceda.ac.uk/esgf-idp/saml/soap/secure/attributeService.htm"
             description="Users of CMIP5 data for commercial purposes"
             registrationService="https://esgf-index1.ceda.ac.uk/esgf-idp/secure/registrationService.htm"/>
+
+Hi
