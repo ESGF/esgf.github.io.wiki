@@ -45,11 +45,10 @@ NERSC | [http://sg01.nersc.gov/esgf-web-fe][nersc] | | up
 NIMR/KMA | [][nimr/kma]| Young Hwa Byun | 
 NOAA-ESRL | [http://hydra.fsl.noaa.gov][noaa-esrl]| Luca Cinquini | down
 NOAA-GFDL | [http://esgdata.gfdl.noaa.gov][noaa-gfdl]| Serguei Nikonov | down
-NSC-LIU | [][nsc-liu]| Prashanth Dwarakanath | 
 NSF-DOE-NCAR | [][nsf-doe-ncar]| Shreyas Cholia | 
 ORNL | [http:esg.ccs.ornl.gov/esgf-web-fe][ornl] | John Harney | up
 PIK | [http://esg.pik-potsdam.de][pik] | Matthias Büchner | up
-SMHI-LIU-NSC | [http://esg-dn1.nsc.liu.se/esgf-web-fe][smhi-liu-nsc] | | up
+SMHI-LIU-NSC | [http://esg-dn1.nsc.liu.se/esgf-web-fe][smhi-liu-nsc] | Prashanth Dwarakanath | up
 UIO | [http://noresg.norstore.uio.no][uio] | |
 ASKBOT | [http://ask.esgf.org][askbot] | Matthew Harris | up
 SITE | [http://esgf.org][site] | Matthew Harris | up
@@ -100,7 +99,6 @@ Is rainbow.llnl.gov likely to be affected? The last time I checked, nodes could 
 [nimr/kma]:     http://
 [noaa-esrl]:    http://hydra.fsl.noaa.gov
 [noaa-gfdl]:    http://esgdata.gfdl.noaa.gov 
-[nsc-liu]:      http://
 [nsf-doe-ncar]: http:// 
 [ornl]:         http://esg.ccs.ornl.gov/esgf-web-fe         
 [pik]:          http://esg.pik-potsdam.de         
