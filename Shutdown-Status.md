@@ -16,7 +16,7 @@ BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
 BCC | | Min Wei | 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up
-CCCma | http://dapp2p.cccma.ec.gc.ca | John Scinocca |
+CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley |
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up
 CMCC| http://adm07.cmcc.it/esgf-web-fe/ | | up
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up
