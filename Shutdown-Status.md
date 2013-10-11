@@ -14,9 +14,9 @@ BADC | [http://esgf-data1.ceda.ac.uk][badc2] | Stephen Pascoe | up
 BCC | [][bcc] | Min Wei | 
 BNU | [http://esg.bnu.edu.cn][bnu] | Qizhong Wu | up
 CCCma | [http://dapp2p.cccma.ec.gc.ca][cccma]| John Scinocca |
-CEA | [http://dods1.extra.cea.fr][cea] | | 
+CEA (IPSL) | [http://dods1.extra.cea.fr][cea] | Sebastien Denvil | up
 CMCC| [http://adm07.cmcc.it/esgf-web-fe][cmcc] | | up
-CNRM | [http://esg.cnrm-game-meteo.fr][cnrm]| Eric Gerbier | 
+CNRM | [http://esg.cnrm-game-meteo.fr][cnrm]| Eric Gerbier | up
 DKRZ | [http://euclipse1.dkrz.de/esgf-web-fe][dkrz] | Hans Ramthun | up
 DKRZ (replica) | [http://albedo2.dkrz.de][dkrz1] | Stephan Kindermann | up
 DKRZ (MPI)| [http://bmbf-ipcc-ar5.dkrz.de][dkrz2] | Stephan Kindermann | up
