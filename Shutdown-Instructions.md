@@ -7,7 +7,7 @@ During the US Government shutdown, the following actions should be taken by **al
 Display notification about the US Government Shutdown and a link to this resource on the Web-FrontEnd.
 
 1. Backup /usr/local/tomcat/webapps/esgf-web-fe/WEB-INF/views/common/banner.jsp
-2. Download http://esg-dn1.nsc.liu.se/dist/shutdown-notice, rename the file as banner.jsp and copy in place of the file mentioned above.
+2. Download http://esgf-data.dkrz.de/public/banner , rename the file as banner.jsp and copy in place of the file mentioned above.
 
 **No truststore download**
 
