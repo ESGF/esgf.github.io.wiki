@@ -11,7 +11,7 @@ Display notification about the US Government Shutdown and a link to this resourc
 
 **No truststore download**
 
-Prevent your server from re-downloading the ESGF trust-store from the PCMDI server by issuing the following command ar root:
+Prevent your server from re-downloading the ESGF trust-store from the PCMDI server by issuing the following command as root:
 
     $ esg-node --set-auto-fetch-certs false
 
