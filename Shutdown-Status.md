@@ -15,7 +15,7 @@ ANL | http://dev.esg.anl.gov| Eric Blau | up
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
-BCC | | Min Wei | down
+BCC | https://bcccsm.cma.gov.cn| Min Wei | down
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up
