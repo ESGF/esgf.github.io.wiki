@@ -35,7 +35,6 @@ IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
 LASG-CESS | | Kangjun Chen | down
 LASG-IAP | | Kangjun Chen | down
-LIU | http://esg-dn1.nsc.liu.se | | up
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up
 MIROC | | Toshihiro Nemoto | down
