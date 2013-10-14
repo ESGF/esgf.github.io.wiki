@@ -29,7 +29,6 @@ DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up
 DMI | http://cordexesg.dmi.dk| | up
 EC-EARTH | | Alastair McKinstry | down
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up
-GCESS | | Qizhong Wu | down
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
