@@ -15,7 +15,7 @@ ANL | http://dev.esg.anl.gov| Eric Blau | up
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
-BCC | https://bcccsm.cma.gov.cn| Min Wei | down
+BCC | https://bcccsm.cma.gov.cn| Min Wei | up
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up
@@ -32,8 +32,7 @@ FIO | http://cmip5.fio.org.cn| Zhenya Song | up
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
-LASG-CESS | | Kangjun Chen | down
-LASG-IAP | | Kangjun Chen | down
+LASG | http://esg.lasg.ac.cn | Kangjun Chen | up
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up
 MIROC | | Toshihiro Nemoto | down
@@ -50,7 +49,7 @@ NIMR/KMA | | Young Hwa Byun | down
 NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up
 NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | down
 NSF-DOE-NCAR | | Shreyas Cholia | down
-ORNL | http://esg.ccs.ornl.gov| John Harney | down
+ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up
 UIO | http://noresg.norstore.uio.no | | up
