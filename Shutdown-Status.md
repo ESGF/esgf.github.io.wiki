@@ -21,6 +21,7 @@ CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up
 CMCC| http://adm07.cmcc.it | | up
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up
+DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up
 DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up
@@ -35,7 +36,6 @@ IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up
-MIROC | | Toshihiro Nemoto | down
 NASA-GISS | | Laura Carriere | down
 NASA-GMAO-COLA | | Laura Carriere | down
 NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down
