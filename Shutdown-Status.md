@@ -47,7 +47,7 @@ NCI | http://esg2.nci.org.au| Ben Evans | up
 NERSC | http://sg01.nersc.gov | | down
 NIMR/KMA | | Young Hwa Byun | down
 NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up
-NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | down
+NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up
 NSF-DOE-NCAR | | Shreyas Cholia | down
 ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
