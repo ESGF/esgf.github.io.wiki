@@ -34,8 +34,8 @@ IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up
-LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
-LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up
+LLNL | http://pcmdi9.llnl.gov| Gavin Bell | down
+LLNL | http://pcmdi11.llnl.gov| Gavin Bell | down
 NASA-GISS | | Laura Carriere | down
 NASA-GMAO-COLA | | Laura Carriere | down
 NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down
