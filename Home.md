@@ -1,18 +1,19 @@
-Welcome to the ESGF wiki!
-
-##[Shutdown Status](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Status)
-##[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
----
-
+####Welcome to the ESGF wiki!
 The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
 
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. 
 
+####Quick Help
+* [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
+* [Shutdown Status](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Status)
+* [Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
+
+---
+
 ![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
 
-Also, visit the [ ESGF.org ](http://esgf.org)
-web site.
+Also, visit the [ ESGF.org ](http://esgf.org) web site.
 
  System |  Version  (Release) 
  --- | ---
@@ -21,10 +22,7 @@ web site.
 * * *
 
 #  Mark Your Calendars!!!
-
-  *  [ The Third Annual ESGF P2P F2F!!! - Scheduled for December 3rd - 5th 2013 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2013)  (The week before AGU!) 
-
-  *  Please RSVP! Send mail to [ esgf-f2f@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) 
+* [The Third Annual ESGF P2P F2F!!! - Scheduled for December 3rd - 5th 2013](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2013)  (The week before AGU!) 
 
 * * *
 
