@@ -1,3 +1,5 @@
+![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
+
 ####Welcome to the ESGF wiki!
 The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
 
@@ -8,12 +10,7 @@ ESGF.org to share information and collaborate.
 * [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
 * [Shutdown Status](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Status)
 * [Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
-
----
-
-![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
-
-Also, visit the [ ESGF.org ](http://esgf.org) web site.
+* Visit the [ ESGF.org ](http://esgf.org) web site.
 
  System |  Version  (Release) 
  --- | ---
