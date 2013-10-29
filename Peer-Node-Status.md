@@ -23,7 +23,7 @@ IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up
-LLNL | http://pcmdi9.llnl.gov| Gavin Bell | down
+LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | down
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
@@ -40,5 +40,5 @@ NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up
 NSF-DOE-NCAR | | Shreyas Cholia | - 
 ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
-SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up
+SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | down
 UIO | http://noresg.norstore.uio.no | | up
