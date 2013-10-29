@@ -8,7 +8,7 @@ ESGF.org to share information and collaborate.
 
 ####Quick Help
 * [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
-* [Shutdown Status](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Status)
+* [Shutdown Info](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Info)
 * [Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
 * Visit the [ ESGF.org ](http://esgf.org) web site.
 
