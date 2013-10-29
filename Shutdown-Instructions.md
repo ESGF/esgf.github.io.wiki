@@ -1,6 +1,8 @@
-###[Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
-###[Shutdown Info](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Info)
-During the US Government shutdown, the following actions should be taken by **all** Data Node administrators:
+
+* [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
+* [Shutdown Info](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Info)
+
+During shutdowns or outages, the following actions should be taken by **all** Data Node administrators:
 
 **Display Shutdown Notification (Index nodes only)**
 
