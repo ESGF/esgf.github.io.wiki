@@ -1,6 +1,5 @@
-###[Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
-
-###[Peer Node Status Chart](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
+* [Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
+* [Peer Node Status Chart](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
 
 ###Node Down?
 If you are here because your normal node (e.g. pcmdi9) is down, any node below should have replicas of the data.
