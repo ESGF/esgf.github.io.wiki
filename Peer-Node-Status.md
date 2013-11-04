@@ -14,7 +14,7 @@ DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nem
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up
 DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up
-DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up
+DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | down
 DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up
 DMI | http://cordexesg.dmi.dk| | up
 EC-EARTH | | Alastair McKinstry | - 
