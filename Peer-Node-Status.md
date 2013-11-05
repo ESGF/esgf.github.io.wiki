@@ -40,5 +40,5 @@ NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up |11/05/13 : 12:04
 NSF-DOE-NCAR | | Shreyas Cholia | - |11/05/13 : 12:04:30
 ORNL | http://esg.ccs.ornl.gov| John Harney | up |11/05/13 : 12:04:30
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up |11/05/13 : 12:04:30
-SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up |11/05/13 : 12:04:30
+SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | down |11/05/13 : 12:04:30
 UIO | http://noresg.norstore.uio.no | | up |11/05/13 : 12:04:30
