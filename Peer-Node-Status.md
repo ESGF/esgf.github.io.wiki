@@ -1,5 +1,5 @@
-Node | URL | Admin | Status | Date Changed
---- | --- | --- | --- | ---
+Node | URL | Admin | Status 
+--- | --- | --- | --- 
 ANL | http://dev.esg.anl.gov| Eric Blau | up 
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
