@@ -1,44 +1,45 @@
 Node | URL | Admin | Status | Date Changed
 --- | --- | --- | --- | ---
-ANL | http://dev.esg.anl.gov| Eric Blau | up |11/06/13 : 09:01:13
-BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up |11/06/13 : 09:01:13
-BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up |11/06/13 : 09:01:13
-BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up |11/06/13 : 09:01:13
-BCC | https://bcccsm.cma.gov.cn| Min Wei | up |11/06/13 : 09:01:13
-BNU | http://esg.bnu.edu.cn| Qizhong Wu | up |11/06/13 : 09:01:13
-CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up |11/06/13 : 09:01:13
-CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up |11/06/13 : 09:01:13
-CMCC| http://adm07.cmcc.it | | up |11/06/13 : 09:01:13
-CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up |11/06/13 : 09:01:13
-DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up |11/06/13 : 09:01:13
-DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up |11/06/13 : 09:01:13
-DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up |11/06/13 : 09:01:13
-DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up |11/06/13 : 09:01:13
-DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up |11/06/13 : 09:01:13
-DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up |11/06/13 : 09:01:13
-DMI | http://cordexesg.dmi.dk| | up |11/06/13 : 09:01:13
-EC-EARTH | | Alastair McKinstry | - |11/06/13 : 09:01:13
-FIO | http://cmip5.fio.org.cn| Zhenya Song | up |11/06/13 : 09:01:13
-IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up |11/06/13 : 09:01:13
-IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up |11/06/13 : 09:01:13
-IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up |11/06/13 : 09:01:13
-LASG | http://esg.lasg.ac.cn | Kangjun Chen | up |11/06/13 : 09:01:13
-LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up |11/06/13 : 09:01:13
-LLNL | http://pcmdi11.llnl.gov| Gavin Bell | down |11/06/13 : 09:01:13
-NASA-GISS | | Laura Carriere | - |11/06/13 : 09:01:13
-NASA-GMAO-COLA | | Laura Carriere | - |11/06/13 : 09:01:13
-NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up |11/06/13 : 09:01:13
-NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up |11/06/13 : 09:01:13
-NCC | | Ingo Bethke | - |11/06/13 : 09:01:13
-NCEP | | Laura Carriere | - |11/06/13 : 09:01:13
-NCDC/NOMADS | | | - |11/06/13 : 09:01:13
-NCI | http://esg2.nci.org.au| Ben Evans | up |11/06/13 : 09:01:13
-NERSC | http://esg01.nersc.gov | Shreyas Cholia | up |11/06/13 : 09:01:13
-NIMR/KMA | | Young Hwa Byun | - |11/06/13 : 09:01:13
-NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up |11/06/13 : 09:01:13
-NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up |11/06/13 : 09:01:13
-NSF-DOE-NCAR | | Shreyas Cholia | - |11/06/13 : 09:01:13
-ORNL | http://esg.ccs.ornl.gov| John Harney | up |11/06/13 : 09:01:13
-PIK | http://esg.pik-potsdam.de | Matthias Büchner | up |11/06/13 : 09:01:13
-SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up |11/06/13 : 09:01:13
-UIO | http://noresg.norstore.uio.no | | up |11/06/13 : 09:01:13
+ANL | http://dev.esg.anl.gov| Eric Blau | up 
+BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
+BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
+BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
+BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
+BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
+CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
+CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
+CMCC| http://adm07.cmcc.it | | up 
+CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
+DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
+DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up 
+DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up 
+DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up 
+DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up 
+DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up 
+DMI | http://cordexesg.dmi.dk| | up 
+EC-EARTH | | Alastair McKinstry | - 
+FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
+IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
+IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
+IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
+LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
+LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up 
+LLNL | http://pcmdi11.llnl.gov| Gavin Bell | down 
+NASA-GISS | | Laura Carriere | - 
+NASA-GMAO-COLA | | Laura Carriere | - 
+NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
+NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up 
+NCC | | Ingo Bethke | - 
+NCEP | | Laura Carriere | - 
+NCDC/NOMADS | | | - 
+NCI | http://esg2.nci.org.au| Ben Evans | up 
+NERSC | http://esg01.nersc.gov | Shreyas Cholia | up 
+NIMR/KMA | | Young Hwa Byun | - 
+NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up 
+NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up 
+NSF-DOE-NCAR | | Shreyas Cholia | - 
+ORNL | http://esg.ccs.ornl.gov| John Harney | up 
+PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
+SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
+UIO | http://noresg.norstore.uio.no | | up 
+last updated: 11/06/13 : 09:41:28
