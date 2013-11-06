@@ -1,5 +1,5 @@
-Node | URL | Admin | Status 
---- | --- | --- | --- 
+Node | URL | Admin | Status
+--- | --- | --- | ---
 ANL | http://dev.esg.anl.gov| Eric Blau | up 
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
@@ -44,3 +44,4 @@ SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up
 UIO | http://noresg.norstore.uio.no | | up 
 last updated: 11/06/13 : 09:41:28
 last updated: 11/06/13 : 09:42:45
+last updated: 11/06/13 : 14:00:03
