@@ -28,7 +28,7 @@ LLNL | http://pcmdi11.llnl.gov| Gavin Bell | down
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
 NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
-NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up 
+NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | down 
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
 NCDC/NOMADS | | | - 
@@ -47,3 +47,4 @@ last updated: 11/06/13 : 09:42:45
 last updated: 11/06/13 : 14:00:03
 last updated: 11/06/13 : 15:00:03
 last updated: 11/06/13 : 16:00:03
+last updated: 11/06/13 : 17:00:03
