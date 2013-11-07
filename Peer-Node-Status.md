@@ -7,7 +7,7 @@ BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
 BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
-CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | down 
+CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
 CMCC| http://adm07.cmcc.it | | up 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
@@ -61,3 +61,4 @@ last updated: 11/07/13 : 03:00:03
 last updated: 11/07/13 : 04:00:03
 last updated: 11/07/13 : 05:00:03
 last updated: 11/07/13 : 06:00:04
+last updated: 11/07/13 : 07:00:03
