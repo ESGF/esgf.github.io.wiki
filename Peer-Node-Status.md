@@ -8,7 +8,7 @@ BCC | https://bcccsm.cma.gov.cn| Min Wei | up
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
-CMCC| http://adm07.cmcc.it | | up 
+CMCC| http://adm07.cmcc.it | | down 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up 
@@ -55,3 +55,4 @@ last updated: 11/06/13 : 21:00:03
 last updated: 11/06/13 : 22:00:03
 last updated: 11/06/13 : 23:00:03
 last updated: 11/07/13 : 00:00:03
+last updated: 11/07/13 : 01:00:03
