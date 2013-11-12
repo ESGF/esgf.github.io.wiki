@@ -150,6 +150,7 @@ A more copy&paste friendly version of that (using yum for centos):
     
     yum install autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel *ExtUtils* perl-Archive-Tar perl-XML-Parser
 
+NOTE: There are additional prerequisites from the UV-CDAT tool that is installed as part of the DATA configuration of the stack.  Please see them here: https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements, most notably the need for gfortran.
 ###  Can I install it in a machine without host and domain name? (or
 localhost.localdomain?)
 
@@ -1067,4 +1068,3 @@ checkout-screws-exec-bit ](http://superuser.com/questions/204757/git-chmod-
 problem-checkout-screws-exec-bit)
 
 * * *
-
