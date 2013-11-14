@@ -19,8 +19,8 @@ DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up
 DMI | http://cordexesg.dmi.dk| | up 
 EC-EARTH | | Alastair McKinstry | - 
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
-IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | down 
-IPSL | http://vesg.ipsl.fr| Sebastien Denvil | down 
+IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
+IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up 
@@ -40,6 +40,6 @@ NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up
 NSF-DOE-NCAR | | Shreyas Cholia | - 
 ORNL | http://esg.ccs.ornl.gov| John Harney | up 
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
-SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | down 
+SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/13/13 : 08:00:03
+last updated: 11/14/13 : 09:37:16
