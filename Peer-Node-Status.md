@@ -17,7 +17,7 @@ DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up
 DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up 
 DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up 
 DMI | http://cordexesg.dmi.dk| | up 
-EC-EARTH | | Alastair McKinstry | - 
+EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
