@@ -4,12 +4,12 @@ ANL | http://dev.esg.anl.gov| Eric Blau | up
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
-BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
+BCC | https://bcccsm.cma.gov.cn| Min Wei | down 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
-CMCC| http://adm07.cmcc.it | | down 
-CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | down 
+CMCC| http://adm07.cmcc.it | | up 
+CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up 
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up 
@@ -18,7 +18,7 @@ DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up
 DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up 
 DMI | http://cordexesg.dmi.dk| | up 
 EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up 
-FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
+FIO | http://cmip5.fio.org.cn| Zhenya Song | down 
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
@@ -42,4 +42,4 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/16/13 : 06:01:40
+last updated: 11/16/13 : 07:00:08
