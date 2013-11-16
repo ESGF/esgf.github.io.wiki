@@ -8,8 +8,8 @@ BCC | https://bcccsm.cma.gov.cn| Min Wei | up
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
-CMCC| http://adm07.cmcc.it | | up 
-CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
+CMCC| http://adm07.cmcc.it | | down 
+CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | down 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up 
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up 
@@ -32,7 +32,7 @@ NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
 NCDC/NOMADS | | | - 
-NCI | http://esg2.nci.org.au| Ben Evans | down 
+NCI | http://esg2.nci.org.au| Ben Evans | up 
 NERSC | http://esg01.nersc.gov | Shreyas Cholia | up 
 NIMR/KMA | | Young Hwa Byun | - 
 NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up 
