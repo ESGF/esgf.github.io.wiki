@@ -41,5 +41,5 @@ NSF-DOE-NCAR | | Shreyas Cholia | -
 ORNL | http://esg.ccs.ornl.gov| John Harney | up 
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
-UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/17/13 : 03:00:26
+UIO | http://noresg.norstore.uio.no | | down 
+last updated: 11/17/13 : 07:01:39
