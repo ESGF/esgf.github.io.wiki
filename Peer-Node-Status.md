@@ -4,7 +4,7 @@ ANL | http://dev.esg.anl.gov| Eric Blau | up
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
-BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
+BCC | https://bcccsm.cma.gov.cn| Min Wei | down 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
 CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
@@ -42,4 +42,4 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/16/13 : 19:00:23
+last updated: 11/16/13 : 20:03:29
