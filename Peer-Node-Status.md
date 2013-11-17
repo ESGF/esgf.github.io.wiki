@@ -13,7 +13,7 @@ CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up 
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up 
-DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | down 
+DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up 
 DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up 
 DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up 
 DMI | http://cordexesg.dmi.dk| | up 
@@ -42,4 +42,4 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/16/13 : 22:00:36
+last updated: 11/16/13 : 23:00:34
