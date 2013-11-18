@@ -21,7 +21,7 @@ EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
-IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | down 
+IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up 
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up 
@@ -42,4 +42,4 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/18/13 : 05:00:04
+last updated: 11/18/13 : 06:00:03
