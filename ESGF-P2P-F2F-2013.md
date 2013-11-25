@@ -70,7 +70,7 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
   15:35 15:45 | ESGF Security Infrastructure	| Rachana Anaathakrishnan (DOE/ANL) and Phil Kershaw (IS-ENES/BADC)	| 10 min
   15:50 16:00	| Collecting Downloads and User Statistics from Federated Node Sites; and System Monitoring	| Gavin Bell and Sandro Fiore | 10 min
   16:05 16:15	| Enhancing the User Interface (UI) with CoG	| Luca Cinquini (NASA/JPL), Cecelia DeLuca (NOAA/ESRL), and Sylvia Murphy (NOAA/ESRL)	| 10 min
-  16:20 17:20	| DISCUSSION | | 	60 min
+  16:20 17:20	| DISCUSSION | Lead by Gavin M. Bell | 60 min
   17:20 17:30	| Closing Comments and Adjourn Day 1 | | 10 min
   18:00 21:00	| Workshop Dinner: Self-Organizing | | 2-3 hrs
 
