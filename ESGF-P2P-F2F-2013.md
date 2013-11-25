@@ -70,7 +70,7 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
   15:35 15:45 | ESGF Security Infrastructure	| Rachana Anaathakrishnan (DOE/ANL) and Phil Kershaw (IS-ENES/BADC)	| 10 min
   15:50 16:00	| Collecting Downloads and User Statistics from Federated Node Sites; and System Monitoring	| Gavin Bell and Sandro Fiore | 10 min
   16:05 16:15	| Enhancing the User Interface (UI) with CoG	| Luca Cinquini (NASA/JPL), Cecelia DeLuca (NOAA/ESRL), and Sylvia Murphy (NOAA/ESRL)	| 10 min
-  16:20 17:20	| DISCUSSION | Lead by Gavin M. Bell | 60 min
+  16:20 17:20	| DISCUSSION | Gavin M. Bell | 60 min
   17:20 17:30	| Closing Comments and Adjourn Day 1 | | 10 min
   18:00 21:00	| Workshop Dinner: Self-Organizing | | 2-3 hrs
 
@@ -119,7 +119,7 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
   14:00 14:10	| Parallel Rendering and Data Processing in ParaView	| Dave DeMarle	| 10 min
   14:15 14:25	| Unstructured Climate Data Visualization with DV3D: Next-Generation DV3D	| Tom Maxwell (NASA/Goddard) Jerry Potter (NASA/Goddard)	| 10 min
   14:30 14:40	| Data Analysis Tools (DAT)	| Ben Barnett (NYU-Poly)	| 10 min
-  14:45 15:45	| DISCUSSION	| | 60 min
+  14:45 15:45	| DISCUSSION	| Charles Doutriaux | 60 min
   15:45 16:00	| BREAK	| | 15 min
   16:00 17:00	| DEMO	| | 60 min
   17:00 17:20	| Open Discussion: Feedback from Demos & Collaboration Opportunities	| | 20 min
@@ -154,7 +154,7 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
   10:50 11:00	| Using a next-generation climate architecture in education	| Jae Young Bang (USC)	| 10 min
   11:05 11:15	| Server-side Data Processing with PyWPS	| Luca Cinquini (NASA/JPL)	| 10 min
   11:20 11:30	| ClimatePipes: User-Friendly Data Access, Manipulation, Analysis & Visualization of Community Climate Models	| Aashish Chaudhary (Kitware)	| 10 min
-  11:35 12:30	| DISCUSSION | | 	55 min
+  11:35 12:30	| DISCUSSION | Charles Doutriaux | 	55 min
   12:30 13:20	| LUNCH	| | 50 min
   13:20 14:45	| Open Discussion: Feedback & Collaboration Opportunities | | 85 min
   14:45 15:00	| Closing Remarks and Adjourn Meeting	|  | 15 min
