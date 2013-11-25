@@ -177,8 +177,8 @@ when | what | who | length
 
 ##Presentation List
 
-Presentation | Title	| Author(s)	| Organization(s)	| Abstract | E-Mail
---- | --- | --- | --- | --- | --- | ---
+Presentation Title	| Author(s)	| Organization(s)	| Abstract | E-Mail
+--- | --- | --- | --- | --- | ---
 The Increasing WCRP Reliance on ESGF Poses Challenges | Karl Taylor	| DOE/LLNL | The World Climate Research Programme’s (WCRP’s) increasing reliance on ESGF to satisfy the climate community’s demand for easy access to climate model and observational data poses new developmental and operational challenges for ESGF.  Some of the immediate and longer-term priorities are presented with particular emphasis on CMIP and “satellite” MIPs.  Following a review of the successes of CMIP5 and a summary of ESGF-related feedback from the CMIP5 research community, some near-term requirements have become evident.  Priorities include: 1) simplifying procedures for obtaining needed data, and reducing the time required to obtain it, 2) better engagement of and communication with modeling center data nodes, 3) new capabilities for quantifying usage and impact of data, 4) UI’s specialized to individual projects, and 5) documenting, recording, and citing datasets used in research. | taylor13@llnl.gov
 DOE Earth System Model (Project Enterprise) |	David Bader | DOE/LLNL | | bader2@llnl.gov
 NASA-DOE Connections and Program Strategy | Tsendgar Lee | NASA | | tsengdar.j.lee@nasa.gov
