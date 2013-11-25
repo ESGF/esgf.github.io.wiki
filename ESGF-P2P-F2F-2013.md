@@ -7,33 +7,22 @@ Goal | Review current status of ESGF software, plan future development, discuss 
 
 ***
 
-##Instruction on viewing the webinar
-Go-To-Meeting Web information for participating in the meeting online:    
-This Webinar is held daily, from: Dec 3, 2013 to Dec 5, 2013—8:00 AM - 6:00 PM PST    
-Register now at: https://www3.gotomeeting.com/register/487243094    
-
-* * *
 ##  Visitor Forms
-All guests must fill out and return the [ Visitor Form ](http://esgf.org
-/visitor-forms/Group_Visitor_Data_Form.pdf)
-For non US Citizen, you must complete additional forms. To receive the forms,
-please e-mail: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
-National Visitor Form ](http://esgf.org/visitor-
-forms/IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
-Please contact the e-mail list: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [
-gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) &
-[ williams13@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) for
-required forms by August 8th!!  This is to start the paper work rolling to get
-you on site.  You may also fax the required forms to us at  +1-925-422-7675
- . Please have a cover page that indicates this is for the ESGF workshop in
-care of  Dean Williams / Gavin Bell  .
+All guests must fill out and return the [ Visitor Form ](http://esgf.org/visitor-forms/Group_Visitor_Data_Form.pdf)     
+For non US Citizen, you must complete additional forms.      
+To receive the forms, please e-mail: [ esgf-f2f@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov).      
+ [ ForeignNational Visitor Form ](http://esgf.org/visitor-forms/IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)     
+Please contact the e-mail list: [ esgf-f2f@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov)      
+(cc [gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) & [ williams13@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) )      
+for required forms by August 8th!!  This is to start the paper work rolling to get you on site.       
+You may also fax the required forms to us at  +1-925-422-7675.     
+Please have a cover page that indicates this is for the ESGF workshop in care of  Dean Williams / Gavin Bell.    
+
 * * *
 
 Partnerships for the development of next-generation software that will provide distributed access and analysis of simulated, observed, and reanalysis data from the climate and weather communities.    
 
+##Instruction on viewing the webinar
 Go-To-Meeting Web information for participating in the meeting online:    
 This Webinar is held daily, from: Dec 3, 2013 to Dec 5, 2013—8:00 AM - 6:00 PM PST    
 Register now at: https://www3.gotomeeting.com/register/487243094     
@@ -48,30 +37,30 @@ Session One:  Welcome, Safety, Introductions, Opening remarks, and Awards
 
 when | what | who | length
 --- | --- | --- | ---
-08:00 – 08:30 | Arrival time | Dean N. Williams (Host)	| 30 min
-08:30 – 08:40 | Welcome and logistics and Introductions	| Dean N. Williams (DOE/LLNL) | 10 min			
-08:40 – 08:50 |	Opening remarks	| Dean N. Williams, ESGF & UV-CDAT (Principal Investigator) (DOE/LLNL)	| 10 min
-08:50 – 09:00 |	ESGF & UV-CDAT Awards |	Dean N. Williams (DOE/LLNL) | 10 min
+08:00 08:30 | Arrival time | Dean N. Williams (Host)	| 30 min
+08:30 08:40 | Welcome and logistics and Introductions	| Dean N. Williams (DOE/LLNL) | 10 min			
+08:40 08:50 |	Opening remarks	| Dean N. Williams, ESGF & UV-CDAT (Principal Investigator) (DOE/LLNL)	| 10 min
+08:50 09:00 |	ESGF & UV-CDAT Awards |	Dean N. Williams (DOE/LLNL) | 10 min
 			
 Session Two:  Project Presentations
 Community Projects & Requirements
 
 when | what | who | length
 --- | --- | --- | ---			
-09:00 – 09:15 |	Coupled Model Intercomparison Project, phase 6 (CMIP6) and other MIPs | Karl Taylor (DOE/LLNL) | 15 min
-09:20 – 09:30 |	DOE Next-Generation Earth System Model: Development Enterprise | David Bader (DOE/LLNL)	| 10 min
-09:35 – 09:45 |	NASA-DOE Connections and Program Strategy | Tsendgar Lee (NASA) | 10 min
-09:50 – 10:00	| ENES Community Projects	| Sébastien Denvil (IS-ENES/IPSL)	| 15 min
-10:05 – 10:15	| NOAA-Affiliated Community Projects |Cecelia DeLuca (NOAA/ESRL)| 10 min
-10:20 – 10:30	| From obs4MIPs to Routine Benchmarking of Climate Models	| Peter Gleckler (DOE/LLNL) | 10 min
-10:35 – 10:50	| BREAK	| |  15 min
-10:50 – 11:00	| Distributing Reanalysis Data on ESGF | Jerry Potter (NASA/Goddard) | 10 min
-11:05 – 11:15	| ES-DOC Requirements for ESGF | Eric Guilyardi (IS-ENES/IPSL) | 10 min
-11:20 – 11:35	| Introduction to the NASA Computational Modeling; CyberInfrastrucutre (CMAC) program and architecture; and Regional Climate Model Evaluation System (RCMES) | Chris Mattmann (NASA/JPL)	| 15 min
-11:40 – 11:50	| Climate Impact Portal	| Stephen Pascoe (IS-ENES/BADC)	| 10 min
-11:55 – 12:05	| Scaling the Comparison of Models and Observations for CMIP6	| Dan Crichton (NASA/JPL)	| 10 min
-12:10 – 12:30	| DISCUSSION | |  20 min
-12:30 – 13:20	| LUNCH	| |  50 min
+09:00 09:15 |	Coupled Model Intercomparison Project, phase 6 (CMIP6) and other MIPs | Karl Taylor (DOE/LLNL) | 15 min
+09:20 09:30 |	DOE Next-Generation Earth System Model: Development Enterprise | David Bader (DOE/LLNL)	| 10 min
+09:35 09:45 |	NASA-DOE Connections and Program Strategy | Tsendgar Lee (NASA) | 10 min
+09:50 10:00	| ENES Community Projects	| Sébastien Denvil (IS-ENES/IPSL)	| 15 min
+10:05 10:15	| NOAA-Affiliated Community Projects |Cecelia DeLuca (NOAA/ESRL)| 10 min
+10:20 10:30	| From obs4MIPs to Routine Benchmarking of Climate Models	| Peter Gleckler (DOE/LLNL) | 10 min
+10:35 10:50	| BREAK	| |  15 min
+10:50 11:00	| Distributing Reanalysis Data on ESGF | Jerry Potter (NASA/Goddard) | 10 min
+11:05 11:15	| ES-DOC Requirements for ESGF | Eric Guilyardi (IS-ENES/IPSL) | 10 min
+11:20 11:35	| Introduction to the NASA Computational Modeling; CyberInfrastrucutre (CMAC) program and architecture; and Regional Climate Model Evaluation System (RCMES) | Chris Mattmann (NASA/JPL)	| 15 min
+11:40 11:50	| Climate Impact Portal	| Stephen Pascoe (IS-ENES/BADC)	| 10 min
+11:55 12:05	| Scaling the Comparison of Models and Observations for CMIP6	| Dan Crichton (NASA/JPL)	| 10 min
+12:10 12:30	| DISCUSSION | |  20 min
+12:30 13:20	| LUNCH	| |  50 min
 
 Session Three:  ESGF Technical Presentations
 ESGF Community Improvements			
