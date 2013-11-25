@@ -53,34 +53,34 @@ when | what | who | length
 09:00 09:15 |	Coupled Model Intercomparison Project, phase 6 (CMIP6) and other MIPs | Karl Taylor (DOE/LLNL) | 15 min
 09:20 09:30 |	DOE Next-Generation Earth System Model: Development Enterprise | David Bader (DOE/LLNL)	| 10 min
 09:35 09:45 |	NASA-DOE Connections and Program Strategy | Tsendgar Lee (NASA) | 10 min
-09:50 10:00	| ENES Community Projects	| Sébastien Denvil (IS-ENES/IPSL)	| 15 min
-10:05 10:15	| NOAA-Affiliated Community Projects |Cecelia DeLuca (NOAA/ESRL)| 10 min
-10:20 10:30	| From obs4MIPs to Routine Benchmarking of Climate Models	| Peter Gleckler (DOE/LLNL) | 10 min
-10:35 10:50	| BREAK	| |  15 min
-10:50 11:00	| Distributing Reanalysis Data on ESGF | Jerry Potter (NASA/Goddard) | 10 min
-11:05 11:15	| ES-DOC Requirements for ESGF | Eric Guilyardi (IS-ENES/IPSL) | 10 min
-11:20 11:35	| Introduction to the NASA Computational Modeling; CyberInfrastrucutre (CMAC) program and architecture; and Regional Climate Model Evaluation System (RCMES) | Chris Mattmann (NASA/JPL)	| 15 min
-11:40 11:50	| Climate Impact Portal	| Stephen Pascoe (IS-ENES/BADC)	| 10 min
-11:55 12:05	| Scaling the Comparison of Models and Observations for CMIP6	| Dan Crichton (NASA/JPL)	| 10 min
-12:10 12:30	| DISCUSSION | |  20 min
-12:30 13:20	| LUNCH	| |  50 min
+09:50 10:00 | ENES Community Projects	| Sébastien Denvil (IS-ENES/IPSL) | 15 min
+10:05 10:15 | NOAA-Affiliated Community Projects |Cecelia DeLuca (NOAA/ESRL) | 10 min
+10:20 10:30 | From obs4MIPs to Routine Benchmarking of Climate Models | Peter Gleckler (DOE/LLNL) | 10 min
+10:35 10:50 | BREAK	| |  15 min
+10:50 11:00 | Distributing Reanalysis Data on ESGF | Jerry Potter (NASA/Goddard) | 10 min
+11:05 11:15 | ES-DOC Requirements for ESGF | Eric Guilyardi (IS-ENES/IPSL) | 10 min
+11:20 11:35 | Introduction to the NASA Computational Modeling; CyberInfrastrucutre (CMAC) program and architecture; and Regional Climate Model Evaluation System (RCMES) | Chris Mattmann (NASA/JPL)	| 15 min
+11:40 11:50 | Climate Impact Portal | Stephen Pascoe (IS-ENES/BADC)	| 10 min
+11:55 12:05 | Scaling the Comparison of Models and Observations for CMIP6 | Dan Crichton (NASA/JPL)	| 10 min
+12:10 12:30 | DISCUSSION | |  20 min
+12:30 13:20 | LUNCH	| |  50 min
 
 #####Session Three:  ESGF Technical Presentations
 ESGF Community Improvements			
 
 when | what | who | length
 --- | --- | --- | ---		
-13:20 13:30	| ESGF Infrastructure - next steps and gaps?	| Luca Cinquini (NASA/ JPL)	| 10 min
-13:35 13:45	| Demonstration of Update Manager for ESGF	| Prashanth Dwarakanath (IS-ENES/NSC)	| 10 min
-13:50 14:00	| Reproducible Offline ESGF Node Installation: Towards a Multi-Release Installation System for ESGF	| Stephen Pascoe (IS-ENES/BADC)	| 10 min
-14:05 14:15	| ESGF Publication: Improving User Experience	| Rachana Ananthakrishnan (DOE/ANL) and Luca Cinquini (NASA/JPL)	| 10 min
-14:20 14:30	| Observational Data and Metadata Publication into ESGF	| Misha Krassovski et al. (DOE/ORNL)	| 10 min
-	            | ESGF Data Versioning and Fixity: Past, Present, and Future	Stephen Pascoe (IS-ENES/BADC)	| 10 min
-14:35 14:45	| Automated Replication Procedures	Stephan Kindermann (IS-ENES/DKRZ) and Jeff Painter (DOE/LLNL)| 	10 min
-14:50 15:00	| Globus for Data Transfer in ESGF	Rachana Ananthakrishnan (DOE/ANL) and Eric Blau (DOE/ANL)| 	10 min
-15:05 15:20	| BREAK | | 	15 min
-15:20 15:30	| Persistent Identifiers for Data Management and Data Citation: from PIDs to DOIs	| Stephan Kinderman (IS-ENES/DKRZ)| 	10 min
-15:35 15:45	| ESGF Security Infrastructure	| Rachana Anaathakrishnan (DOE/ANL) and Phil Kershaw (IS-ENES/BADC)	10 min
+13:20 13:30 | ESGF Infrastructure - next steps and gaps? | Luca Cinquini (NASA/ JPL) | 10 min
+13:35 13:45 | Demonstration of Update Manager for ESGF	| Prashanth Dwarakanath (IS-ENES/NSC)	| 10 min
+13:50 14:00 | Reproducible Offline ESGF Node Installation: Towards a Multi-Release Installation System for ESGF | Stephen Pascoe (IS-ENES/BADC) | 10 min
+14:05 14:15 | ESGF Publication: Improving User Experience | Rachana Ananthakrishnan (DOE/ANL) and Luca Cinquini (NASA/JPL) | 10 min
+14:20 14:30 | Observational Data and Metadata Publication into ESGF | Misha Krassovski et al. (DOE/ORNL)	| 10 min
+ - | ESGF Data Versioning and Fixity: Past, Present, and Future	| Stephen Pascoe (IS-ENES/BADC)	| 10 min
+14:35 14:45 | Automated Replication Procedures | Stephan Kindermann (IS-ENES/DKRZ) and Jeff Painter (DOE/LLNL) | 10 min
+14:50 15:00 | Globus for Data Transfer in ESGF | Rachana Ananthakrishnan (DOE/ANL) and Eric Blau (DOE/ANL) | 	10 min
+15:05 15:20 | BREAK | | 15 min
+15:20 15:30 | Persistent Identifiers for Data Management and Data Citation: from PIDs to DOIs | Stephan Kinderman (IS-ENES/DKRZ) | 10 min
+15:35 15:45 | ESGF Security Infrastructure	| Rachana Anaathakrishnan (DOE/ANL) and Phil Kershaw (IS-ENES/BADC)	10 min
 15:50 16:00	| Collecting Downloads and User Statistics from Federated Node Sites; and System Monitoring	| Gavin Bell and Sandro Fiore| 	10 min
 16:05 16:15	| Enhancing the User Interface (UI) with CoG	| Luca Cinquini (NASA/JPL), Cecelia DeLuca (NOAA/ESRL), and Sylvia Murphy (NOAA/ESRL)	| 10 min
 16:20 17:20	| DISCUSSION | | 	60 min
