@@ -100,130 +100,87 @@ Day 2: Wednesday, 4 December 2013
 Data Center Requirements and UV-CDAT Technical Presentations and Discussions
 Session Four:  Welcome, Safety 
 
-08:00 – 08:30	Arrival time	Dean N. Williams (Host)	30 min
-08:30 – 08:35	Recap of Day 1 Introduction of Day 2	Dean N. Williams (DOE/LLNL)	5 min
+when | what | who | length
+--- | --- | --- | ---		
+08:00 – 08:30	| Arrival time| 	Dean N. Williams (Host)| 	30 min
+08:30 – 08:35	| Recap of Day 1 Introduction of Day 2	| Dean N. Williams (DOE/LLNL)	| 5 min
 			
 
 Session Five:  Modeling and Data Center Presentations
 Modeling and Data Center Requirements			
 			
-08:35 – 08:45	Australia 	Ben Evans (ANU/NCI)	10 min
-			
-08:50 – 09:00	Germany	Stephan Kindermann (IS-ENES/DKRZ)	10 min
-			
-09:05 – 09:15	France	Sébastien Denvil (IS-ENES/IPSL)	10 min
-			
-09:20 – 09:30	The Status of ESGF-BNU Node in China	Qizhong Wu (China)	10 min
-			
-09:35 – 09:45	Publishing Non-Conforming Data Products into ESGF	Eric Nienhouse, Douglas Schuster, Don Middleton, Steve Worley (NSF/NCAR)	10 min
-			
-09:50 – 10:00	European Collaborative Data Infrastructure (EUDAT)	Stephan Kindermann (IS-ENES/DKRZ)	10 min
-		
-10:05 – 10:20	BREAK	15 min
-		
-10:20 – 10:40	DISCUSSION	20 min
-		
+when | what | who | length
+--- | --- | --- | ---		
+08:35 – 08:45	| Australia 	| Ben Evans (ANU/NCI)	10 min
+08:50 – 09:00	| Germany	| Stephan Kindermann (IS-ENES/DKRZ)	| 10 min
+09:05 – 09:15	| France	| Sébastien Denvil (IS-ENES/IPSL)	| 10 min
+09:20 – 09:30	| The Status of ESGF-BNU Node in China| 	Qizhong Wu (China)	| 10 min
+09:35 – 09:45	| Publishing Non-Conforming Data Products into ESGF	Eric|  Nienhouse, Douglas Schuster, Don Middleton, Steve Worley (NSF/NCAR)	| 10 min
+09:50 – 10:00	| European Collaborative Data Infrastructure (EUDAT)	| Stephan Kindermann (IS-ENES/DKRZ)	| 10 min
+10:05 – 10:20	| BREAK	| | 15 min
+10:20 – 10:40	| DISCUSSION	| | 20 min
 
 
 Session Six:  UV-CDAT Technical Presentations
 UV-CDAT Community Improvements			
-10:40 – 10:50	UV-CDAT Infrastructure: Next Steps and Gaps	Dean Williams (DOE/ LLNL) and Claudio Silva (NYU-Poly)	10 min
-			
-10:55 – 11:05	Attaining Software Quality in Large Projects with Numerous Developers	Dave DeMarle (Kitware)	10 min
-			
-11:10 – 11:20	Building the Next Generation UV-CDAT: A Web-based Informatics Platform for Climate Data Analysis and Visualization	Elo Leung (DOE/LLNL)	10 min
-			
-11:25 – 11:35	Remote Rendering and Analysis for Big Data using ParaViewWeb	Aashish Chaudhary	10 min
-			
-11:40 – 11:50	Diagnostics and Metrics	Jeff Painter and Charles Doutriaux (DOE/LLNL), and Brian Smith (DOE/ORNL)	10 min
-			
-11:55 – 12:05	UV-CDAT Live Exploratory Analysis	John Harney (DOE/ORNL)	10 min
-			
-12:10 – 12:20	Streaming Processing for Remote Data Exploration and Analysis	Timo Bremer (DOE/LLNL)	10 min
-12:25 – 13:15	LUNCH	50 min
-			
-			
-13:15 – 13:25	VisTrails Workflow Parallelism & Scripting	David Koop et al. (NYU-Poly)	10 min
-13:30 – 13:40	Current and Future Directions for Parallel Processing in the UV-CDAT Framework	Brian Smith (DOE/ORNL)	10 min
-			
-13:45 – 13:55	Spaito-Temporal Pipeline for Parallel Visualization and Analysis in ParaView	Curt Canada (DOE/LLNL)	10 min
-14:00 – 14:10	Parallel Rendering and Data Processing in ParaView	Dave DeMarle	10 min
-			
-14:15 – 14:25	Unstructured Climate Data Visualization with DV3D: Next-Generation DV3D	Tom Maxwell (NASA/Goddard) Jerry Potter (NASA/Goddard)	10 min
-			
-14:30 – 14:40	Data Analysis Tools (DAT)	Ben Barnett (NYU-Poly)	10 min
-			
-			
-14:45 – 15:45	DISCUSSION	60 min
-		
-15:45 – 16:00	BREAK	15 min
-		
-16:00 – 17:00	DEMO	60 min
-		
-17:00 – 17:20	Open Discussion: Feedback from Demos & Collaboration Opportunities	20 min
-		
-17:20 – 17:30	Closing Comments and Adjourn Day 2	10 min
-		
-18:00 – 21:00	Workshop Dinner: Self-Organizing	2-3 hrs
+
+when | what | who | length
+--- | --- | --- | ---		
+10:40 – 10:50	| UV-CDAT Infrastructure: Next Steps and Gaps	| Dean Williams (DOE/ LLNL) and Claudio Silva (NYU-Poly)	| 10 min
+10:55 – 11:05	| Attaining Software Quality in Large Projects with Numerous Developers| 	Dave DeMarle (Kitware)	| 10 min
+11:10 – 11:20	| Building the Next Generation UV-CDAT: A Web-based Informatics Platform for Climate Data Analysis and Visualization	| Elo Leung (DOE/LLNL)	| 10 min
+11:25 – 11:35	| Remote Rendering and Analysis for Big Data using ParaViewWeb| 	Aashish Chaudhary	| 10 min
+11:40 – 11:50	| Diagnostics and Metrics	| Jeff Painter and Charles Doutriaux (DOE/LLNL), and Brian Smith (DOE/ORNL)	| 10 min
+11:55 – 12:05	| UV-CDAT Live Exploratory Analysis	John Harney (DOE/ORNL)	10 min
+12:10 – 12:20	| Streaming Processing for Remote Data Exploration and Analysis	| Timo Bremer (DOE/LLNL)	| 10 min
+12:25 – 13:15	| LUNCH	50 min
+13:15 – 13:25	| VisTrails Workflow Parallelism & Scripting	| David Koop et al. (NYU-Poly)	| 10 min
+13:30 – 13:40	| Current and Future Directions for Parallel Processing in the UV-CDAT Framework	| Brian Smith (DOE/ORNL)	| 10 min
+13:45 – 13:55	| Spaito-Temporal Pipeline for Parallel Visualization and Analysis in ParaView	| Curt Canada (DOE/LLNL)	| 10 min
+14:00 – 14:10	| Parallel Rendering and Data Processing in ParaView	| Dave DeMarle	| 10 min
+14:15 – 14:25	| Unstructured Climate Data Visualization with DV3D: Next-Generation DV3D	| Tom Maxwell (NASA/Goddard) Jerry Potter (NASA/Goddard)	| 10 min
+14:30 – 14:40	| Data Analysis Tools (DAT)	| Ben Barnett (NYU-Poly)	| 10 min
+14:45 – 15:45	| DISCUSSION	| | 60 min
+15:45 – 16:00	| BREAK	| | 15 min
+16:00 – 17:00	| DEMO	| | 60 min
+17:00 – 17:20	| Open Discussion: Feedback from Demos & Collaboration Opportunities	| | 20 min
+17:20 – 17:30	| Closing Comments and Adjourn Day 2	| | 10 min
+18:00 – 21:00	| Workshop Dinner: Self-Organizing	| | 2-3 hrs
 		
 
 Day 3: Thursday, 5 December 2013
 Technical Interoperability Discussions
-
 Session Seven:  Welcome, Safety
-08:00 – 08:30	Arrival time	Dean N. Williams (Host)	30 min
-08:30 – 08:35	Recap of Day 1 & 2; Introduction of Day 3	Dean N. Williams (DOE/LLNL)	5 min
+
+when | what | who | length
+--- | --- | --- | ---		
+08:00 – 08:30	| Arrival time	| Dean N. Williams (Host)	| 30 min
+08:30 – 08:35	| Recap of Day 1 & 2; Introduction of Day 3	| Dean N. Williams (DOE/LLNL)	| 5 min
 			
 
 Session Eight:  Community Improvements Technical Presentations
 UV-CDAT Community Improvements			
-08:35 – 08:45	Data Transfer Performance in Preparing for CMIP6	Eli Dart (DOE/ESnet)	10 min
-			
-			
-08:50 – 09:00	ES-DOC: Documentation Eco-System Progress	Mark Greenslade (IS-ENES/IPSL)	10 min
-09:05 – 09:15	Developing a systematic database of observations for evaluating climate models	Huikyo Lee, Chris Mattmann, Duane Waliser and Daniel Crichton (NASA/JPL)	10 min
-			
-			
-09:20 – 09:30	Driving DOE ESM: The Game Changing GUI	Renata McCoy (DOE/LLNL)	10 min
-			
-			
-09:35 – 09:45	Data Reduction Methods for Large Streaming Data	Alex Sim (DOE/LBNL)	10 min
-			
-09:50 – 10:00	Cloud Installation	Ben Evans (ANU/NCI)	10 min
-			
-			
-10:05 – 10:15	ESGF Cluster “Reign Clouds”	Gavin Bell (DOE/LLNL)	10 min
-			
-10:20 – 10:35	BREAK	15 min
-		
-			
-10:35 – 10:45	Overview of OpenClimateGIS and ClimateTranslator: A Python Library and Web Interface for Geospatial Manipulations of CF Climate Data sets	Benjamin Koziol et al. (NASA/JPL)	10 min
-10:50 – 11:00	Using a next-generation climate architecture in education	Jae Young Bang (USC)	10 min
-			
-			
-11:05 – 11:15	Server-side Data Processing with PyWPS	Luca Cinquini (NASA/JPL)	10 min
-			
-11:20 – 11:30	ClimatePipes: User-Friendly Data Access, Manipulation, Analysis & Visualization of Community Climate Models	Aashish Chaudhary (Kitware)	10 min
-		
-		
-11: 35 – 12:30	DISCUSSION	55 min
-		
-12:30 – 13:20	LUNCH	50 min
-		
-		
-13:20 – 14:45	Open Discussion: Feedback & Collaboration Opportunities	85 min
-		
-14:45 – 15:00	Closing Remarks and Adjourn Meeting	15 min
-		
-15:00 – 17:00	Optional Working Group Breakout Sessions	2 hrs
-		
 
-
-
-
-
-##  Agenda
-(TBD)
+when | what | who | length
+--- | --- | --- | ---		
+08:35 – 08:45	| Data Transfer Performance in Preparing for CMIP6	| Eli Dart (DOE/ESnet)	| 10 min
+08:50 – 09:00	| ES-DOC: Documentation Eco-System Progress	| Mark Greenslade (IS-ENES/IPSL)	| 10 min
+09:05 – 09:15	| Developing a systematic database of observations for evaluating climate models	| Huikyo Lee, Chris Mattmann, Duane Waliser and Daniel Crichton (NASA/JPL)	| 10 min
+09:20 – 09:30	| Driving DOE ESM: The Game Changing GUI	| Renata McCoy (DOE/LLNL)	| 10 min
+09:35 – 09:45	| Data Reduction Methods for Large Streaming Data	| Alex Sim (DOE/LBNL)	| 10 min
+09:50 – 10:00	| Cloud Installation | Ben Evans (ANU/NCI)	| 10 min
+10:05 – 10:15	| ESGF Cluster “Reign Clouds”	| Gavin Bell (DOE/LLNL)	| 10 min
+10:20 – 10:35	| BREAK	| | 15 min
+10:35 – 10:45	| Overview of OpenClimateGIS and ClimateTranslator: A Python Library and Web Interface for Geospatial Manipulations of CF Climate Data sets | Benjamin Koziol et al. (NASA/JPL)	| 10 min
+10:50 – 11:00	| Using a next-generation climate architecture in education	| Jae Young Bang (USC)	| 10 min
+11:05 – 11:15	| Server-side Data Processing with PyWPS	| Luca Cinquini (NASA/JPL)	| 10 min
+11:20 – 11:30	| ClimatePipes: User-Friendly Data Access, Manipulation, Analysis & Visualization of Community Climate Models	| Aashish Chaudhary (Kitware)	| 10 min
+11:35 – 12:30	| DISCUSSION | | 	55 min
+12:30 – 13:20	| LUNCH	| | 50 min
+13:20 – 14:45	| Open Discussion: Feedback & Collaboration Opportunities | | 85 min
+14:45 – 15:00	| Closing Remarks and Adjourn Meeting	|  | 15 min
+15:00 – 17:00	| Optional Working Group Breakout Sessions | | 2 hrs
+		
 * * *
 ##  Scratch Pad / Quick Notes
 gavin's thoughts...
