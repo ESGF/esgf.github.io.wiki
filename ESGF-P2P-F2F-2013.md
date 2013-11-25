@@ -1,9 +1,15 @@
-###  ESGF P2P F2F* 2013 Developers' Workshop
-
+##  ESGF P2P F2F* 2013 Developers' Workshop
+key | value
+--- | ---
 DATES | Tuesday December 3rd - Thursday December 5th (3 Days) 
 Location | [Lawrence Livermore National Laboratory, Livermore CA ](http://maps.google.com/maps?q=7000+East+Avenue,+Livermore,+CA&hl=en&ll=37.686232,-121.71195&spn=0.07115,0.048022&sll=37.0625,-95.677068&sspn=124.685896,98.349609&vpsrc=6&hnear=7000+East+Ave,+Livermore,+California+94550&t=m&z=15)
 Goal | Review current status of ESGF software, plan future development, discuss infrastructure and collaboration
 - | The dress code is casual, check the [weather](http://www.weather.com/weather/5-day/94550)
+
+###Unable to attend? Registration full? No fear watch the webinar
+Go-To-Meeting Web information for participating in the meeting online:    
+This Webinar is held daily, from: Dec 3, 2013 to Dec 5, 2013—8:00 AM - 6:00 PM PST    
+Register now at: https://www3.gotomeeting.com/register/487243094    
 
 * * *
 ##  Visitor Forms
