@@ -80,8 +80,8 @@ when | what | who | length
 14:50 15:00 | Globus for Data Transfer in ESGF | Rachana Ananthakrishnan (DOE/ANL) and Eric Blau (DOE/ANL) | 	10 min
 15:05 15:20 | BREAK | | 15 min
 15:20 15:30 | Persistent Identifiers for Data Management and Data Citation: from PIDs to DOIs | Stephan Kinderman (IS-ENES/DKRZ) | 10 min
-15:35 15:45 | ESGF Security Infrastructure	| Rachana Anaathakrishnan (DOE/ANL) and Phil Kershaw (IS-ENES/BADC)	10 min
-15:50 16:00	| Collecting Downloads and User Statistics from Federated Node Sites; and System Monitoring	| Gavin Bell and Sandro Fiore| 	10 min
+15:35 15:45 | ESGF Security Infrastructure	| Rachana Anaathakrishnan (DOE/ANL) and Phil Kershaw (IS-ENES/BADC)	| 10 min
+15:50 16:00	| Collecting Downloads and User Statistics from Federated Node Sites; and System Monitoring	| Gavin Bell and Sandro Fiore | 10 min
 16:05 16:15	| Enhancing the User Interface (UI) with CoG	| Luca Cinquini (NASA/JPL), Cecelia DeLuca (NOAA/ESRL), and Sylvia Murphy (NOAA/ESRL)	| 10 min
 16:20 17:20	| DISCUSSION | | 	60 min
 17:20 17:30	| Closing Comments and Adjourn Day 1 | | 10 min
@@ -103,7 +103,7 @@ Modeling and Data Center Requirements
 			
 when | what | who | length
 --- | --- | --- | ---		
-08:35 08:45	| Australia 	| Ben Evans (ANU/NCI)	10 min
+08:35 08:45	| Australia 	| Ben Evans (ANU/NCI)	| 10 min
 08:50 09:00	| Germany	| Stephan Kindermann (IS-ENES/DKRZ)	| 10 min
 09:05 09:15	| France	| Sébastien Denvil (IS-ENES/IPSL)	| 10 min
 09:20 09:30	| The Status of ESGF-BNU Node in China| 	Qizhong Wu (China)	| 10 min
@@ -123,9 +123,9 @@ when | what | who | length
 11:10 11:20	| Building the Next Generation UV-CDAT: A Web-based Informatics Platform for Climate Data Analysis and Visualization	| Elo Leung (DOE/LLNL)	| 10 min
 11:25 11:35	| Remote Rendering and Analysis for Big Data using ParaViewWeb| 	Aashish Chaudhary	| 10 min
 11:40 11:50	| Diagnostics and Metrics	| Jeff Painter and Charles Doutriaux (DOE/LLNL), and Brian Smith (DOE/ORNL)	| 10 min
-11:55 12:05	| UV-CDAT Live Exploratory Analysis	John Harney (DOE/ORNL)	10 min
+11:55 12:05	| UV-CDAT Live Exploratory Analysis	| John Harney (DOE/ORNL)	| 10 min
 12:10 12:20	| Streaming Processing for Remote Data Exploration and Analysis	| Timo Bremer (DOE/LLNL)	| 10 min
-12:25 13:15	| LUNCH	50 min
+12:25 13:15	| LUNCH	| | 50 min
 13:15 13:25	| VisTrails Workflow Parallelism & Scripting	| David Koop et al. (NYU-Poly)	| 10 min
 13:30 13:40	| Current and Future Directions for Parallel Processing in the UV-CDAT Framework	| Brian Smith (DOE/ORNL)	| 10 min
 13:45 13:55	| Spaito-Temporal Pipeline for Parallel Visualization and Analysis in ParaView	| Curt Canada (DOE/LLNL)	| 10 min
