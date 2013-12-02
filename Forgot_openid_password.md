@@ -1,4 +1,4 @@
-![login](esgf.org/media/images/wiki/esgf_login_screen.png)
+![login](http://esgf.org/media/images/wiki/esgf_login_screen.png)
 
 ###If your current node is running ESGF Release Version 1.5.0 (Brower Park) or newer then the login screen should look like the above.
 
@@ -17,4 +17,3 @@
   + Either you mis-typed your email and/or your at the wrong node
 2. I didn't get an email with a new password
   + check this [page](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status) and contact the node admin, email may not be available for this node
-
