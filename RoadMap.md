@@ -10,9 +10,9 @@
 
   * [ v1.5.0 ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5) (April 30, 2012) 
 
-  * v1.6.0 (~mid October) 
-  * v1.7.0 (~mid November) 
-  * v2.0.0 (~early January) 
+  * v1.6.0 (~mid November) 
+  * v1.7.0 (~early January) 
+  * v2.0.0 (~early April) 
 
 [ * ](https://github.com/ESGF/esgf.github.io/wiki/InternalRoadMap)
 
