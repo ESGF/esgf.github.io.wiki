@@ -193,7 +193,9 @@ $ESGF_HOME/config, then edit that file substituting the approriate values with
 with your institution specific name, message, and logo file (which must be
 located under  images/  ).
 
-  *  Globus Online  . 
+  *  Globus Online  
+        [ Configure Globus Transfer for your node
+](https://github.com/ESGF/esgf.github.io/wiki/ESGF_GO_Admin)
 
 The admin has an option to disable. Note: the default behavior is
 
