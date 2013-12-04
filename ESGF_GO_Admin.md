@@ -14,37 +14,34 @@ of simple configuration steps.
 
 1. You must create a Globus Online account for your portal node:
 
-In order for oAuth to work correctly such that the user does not have to link
+    In order for oAuth to work correctly such that the user does not have to link
 their ESG credential with their Globus Online account, the portal must have
 its own account.  This should be a separate account that is used only for the 
 portal.
-
-  * [ https://www.globus.org/SignUp ](https://www.globusonline.org/SignUp)
+ [ https://www.globus.org/SignUp ](https://www.globusonline.org/SignUp)
 
 2. You should run:
 
-      esg-node --install-globus-online
+    >esg-node --install-globus-online
 
-   This will do three things:
+    This will do three things:
 
-   1. It will create the /esg/config/globusonline.properties file to configure
-the portal to use the Globus Online account and password you created above. It
-will be readable by the tomcat user (but not by everyone) and contain the
-following:
+    + It will create the /esg/config/globusonline.properties file to configure the portal to use the Globus Online account and password you created above. It will be readable by the tomcat user (but not by everyone) and contain the following:
 
-    GOesgfPortalID=username
+        >GOesgfPortalID=username
 
-    GOesgfPortalPassword=password
+        >GOesgfPortalPassword=password
 
 
-   2. It will install /usr/local/bin/mkproxy which is necessary to properly delegate the user's credential to Globus Online to activate the source endpoint.
+    + It will install /usr/local/bin/mkproxy which is necessary to properly delegate the user's credential to Globus Online to activate the source endpoint.
 
-   3. It will put "enableGlobusOnline true" in /esg/config/searchconfig.properties file to enable the
+    + It will put "enableGlobusOnline true" in /esg/config/searchconfig.properties file to enable the
 Globus Online functionality in the portal.
+
 
 3. As a final step, you must send your portal's hostname, and the GOesfdPortalID username (but not the password) to support@globus.org to request that they add your portal to their oAuth whitelist.
 A sample message follows:
 
     As node administrator of the ESGF node HOSTNAME, I'd like to request that our node be added to the oAuth whitelist.
-  The URL that will be redirecting to Globus is http://HOSTNAME/esgf-web-fe/goauthview2, and the Portal's Globus username is USERNAME.
+    The URL that will be redirecting to Globus is http://HOSTNAME/esgf-web-fe/goauthview2, and the Portal's Globus username is USERNAME.
 
