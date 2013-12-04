@@ -1,4 +1,3 @@
-
 ##  Configuring Globus Online on your ESGF Portal (for Administrators)
 
 If you are an ESGF Node Administrator and you would like to configure your
@@ -10,73 +9,42 @@ integration. For more information about preparing your data, please read the
 documentation on _ [ Data Publishing
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Publishing) .
 
-There are a few prerequisites to enabling the Globus Online transfer method
-within the ESGF portal.
+Most prerequisites to enabling the Globus Online transfer method within the ESGF portal are automatically handled by the ESGF installer (version 1.5 and later).  The Administrator needs only to perform a couple
+of simple configuration steps.
 
-1) You must install mkproxy on the portal node:
-
-In order to properly delegate the user's credential to Globus Online to
-activate the source endpoint, the ESGF portal needs mkproxy to be installed in
-/usr/local/bin/mkproxy. Here's an install script that downloads it, builds it,
-then installs and erases the working dir. Run this as root for proper install
-access:
-
-[ http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh
-](http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh)
-
-An example of how this can be installed in 2 steps is shown below:
-
-    
-    
-    [root@sempai bin]# wget http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh
-    --2012-11-08 10:37:38--  http://www.mcs.anl.gov/~neillm/esg/install_mkproxy.sh
-    Resolving www.mcs.anl.gov... 140.221.6.95
-    Connecting to www.mcs.anl.gov|140.221.6.95|:80... connected.
-    HTTP request sent, awaiting response... 200 OK
-    Length: 378 [text/x-sh]
-    Saving to: `install_mkproxy.sh'
-    
-    100%[=======================================================================================================================================================================>] 378         --.-K/s   in 0s
-    
-    2012-11-08 10:37:39 (40.1 MB/s) - `install_mkproxy.sh' saved [378/378]
-    
-    [root@sempai ~]# sh install_mkproxy.sh
-    --2012-11-08 10:38:01--  http://www.mcs.anl.gov/~neillm/esg/mkproxy-10-15-2012.tar.gz
-    Resolving www.mcs.anl.gov... 140.221.6.95
-    Connecting to www.mcs.anl.gov|140.221.6.95|:80... connected.
-    HTTP request sent, awaiting response... 200 OK
-    Length: 7876 (7.7K) [application/x-gzip]
-    Saving to: `mkproxy-10-15-2012.tar.gz'
-    
-    100%[=======================================================================================================================================================================>] 7,876       --.-K/s   in 0.02s
-    
-    2012-11-08 10:38:02 (461 KB/s) - `mkproxy-10-15-2012.tar.gz' saved [7876/7876]
-    
-    gcc -o mkproxy mkproxy.c -lcrypto
-    [root@sempai ~]#
-
-2) You must create a Globus Online account for your portal node:
+1. You must create a Globus Online account for your portal node:
 
 In order for oAuth to work correctly such that the user does not have to link
 their ESG credential with their Globus Online account, the portal must have
-its own account.
+its own account.  This should be a separate account that is used only for the 
+portal.
 
-  * [ https://www.globusonline.org/SignUp ](https://github.com/ESGF/esgf.github.io/wiki/|SignUp)
+  * [ https://www.globus.org/SignUp ](https://www.globusonline.org/SignUp)
 
-3) You must create the /esg/config/globusonline.properties file to configure
+2. You should run:
+
+      esg-node --install-globus-online
+
+   This will do three things:
+
+   1. It will create the /esg/config/globusonline.properties file to configure
 the portal to use the Globus Online account and password you created above. It
-should be readable by the tomcat user (but not by everyone) and contain the
+will be readable by the tomcat user (but not by everyone) and contain the
 following:
 
-    
-    
     GOesgfPortalID=username
+
     GOesgfPortalPassword=password
 
-4) You must create the /esg/config/searchconfig.properties file to enable the
-Globus Online functionality in the portal. It must contain:
 
-    
-    
-    enableGlobusOnline=true
+   2. It will install /usr/local/bin/mkproxy which is necessary to properly delegate the user's credential to Globus Online to activate the source endpoint.
+
+   3. It will put "enableGlobusOnline true" in /esg/config/searchconfig.properties file to enable the
+Globus Online functionality in the portal.
+
+3. As a final step, you must send your portal's hostname, and the GOesfdPortalID username (but not the password) to support@globus.org to request that they add your portal to their oAuth whitelist.
+A sample message follows:
+
+    As node administrator of the ESGF node HOSTNAME, I'd like to request that our node be added to the oAuth whitelist.
+  The URL that will be redirecting to Globus is http://HOSTNAME/esgf-web-fe/goauthview2, and the Portal's Globus username is USERNAME.
 
