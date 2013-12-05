@@ -1,4 +1,3 @@
-
 #  ESGF Search Services Configuration
 
 Currently, each ESGF Index Node administrator is responsible for configuring
@@ -51,8 +50,9 @@ situation calls.
         <value>esgf-data.dkrz.de:8983/solr</value>
         <value>adm07.cmcc.it:8983/solr</value>
         <value>esgf-node.ipsl.fr:8983/solr</value>
-        <value>noresg.norstore.uio.no:8983</value>
-        <value>esg-dn1.nsc.liu.se:8983</value>
+        <value>noresg.norstore.uio.no:8983/solr</value>
+        <value>esg-dn1.nsc.liu.se:8983/solr</value>
+        <value>cordexesg.dmi.dk:8983/solr</value>
       
         <!-- Australia -->
         <value>esg2.nci.org.au:8983/solr</value>
