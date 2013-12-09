@@ -14,7 +14,7 @@ ESGF.org to share information and collaborate.
 
  System |  Version  (Release) 
  --- | ---
-[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) | [1.6.0](http://esgf.org/releases.html) (Bushwick/Myrtle Release)
+[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) | [1.6.2](http://esgf.org/releases.html) (Bushwick/Myrtle Release)
 
 * * *
 
