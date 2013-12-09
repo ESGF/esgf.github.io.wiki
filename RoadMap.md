@@ -1,6 +1,6 @@
 #  ESGF Releases
 
-  * Current Release: [ Version 1.6.3 ](http://esgf.org/release1.6.html) (November 2013) 
+  * Current Release: [ Version 1.6.2 ](http://esgf.org/release1.6.html) (November 2013) 
 
   * Previous Releases: [ Version 1.5 ](http://esgf.org/release1.5.html)
 
