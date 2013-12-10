@@ -32,7 +32,7 @@ NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
 NCDC/NOMADS | | | - 
-NCI | http://esg2.nci.org.au| Ben Evans | up 
+NCI | http://esg2.nci.org.au| Ben Evans | down 
 NERSC | http://esg01.nersc.gov | Shreyas Cholia | up 
 NIMR/KMA | | Young Hwa Byun | - 
 NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up 
@@ -42,4 +42,4 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 12/10/13 : 10:00:02
+last updated: 12/10/13 : 11:00:03
