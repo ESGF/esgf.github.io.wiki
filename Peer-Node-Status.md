@@ -15,7 +15,7 @@ DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up 
 DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up 
 DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up 
-DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up 
+DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | down 
 DMI | http://cordexesg.dmi.dk| | up 
 EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up 
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
@@ -24,7 +24,7 @@ IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
 LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up 
-LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up 
+LLNL | http://pcmdi11.llnl.gov| Gavin Bell | down 
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
 NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
@@ -42,4 +42,4 @@ ORNL | http://esg.ccs.ornl.gov| John Harney | up
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 11/18/13 : 09:00:04
+last updated: 12/09/13 : 17:03:38
