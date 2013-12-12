@@ -1,7 +1,8 @@
 The following working groups were identified during the ESGF 2013 Workshop held at LLNL. 
 
 If you are interested in participating to a working group, please subscribe to the corresponding mailing list by sending an email from your account to majordomo@lists.llnl.gov, including the following line in the email body:
-subscribe "insert here the mailing list title"
+
+_subscribe "insert here the mailing list title"_
 
 ### Installation Working Group
 
