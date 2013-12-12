@@ -107,5 +107,17 @@ subscribe <mailing list title>
 * Karl Taylor
 * Frank Touissant
 
-
 **Mailing List**: esgf-cv@lists.llnl.gov
+
+### Documentation and Support Working Group
+
+**Goal**: to promote the development of outstanding documentation for the ESGF system for a variety of audiences: users, developers, managers; and to investigate and deploy all possible venues for supporting the ESGF user community.
+
+**Current Subscribers**:
+
+* Luca Cinquini
+* Stephen Pascoe
+* Prashanth Dwarakanath
+* Torsten Rathmann
+
+**Mailing List**: esgf-support@lists.llnl.gov
