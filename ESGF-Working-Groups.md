@@ -81,7 +81,6 @@ subscribe <mailing list title>
 
 **Mailing List**: esgf-security@lists.llnl.gov
 
-
 ### Data Publishing Working Group
 
 **Goal**: to investigate and implement new tools and services for publishing heterogenous resources to the ESGF system
@@ -95,3 +94,18 @@ subscribe <mailing list title>
 * Katharina Berger 
 
 **Mailing List**: esgf-publishing@lists.llnl.gov
+
+### Controlled Vocabularies Working Group
+
+**Goal**: to formalize the vocabularies used by ESGF to publish, search and describe resources of any kind: data, models, instruments etc.
+
+**Current Subscribers**:
+
+* Luca Cinquini
+* Mark Morgan
+* Martin Jukes
+* Karl Taylor
+* Frank Touissant
+
+
+**Mailing List**: esgf-cv@lists.llnl.gov
