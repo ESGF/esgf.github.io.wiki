@@ -67,3 +67,16 @@ subscribe <mailing list title>
 * Frank Touissaint
 
 **Mailing List**: esgf-networking@lists.llnl.gov
+
+### Security Working Group
+
+**Goal**: to design and implement the next generation security framework for ESGF (spanning Identity Management, Authentication and Authorization)
+
+**Current Subscribers**:
+
+* Philip Kershaw
+* Rachana Anathakrishnan
+* Luca Cinquini
+* Gavin Bell
+
+**Mailing List**: esgf-security@lists.llnl.gov
