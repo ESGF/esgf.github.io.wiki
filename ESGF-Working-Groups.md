@@ -2,9 +2,9 @@ The following working groups were identified during the ESGF 2013 Workshop held 
 
 ### Installation Working Group
 
-Goal: to constructively improve the process of installing and configuring an ESGF Node, in all possible flavor combinations.
+**Goal**: to constructively improve the process of installing and configuring an ESGF Node, in all possible flavor combinations.
 
-Current Subscribers:
+**Current Subscribers**:
 * Gavin M. Bell
 * Prashanth Dwarakanath
 * Alan Iwi
