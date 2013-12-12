@@ -50,3 +50,20 @@ subscribe <mailing list title>
 * Stephan Kindermann
 
 **Mailing List**: esgf-cloud@lists.llnl.gov
+
+### Networking Working Group
+
+**Goal**: to benchmark and improve the performance of data transfer across the ESGF system
+
+**Current Subscribers**:
+
+* Eli Dart
+* Gavin M. Bell
+* Matt Prichard
+* Ben Evans
+* Sébastien Denvil
+* Mary Hester
+* Gerald Vogt
+* Frank Touissaint
+
+**Mailing List**: esgf-networking@lists.llnl.gov
