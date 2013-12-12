@@ -22,8 +22,31 @@ subscribe <mailing list title>
 
 ### Server Side Computation Working Group
 
-**Goal**: to design and implement the next generation architecture for executing server side computation on data available through the ESGF system
+**Goal**: to design and implement a scalable architecture for executing server side computation on data available through the ESGF system
 
 **Current Subscribers**:
 
-Mailing List: esgf-server-side@lists.llnl.gov
+* Gavin M. Bell
+* Luca Cinquini
+* Sébastien Denvil
+* Charles Doutriaux
+* Stephan Kindermann
+
+**Mailing List**: esgf-server-side@lists.llnl.gov
+
+### Cloud Working Group
+
+**Goal**: to enable installation and operation of the ESGF infrastructure on the cloud
+
+**Current Subscribers**:
+
+* Gavin M. Bell
+* Ben Evans/Chris Allen
+* Luca Cinquini
+* Sébastien Denvil
+* Charles Doutriaux
+* Dan Duffy
+* Philip Kershaw
+* Stephan Kindermann
+
+**Mailing List**: esgf-cloud@lists.llnl.gov
