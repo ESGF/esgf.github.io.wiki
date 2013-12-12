@@ -80,3 +80,18 @@ subscribe <mailing list title>
 * Gavin Bell
 
 **Mailing List**: esgf-security@lists.llnl.gov
+
+
+### Data Publishing Working Group
+
+**Goal**: to investigate and implement new tools and services for publishing heterogenous resources to the ESGF system
+
+**Current Subscribers**:
+
+* Luca Cinquini
+* Stephen Pascoe
+* Sébastien Denvil
+* John Bongiovanni
+* Katharina Berger 
+
+**Mailing List**: esgf-publishing@lists.llnl.gov
