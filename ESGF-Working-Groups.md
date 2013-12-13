@@ -3,7 +3,9 @@ The following working groups were identified during the ESGF 2013 Workshop held 
 If you are interested in participating to a working group, please subscribe to the corresponding mailing list by sending an email from your account to majordomo@lists.llnl.gov, including the following line in the email body:
 
 _subscribe "insert here the mailing list title"_
+
 ----
+
 ### Installation Working Group
 
 **Goal**: to constructively improve the process of installing and configuring an ESGF Node, in all possible flavor combinations.
@@ -21,6 +23,8 @@ _subscribe "insert here the mailing list title"_
 
 **Mailing List**: esgf-installation@lists.llnl.gov
 
+----
+
 ### Server Side Computation Working Group
 
 **Goal**: to design and implement a scalable architecture for executing server side computation on data available through the ESGF system
@@ -34,6 +38,8 @@ _subscribe "insert here the mailing list title"_
 * Stephan Kindermann
 
 **Mailing List**: esgf-server-side@lists.llnl.gov
+
+----
 
 ### Cloud Working Group
 
@@ -52,6 +58,8 @@ _subscribe "insert here the mailing list title"_
 
 **Mailing List**: esgf-cloud@lists.llnl.gov
 
+----
+
 ### Networking Working Group
 
 **Goal**: to benchmark and improve the performance of data transfer across the ESGF system
@@ -69,6 +77,8 @@ _subscribe "insert here the mailing list title"_
 
 **Mailing List**: esgf-networking@lists.llnl.gov
 
+----
+
 ### Security Working Group
 
 **Goal**: to design and implement the next generation security framework for ESGF (spanning Identity Management, Authentication and Authorization)
@@ -81,6 +91,8 @@ _subscribe "insert here the mailing list title"_
 * Gavin Bell
 
 **Mailing List**: esgf-security@lists.llnl.gov
+
+----
 
 ### Data Publishing Working Group
 
@@ -96,6 +108,8 @@ _subscribe "insert here the mailing list title"_
 
 **Mailing List**: esgf-publishing@lists.llnl.gov
 
+----
+
 ### Controlled Vocabularies Working Group
 
 **Goal**: to formalize the vocabularies used by ESGF to publish, search and describe resources of any kind: data, models, instruments etc.
@@ -109,6 +123,8 @@ _subscribe "insert here the mailing list title"_
 * Frank Touissant
 
 **Mailing List**: esgf-ctrl-vocab@lists.llnl.gov
+
+----
 
 ### Documentation and Support Working Group
 
