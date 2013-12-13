@@ -108,7 +108,7 @@ _subscribe "insert here the mailing list title"_
 * Karl Taylor
 * Frank Touissant
 
-**Mailing List**: esgf-cv@lists.llnl.gov
+**Mailing List**: esgf-ctrl-vocab@lists.llnl.gov
 
 ### Documentation and Support Working Group
 
