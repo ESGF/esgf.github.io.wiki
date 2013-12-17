@@ -7,7 +7,7 @@ BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
 BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
-CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | up 
+CEA (IPSL) | http://dods1.extra.cea.fr | Sebastien Denvil | down 
 CMCC| http://adm07.cmcc.it | Sandro Fiore| up 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
@@ -41,10 +41,6 @@ NSF-DOE-NCAR | | Shreyas Cholia | -
 ORNL | http://esg.ccs.ornl.gov| John Harney | up 
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
-<<<<<<< HEAD
 UIO | http://noresg.norstore.uio.no | | up 
-last updated: 12/13/13 : 07:00:02
-=======
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 12/12/13 : 16:05:22
->>>>>>> ee6500f37c34986cef685ef086fdc4be78bff83c
+last updated: 12/17/13 : 10:21:53
