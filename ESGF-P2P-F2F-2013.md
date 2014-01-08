@@ -176,7 +176,7 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
   * DOE/LLNL
   * The World Climate Research Programme’s (WCRP’s) increasing reliance on ESGF to satisfy the climate community’s demand for easy access to climate model and observational data poses new developmental and operational challenges for ESGF.  Some of the immediate and longer-term priorities are presented with particular emphasis on CMIP and “satellite” MIPs.  Following a review of the successes of CMIP5 and a summary of ESGF-related feedback from the CMIP5 research community, some near-term requirements have become evident.  Priorities include: 1) simplifying procedures for obtaining needed data, and reducing the time required to obtain it, 2) better engagement of and communication with modeling center data nodes, 3) new capabilities for quantifying usage and impact of data, 4) UI’s specialized to individual projects, and 5) documenting, recording, and citing datasets used in research.
 
-* [DOE Earth System Model (Project Enterprise) ](https://drive.google.com/?urp&authuser=0#folders/0B9ujfLwKjsbhTkhEVEdrZlJ5RW8)
+* [DOE Earth System Model (Project Enterprise) ](https://docs.google.com/document/d/1YYGMpJt54z2gndFEQ4B975QH2BF-hiRObR72rjemwRU/edit)
   *	David Bader
   * bader2@llnl.gov
   * DOE/LLNL
