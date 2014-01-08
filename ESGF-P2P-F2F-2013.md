@@ -164,19 +164,19 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
 
 ##Presentation List
 *	Presentation Title
-* Author(s)	
-* E-Mail
-* Organization(s)	
-* Abstract  
+  * Author(s)	
+  * E-Mail
+  * Organization(s)	
+  * Abstract  
 
 ####COMMUNITY PROJECTS & REQUIREMENTS
-*	The Increasing WCRP Reliance on ESGF Poses Challenges 
+*	[The Increasing WCRP Reliance on ESGF Poses Challenges](https://docs.google.com/presentation/d/1mULFiFx0Gw7zGqv1bJE1FztdaCeeQ25Elp3HLhaybGk/edit#slide=id.p29) 
   * Karl Taylor
   * taylor13@llnl.gov
   * DOE/LLNL
   * The World Climate Research Programme’s (WCRP’s) increasing reliance on ESGF to satisfy the climate community’s demand for easy access to climate model and observational data poses new developmental and operational challenges for ESGF.  Some of the immediate and longer-term priorities are presented with particular emphasis on CMIP and “satellite” MIPs.  Following a review of the successes of CMIP5 and a summary of ESGF-related feedback from the CMIP5 research community, some near-term requirements have become evident.  Priorities include: 1) simplifying procedures for obtaining needed data, and reducing the time required to obtain it, 2) better engagement of and communication with modeling center data nodes, 3) new capabilities for quantifying usage and impact of data, 4) UI’s specialized to individual projects, and 5) documenting, recording, and citing datasets used in research.
 
-* DOE Earth System Model (Project Enterprise) 
+* [DOE Earth System Model (Project Enterprise) ](https://drive.google.com/?urp&authuser=0#folders/0B9ujfLwKjsbhTkhEVEdrZlJ5RW8)
   *	David Bader
   * bader2@llnl.gov
   * DOE/LLNL
