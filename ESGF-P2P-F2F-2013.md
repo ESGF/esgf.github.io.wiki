@@ -163,70 +163,70 @@ Dates | Tuesday December 3rd - Thursday December 5th (3 Days)
   * * *
 
 ##Presentation List
-* Presentation Title
+###### Presentation Title
 * Author(s)	
 * E-Mail
 * Organization(s)	
 * Abstract  
 
 ####COMMUNITY PROJECTS & REQUIREMENTS
-* The Increasing WCRP Reliance on ESGF Poses Challenges 
+###### The Increasing WCRP Reliance on ESGF Poses Challenges 
 * Karl Taylor
 * taylor13@llnl.gov
 * DOE/LLNL
 * The World Climate Research Programme’s (WCRP’s) increasing reliance on ESGF to satisfy the climate community’s demand for easy access to climate model and observational data poses new developmental and operational challenges for ESGF.  Some of the immediate and longer-term priorities are presented with particular emphasis on CMIP and “satellite” MIPs.  Following a review of the successes of CMIP5 and a summary of ESGF-related feedback from the CMIP5 research community, some near-term requirements have become evident.  Priorities include: 1) simplifying procedures for obtaining needed data, and reducing the time required to obtain it, 2) better engagement of and communication with modeling center data nodes, 3) new capabilities for quantifying usage and impact of data, 4) UI’s specialized to individual projects, and 5) documenting, recording, and citing datasets used in research.
 
-* DOE Earth System Model (Project Enterprise) 
+###### DOE Earth System Model (Project Enterprise) 
 *	David Bader
 * bader2@llnl.gov
 * DOE/LLNL
 
-* NASA-DOE Connections and Program Strategy 
+###### NASA-DOE Connections and Program Strategy 
 * Tsendgar Lee
 * tsengdar.j.lee@nasa.gov
 * NASA
 
-* ENES Community Projects
+###### ENES Community Projects
 * Sébastien Denvil
 * sebastien.denvil@ipsl.jussieu.fr
 * IS-ENES/IPSL
 * "This talk will present the overall strategy of the ENES community (European Network for Earth System modeling) and will particularly focus on its infrastructure activity and project : IS-ENES (InfraStructure for ENES). As a project infrastructure IS-ENES : 1. coordinates and operates the European deployment of ESGF and ES-DOC 2. supports a selected set of projects (like CMIP5, CORDEX, ...) 3. contribute developments to ESGF and ES-DOC software components 4. contribute bridging the gap towards the impact community (climate4impact application/portal)"
 
-* NOAA-Affiliated Community Projects
+###### NOAA-Affiliated Community Projects
 * Cecelia DeLuca
 * ceceliadid@gmail.com
 * NOAA/ESRL
 * This talk highlights a set of NOAA-affiliated community projects that are utilizing ESGF, CoG, and ES-DOC resources.  Projects include the High Impact Weather Prediction Project (HIWPP), a MIP designed to evaluate new approaches in numerical weather prediction; the National Climate Predictions and Projections Platform (NCPP), which is focused on evaluation and translation of climate data products; the ongoing atmospheric Dynamical Core Model Intercomparison Project (DCMIP); and the NOAA Environmental Software Infrastructure and Interoperability (NESII) group.
 
-* From obs4MIPs to Routine Benchmarking of Climate Models
+###### From obs4MIPs to Routine Benchmarking of Climate Models
 * Peter Gleckler
 * gleckler1@llnl.gov
 * DOE/LLNL
 * Through its distributed approach to data delivery, ESGF serves the needs of CMIP5 and related MIPs. By adhering to the Climate and Forecast (CF) metadata convention for model output, these MIPs ensure that critical metadata can be both readily searched via ESGF and efficiently analyzed by scientists. These advancements to the organization and delivery of climate model output are now being applied to observational datasets in the obs4MIPs project. Select NASA products routinely used for model evaluation are now accessible on ESGF via the obs4MIPs project, as are some from CFMIP-OBS, with others are also becoming available.  This presentation will describe efforts underway to exploit the above infrastructural advancements for the purpose of improving how routine model benchmarking is performed in MIPs. Technological challenges to this endeavor will be highlighted.				
 
-*  Distributing Reanalysis Data on ESGF
+######  Distributing Reanalysis Data on ESGF
 * Jerry Potter
 * gerald.potter@nasa.gov
 * NASA/GSFC
 * Reanalysis has become an important tool for use by the atmospheric science community and the data available from the various reanalysis centers is offered in a variety of formats and structure. This variety among the reanalysis efforts makes intercomparison a laborious process. In order to make the data more easily accessible, a new community project called ana4MIPs will be available from the ESGF distributed archive and will include selections from the major reanalysis centers. The data is formatted in a similar way to the CMIP5 archive and will be distributed though ESGF . The data adhere to all the standards used by CMIP5 allowing easy comparison among the various reanalyses and between reanalyses and CMIP5 model output. I also will discuss the strengths and weaknesses of reanalysis and the need for a reanalysis intercomparison.
 
-* ES-DOC and ESGF
+###### ES-DOC and ESGF
 * Eric Guilyardii, Cecelia DeLuca, Sébastien Denvil, Bryan Lawrence, Mark Morgan, Sylvia Murphy, Karl Taylor
 * eguilyardi@lbl.gov
 * IS-ENES/IPSL
 * An update of ES-DOC (Earth System DOCumentation, http://earthsystemcog.org/projects/es-doc-models/), the legacy project of METAFOR and CURATOR is presented. This includes the status of CMIP5 metadata organisation and exploitation, community organisation and governance of related standards (CIM, controlled vocabulary), CIM tools (viewer and comparator) and future plans (CMIP6). The links with ESGF, including the contents, technical and human coordination, are then discussed.
 
-* Introduction to the NASA Computational Modeling; CyberInfrastruture (CMAC) Program and Architecture; and Regional Climate Model Evaluation System (RCMES)
+###### Introduction to the NASA Computational Modeling; CyberInfrastruture (CMAC) Program and Architecture; and Regional Climate Model Evaluation System (RCMES)
 * Chris Mattmann
 * chris.a.mattmann@nasa.gov
 * NASA/JPL 
 
-* Climate Impact Portal
+###### Climate Impact Portal
 * Stephen Pascoe
 * Stephen.Pascoe@stfc.ac.uk
 * IS-ENES/BADC
 
-* Scaling the Comparison of Models and Observations for CMIP6
+###### Scaling the Comparison of Models and Observations for CMIP6
 * Dan Crichton
 * dan.crichton@jpl.nasa.gov
 * NASA/JPL
