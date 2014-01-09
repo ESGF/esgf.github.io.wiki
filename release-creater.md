@@ -12,7 +12,7 @@
     optional arguments:
       -h, --help  show this help message and exit
 
-##Example 1.9 has been cut and all the release notes have been written in to a file 1.9notes.txt
+Example 1.9 has been cut and all the release notes have been written in to a file 1.9notes.txt
 
 ###Adding a new release version page to esgf.org using release-creater.py
 
