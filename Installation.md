@@ -4,7 +4,7 @@ Please read the [README] file. It provides a step by step overview of the
 installation process.
 
 Also please be sure to have the necessary [prerequisites] installed on your
-system (see the [README]). Please do this **before** you do anything else.
+system (see the [FAQs][prerequisites]). Please do this **before** you do anything else.
 
 The installation is an interactive process where the user is prompted for input.
 To help manage your expectations of the installation process, the following
