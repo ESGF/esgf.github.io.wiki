@@ -1,4 +1,3 @@
-## Installation & distribution
 [README] | [Bootstrap script][bootstrap] | [License] | [Releases]
 
 Please read the [README] file. It provides a step by step overview of the
