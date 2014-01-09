@@ -1,5 +1,3 @@
-###Adding a new release version page to esgf.org using release-creater.py
-
     cd /path/esgf.github.io
     git pull
     python release-creater.py -h
@@ -14,7 +12,10 @@
     optional arguments:
       -h, --help  show this help message and exit
 
-example 1.9 has been cut and all the release notes have been written in to a file 1.9notes.txt
+##Example 1.9 has been cut and all the release notes have been written in to a file 1.9notes.txt
+
+###Adding a new release version page to esgf.org using release-creater.py
+
 
     cd /path/esgf.github.io
     python release-creater.py 1.9 1.9notes.txt
