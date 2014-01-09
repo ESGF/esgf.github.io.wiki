@@ -5,7 +5,7 @@
     python release-creater.py -h
     usage: release-creater.py [-h] version content
 
-    create and update releases pages
+    create and update release pages
 
     positional arguments:
       version     release version number eg 1.7
