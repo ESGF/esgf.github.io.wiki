@@ -28,14 +28,11 @@ Additionally you may need to install  zlib-devel  ,  gettext-devel
 and  expat-devel  as well. Actually the installation of CDAT will install
 the last three libraries, however, GIT is needed to pull down the CDAT
 distribution, hence these are actually prerequisites for building GIT. To
-support the GridFTP installation you will need  Flex  and  Bison  [
-(see below for details) ](http://esgf.org/wiki/Cmip5DataNode/FAQ
-#GridFTP_Installation_Pre-Requisites)
+support the GridFTP installation you will need  Flex  and  Bison  [(see below for details)](http://esgf.org/wiki/Cmip5DataNode/FAQ#GridFTP_Installation_Pre-Requisites)
 
- NOTE:  the node will not work with OpenSSL 1.0. See [ Bug 123 ](http://esgf.org/bugzilla/show_bug.cgi?id=123)
+ NOTE:  the node will not work with OpenSSL 1.0. See [Bug 123](http://esgf.org/bugzilla/show_bug.cgi?id=123)
 
 ==centos 6.3 (64bit)==
-
 autoconf
 
   * autoconf-archive.noarch: The Autoconf Macro Archive 
