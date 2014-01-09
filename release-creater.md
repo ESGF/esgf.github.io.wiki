@@ -37,7 +37,8 @@ Example 1.9 has been cut and all the release notes have been written in to a fil
     open release1.9.md
     find and replace {version} with "title: release 1.9"
     find and replace {content} with 1.9 release notes (html or markdown)
-    save open /_layouts/releases_sidebar.html
+    save, close
+    open /_layouts/releases_sidebar.html
     find <!--next--> and add a new line under it with "<li><a href="release1.9.html">Release 1.9</a></li>"
     git add release1.9.md
     git commit -am "adding 1.9 release notes"
