@@ -20,7 +20,7 @@ Example 1.9 has been cut and all the release notes have been written in to a fil
     cd /path/esgf.github.io
     python release-creater.py 1.9 1.9notes.txt
 
-*now review 
+* now review 
   * that a new page "release1.9.md" has been created and is to your liking
   * /_layouts/releases_sidebar.html has a "release1.9.md" link added
 * commit to repo
