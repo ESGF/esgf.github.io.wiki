@@ -1,4 +1,3 @@
-
 <html lang="en-US" dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
   <head>
     <meta content="text/html; charset=UTF-8" http-equiv="Content-Type" />
@@ -44,40 +43,40 @@
           data cart in the portal to your local machine or to a server.</p>
         <ol>
           <li> Log into ESGF Portal <img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_1.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer//cssef_esg_1.png" />
             <p>Figure 1: Choose Login option</p>
             <p> <img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-                src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_2.png" />
+                src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_2.png" />
             </p>
             <p>Figure 2: Provide ESGF OpenID</p>
             <p><img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-                src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_3.png" />
+                src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_3.png" />
             </p>
             <p>Figure 3: Provide ESGF password</p>
           </li>
           <li> Search and added datasets to the data cart, and choose <em>Globus
               Online</em> option for download. <img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_4.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_4.png" />
             <p>Figure 4: Choose Globus Online as transfer option</p>
           </li>
           <li> If you have a Globus Online account, log in using Globus Online
             username and password. If you don’t click on <em>Sign Up with
               Globus Online</em> option.<br />
             <img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_5.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_5.png" />
             <p> Figure 5: Choose option to sign up for Globus Online</p>
           </li>
           <li> Complete the form and sign up for a new Globus Online account. It
             may take a few minutes to provision your account. Once done, click
             on <em>Let’s Go</em><img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_6.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_6.png" />
             <p>Figure 6: Complete the form for Globus Online account</p>
             <p><img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-                src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_7.png" />
+                src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_7.png" />
             </p>
             <p>Figure 7: Your account will be provisioned</p>
             <p><img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-                src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_8.png" />
+                src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_8.png" />
             </p>
             <p>Figure 8: Click on Let’s Go</p>
           </li>
@@ -98,23 +97,23 @@
           <li> Once Globus Connect is installed, you may now browse to your
             local machine using the name you provided during installation.<img width="580"
               style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_13.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_13.png" />
             <p>Figure 12: Select Globus Connect endpoint</p>
           </li>
           <li> Browser to the directory you want the file transferred, and click
             <em>Proceed</em> <img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_15.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_15.png" />
             <p>Figure 13: Browse to directory to transfer to</p>
           </li>
           <li> Provide your ESGF password to start the transfer.<img width="580"
               style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_16.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_16.png" />
             <p>Figure 14: ESGF password</p>
           </li>
           <li> Transfer will be submitted to Globus Online, and you will be
             notified when it is completed. You can also monitor the status by
             clicking on the View Transfer link.<img width="580" style="margin-top: 20px;border:solid 1.5px #3f3f3f"
-              src="./Globus%20Online%20for%20ESGF%20CSSEF_files/cssef_esg_17.png" />
+              src="https://raw.github.com/ESGF/esgf.github.io/master/media/images/globustransfer/cssef_esg_17.png" />
             <p>Figure 15: Submit transfer</p>
           </li>
         </ol>
