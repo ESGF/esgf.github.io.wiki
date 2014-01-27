@@ -19,7 +19,8 @@ ESGF.org to share information and collaborate.
 * * *
 
 #  Great Meeting
-* [The Third Annual ESGF P2P F2F!!! - Scheduled for December 3rd - 5th 2013](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2013)  (The week before AGU!) 
+* [The Third Annual ESGF P2P F2F!!! - Scheduled for December 3rd - 5th 2013](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2013)  (The week before AGU!)
+* [Group Photo](http://esgf.org/media/images/2014-F2F_group_photo.jpg) 
 
 * * *
 
