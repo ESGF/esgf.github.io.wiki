@@ -2,7 +2,7 @@ Node | URL | Admin | Status
 --- | --- | --- | ---
 ANL | http://dev.esg.anl.gov| Eric Blau | up 
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
-BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
+BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | down 
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
 BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
@@ -27,7 +27,7 @@ LLNL | http://pcmdi9.llnl.gov| Gavin Bell | up
 LLNL | http://pcmdi11.llnl.gov| Gavin Bell | up 
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
-NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down 
+NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
 NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up 
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
@@ -43,4 +43,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 02/07/14 : 21:00:03
+last updated: 02/07/14 : 22:00:11
