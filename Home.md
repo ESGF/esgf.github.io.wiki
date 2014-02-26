@@ -1,8 +1,6 @@
 ![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
 
 ####Welcome to the ESGF wiki!
-The old wiki is still viewable at [http://devel.esgf.org/wiki](http://devel.esgf.org/wiki)
-
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. 
 
