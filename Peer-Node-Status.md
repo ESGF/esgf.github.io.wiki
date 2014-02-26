@@ -3,7 +3,7 @@ Node | URL | Admin | Status
 ANL | http://dev.esg.anl.gov| Eric Blau | up 
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
-BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
+BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | down 
 BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
@@ -43,4 +43,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 02/26/14 : 00:00:02
+last updated: 02/26/14 : 01:00:02
