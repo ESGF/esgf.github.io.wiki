@@ -3,7 +3,7 @@ Node | URL | Admin | Status
 ANL | http://dev.esg.anl.gov| Eric Blau | up 
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
-BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | down 
+BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
 BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
@@ -17,7 +17,7 @@ DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up
 DKRZ (replica)| http://cmip3.dkrz.de | Stephan Kindermann | up 
 DKRZ CMIP5 | http://esgf-data.dkrz.de | Stephan Kindermann | up 
 DMI | http://cordexesg.dmi.dk| Ole Bøssing Christensen | up 
-EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up 
+EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | down 
 FIO | http://cmip5.fio.org.cn| Zhenya Song | up 
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
@@ -43,4 +43,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 02/27/14 : 07:00:02
+last updated: 02/27/14 : 08:00:03
