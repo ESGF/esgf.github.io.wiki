@@ -28,7 +28,7 @@ values currently are "cssef" and "test".  Only one may be in place at a time
 using this flag. Otherwise the files must be manually aggregated if the
 situation calls.
 
- CMIP5 Production Group 
+ CMIP5/CORDEX Production Group 
     
     
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
