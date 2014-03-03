@@ -40,7 +40,6 @@ The argument of "cmip5" indicates which idp file is fetched and used.
             <value>https://esg.nersc.gov/esgcet/openid/provider.htm</value>
             <value>https://esg2-gw.ccs.ornl.gov/esgcet/openid/provider.htm</value>
             <value>https://esg-gw.ornl.teragrid.org/openid/provider.htm</value>
-            <value>https://esg.pik-potsdam.de/openid/provider.htm</value>
     
             <!-- p2p -->
             <value>https://dev.esg.anl.gov/esgf-idp/idp/openidServer.htm</value>
@@ -60,6 +59,7 @@ The argument of "cmip5" indicates which idp file is fetched and used.
             <value>https://dev-hydra.esrl.svc/esgf-idp/idp/openidServer.htm</value>
             <value>https://test-datanode.jpl.nasa.gov/esgf-idp/idp/openidServer.htm</value>
             <value>https://esg-dn1.nsc.liu.se/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg.pik-potsdam.de/esgf-idp/idp/openidServer.htm</value>
     
     </idp_whitelist>
 
