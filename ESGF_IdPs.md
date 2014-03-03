@@ -1,4 +1,3 @@
-
 ##  Static List of ESGF IdPs
 
 For the time being, it is recommended that all data node managers install the
@@ -41,6 +40,7 @@ The argument of "cmip5" indicates which idp file is fetched and used.
             <value>https://esg.nersc.gov/esgcet/openid/provider.htm</value>
             <value>https://esg2-gw.ccs.ornl.gov/esgcet/openid/provider.htm</value>
             <value>https://esg-gw.ornl.teragrid.org/openid/provider.htm</value>
+            <value>https://esg.pik-potsdam.de/openid/provider.htm</value>
     
             <!-- p2p -->
             <value>https://dev.esg.anl.gov/esgf-idp/idp/openidServer.htm</value>
