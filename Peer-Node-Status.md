@@ -27,7 +27,7 @@ LLNL | http://pcmdi9.llnl.gov| Jeff Painter | up
 LLNL | http://pcmdi11.llnl.gov| Jeff Painter | up 
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
-NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down 
+NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
 NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up 
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
@@ -43,4 +43,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 03/04/14 : 04:00:02
+last updated: 03/04/14 : 05:00:03
