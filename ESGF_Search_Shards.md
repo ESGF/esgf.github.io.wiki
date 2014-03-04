@@ -49,7 +49,6 @@ situation calls.
         <value>cordexesg.dmi.dk:8983/solr</value>
         <value>esg-dn1.nsc.liu.se:8983/solr</value>
         <value>esgf-data.dkrz.de:8983/solr</value>
-        <value>carbon.dkrz.de:8983/solr</value>
         <value>esgf-index1.ceda.ac.uk:8983/solr</value>
         <value>esgf-node.ipsl.fr:8983/solr</value>
         <value>esg.pik-potsdam.de:8983/solr</value>
