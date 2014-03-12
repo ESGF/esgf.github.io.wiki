@@ -1,7 +1,7 @@
 Node | URL | Admin | Status
 --- | --- | --- | ---
 ANL | http://dev.esg.anl.gov| Eric Blau | up 
-BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
+BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | down 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
 BCC | https://bcccsm.cma.gov.cn| Min Wei | down 
@@ -27,7 +27,7 @@ LLNL | http://pcmdi9.llnl.gov| Jeff Painter | up
 LLNL | http://pcmdi11.llnl.gov| Jeff Painter | up 
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
-NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
+NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down 
 NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up 
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
@@ -43,4 +43,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 03/12/14 : 02:00:03
+last updated: 03/12/14 : 03:00:02
