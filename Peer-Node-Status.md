@@ -4,13 +4,13 @@ ANL | http://dev.esg.anl.gov| Eric Blau | up
 BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up 
 BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up 
 BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up 
-BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
+BCC | https://bcccsm.cma.gov.cn| Min Wei | down 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
 CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | up 
 CMCC| http://adm07.cmcc.it | Sandro Fiore| up 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
-DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
+DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | down 
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up 
 DKRZ (replica) | http://albedo2.dkrz.de| Stephan Kindermann | up 
 DKRZ (MPI)| http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up 
@@ -43,4 +43,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 03/14/14 : 15:00:03
+last updated: 03/14/14 : 16:00:02
