@@ -7,7 +7,7 @@ BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up
 BCC | https://bcccsm.cma.gov.cn| Min Wei | up 
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
-CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | up 
+CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | down 
 CMCC| http://adm07.cmcc.it | Sandro Fiore| up 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
@@ -28,7 +28,7 @@ LLNL | http://pcmdi9.llnl.gov| Jeff Painter | up
 LLNL | http://pcmdi11.llnl.gov| Jeff Painter | up 
 NASA-GISS | | Laura Carriere | - 
 NASA-GMAO-COLA | | Laura Carriere | - 
-NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | up 
+NASA-GSFC | http://esgdata1.nccs.nasa.gov| Zed Pobre | down 
 NASA-JPL | http://esg-datanode.jpl.nasa.gov| Luca Cinquini | up 
 NCC | | Ingo Bethke | - 
 NCEP | | Laura Carriere | - 
@@ -41,7 +41,7 @@ NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up
 NSF-DOE-NCAR | | Shreyas Cholia | - 
 ORNL | http://esg.ccs.ornl.gov| John Harney | up 
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
-SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
+SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | down 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 03/25/14 : 01:00:05
+last updated: 03/25/14 : 02:00:05
