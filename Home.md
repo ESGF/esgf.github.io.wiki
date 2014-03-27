@@ -75,7 +75,7 @@ ESGF.org to share information and collaborate.
 
   *  Installation  : instructions on how to run the Node installation script. 
 
-    * (see [ P2P Node Installation ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallationProcedure) ) 
+    * [ ESGF Node Installation ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|InstallationProcedure) ) 
 
   *  [ Administrator Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Admin_Guide)  : procedure for publishing data, configuring the system, testing etc - anything that goes beyond running the installation script. 
 
