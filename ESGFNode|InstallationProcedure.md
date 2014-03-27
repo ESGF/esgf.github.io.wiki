@@ -65,31 +65,31 @@ Use script instead of tee to log the installation. tee can cause configuration f
     Detected multiple IP addresses bound to this host...
     Please select the IP address to use for this installation
     -------------------------------------------
-    [0] : 134.157.179.48
-    [1] : 172.20.3.43
+    [0] : 134.157.XXX.XXX
+    [1] : 172.20.XXX.XXX
     -------------------------------------------    
     select [] > 0
 
     -------------------------------------------------------
     Welcome to the ESGF Node installation program! :-)
 
-    What is the fully qualified domain name of this node? [vesgint-data.ipsl.jussieu.fr]: 
+    What is the fully qualified domain name of this node? [vesgint-data.ipsl.jussieu.fr]: vesgint-data.ipsl.jussieu.fr
     What is the admin password to use for this installation? (alpha-numeric only) []: 
     Please re-enter password: 
-    What is the name of your organization? [jussieu]: 
+    What is the name of your organization? [IPSL]: IPSL
     Please give this node a "short" name: []: VESGINT-DATA
     Please give this node a more descriptive "long" name []: vesgint-data.ipsl.jussieu.fr
-    What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl")     [fr.jussieu.ipsl]: 
+    What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl")     [fr.jussieu.ipsl]: fr.jussieu.ipsl
     What peer group(s) will this node participate in? (if not sure, use default) [esgf-test]: esgf-prod
     What is the default peer to this node? [esgf-node1.llnl.gov]: esgf-node.ipsl.fr
     What is the hostname of the node do you plan to publish to? [esgf-node1.llnl.gov]: esgf-node.ipsl.fr
-    What email address should notifications be sent as? []: ncarenton@ipsl.jussieu.fr
-    Is the database external to this node? [y/N]: 
+    What email address should notifications be sent as? []: xxx@xxx.xxx
+    Is the database external to this node? [y/N]: N
     Please enter the database connection string...
     (form: postgresql://[username]@[host]:[port]/esgcet)
     What is the database connection string? [postgresql://dbsuper@localhost:5432/esgcet]: postgresql://
     entered: postgresql://dbsuper@localhost:5432/esgcet
-    What is the (low priv) db account for publisher? [esgcet]: 
+    What is the (low priv) db account for publisher? [esgcet]: esgcet
     What is the db password for publisher user (esgcet)? []: 
 
 
@@ -122,7 +122,7 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
     Is this correct? [Y/n] Y
     Your publisher configuration file will be: /esg/config/esgcet/esg.ini
-    What is your organization's id? [jussieu]: jussieu
+    What is your organization's id? [IPSL]: IPSL
 
 **Interactive questionnaire 4**
 
@@ -243,9 +243,10 @@ Use script instead of tee to log the installation. tee can cause configuration f
     Enter certificate to add to trusted keystore or 'q' to quit: [1] > 1
 
 Restart the node
+    
     esg-node restart
 
-Web front-ends check:
+Web front-ends checks:
 
     http://vesg.ipsl.fr/esgf-node-manager
     http://vesg.ipsl.fr/thredds
