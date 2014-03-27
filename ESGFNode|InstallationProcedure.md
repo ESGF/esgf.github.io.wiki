@@ -35,37 +35,32 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
     yum install autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 *ExtUtils*
 
 
-Download installation script
+Download the installation script
 
 
     cd /usr/local/bin
     wget -O esg-bootstrap  http://198.128.245.140/dist/esgf-installer/esg-bootstrap
-    diff <(md5sum esg-bootstrap | tr -s " " | cut -d " " -f 1) <(curl -s  http://198.128.245.140/dist/esgf-           installer/esg-bootstrap.md5 | tr -s " " | cut -d " " -f 1) 
+    diff <(md5sum esg-bootstrap | tr -s " " | cut -d " " -f 1) <(curl -s  http://198.128.245.140/dist/esgf-installer/esg-bootstrap.md5 | tr -s " " | cut -d " " -f 1) 
     chmod 555 esg-bootstrap
     esg-bootstrap
 
 
 
-'' Lancement de l'installation ''
+Start the installation process
 
-Vérifier la disponibilité des sites uv-cdat.llnl.gov et rainbow.llnl.gov indispensables pour l'installation puis:
-{{{
-esg-node --version
-[VERIFIED]
-Version: v1.6.2-bushwick_myrtle-release-master
-Release: bushwick_myrtle
-Earth Systems Grid Federation (http://esgf.org)
-ESGF Node Installation Script
-}}}
+    esg-node --version
+    [VERIFIED]
+    Version: v1.6.2-bushwick_myrtle-release-master
+    Release: bushwick_myrtle
+    Earth Systems Grid Federation (http://esgf.org)
+    ESGF Node Installation Script
 
-{{{
-script -a -c "esg-node --type data compute --install" /tmp/esgf_install.log
-}}}
-Utiliser script plutôt que tee pour le log. tee peut entraîner des corruptions de fichiers de configuration.
 
-'' Questionnaire interactif 0 ''
+    script -a -c "esg-node --type data compute --install" /tmp/esgf_install.log
 
-{{{
+Use script instead of tee to log the installation. tee can cause configuration files corruption.
+
+Interactive questionnaire #1
 
 Are you ready to begin the installation? [Y/n] Y
 
