@@ -23,41 +23,27 @@ recommended to create an "esg-user" account that is able to issue the command
 
 ##  Procedure
 
-Execute the installer with the command:
-
-    
-    
-    %> esg-node --type data --install --verify
-    (this will install a "data" configuration of the esgf node)
-
-.
-
-This will perform all installation and verification steps in sequence,
-prompting the user each time during an initial install. Order of installation
-is important! If the script aborts at any point do not continue until the
-issue at hand has been resolved. The general sequence is as follows:
-
 Unix User
 
     esg-user
 
 
-'' Prérequis ''
+Prerequisites
 
-Installer le repo epel.
-{{{
-yum install autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 *ExtUtils*
-}}}
+Make sure epel repository is enabled and rpmforge is disabled, then run
 
-'' Téléchargement du script d'installation ''
+    yum install autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 *ExtUtils*
 
-{{{ 
-cd /usr/local/bin
-wget -O esg-bootstrap  http://198.128.245.140/dist/esgf-installer/esg-bootstrap
-diff <(md5sum esg-bootstrap | tr -s " " | cut -d " " -f 1) <(curl -s  http://198.128.245.140/dist/esgf-installer/esg-bootstrap.md5 | tr -s " " | cut -d " " -f 1) 
-chmod 555 esg-bootstrap
-esg-bootstrap
-}}}
+
+Download installation script
+
+
+    cd /usr/local/bin
+    wget -O esg-bootstrap  http://198.128.245.140/dist/esgf-installer/esg-bootstrap
+    diff <(md5sum esg-bootstrap | tr -s " " | cut -d " " -f 1) <(curl -s  http://198.128.245.140/dist/esgf-           installer/esg-bootstrap.md5 | tr -s " " | cut -d " " -f 1) 
+    chmod 555 esg-bootstrap
+    esg-bootstrap
+
 
 
 '' Lancement de l'installation ''
