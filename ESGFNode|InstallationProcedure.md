@@ -1,7 +1,5 @@
 #  P2P Data/Compute Node From Scratch Installation
 
-This page contains information extending that documentation.
-
 The installation script is written in  BASH  and is targeted to run on
 *NIX operating systems. In particular the target platform is RH or CentOS,
 because of minor command idiosyncrasies, however, the script has been used
@@ -36,7 +34,6 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 
 
 **Download the installation script**
-
 
     cd /usr/local/bin
     wget -O esg-bootstrap  http://198.128.245.140/dist/esgf-installer/esg-bootstrap
