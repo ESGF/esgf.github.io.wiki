@@ -73,12 +73,12 @@ Use script instead of tee to log the installation. tee can cause configuration f
     -------------------------------------------------------
     Welcome to the ESGF Node installation program! :-)
 
-    What is the fully qualified domain name of this node? [vesgint-data.ipsl.jussieu.fr]: vesgint-data.ipsl.jussieu.fr
+    What is the fully qualified domain name of this node? [my_node.xxx.xx]: my_node.xxx.xx
     What is the admin password to use for this installation? (alpha-numeric only) []: 
     Please re-enter password: 
     What is the name of your organization? [IPSL]: IPSL
     Please give this node a "short" name: []: VESGINT-DATA
-    Please give this node a more descriptive "long" name []: vesgint-data.ipsl.jussieu.fr
+    Please give this node a more descriptive "long" name []: my_node.xxx.xx
     What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl")     [fr.jussieu.ipsl]: fr.jussieu.ipsl
     What peer group(s) will this node participate in? (if not sure, use default) [esgf-test]: esgf-prod
     What is the default peer to this node? [esgf-node1.llnl.gov]: some_index_node.xxx.xxx
@@ -131,7 +131,7 @@ Use script instead of tee to log the installation. tee can cause configuration f
     Launching Java's keytool:
     store_password = ******
     Would you like to use the DN: (OU=ESGF.ORG, O=ESGF) ? [Y/n]: 
-    Using keystore DN = CN=vesgdev-data.ipsl.jussieu.fr, OU=ESGF.ORG, O=ESGF
+    Using keystore DN = CN=my_node.xxx.xx, OU=ESGF.ORG, O=ESGF
     Enter key password for <my_esgf_node>
      	(RETURN if same as keystore password):  
     Do you wish to generate a Certificate Signing Request at this time? [Y/n] Y
@@ -170,11 +170,11 @@ Use script instead of tee to log the installation. tee can cause configuration f
 	 [C] : (Manual Entry)
 	-------------------------------------------
     select [1] > C
-    Please enter the IDP Peer's name [ESGF-PCMDI-9] SOME-INDEX-NODE   
-    Please enter the IDP Peer's hostname [pcmdi9.llnl.gov] some_index_node.xxx.xxx
+    Please enter the IDP Peer's name [ESGF-PCMDI-9] SOME-IDP-NODE   
+    Please enter the IDP Peer's hostname [pcmdi9.llnl.gov] some_idp_node.xxx.xxx
 
     You have selected: (Manual Entry)
-    SOME-INDEX-NODE -> some_index_node.xxx.xxx
+    SOME-IDP-NODE -> some_IDP_node.xxx.xxx
 
     Is this correct? [Y/n] Y
 
@@ -183,13 +183,13 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
     Server sent 2 certificate(s):
 
-     1 Subject CN=esgf-node.ipsl.fr, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
-    Issuer  CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
+     1 Subject CN=some_idp_node.xxx.xxx, OU=simpleCA-some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
+    Issuer  CN=Globus Simple CA, OU=simpleCA-some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
     sha1    cf f9 20 2b ce a6 bc b0 5d b4 a7 bb 0c 08 18 99 14 47 a6 86 
     md5     bd 6d ab cb 0b 75 58 fb 54 52 89 60 8e 1b 44 b8 
 
-    2 Subject CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
-    Issuer  CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
+    2 Subject CN=Globus Simple CA, OU=some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
+    Issuer  CN=Globus Simple CA, OU=some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
     sha1    06 09 9b cc b6 70 6f 3e 59 00 34 b9 fa 0a ba 87 0b f1 16 10 
     md5     0b b0 a3 56 f6 a7 c7 32 7e 35 b5 b9 e3 bb cd 26 
 
@@ -230,13 +230,13 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
     Server sent 2 certificate(s):
 
-    1 Subject CN=esgf-node.ipsl.fr, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
-    Issuer  CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
+    1 Subject CN=some_idp_node.xxx.xxx, OU=simpleCA-some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
+    Issuer  CN=Globus Simple CA, OU=simpleCA-some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
     sha1    cf f9 20 2b ce a6 bc b0 5d b4 a7 bb 0c 08 18 99 14 47 a6 86 
     md5     bd 6d ab cb 0b 75 58 fb 54 52 89 60 8e 1b 44 b8 
 
-    2 Subject CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
-    Issuer  CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
+    2 Subject CN=Globus Simple CA, OU=simpleCA-some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
+    Issuer  CN=Globus Simple CA, OU=simpleCA-some_idp_node.xxx.xxx, OU=GlobusTest, O=Grid
     sha1    06 09 9b cc b6 70 6f 3e 59 00 34 b9 fa 0a ba 87 0b f1 16 10 
     md5     0b b0 a3 56 f6 a7 c7 32 7e 35 b5 b9 e3 bb cd 26 
 
