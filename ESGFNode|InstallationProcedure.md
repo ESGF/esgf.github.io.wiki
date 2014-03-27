@@ -1,4 +1,4 @@
-#  P2P Node Installation
+#  P2P Data/Compute Node From Scratch Installation
 
 This page contains information extending that documentation.
 
@@ -19,10 +19,7 @@ data node.
 
 The script is the preferred way to install the ESGF Node stack. It is
 recommended to create an "esg-user" account that is able to issue the command
-"sudo -s" to become root. More information on the details of the installation
-process is available from the [ distribution site
-](http://rainbow.llnl.gov/dist/) and the [ installer project site
-](http://esgf.org/esgf-installer-site/) .
+"sudo -s" to become root.
 
 ##  Procedure
 
@@ -40,43 +37,9 @@ prompting the user each time during an initial install. Order of installation
 is important! If the script aborts at any point do not continue until the
 issue at hand has been resolved. The general sequence is as follows:
 
-  1.  Basic Tools & Utilities:  The installation script depends on some fundamental tools and utilities. The script will check for these utilities and, as it does with all modules, it also checks their versions against a prescribed minimum version. [ Tools and Utils ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|ScriptDetails|ToolsAndUtilities)
 
-    * Curl 
-    * GIT 
-    * Java 
-    * Ant 
-  2.  Install Postgres:  Postgres will be downloaded and installed in ` /usr/local/pgsql ` . You will need to supply a database admin username/password and a password for the esgcet database user. [ ESGFNode/ScriptDetails/Postgres ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|Postgres)
-
-  3. *  Install [ CDAT ](http://uv-cdat.org/cdat-site/) :  CDAT will be downloaded and installed in ` /usr/local/cdat ` . It will compile Python 2.6 into the same directory. [ ESGFNode/ScriptDetails/CDAT ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ScriptDetails|CDAT)
-
-  4. *  Install ESGCET:  The ` esgcet ` Python package (also known as the "Publisher") will be downloaded and installed into the CDAT installation. You will be asked to supply a default gateway and list of data directories. A test dataset will be scanned and ingested into the publisher's postgres database. Though you may supply any number of directories, it is recommended that you use one (the presented default) and manage the file system below that location. 
-
-  5.  Install tomcat:  Apache tomcat will be downloaded and installed into ` /usr/local/apache-tomcat-<version> ` and symlinked "Tomcat". Tomcat will be configured to listen on HTTP and HTTPS. You will be asked to supply various usernames and passwords, including one for the SSL keystore. 
-
-  6. *  Install THREDDS Data Server (TDS):  The TDS WAR will be downloaded and installed into tomcat. You should verify TDS is accessible via HTTP and HTTPS. 
-
-  7. *  Configure TDS:  Perform local configuration of TDS. A THREDDS catalog will be written for the test dataset. This should be visible at the TDS URL. 
-
-  8.  Install Node Manager:  The node manager application that monitors and interconnects nodes and services. Also collects node usage metrics, system performance information, and issues notifications to appropriate end-users when new or updated resident data is detected... among other tasks. 
-
-  9.  Install Security Filters  For the resident services filters are installed to enforce security constraints. 
-
-  10.  Install My-Proxy client.  As part of the publishing process the data node uses Grid credentials obtained from a myproxy server at the gateway. For this a myproxy client is required. The client will be installed into ` $GLOBUS_LOCATION/bin ` .  NOTE:  The PCMDI myproxy server listens on the non-standard port 2119. 
-
-  11. *  Install GridFTP  There are are two configurations of GridFTP installed. The default is what we call the "end user" configuration. There is also another configuration for performing large transfers using the  B  ulks  D  ata  M  over. There are two libraries that must be installed on your system as a prerequisite to the GridFTP install - they are listed [ here ](http://esgf.org/wiki/Cmip5DataNode/FAQ#GridFTP_Installation_Pre-Requisites) . 
-
-  12.  Publish Test Dataset  The script will execute ` myproxy-logon ` to acquire Grid credentials from the gateway and then will publish the test dataset to the gateway. 
-    
-    
-    Note: Before you can successfully publish you must first get your credentials from the gateway you selected.
-    You will be prompted for them at the final publish step.
-
-* = installed only under the "data" configuration type (--type data) 
 
 ##  Directory structure
-
-    
     
     esg_root_dir = /esg
     workdir = /usr/local/src/esgf
@@ -171,47 +134,8 @@ To stop/start or restart or check the status of the node...
     %> esg-node status
     %> esg-node restart
 
-These and all the flags supported by the esg-node script can be gotten by
-using the  \--help  option
-
     
     
-    %> esg-node --help
-    
-         usage:
-         (as root)
-         esg-node ([--<directive>] | [start] | [stop] | [status] | [restart]
-    ...
 
-It may be placed in /etc/init.d and installed in the host's boot sequence
-using _ chkconfig _ . This means it follows the _ standard options _ for all
-service scripts, namely  start  ,  stop  ,  restart  ,  status
- (as just described above). To add to the host's boot sequence do the
-following...
 
-    
-    
-    %> cp /usr/local/bin/esg-node /etc/init.d
-    %> cd /etc/init.d
-    %> chkconfig --add esg-node
-
-[ installer page ](http://esgf.org/esgf-installer-site/)
-
-* * *
-
-##  What dependencies does the esg-node script download?
-
-Taken from inspecting the esg-node script at commit 0d9e2d2 on 2011-09-23
-
-###  External dependencies
-
-See [ releases page ](http://esgf.org/releases)
-
-###  Installer subsystems
-
-See [ git repositories ](http://esgf.org/gitweb)
-
-###  TODO
-
-* Downloads from subsystems 
 
