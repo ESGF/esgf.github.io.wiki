@@ -81,8 +81,8 @@ Use script instead of tee to log the installation. tee can cause configuration f
     Please give this node a more descriptive "long" name []: vesgint-data.ipsl.jussieu.fr
     What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl")     [fr.jussieu.ipsl]: fr.jussieu.ipsl
     What peer group(s) will this node participate in? (if not sure, use default) [esgf-test]: esgf-prod
-    What is the default peer to this node? [esgf-node1.llnl.gov]: esgf-node.ipsl.fr
-    What is the hostname of the node do you plan to publish to? [esgf-node1.llnl.gov]: esgf-node.ipsl.fr
+    What is the default peer to this node? [esgf-node1.llnl.gov]: some_index_node.xxx.xxx
+    What is the hostname of the node do you plan to publish to? [esgf-node1.llnl.gov]: some_index_node.xxx.xxx
     What email address should notifications be sent as? []: xxx@xxx.xxx
     Is the database external to this node? [y/N]: N
     Please enter the database connection string...
@@ -170,11 +170,11 @@ Use script instead of tee to log the installation. tee can cause configuration f
 	 [C] : (Manual Entry)
 	-------------------------------------------
     select [1] > C
-    Please enter the IDP Peer's name [ESGF-PCMDI-9] ESGF-NODE-IPSL   
-    Please enter the IDP Peer's hostname [pcmdi9.llnl.gov] esgf-node.ipsl.fr
+    Please enter the IDP Peer's name [ESGF-PCMDI-9] SOME-INDEX-NODE   
+    Please enter the IDP Peer's hostname [pcmdi9.llnl.gov] some_index_node.xxx.xxx
 
     You have selected: (Manual Entry)
-    ESGF-NODE-IPSL -> esgf-node.ipsl.fr
+    SOME-INDEX-NODE -> some_index_node.xxx.xxx
 
     Is this correct? [Y/n] Y
 
@@ -248,11 +248,11 @@ Restart the node
 
 Web front-ends checks:
 
-    http://vesg.ipsl.fr/esgf-node-manager
-    http://vesg.ipsl.fr/thredds
-    http://vesg.ipsl.fr/esgf-desktop
-    http://vesg.ipsl.fr/esgf-dashboard
-    http://vesg.ipsl.fr/las
+    http://my_node.xxx/esgf-node-manager
+    http://my_node.xxx/thredds
+    http://my_node.xxx/esgf-desktop
+    http://my_node.xxx/esgf-dashboard
+    http://my_node.xxx/las
 
 
 ##  Directory structure
