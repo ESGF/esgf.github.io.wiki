@@ -62,19 +62,19 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
 Interactive questionnaire #1
 
-Are you ready to begin the installation? [Y/n] Y
+    Are you ready to begin the installation? [Y/n] Y
 
-Configured host IP address does not match available IPs...
-Detected multiple IP addresses bound to this host...
-Please select the IP address to use for this installation
-	-------------------------------------------
-	[0] : 134.157.179.48
-	[1] : 172.20.3.43
-	-------------------------------------------
-select [] > 0
+    Configured host IP address does not match available IPs...
+    Detected multiple IP addresses bound to this host...
+    Please select the IP address to use for this installation
+    -------------------------------------------
+    [0] : 134.157.179.48
+    [1] : 172.20.3.43
+    -------------------------------------------    
+    select [] > 0
 
--------------------------------------------------------
-Welcome to the ESGF Node installation program! :-)
+    -------------------------------------------------------
+    Welcome to the ESGF Node installation program! :-)
 
 What is the fully qualified domain name of this node? [vesgint-data.ipsl.jussieu.fr]: 
 What is the admin password to use for this installation? (alpha-numeric only) []: 
