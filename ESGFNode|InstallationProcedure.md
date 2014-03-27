@@ -37,17 +37,10 @@ prompting the user each time during an initial install. Order of installation
 is important! If the script aborts at any point do not continue until the
 issue at hand has been resolved. The general sequence is as follows:
 
+Unix User
 
+    esg-user
 
-
-[[TOC]]
-
-== Installation de ESGF data/compute 1.6.2 from scratch ==
-
-'' User d'exécution ''
-{{{
-root
-}}}
 
 '' Prérequis ''
 
