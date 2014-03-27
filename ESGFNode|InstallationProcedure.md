@@ -1,7 +1,5 @@
 #  P2P Node Installation
 
- The definitive and complete source for installation information is [ here ](http://rainbow.llnl.gov/dist/) . 
-
 This page contains information extending that documentation.
 
 The installation script is written in  BASH  and is targeted to run on
