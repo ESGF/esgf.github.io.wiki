@@ -23,7 +23,7 @@ recommended to create an "esg-user" account that is able to issue the command
 
 **Unix User**
 
-    esg-user
+    root or esg-user with sudo permissions
 
 
 **Prerequisites**
