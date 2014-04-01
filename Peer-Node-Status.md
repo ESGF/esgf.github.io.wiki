@@ -42,6 +42,6 @@ NSF-DOE-NCAR | | Shreyas Cholia | -
 ORNL | http://esg.ccs.ornl.gov| John Harney | up 
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
-UIO | http://noresg.norstore.uio.no | | up 
-UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 03/31/14 : 23:00:04
+UIO | http://noresg.norstore.uio.no | | down 
+UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| down 
+last updated: 04/01/14 : 00:00:04
