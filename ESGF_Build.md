@@ -10,6 +10,7 @@ ESGF components build procedure: (esgf-node-manager as an example)
 Remember the build order:
 
    esgf-node-manager
+
    esgf-security
    esg-orp
    esgf-idp
