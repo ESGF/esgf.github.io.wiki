@@ -112,6 +112,8 @@ ESGF.org to share information and collaborate.
 
     *  [ ESGF Security Interface Control Document (ICD) ](https://github.com/ESGF/esgf.github.io/wiki/Security|InterfaceControlDocument) 
 
+    *  [ ESGF Build ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Build) 
+
     *  [ ESGF Search API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API) 
 
     * Tutorial:  [ Using the ESGF Access Control Filters to secure the Dashboard application ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Tutorial_Securing_The_Dashboard) 
