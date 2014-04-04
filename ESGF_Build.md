@@ -1,4 +1,4 @@
-## ESGF components build procedure: (esgf-node-manager as an example)
+### ESGF components build procedure: (esgf-node-manager as an example)
 
  * 1/ git clone https://github.com/ESGF/esgf-node-manager.git
  * 2/ cd esgf-node-manager
@@ -19,7 +19,7 @@ Remember the build order:
  * esgf-dashboard
  * esgf-desktop 
 
-## Artifacts publication
+### Artifacts publication
 
  * 1/ ant pull (git clone ESGF/esgf-artifacts)
  * 2/ ant publish_local (Ivy publication to git local repo @ ~/.ivy2/local)
