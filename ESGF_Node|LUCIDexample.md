@@ -150,22 +150,22 @@ Qizhong Wu  2012/04/16
 
   1. Alter the ` __init__.py ` to point to this (this can be achieved certainly simpler, but you'll have to find out how. Feel free to correct this entry if you do!) 
     
-        [   1](https://github.com/ESGF/esgf.github.io/wiki/) from ipcc4_handler import IPCC4Handler
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/) from ipcc5_handler import IPCC5Handler
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/) from tamip_handler import TAMIPHandler
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/) from obs4mips_handler import Obs4mipsHandler
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/) from lucid_handler import LUCIDHandler
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/) builtinProjectHandlers = {
-    [   7](https://github.com/ESGF/esgf.github.io/wiki/)     'basic_builtin' : BasicHandler,
-    [   8](https://github.com/ESGF/esgf.github.io/wiki/)     'ipcc4_builtin' : IPCC4Handler,
-    [   9](https://github.com/ESGF/esgf.github.io/wiki/)     'ipcc5_builtin' : IPCC5Handler,
-    [  10](https://github.com/ESGF/esgf.github.io/wiki/)     'lucid_builtin' : LUCIDHandler,
-    [  11](https://github.com/ESGF/esgf.github.io/wiki/)     'tamip_builtin' : TAMIPHandler,
-    [  12](https://github.com/ESGF/esgf.github.io/wiki/)     'obs4mips_builtin' : Obs4mipsHandler,
-    [  13](https://github.com/ESGF/esgf.github.io/wiki/)     }
-    [  14](https://github.com/ESGF/esgf.github.io/wiki/) builtinFormatHandlers = {
-    [  15](https://github.com/ESGF/esgf.github.io/wiki/)     'netcdf_builtin' : CdunifFormatHandler,
-    [  16](https://github.com/ESGF/esgf.github.io/wiki/)     }
+        [   1] from ipcc4_handler import IPCC4Handler
+    [   2] from ipcc5_handler import IPCC5Handler
+    [   3] from tamip_handler import TAMIPHandler
+    [   4] from obs4mips_handler import Obs4mipsHandler
+    [   5] from lucid_handler import LUCIDHandler
+    [   6] builtinProjectHandlers = {
+    [   7]     'basic_builtin' : BasicHandler,
+    [   8]     'ipcc4_builtin' : IPCC4Handler,
+    [   9]     'ipcc5_builtin' : IPCC5Handler,
+    [  10]     'lucid_builtin' : LUCIDHandler,
+    [  11]     'tamip_builtin' : TAMIPHandler,
+    [  12]     'obs4mips_builtin' : Obs4mipsHandler,
+    [  13]     }
+    [  14] builtinFormatHandlers = {
+    [  15]     'netcdf_builtin' : CdunifFormatHandler,
+    [  16]     }
     
 
   2. Now add the created project and model names to the database by pointing to the created esg.ini which holds information on the project 

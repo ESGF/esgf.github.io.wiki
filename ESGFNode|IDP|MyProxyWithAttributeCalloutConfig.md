@@ -1,7 +1,6 @@
 ##  MyProxy Installation and Configuration
 
-This document more or less documents my experience setting up [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) using an external
+This document more or less documents my experience setting up MyProxy using an external
 application to perform attribute callouts on certificate issue to users. It's
 documented in a more or less narrative form that shows step by step how to
 recreate what I've done. Note that all steps along the way were performed as
@@ -34,8 +33,7 @@ Extract the installer and change into the newly created directory:
 
 Set your desired GLOBUS_LOCATION to the directory where Globus should be
 installed (which likely doesn't exist yet; for this example, it will be
-/usr/local/gt4.2.0) and then configure and build the required [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) and Simple CA pieces
+/usr/local/gt4.2.0) and then configure and build the required MyProxy and Simple CA pieces
 (only, rather than the entire Globus Toolkit):
 
     
@@ -66,14 +64,12 @@ included with gt4.2.0 is version 4.2. That was sufficient for the time of the
 writing of this document, but now it is crucial that you use the latest
 version available (or at least version 4.6, which this document will point you
 to). The reason is both for security reasons and for functionality that this
-page relies on it supporting. However, the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) 5.x code is NOT
+page relies on it supporting. However, the MyProxy 5.x code is NOT
 recommended at this time, as it's not compatible with 4.x clients.
 
 NOTE: There is likely a later version available by the time you try this, so
 please download the latest version possible to ensure that you have other
-security related changes. The official [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) releases can be
+security related changes. The official MyProxy releases can be
 downloaded from [ here ](http://grid.ncsa.illinois.edu/myproxy/download.html)
 .
 
@@ -283,8 +279,7 @@ You might notice that the _ certificate_extapp _ entry is pointing to a file
 that doesn't exist on your filesystem. However, it is important that you add
 this entry to the configuration file, though the file itself is explained
 later (in the section titled _ Configuring the External Attribute Callout
-piece with [ MyProxy
-](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/MyProxy) _ below). Write
+piece with MyProxy _ below). Write
 down the path used for this entry, as you will be creating this file a couple
 of steps later. Similarly, the _ certificate_mapapp _ entry is a file that is
 downloaded in the next step below. Be sure that the location in the
@@ -480,8 +475,7 @@ The following postgresql JDBC driver is required as well:
 
   * [ http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar ](http://www.mcs.anl.gov/~neillm/esg/postgresql-8.3-603.jdbc3.jar)
 
-To hook this script up to [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) , we add the following
+To hook this script up to MyProxy , we add the following
 line to /etc/myproxy-server.config:
 
     
@@ -519,8 +513,7 @@ If everything is configured properly, you should see something like this:
     Enter MyProxy pass phrase:
     A credential has been received for user root in /tmp/x509up_u0.
 
-_  NOTE: If the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is on a machine
+_  NOTE: If the MyProxy server is on a machine
 with an already populated /etc/grid-security/ directory and you wish not to
 overwrite the certificates in there, you can use the following environment
 variables to make sure that the MyProxy server uses the proper certs that
@@ -657,8 +650,7 @@ Then restart syslog by doing this:
     
     /etc/init.d/syslog restart
 
-After restarting the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server, you should now
+After restarting the MyProxy server, you should now
 see PAM debugging output now in the /PAM/DEBUG/LOGFILE file that you've chosen
 above.
 

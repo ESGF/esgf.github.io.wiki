@@ -45,10 +45,8 @@ ESG is ` keystore-tomcat ` .
 
 The  trustore  , on the contrary, holds certificates for client
 authentication. These are used to guarantee the server that clients are those
-_ trusted _ . While relying on [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) , the trustore must
-contain at least one certificate from the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) certificate chain.
+_ trusted _ . While relying on MyProxy , the trustore must
+contain at least one certificate from the MyProxy certificate chain.
 Normally this is a common CA or the server generated SimpleCA. This way the
 server knows the client is to be trusted. The typical file name in ESG is `
 jssecacerts ` .
@@ -106,8 +104,7 @@ simply by creating a new keystore and deleting the private key in it.
 ###  How do I import my own .pem certificate and private key into a keystore?
 
 This is a little complicated since neither ` keytool ` nor ` openssl ` tools
-can achieve this.  For this you'll need the [ extkeytool
-](https://github.com/ESGF/esgf.github.io/wiki/|display|SHIB|IdPPKIConfig) from
+can achieve this.  For this you'll need the extkeytool from
 the [ Shibboleth ](http://shibboleth.internet2.edu/) project.
 
   1. You will have to export the key to der (pkcs8) format: 
@@ -281,27 +278,27 @@ from the parent appender is added to a child category. So change this:
 
     
     
-    [   1](https://github.com/ESGF/esgf.github.io/wiki/) <root>
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/)     <priority value="ERROR" />
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/)     <appender-ref ref="my_log" />
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/) </root>
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/) <logger name="some.class" additivity="false">
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/)     <level value="DEBUG" />
-    [   7](https://github.com/ESGF/esgf.github.io/wiki/)     <appender-ref ref="my_log" />
-    [   8](https://github.com/ESGF/esgf.github.io/wiki/) </logger>
+    [   1] <root>
+    [   2]     <priority value="ERROR" />
+    [   3]     <appender-ref ref="my_log" />
+    [   4] </root>
+    [   5] <logger name="some.class" additivity="false">
+    [   6]     <level value="DEBUG" />
+    [   7]     <appender-ref ref="my_log" />
+    [   8] </logger>
     
 
 into this:
 
     
     
-    [   1](https://github.com/ESGF/esgf.github.io/wiki/) <root>
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/)     <priority value="ERROR" />
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/)     <appender-ref ref="my_log" />
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/) </root>
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/) <logger name="some.class">
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/)     <level value="DEBUG" />
-    [   7](https://github.com/ESGF/esgf.github.io/wiki/) </logger>
+    [   1] <root>
+    [   2]     <priority value="ERROR" />
+    [   3]     <appender-ref ref="my_log" />
+    [   4] </root>
+    [   5] <logger name="some.class">
+    [   6]     <level value="DEBUG" />
+    [   7] </logger>
     
 
 ` some.class ` is already referencing ` my_log ` , so there's no need to do it
@@ -443,8 +440,7 @@ is compliant with the target CA.
 
 Also, you will be prompted for the CA password when you issue this command to
 sign a certificate. If you're running Globus Simple CA and do not remember the
-CA password, it is available in your [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) configuration file _
+CA password, it is available in your MyProxy configuration file _
 /etc/myproxy-server.config _ .
 
 ####  Step 4: Get the signed Certificate back from the CA
@@ -471,8 +467,7 @@ certificate and the key in two separate steps as follows:
 ####  Step 6: Use ImportKey tool to create a new keystore
 
 The next step is to create a new keystore and load it up with this new
-certificate/key pair. If you do not have [ ImportKey
-](https://github.com/ESGF/esgf.github.io/wiki/ImportKey) already on your
+certificate/key pair. If you do not have ImportKey already on your
 system, you can download it from here:
 
 [ http://www.agentbob.info/agentbob/79-AB.html
@@ -492,8 +487,7 @@ input:
     
     java ImportKey NEW-KEY.der NEW-CERT-signed.der
 
-This creates a new keystore located at ${HOME}/keystore. [ ImportKey
-](https://github.com/ESGF/esgf.github.io/wiki/ImportKey) and the default alias
+This creates a new keystore located at ${HOME}/keystore. ImportKey and the default alias
 is "importkey" and the default keystore password is "importkey".
 
 ####  Step 7: Rename and reset the keystore password(s)
@@ -532,9 +526,7 @@ another name. All of those steps are shown below with comments:
 
 Now that we have a new certificate generated and a shiny new keystore for our
 node, we need to import the certificate into our truststore. In ESG, a
-datanode or P2P node needs to trust itself for proper ORP ( [
-OpenIdRelyingParty
-](https://github.com/ESGF/esgf.github.io/wiki/OpenIdRelyingParty) )
+datanode or P2P node needs to trust itself for proper ORP ( OpenIdRelyingParty )
 interactions with TDS (Thredds) and/or other local Java web services.
 Importing the certificate to our truststore is easy:
 

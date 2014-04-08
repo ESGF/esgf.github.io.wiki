@@ -1,7 +1,7 @@
 #  GO-ESSP-TECH telco May 8th, 2012 (@ 8:00am PDT)
 
   * User Support 
-    * [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk) : status and dealing with P2P queries 
+    * HelpDesk : status and dealing with P2P queries 
 
       * How to proceed at the Help-desk with queries for data nodes that do not have anyone in the Help-desk? 
       * How to proceed for queries regarding P2P and Gateway 2? 

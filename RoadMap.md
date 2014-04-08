@@ -15,5 +15,4 @@
   * v1.7.0 (~late January) 
   * v2.0.0 (~early April) 
 
-[ * ](https://github.com/ESGF/esgf.github.io/wiki/InternalRoadMap)
 

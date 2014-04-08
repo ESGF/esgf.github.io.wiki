@@ -197,7 +197,7 @@ trusted ESGF certificates:
 
 ####  Step 5: Configuration
 
-  * It is important to make sure that the  Data Node belongs to the same peer group as the other IdP and Index nodes with which it has to interact  \- otherwise users won't be able to login or register for data access, because the URLs won't be found in the list of trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) and Attribute Services. At the same time, you must also select a default peer that is in the same group to exchange the information with. The relevant properties are  node.peer.group=<peer group name>  and  esgf.default.peer=<default peer name>  in the file  /esg/config/esgf.properties  (see also notes on how to change these values through the node script). 
+  * It is important to make sure that the  Data Node belongs to the same peer group as the other IdP and Index nodes with which it has to interact  \- otherwise users won't be able to login or register for data access, because the URLs won't be found in the list of trusted IdPs and Attribute Services. At the same time, you must also select a default peer that is in the same group to exchange the information with. The relevant properties are  node.peer.group=<peer group name>  and  esgf.default.peer=<default peer name>  in the file  /esg/config/esgf.properties  (see also notes on how to change these values through the node script). 
 
     * If you are configuring a Data Node that is part of the CMIP5 production environment, you should set these properties to  node.peer.group=esgf-prod  and  esgf.default.peer=pcmdi9.llnl.gov  . 
 
@@ -298,21 +298,19 @@ export JAVA_OPTS="-Xmx15G -Xms10G -XX:MaxPermSize=512m"
 
 In a browser, check the following locations
 
-  * [ http://HOSTNAME/esgf-node-manager/ ](http://HOSTNAME/esgf-node-manager/)
+  * http://HOSTNAME/esgf-node-manager/
 
 Node manager. You should see a nifty diagram.
 
-[ http://HOSTNAME/esgf-node-manager/registration.xml ](http://HOSTNAME/esgf-
-node-manager/registration.xml)
+http://HOSTNAME/esgf-node-manager/registration.xml
 
 XML Registry, showing the peer nodes and service endpoints.
 
-[ http://HOSTNAME/thredds/catalog.html ](http://HOSTNAME/thredds/catalog.html)
+http://HOSTNAME/thredds/catalog.html
 
 THREDDS catalog.
 
-[ https://HOSTNAME/esg-orp/home.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esg-orp|home.htm)
+https://HOSTNAME/esg-orp/home.htm
 
 OpenID Relying Service. You should see a Data Access Login page.
 

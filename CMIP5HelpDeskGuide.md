@@ -87,7 +87,7 @@ If a query has been created by an agent forwarding an email from a user (e.g.
 if the user emailed esg-support) the query will initially have the agent as
 the contact. NOTE: no notification will have been sent to the user yet. The
 agent should enter the web app and update the query to introduce the user to
-the [HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk) .
+the HelpDesk .
 
 ###  Procedure
 

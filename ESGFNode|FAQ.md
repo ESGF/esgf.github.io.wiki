@@ -12,8 +12,7 @@ neighborhoods ](http://rainbow.llnl.gov/dist/esgf-installer/quo_vadis) .
 ###  What operating systems are supported for Node installation?
 
 Currently we test and build on  CentOS/RedHat 5  . There are installations
-that have been successfully done on Ubuntu and [ SuSe
-](https://github.com/ESGF/esgf.github.io/wiki/SuSe) . I suspect most LINUX
+that have been successfully done on Ubuntu and SuSe . I suspect most LINUX
 distributions are supported with little or no modifications necessary. The
 current installation does NOT support Windows or Mac. (For the mac, the only
 real issue is how mac users are created i.e. not using useradd. I suspect that
@@ -125,9 +124,9 @@ zlib-devel
 
   * zlib-devel: Header files and libraries for Zlib development 
 
-[ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils)
+ExtUtils
 
-  * perl- [ ExtUtils ](https://github.com/ESGF/esgf.github.io/wiki/ExtUtils) * 
+  * perl- ExtUtils * 
 
 perl-Archive-Tar
 
@@ -272,7 +271,7 @@ To fix this, simply restart the node:
     %> esg-node restart
 
 This issue may be related to a page caching chichen/egg issue. Much like
-having to run [ LaTex ](https://github.com/ESGF/esgf.github.io/wiki/LaTex)
+having to run LaTex
 multiple times to compile a document. The cause is still under investigation,
 but the solution is relatively straight forward.
 
@@ -492,8 +491,7 @@ Untrusted&#160;self-signed&#160;certificate&#160;in&#160;chain&#160;with&#160;ha
 
 The error above appears to indicate that whatever's in your $X509_CERT_DIR is
 not compatible with the MyProxy server that you're trying to get credentials
-from. For example, if for some reason the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is no longer
+from. For example, if for some reason the MyProxy server is no longer
 trusted (i.e. trustroots have changed on the server side), you have little
 choice but to clear out or remove the existing X509_CERT_DIR and try again. An
 example of this is shown below:
@@ -505,8 +503,7 @@ example of this is shown below:
     [ re-run myproxy logon here using the -T option ]
 
 The X509_CERT_DIR directory on the client side, while not useless, is
-disposable. So you can rm -rf it if you'd like before every [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) logon if you wanted to
+disposable. So you can rm -rf it if you'd like before every MyProxy logon if you wanted to
 be very inefficient about things. In most cases if you run into trouble, that
 will solve the issue.
 
@@ -781,8 +778,7 @@ inconsistency.  The only known solution is to restart the server.
 ###  When installing the Publisher (esgcet) I get: "ImportError:
 /usr/local/cdat/lib/python2.6/site-packages/cdtime.so:"
 
-It looks like a problem with the [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) security extension,
+It looks like a problem with the SeLinux security extension,
 which (apparently) affect shared library loading. E.g., from
 
 [ http://www.archiware.com/support/index.php?_m=knowledgebase&_a=viewarticle&k
@@ -801,15 +797,11 @@ reloc:
 
 Fatal: modload: failed to load module '/usr/local/aw/bin/libarchdev.so'
 
-This problem is most probably caused by the security extension [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) . [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) is active in newer
-Linux distributions with 2.6. kernels. [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) changes some system
+This problem is most probably caused by the security extension SeLinux . SeLinux is active in newer
+Linux distributions with 2.6. kernels. SeLinux changes some system
 default behaviour, including the shared library loading.
 
-This can be checked by disabling [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) : just add the line
+This can be checked by disabling SeLinux : just add the line
 
   * SELINUX=disabled 
 
@@ -819,8 +811,7 @@ to the file
 
 an restart the host.
 
-In case the shared libary can be loaded this way, but the [ SeLinux
-](https://github.com/ESGF/esgf.github.io/wiki/SeLinux) shall be kept active,
+In case the shared libary can be loaded this way, but the SeLinux shall be kept active,
 it is required to adopt the security context for the shared library loading by
 using the chcon program.
 

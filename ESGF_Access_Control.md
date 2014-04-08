@@ -48,8 +48,7 @@ people, follow the steps below:
       <policy resource=".*projectX.*" attribute_type="UsGov" attribute_value="user" action="Read"/>
 
 will grant reading privileges to the projectX resources to members of the _
-Area_51 _ group, and members of the _ [ UsGov
-](https://github.com/ESGF/esgf.github.io/wiki/UsGov) _ group.
+Area_51 _ group, and members of the _ UsGov _ group.
 
   * The special group _ ANY _ can be used to allow unrestricted access to all users, independently of role. For example, the following statement: 
     
