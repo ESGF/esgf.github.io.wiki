@@ -28,7 +28,7 @@ needs to be completed once.
 ####  Connecting Globus Online and ESG Identities
 
   * Open a terminal/command line session, but keep the Globus Online website loaded in another window. 
-  * Download and Launch [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) in order to retrieve a credential as follows: 
+  * Download and Launch MyProxyLogon in order to retrieve a credential as follows: 
     
     
     wget http://www.mcs.anl.gov/~neillm/esg/esg-myproxy-logon.sh

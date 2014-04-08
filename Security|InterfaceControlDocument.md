@@ -250,7 +250,7 @@ This is illustrated by an example:
 These entries are added, to facilitate two new use cases:
 
   1. Data Node Manager Notification - get user e-mail address by retrieving Yadis document, getting Attribute Service endpoint and querying this service. 
-  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart) initialization - initialize this application's start up settings with the user's MyProxy server address obtained by retrieving the Yadis document. 
+  2. Gateway MyProxyLogon initialization - initialize this application's start up settings with the user's MyProxy server address obtained by retrieving the Yadis document. 
 
 ##  Authorization Service Protocol
 

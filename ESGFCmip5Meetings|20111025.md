@@ -47,7 +47,7 @@ username where possible, BADC is an  exception). The non-gui [ MyProxyLogon
 Estani (in  esg-myproxy-logon.git) can do this but the code has diverged from
 the GUI code making them difficult to merge.
 
-  * Neil will add an OpenID discovery option to [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) -GUI 
+  * Neil will add an OpenID discovery option to MyProxyLogon -GUI 
 
   * Stephen will investigate DML for GridFTP and wget 
   * Stephen will add OpenID discovery option to the [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient) python package. 
