@@ -66,7 +66,7 @@ ESGF truststore (used by tomcat).
          HTTPServer | /thredds/fileServer/ | HTTPServer | fileservice
          GridFTP | gsiftp://myhost.domain:2811/ | GRIDFTP | fileservice
 
-  * Obtain a digital certificate from an ESGF trusted [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server, and rename it to whatever path you have defined in esg.ini 
+  * Obtain a digital certificate from an ESGF trusted MyProxy server, and rename it to whatever path you have defined in esg.ini 
 
     * Example: myproxy-logon -s jpl-esg.jpl.nasa.gov -l rootAdmin -T -o ~/user.pem 
   * Run the usual commands to parse the data on the local Data Node, ingest it in the local Postgres database, and send it for harvesting to the configured Index Node. For example for the NASA AIRS collection: 
@@ -236,9 +236,9 @@ Publication to an Index Node via the Publisher application is secured via the
 standard ESGF security infrastructure: in order for a user to be able to
 publish a data collection, the following requisites must be fulfilled:
 
-  * The user must obtain an X509 certificate from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server at the Node where he/she registered. 
+  * The user must obtain an X509 certificate from the MyProxy server at the Node where he/she registered. 
 
-  * The user certificate, sent by the Publisher application as part of the publishing request to the Index Node, must be trusted by that Node (which entails that the root CA certificate used by the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server be contained in the Index Node Tomcat trust-store) 
+  * The user certificate, sent by the Publisher application as part of the publishing request to the Index Node, must be trusted by that Node (which entails that the root CA certificate used by the MyProxy 
 
   * The Index Node administrator must configure the access control so that the specific data collection can be published by members of a particular group that are granted "publisher" role. This process is described in detail in the reference [ Configuring Access Control for Publishing and Downloading Data ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Access_Control) . 
 

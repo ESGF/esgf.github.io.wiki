@@ -7,7 +7,7 @@ The basic steps to using Globus Online are:
 
 1. Visit [ http://www.globusonline.org ](http://www.globusonline.org) and create an account, or sign-on using your existing account ( [https://www.globusonline.org/signon/signon](https://www.globusonline.org/signon/signon) ). When you have an account, you must first add your SSH key using the online interface. Once that is configured, you are granted access to the CLI (command line interface).
 
-2. Activate the endpoints by specifying your ESG [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server. You can do it using the CLI interface like this:    
+2. Activate the endpoints by specifying your ESG MyProxy server. You can do it using the CLI interface like this:    
     
         ssh -t USER@cli.globusonline.org endpoint-activate -m ESGF-MyProxyServer -U MyProxyUserName
 

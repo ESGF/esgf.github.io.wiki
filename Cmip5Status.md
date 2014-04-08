@@ -78,12 +78,12 @@ Where they differ from Gateway hostname on default port (default port is 7512)
  Institute  |  Hostname  |  Port  |  Notes  
  --- | --- | --- | ---
 PCMDI | pcmdi3.llnl.gov | 2119 
-PCMDI | pcmdi9.llnl.gov | 7512 | PCMDI P2P [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Server
+PCMDI | pcmdi9.llnl.gov | 7512 | PCMDI P2P MyProxy Server
 NCAR | vetswebprod.ucar.edu | 7512
 CEDA | BADC | myproxy.ceda.ac.uk | 7512 | username is BADC username, not the last part of the OpenID
 JPL | jpl-esg.jpl.nasa.gov | 7512
-ANL | www.esg.anl.gov | 7512 | ANL Gateway [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Server
-ANL | dev.esg.anl.gov | 7512 | ANL P2P [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Server
+ANL | www.esg.anl.gov | 7512 | ANL Gateway MyProxy Server
+ANL | dev.esg.anl.gov | 7512 | ANL P2P MyProxy Server
 
 #  Test Nodes & Gateways
 

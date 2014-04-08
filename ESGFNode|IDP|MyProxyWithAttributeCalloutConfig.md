@@ -61,7 +61,7 @@ that was installed has PAM support built in. To test this, run
 
  VERY IMPORTANT MYPROXY UPDATE  : 
 
-The [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) software
+The MyProxy software
 included with gt4.2.0 is version 4.2. That was sufficient for the time of the
 writing of this document, but now it is crucial that you use the latest
 version available (or at least version 4.6, which this document will point you
@@ -77,7 +77,7 @@ security related changes. The official [ MyProxy
 downloaded from [ here ](http://grid.ncsa.illinois.edu/myproxy/download.html)
 .
 
-To upgrade to [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
+To upgrade to MyProxy
 version 4.6 (which is known to work with ESGF), simply execute the following
 before continuing on with these instructions as normal:
 
@@ -293,7 +293,7 @@ that time.
 
 ##  Configuring the Certificate Mapapp Callout piece with MyProxy
 
-[ MyProxy ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/MyProxy) can
+MyProxy can
 call a script called the "myproxy-certificate-mapapp" that is generally used
 to map a username into a DN suitable for the issued credential certificate.
 For the case of ESG, the DN should contain the user's !OpenID, but we first
@@ -404,7 +404,7 @@ Finally, the /etc/pam.d/myproxy file needs to contain the following:
     auth      required    pam_pgsql.so
     account   required    pam_pgsql.so
 
-Now, the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
+Now, the MyProxy
 server should be configured to use the ESG database for authentication! When
 we're ready to test the installation below, if there are problems, be sure to
 read the PKISSO page mentioned above which has more details on how the
@@ -498,14 +498,14 @@ Configure your local environment:
     
     . $GLOBUS_LOCATION/etc/globus-user-env.sh
 
-Run [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server in
+Run MyProxy server in
 debug mode:
 
     
     
     $GLOBUS_LOCATION/sbin/myproxy-server -d
 
-Run the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
+Run the MyProxy
 Client:
 
     

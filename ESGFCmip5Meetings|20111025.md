@@ -10,7 +10,7 @@ Original Agenda was as below. We covered the first 3 topics.
 
   1. Effective prioritizing of tasks for operational CMIP5: 
     1. Trackback / CIM harvest consistent accross Gateways 
-    2. Improving [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) user experience. DML vs. [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon)
+    2. Improving MyProxy
 
     3. Next Generation Search -- Gateway 2.0 deployment schedule 
     4. OPeNDAP -- security, consistent configuration. 

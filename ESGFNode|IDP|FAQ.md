@@ -290,7 +290,7 @@ JAVA_CMD there is properly filled with all required information.
 
 Both files might change so check the scripts in ` /etc/myproxy-server.config `
 . This is the file that configures which scripts are run in order to create
-the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy)
+the MyProxy
 certificates.
 
 It is advisable to change ` java ` to ` $JAVA_HOME/bin/java ` to avoid

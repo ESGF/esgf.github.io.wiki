@@ -124,7 +124,7 @@ server is not configured to allow access to CMIP5 Research users.
 The wget script does not trust the certificate of the server.
 
   * Solution: the script needs to be run with the -i option 
-  *  certificate unknown  : signals that the server does not trust the certificate issued by the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) CA 
+  *  certificate unknown  : signals that the server does not trust the certificate issued by the MyProxy CA 
 
     * Example error message: 
         
@@ -171,7 +171,7 @@ The md5 checksum does not match
 ###  Error: MyProxy get failed. [Caused by: Authentication failed [Caused by:
 Failure unspecified at GSS-API level [Caused by: Unknown CA]]]
 
-  * Solution: try to remove everything under ~/.esg and run the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) or wget script command again. 
+  * Solution: try to remove everything under ~/.esg and run the MyProxy or wget script command again. 
 
 ###  Retrieving Credentials...MyProxy get failed. [Caused by: Authentication
 failed [Caused by: org.ietf.jgss.GSSException, major code: 11, minor code: 0
@@ -198,7 +198,7 @@ through wget script or MyProxyLogon
          Use --help to display help.
          Certificate could not be retrieved
 
-  * Solution: please make sure that your wget script can connect to the ESGF [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server on port 7512.  To test wether you can connect to the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server, for example on host "ipcc-ar5.dkrz.de" and port "7512" do the following:  ` echo&#160;|&#160;telnet&#160;ipcc-ar5.dkrz.de&#160;7512 `
+  * Solution: please make sure that your wget script can connect to the ESGF MyProxy server, for example on host "ipcc-ar5.dkrz.de" and port "7512" do the following:  ` echo&#160;|&#160;telnet&#160;ipcc-ar5.dkrz.de&#160;7512 `
 
     * This is the output expected if you can connect successfully: 
     
@@ -243,7 +243,7 @@ server and port you are trying to connect to). (see [ node port matrix
   * Solution 4: your system may be behind a proxy that does not allow connections to the rainbow server. Try setting the following environment variables and run the wget script again: 
     * export http_proxy="my-proxy.dmz:80" 
     * export https_proxy="my-proxy.dmz:443" 
-  * Solution 5: you can try to obtain a certificate on another system (for example, clicking on the link " [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) " logon on the front of the portal, or by transferring the wget script to the other system), and then copy the certificate from the other system onto the old system where you want to run, in the location ~/.esg/credentials.pem 
+  * Solution 5: you can try to obtain a certificate on another system (for example, clicking on the link " MyProxy, and then copy the certificate from the other system onto the old system where you want to run, in the location ~/.esg/credentials.pem 
 
 ###  ERROR: The certificate of 'rainbow.llnl.gov' is not trusted
 

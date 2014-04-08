@@ -40,7 +40,7 @@ include:
 
   1. The ESGF node-manager component for metrics and logging 
   2. P2P services like search, web-frontend, LAS 
-  3. Security services provided by an ESGF Gateway: [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) and ESGF [ AuthorizationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorizationService)
+  3. Security services provided by an ESGF Gateway: MyProxy
 
   4. GridFTP 
 

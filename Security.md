@@ -19,7 +19,7 @@
 
 ##  Tutorials
 
-  * [ CI Home ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/WebHome) : information regarding GSI (e.g., gridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) ) security for ESG 
+  * [ CI Home ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/WebHome) : information regarding GSI (e.g., gridFTP and MyProxy security for ESG 
 
   * [ Securing a data node with openId+saml ](http://oodt.jpl.nasa.gov/wiki/display/CLIMATE/Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
 

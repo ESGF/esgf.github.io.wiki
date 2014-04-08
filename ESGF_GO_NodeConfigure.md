@@ -9,7 +9,7 @@ you're unsure how to do this, send mail to [ Neill Miller
 following information:
 
   * GridFTP server hostname and port 
-  * [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server hostname and port 
+  * MyProxy server hostname and port 
 
 Once the endpoint name is created, add the following line to your _
 /esg/config/esgf.properties _ file:

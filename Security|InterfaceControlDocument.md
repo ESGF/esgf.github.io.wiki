@@ -40,7 +40,7 @@ Identity Provider.
 
   3. ESG federation resources can be accessed only with certificates from CA trusted by the ESG Federation. 
   4. Issued PKI credentials are stored on the local file system at $HOME/.esg/credentials.pem. 
-  5. Downloaded trust root data from the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is stored on the local file system in the $HOME/.esg/certificates/ directory. 
+  5. Downloaded trust root data from the MyProxy server is stored on the local file system in the $HOME/.esg/certificates/ directory. 
 
   6. It is recommended that the PKI credentials issued to the users be short-term credentials, so as to reduce revocation burden. But none of the protocols depend on the lifetime of the credential. 
 
@@ -209,7 +209,7 @@ their priority of use with respect to the other entries.  ESGF adds these two
 entries:
 
   1. Attribute Service endpoint 
-  2. [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) Service endpoint 
+  2. MyProxy Service endpoint 
 
 This is illustrated by an example:
 
@@ -241,16 +241,16 @@ This is illustrated by an example:
             </XRD>
     </xrds:XRDS>    
 
-  1. The entries must each have a special ID attribute. The OpenID service type is defined in the OpenID specification. ESGF XRD documents should follow this. For the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) service the ID urn:esg:security:myproxy-service is used. For the Attribute Service: urn:esg:security:attribute-service. 
+  1. The entries must each have a special ID attribute. The OpenID service type is defined in the OpenID specification. ESGF XRD documents should follow this. For the MyProxy service the ID urn:esg:security:myproxy-service is used. For the Attribute Service: urn:esg:security:attribute-service. 
 
-  2. They must be assigned a lower priority to than the OpenID Provider endpoint entry. ESGF will use "0" to denote the OpenID Provider service priority, "10" for the [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server and "20" for the Attribute Service. 
+  2. They must be assigned a lower priority to than the OpenID Provider endpoint entry. ESGF will use "0" to denote the OpenID Provider service priority, "10" for the MyProxy server and "20" for the Attribute Service. 
 
   3. Due to a bug in the current implementation of OpenID4Java and Python implementations, the OpenID Provider entry must be the last entry in the XRD document. 
 
 These entries are added, to facilitate two new use cases:
 
   1. Data Node Manager Notification - get user e-mail address by retrieving Yadis document, getting Attribute Service endpoint and querying this service. 
-  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart) initialization - initialize this application's start up settings with the user's [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server address obtained by retrieving the Yadis document. 
+  2. Gateway [ MyProxyLogon ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) [ WebStart ](https://github.com/ESGF/esgf.github.io/wiki/WebStart) initialization - initialize this application's start up settings with the user's MyProxy server address obtained by retrieving the Yadis document. 
 
 ##  Authorization Service Protocol
 

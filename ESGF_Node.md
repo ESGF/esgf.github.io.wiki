@@ -82,7 +82,7 @@
 
   * [ Versioning tool (drss-lib) ](http://esgf.org/esgf-drslib-site/) : Information regarding the versioning tool which can be also used for output1/output2 product detection and generating a valid DRS directory structure from valid cmip5 files. 
 
-  * [ CI Home ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/WebHome) : Information regarding GSI (e.g., GridFTP and [ MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) ) security for ESG 
+  * [ CI Home ](http://www.ci.uchicago.edu/wiki/bin/view/ESGProject/WebHome) : Information regarding GSI (e.g., GridFTP and MyProxy security for ESG 
 
   * [ Securing a esgf node with OpenId+SAML ](http://oodt.jpl.nasa.gov/wiki/display/CLIMATE/Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
 

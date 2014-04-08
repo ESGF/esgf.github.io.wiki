@@ -223,7 +223,7 @@ Query | Action
 User appears to lack download privileges even though they are registered for CMIP5 Research. | User is trying to use multiple OpenIDs. Use "Multiple OpenIDs" template.
 Missing data in Gateway | Assign to searched gateway
 Inconsistent search results in Gateway | Assign to all affected gateways
-Problem using wget scripts or [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) logon | Assign to Stephen Pascoe or Estani Gonzalez + affected Gateway
+Problem using wget scripts or MyProxy logon | Assign to Stephen Pascoe or Estani Gonzalez + affected Gateway
 User says his account is locked or innactive | Assign to home Gateway. they probably haven't opened the activation email
 Science question not specific to particular data | Assign to Martin Juckes or Karl Taylor
 
