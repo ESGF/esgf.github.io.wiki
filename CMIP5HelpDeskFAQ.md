@@ -25,16 +25,16 @@ register?
 Some users see 'Account is locked' when logging into the portal. The problem
 is that the user hasn't clicked the 'confirm registration' link in the emailed
 response, possibly because his system has blocked the email. The solution is
-to send a request to one of our pcmdi3 administrators ( [drach1@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/drach1@llnl.gov) , [ganzberger1@llnl.gov](https://github.com/ESGF/esgf.github.io/wiki/ganzberger1@llnl.gov) ) and
+to send a request to one of our pcmdi3 administrators ( drach1@llnl.gov] , ganzberger1@llnl.gov] ) and
 request that they resend a confirmation request.
 
 ###  MyProxy authentication failed. Why?
 
     
 
-Begin by referring to the " [MyProxyLogon](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) " section of the
+Begin by referring to the " MyProxyLogon " section of the
 following link; [http://pcmdi3.llnl.gov/esgcet/help/download-help.htm](http://pcmdi3.llnl.gov/esgcet/help/download-help.htm) . If after following
-the "Trouble Shooting [MyProxy](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) " steps, contact the
+the "Trouble Shooting MyProxy " steps, contact the
 Help Desk.
 
 #  Data Access Issues

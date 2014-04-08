@@ -71,8 +71,7 @@ MyProxy Hostname
 
 MyProxy User Name
 
-[ https://pcmdi9.llnl.gov/esgf-idp/openid/USERNAME
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-idp|openid|USERNAME)
+https://pcmdi9.llnl.gov/esgf-idp/openid/USERNAME|esgf-idp|openid|USERNAME
 
 pcmdi9.llnl.gov
 
