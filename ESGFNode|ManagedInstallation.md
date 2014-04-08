@@ -360,7 +360,7 @@ servlet:
  TODO: details on each item below 
 
   1. Install TDS security filters 
-  2. Install [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient)
+  2. Install MyProxyClient
 
 ##  References
 

@@ -50,7 +50,7 @@ the GUI code making them difficult to merge.
   * Neil will add an OpenID discovery option to MyProxyLogon -GUI 
 
   * Stephen will investigate DML for GridFTP and wget 
-  * Stephen will add OpenID discovery option to the [ MyProxyClient ](https://github.com/ESGF/esgf.github.io/wiki/MyProxyClient) python package. 
+  * Stephen will add OpenID discovery option to the MyProxyClient python package. 
 
 ##  Improving Search
 
