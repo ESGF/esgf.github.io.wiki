@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 This note is for FE code only, and I don't expect other component to follow
 this stuff, but within front end, I am hoping we will try to adhere to it as
 much as we can.

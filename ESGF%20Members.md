@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **REVISE**. |
+| This page contains useful content but needs revision.  It may contain out of date or inaccurate content. |
+
+
 #  ESGF Members
 The ESG Federation is formed under the auspices of [ GO-ESSP ](http://go-essp.gfdl.noaa.gov/) , Contacts available on the [ GO-ESSP contacts page](http://go-essp.gfdl.noaa.gov/contacts.html) .
 

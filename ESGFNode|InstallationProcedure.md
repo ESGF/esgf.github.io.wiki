@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **REVISE**. |
+| This page contains useful content but needs revision.  It may contain out of date or inaccurate content. |
+
+
 #  P2P Data/Compute Node From Scratch Installation
 
 The installation script is written in  BASH  and is targeted to run on

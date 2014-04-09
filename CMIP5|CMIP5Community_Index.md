@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 ESGF.org / CMIP5 Community Wiki
 
 The purpose of this wiki is to provide a workspace for people involved in

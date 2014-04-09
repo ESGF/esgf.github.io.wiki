@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
 ##  Connect to the data model using SQLAlchemy
 
 You will need your [ SQLAlchemy ](http://www.sqlalchemy.org/) database

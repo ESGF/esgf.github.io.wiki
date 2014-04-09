@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 ##  Adding New Search Facets
 
 A common need of many projects is to allow its users to search for data based

@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
 ![login](http://esgf.org/media/images/wiki/esgf_login_screen.png)
 
 ###If your current node is running ESGF Release Version 1.5.0 (Brower Park) or newer then the login screen should look like the above.

@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
 #  March 20th 2012
 
   1. Status and planning of upgrading all data nodes to P2P system (20 mins) -- (Luca) 

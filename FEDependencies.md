@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 This list describes general framework, third party tools that are being used
 by web-fe component. In general, we prefer to stay with it unless there are
 strong reasons to switch to a different framework or adding new ones. And we
