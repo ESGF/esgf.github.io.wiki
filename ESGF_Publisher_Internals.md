@@ -253,15 +253,13 @@ obtained from:
   * dataset IDs specified in a mapfile 
   * project-specific internally generated metadata, such as the CMIP5 product field. 
 
-All project handlers inherit from the abstract base class [ ProjectHandler
-](https://github.com/ESGF/esgf.github.io/wiki/ProjectHandler) . The most
+All project handlers inherit from the abstract base class ProjectHandler . The most
 important methods that project handlers must implement are:
 
   * readContext: populate the project context, typically by reading metadata from a file 
   * getContext: return the project context 
 
-For example, the [ BasicHandler
-](https://github.com/ESGF/esgf.github.io/wiki/BasicHandler) implementation
+For example, the BasicHandler implementation
 reads standard netCDF header information:
 
     

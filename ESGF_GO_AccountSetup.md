@@ -17,9 +17,9 @@ Prior to using Globus Online from ESG Gateway, a Globus Online account must be
 set up and linked with your ESG account. This is a one time setup that only
 needs to be completed once.
 
-  1. [ Sign up for a Globus Online account ](https://github.com/ESGF/esgf.github.io/wiki/|signup) if you do not have an account already. 
+  1. Sign up for a Globus Online account if you do not have an account already. 
 
-  2. [ Sign in ](https://github.com/ESGF/esgf.github.io/wiki/|signin) to Globus Online (using your Globus Online username and password) 
+  2. Sign in to Globus Online (using your Globus Online username and password) 
 
   3. Click the "My Profile" option from the page or from the drop down menu in the top bar. 
   4. Select "Manage Identities" from the menu options on the left. 

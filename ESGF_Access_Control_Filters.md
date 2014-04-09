@@ -39,11 +39,9 @@ more policy services can be configured to determine wether the resource is
 secure: the authentication filter will allow the request to proceed through if
 at least one of the policy services determines that the resource is free.
 
-In the example below, the _ [ RegexPolicyService
-](https://github.com/ESGF/esgf.github.io/wiki/RegexPolicyService) _ will allow
+In the example below, the _ RegexPolicyService _ will allow
 free access to any URL that matches one of the configured patterns, while the
-_ [ LocalXmlPolicyService
-](https://github.com/ESGF/esgf.github.io/wiki/LocalXmlPolicyService) _ will
+_ LocalXmlPolicyService _ will
 allow free access to any class of URLs that is marked as such in the typical
 ESGF policy configuration files.
 

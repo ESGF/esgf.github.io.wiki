@@ -185,8 +185,8 @@ Qizhong Wu  2012/04/16
         esgpublish --map test.dataset.map --project lucid -i lucid.esg.ini --publish
 
 The configuration is very tricky, so check the [ FAQ
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|FAQ) and the [
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ) and the [
 Publisher
-](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher)
+](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Publisher)
 documentation if anything fails.
 

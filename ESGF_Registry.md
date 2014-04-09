@@ -6,21 +6,18 @@ The ESGF peer-to-peer registry is a component of the ESGF P2P Node Manager.
 The central task of the registry is to provide federation wide information
 about nodes in a completely decentralized way. The Registry makes use of an
 anti-entropy gossip protocol for maintaining (eventually) consistent
-federation membership state. It runs as a _ component _ of the [ Node Manager
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node_Manager) . The Node
+federation membership state. It runs as a _ component _ of the Node Manager. The Node
 Manager's service consumes _ remote events _ and dispatches them through it's
 FSM (Finite State Machine) arrangement of components. Remote events containing
 registration _ payload _ are transitioned to the Registry component. The
 Registry component receives the events and then transitions events through to
-the next _ component _ in the Node Manager's FSM of components. _ (more
-information on _ components _ [ here
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node_Manager) ) _
+the next _ component _ in the Node Manager's FSM of components.
 
 ###  Node Manager Service Component
 
 _ (receiver/dispatcher) _
 
-  * The service interface: The Node manager runs a single service that receives [ RemoteEvents ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvents) and wraps them in local _ events _ that is then undergoes state transitions as it traverses the FSM and then released as a [ RemoteEvent ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvent) to the next peer. The Node Manager is an event based architecture built to support bother intra and inter node communication. Events are propagated and routed throughout the federation seamlessly. The interface for the Node Manager consists entirely of two methods. 
+  * The service interface: The Node manager runs a single service that receives RemoteEvents and wraps them in local _ events _ that is then undergoes state transitions as it traverses the FSM and then released as a RemoteEvent to the next peer. The Node Manager is an event based architecture built to support bother intra and inter node communication. Events are propagated and routed throughout the federation seamlessly. The interface for the Node Manager consists entirely of two methods. 
     
     
         boolean ping();
@@ -56,7 +53,7 @@ for inter node transport.
 
 _ (payload) _
 
-  * As we have described the [ RemoteEvent ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvent) object is only concerned with the transport level information of peer to peer interactions. However they do carry _ payload _ , which is where the semantic information is stored. The  payload  is the semantic data that is being shepherded through the system cloaked inside of [ RemoteEvents ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvents) . For registration in particular the payload is an xml document that follows a specific xml schema, shown below. 
+  * As we have described the RemoteEvent object is only concerned with the transport level information of peer to peer interactions. However they do carry _ payload _ , which is where the semantic information is stored. The  payload  is the semantic data that is being shepherded through the system cloaked inside of RemoteEvents . For registration in particular the payload is an xml document that follows a specific xml schema, shown below. 
 
 [ http://rainbow.llnl.gov/dist/devel/esgf-node-manager/registration.xsd
 ](http://rainbow.llnl.gov/dist/devel/esgf-node-manager/registration.xsd)

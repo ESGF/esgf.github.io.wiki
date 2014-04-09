@@ -35,12 +35,12 @@ Below is an example section:
 
     
     
-    [   1](https://github.com/ESGF/esgf.github.io/wiki/) [replication]
-    [   2](https://github.com/ESGF/esgf.github.io/wiki/) tds_directory = tdstmp/pcmdi
-    [   3](https://github.com/ESGF/esgf.github.io/wiki/) replica_root = /export/data/replicas
-    [   4](https://github.com/ESGF/esgf.github.io/wiki/) source_gateway = ESG-PCMDI
-    [   5](https://github.com/ESGF/esgf.github.io/wiki/) hessian_service_remote_metadata_url = http://host.tld/hess/remoteMetadataService
-    [   6](https://github.com/ESGF/esgf.github.io/wiki/) log_level = DEBUG
+    [   1] [replication]
+    [   2] tds_directory = tdstmp/pcmdi
+    [   3] replica_root = /export/data/replicas
+    [   4] source_gateway = ESG-PCMDI
+    [   5] hessian_service_remote_metadata_url = http://host.tld/hess/remoteMetadataService
+    [   6] log_level = DEBUG
     
 
 The settings above have these meanings.
@@ -187,8 +187,7 @@ Data movement agents are not included in this package. Examples of data
 movement agents are the Bulk Data Mover (BDM) and globus-url-copy. These must
 be installed separately.
 
-BDM is available [ from LBL
-](https://github.com/ESGF/esgf.github.io/wiki/Software|BDM|) . The _ globus-
+BDM is available from LBL. The _ globus-
 url-copy _ tool is part of the [ Globus Toolkit
 ](http://www.globus.org/toolkit/) .
 

@@ -65,7 +65,5 @@ window that lists the current selection.
 
 ###  References
 
-  * [ Search Controlled Vocabulary ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_CV) : list of facet names and reserved keywords to be used in searching 
-
   * [ User Guide ](https://github.com/ESGF/esgf.github.io/wiki/fe-user-guide) : complete guide to using the ESGF portal user interface 
 

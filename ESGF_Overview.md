@@ -28,11 +28,7 @@ details.)
 
 At each Node, the ESGF software stack is the result of the integration of
 multiple applications and servers, either developed by some of the ESGF
-partners, or freely available from the community. The ESGF software
-development methodology is based on the principle of  modularity  , 
-open source  and  open development  . (see the [ ESGF_Manifesto
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Manifesto) for more
-details.)
+partners, or freely available from the community. 
 
 ##  The ESGF Collaboration
 

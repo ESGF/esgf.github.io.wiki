@@ -56,7 +56,7 @@ the metadata store for ingestion.
 
   *  Pull Publishing Service 
 
-    * URL: " [ https://<hostname>/esg-search/ws/harvest ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|harvest) " 
+    * URL: " https://<hostname>/esg-search/ws/harvest " 
 
     * HTTP POST data: encoded as form (key, value) pairs 
       * "uri": location identifier of remote metadata repository or catalog 
@@ -72,9 +72,9 @@ the metadata store for ingestion.
                     https://test-datanode.jpl.nasa.gov/esg-search/ws/harvest
 
     * Note: authorization is based on the resource "uri" 
-  *  Pull [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing) Service 
+  *  Pull UnPublishing Service 
 
-    * URL: " [ https://<hostname>/esg-search/ws/unharvest ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|unharvest) " 
+    * URL: " https://<hostname>/esg-search/ws/unharvest " 
 
     * HTTP POST data: encoded as form (key, value) pairs 
       * "uri": location identifier of remote metadata repository or catalog 
@@ -98,7 +98,7 @@ for ingestion.
 
   *  Push Publishing Service 
 
-    * URL: " [ https://<hostname>/esg-search/ws/publish ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|publish) " 
+    * URL: " https://<hostname>/esg-search/ws/publish " 
 
     * HTTP POST data: metadata record encoded as Solr/XML (with optional "<doc schema=...>" attribute for additional project-specific validation). 
 
@@ -113,9 +113,9 @@ for ingestion.
 
     * Note: authorization is based on the record identifier 
     * Note: example XML records are contained in the "esgf-search" module Git repository, and attached to this web page. 
-  *  Push [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing) Service 
+  *  Push UnPublishing Service 
 
-    * URL: " [ https://<hostname>/esg-search/ws/unpublish ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|unpublish) " 
+    * URL: " https://<hostname>/esg-search/ws/unpublish " 
 
     * HTTP POST data: metadata record encoded as XML 
     * Examples: 
@@ -134,9 +134,9 @@ for ingestion.
 A generic "delete" service is provided to remove records by identifier from
 the metadata store.
 
-  *  Delete [ UnPublishing ](https://github.com/ESGF/esgf.github.io/wiki/UnPublishing) Service 
+  *  Delete UnPublishing Service 
 
-    * URL: " [ https://<hostname>/esg-search/ws/delete ](https://github.com/ESGF/esgf.github.io/wiki/|esg-search|ws|delete) " 
+    * URL: " https://<hostname>/esg-search/ws/delete " 
 
     * HTTP POST data: encoded as form (key, value) pairs 
       * "id": identifier of record to be deleted (key and value pairs may be repeated any number of times to delete more than one record at a time) 

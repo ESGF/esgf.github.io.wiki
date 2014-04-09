@@ -90,7 +90,7 @@ needed, see later discussion on white listing), for example:
 
 After starting Tomcat, the ATS becomes available at the following URL:
 
- http(s)://<hostname:port>/esgf-security/saml/soap/secure/attributeService.htm  (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/saml/soap/secure/attributeService.htm ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm) ). 
+ http(s)://<hostname:port>/esgf-security/saml/soap/secure/attributeService.htm  (for example: https://esg-datanode.jpl.nasa.gov/esgf-security/saml/soap/secure/attributeService.htm ). 
 
 Clicking on the link above in a browser will actually result in an HTTP 500
 error, because the service URL can only be invoked via a POST request that
@@ -103,7 +103,7 @@ can be used to submit valid requests to the ATS, and thus verify that it is
 working properly (see Figure below). This user interface is made available at
 the base URL of the web application:
 
- http(s)://<hostname:port>/esgf-security/  (for example: [ https://esg-datanode.jpl.nasa.gov/esgf-security/ ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|) ) 
+ http(s)://<hostname:port>/esgf-security/  (for example: https://esg-datanode.jpl.nasa.gov/esgf-security/ ) 
 
 ![ESGF_ATS_form.png](http://esgf.org/media/images/wiki/ESGF_ATS_form.png)
 
@@ -125,7 +125,7 @@ response from the ATS.
 The ATS can be configured to read the user metadata from a pluggable back-end
 storage. In order to do so, you must do the following:
 
-  * Provide an implementation of the Java interface [ SAMLAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples) that is specialized to your specific back-end storage, for example _ esgf.security.contributed. [ MyDatabaseSamlAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/MyDatabaseSamlAttributeFactory) _ . This implementation will be responsible for accepting a user's openid, reading the user attributes from the back-end storage, and using these attributes to populate an instance of the object _ SAMLAttributes _ , which is then returned to the caller. Several example factories are included in the code, specifically: 
+  * Provide an implementation of the Java interface [ SAMLAttributeFactory ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples) that is specialized to your specific back-end storage, for example _ esgf.security.contributed. MyDatabaseSamlAttributeFactory _ . This implementation will be responsible for accepting a user's openid, reading the user attributes from the back-end storage, and using these attributes to populate an instance of the object _ SAMLAttributes _ , which is then returned to the caller. Several example factories are included in the code, specifically: 
 
     * SAMLAttributeFactoryTrivialImpl: example factory that only knows of one user 
     * SAMLAttributeFactoryLocalXmlImpl: the aforementioned demo factory that reads user from an XML file 
@@ -158,8 +158,7 @@ In the [ demo example Spring configuration file
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service_Examples)
 , if the property _ whiteListCertificateProvider _ is uncommented, the ATS
 will accept requests only from a client with a trusted certificate and
-Distinguished Name equal to _ CN= [ https://esg-
-gateway.jpl.nasa.gov/myopenid/rootAdmin
-](https://github.com/ESGF/esgf.github.io/wiki/|myopenid|rootAdmin) , OU=jpl-
+Distinguished Name equal to _ CN= https://esg-
+gateway.jpl.nasa.gov/myopenid/rootAdmin, OU=jpl-
 esg.jpl.nasa.gov, OU=ESG-JPL, O=ESG _ .
 

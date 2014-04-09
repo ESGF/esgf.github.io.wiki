@@ -29,6 +29,6 @@ The basic steps to using Globus Online are:
 
 ###  References:
 
-[https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication)
+[https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Replication](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Replication)
 
 [http://www.globusonline.org](http://www.globusonline.org)

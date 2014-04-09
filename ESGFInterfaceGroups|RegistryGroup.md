@@ -4,7 +4,7 @@
 
 ##  Members
 
-  * [ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin) , Nate, Phil, [ Luca ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini) , Feiyi, Rick, Neill 
+  * Gavin , Nate, Phil, Luca , Feiyi, Rick, Neill 
 
 ##  Topics
 
@@ -23,7 +23,7 @@
     * Don, Phil, Luca, Gavin, Neill, Rick 
   * Discussed: 
     * How to support payload message integrity/security 
-    * Fleshing out the [ RemoteEvent ](https://github.com/ESGF/esgf.github.io/wiki/RemoteEvent) object suitable for implementers. 
+    * Fleshing out the RemoteEvent object suitable for implementers. 
 
   * Action Items: 
     * Estani was drafted to look at the security issue. ![:-\)](http://esgf.org/media/images/wiki/smile.png)

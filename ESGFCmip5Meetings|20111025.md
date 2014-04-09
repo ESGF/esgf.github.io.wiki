@@ -38,12 +38,9 @@ working (PCMDI, Oakridge).
 
 ##  Improving MyProxy user experience
 
-Some user's find running [ MyProxyLogon
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) confusing. We'd
-like users  to be able to supply an OpenID and automatically discover their  [
-MyProxy ](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) endpoint (and
-username where possible, BADC is an  exception). The non-gui [ MyProxyLogon
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxyLogon) jar developed by
+Some user's find running MyProxyLogon confusing. We'd
+like users  to be able to supply an OpenID and automatically discover their  MyProxy endpoint (and
+username where possible, BADC is an  exception). The non-gui MyProxyLogon jar developed by
 Estani (in  esg-myproxy-logon.git) can do this but the code has diverged from
 the GUI code making them difficult to merge.
 

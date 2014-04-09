@@ -12,15 +12,15 @@
 
 Contents
 
-  1. [ ESGF Datanode - Manual Minimum Installation ](https://github.com/ESGF/esgf.github.io/wiki/)
-    1. [ Prerequisites ](https://github.com/ESGF/esgf.github.io/wiki/)
-    2. [ Part 1: THREDDS Data Server ](https://github.com/ESGF/esgf.github.io/wiki/)
-    3. [ Part 2: ESG Publisher ](https://github.com/ESGF/esgf.github.io/wiki/)
-    4. [ Part 3: ESGF Security ](https://github.com/ESGF/esgf.github.io/wiki/)
-      1. [ Enable Tomcat SSL security ](https://github.com/ESGF/esgf.github.io/wiki/)
-      2. [ Install ESGF OpenID Relying Party ](https://github.com/ESGF/esgf.github.io/wiki/)
-      3. [ Install TDS security filters ](https://github.com/ESGF/esgf.github.io/wiki/)
-    5. [ References ](https://github.com/ESGF/esgf.github.io/wiki/)
+  1. ESGF Datanode - Manual Minimum Installation
+    1. Prerequisites
+    2. Part 1: THREDDS Data Server
+    3. Part 2: ESG Publisher
+    4. Part 3: ESGF Security
+      1. Enable Tomcat SSL security
+      2. Install ESGF OpenID Relying Party
+      3. Install TDS security filters
+    5. References
 
 This document describes how to install a minimum ESGF datanode  without using
 the ` esg-node ` script. This method is "Managed" in the sense that the person
@@ -60,7 +60,7 @@ The installation divides into 3 parts.
 
     
 
-  * The final step is to configure ESGF security. This requires configuration changes to several other components and the deployment of the [ OpenidRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty) webapp which allows users to download secured data via a browser by supplying their OpenID. The ESGF Security filters filter HTTP requests to TDS and calls an external [ AuthorsationService ](https://github.com/ESGF/esgf.github.io/wiki/AuthorsationService) (usually situated at a Gateay) to determine whether the request is allowed. 
+  * The final step is to configure ESGF security. This requires configuration changes to several other components and the deployment of the [ OpenidRelyingParty ](https://github.com/ESGF/esgf.github.io/wiki/OpenidRelyingParty) webapp which allows users to download secured data via a browser by supplying their OpenID. The ESGF Security filters filter HTTP requests to TDS and calls an external AuthorsationService (usually situated at a Gateay) to determine whether the request is allowed. 
 
 ##  Prerequisites
 
@@ -277,8 +277,7 @@ Stop tomcat and unpack the WAR file into your webapps directory. E.g.
 Edit ` <application-dir>/WEB-INF/classes/esg-orp.properties ` setting the
 keystoreFile, keystorePassword and keystoreAlias parameters.
 
-Restart tomcat and navigate to [ http://localhost/OpenidRelyingParty
-](http://localhost/OpenidRelyingParty) . Try loging in with an ESGF OpenID.
+Restart tomcat and navigate to http://localhost/OpenidRelyingParty . Try loging in with an ESGF OpenID.
 
 ###  Install TDS security filters
 

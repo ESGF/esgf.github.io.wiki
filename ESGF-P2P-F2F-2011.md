@@ -110,11 +110,11 @@ meeting)
   * A great [ book on GIT ](http://progit.org/book/)
 ##  Contacts
   * Hosts 
-    * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) 
-    * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) ) 
+    * Dean Williams ( williams13@llnl.gov ) 
+    * Gavin M. Bell ( gavin@llnl.gov ) 
   * Admins 
-    * Wendy Gibson ( [ gibson34@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gibson34@llnl.gov) ) 
-    * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov) ) 
+    * Wendy Gibson ( gibson34@llnl.gov ) 
+    * Margie Altenbach ( Altenbach1@llnl.gov ) 
 ##  Attendees
   * Alex Sim 
   * Vijaya Lakshmi Natarajan 

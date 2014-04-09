@@ -208,9 +208,7 @@ section and move on to modifying the _ /etc/myproxy-server.config _ file.
     $GLOBUS_LOCATION/bin/grid-cert-request -host `hostname --fqdn` -dir $HOME/.globus/host
 
 Transfer the certificate request to a machine where the CA that should sign
-the host certificate exists. In ESGF, you may need to send the request to [
-esgf-ca@lists.llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/esgf-
-ca@lists.llnl.gov) , where it can be signed by PCMDI7. NOTE: DO NOT send the
+the host certificate exists. In ESGF, you may need to send the request to esgf-ca@lists.llnl.gov , where it can be signed by PCMDI7. NOTE: DO NOT send the
 generated key in e-mail along with the request!
 
 If you are _ self-signing _ the certificate (which means that you are signing
@@ -624,8 +622,7 @@ The Psql command used for testing/debugging is as follows:
 
 ##  Troubleshooting: PAM Debugging
 
-If there are problems getting the auth to work through the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server, it may be
+If there are problems getting the auth to work through the MyProxy server, it may be
 useful to make sure PAM is doing the right thing. To enable PAM debugging,
 make sure that your /etc/pam.d/myproxy file contains these lines instead:
 

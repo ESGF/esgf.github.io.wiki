@@ -6,8 +6,6 @@ ESGF.org to share information and collaborate.
 
 ####Quick Help
 * [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
-* [Shutdown Info](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Info)
-* [Shutdown Instructions](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Instructions)
 * Visit the [ ESGF.org ](http://esgf.org) web site.
 
  System |  Version  (Release) 
@@ -25,8 +23,6 @@ ESGF.org to share information and collaborate.
 #  Documentation Index
 
   *  [ ESGF Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Overview)  : high level overview of the ESGF goals and collaboration. 
-
-  *  [ ESGF Manifesto ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Manifesto)  : document describing the inspiring principles and methodology of ESGF software development. 
 
   *  [ ESGF Functionality ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Functionality)  : summary listing of the current functionality supported by the ESGF system. 
 
@@ -63,15 +59,6 @@ ESGF.org to share information and collaborate.
 
     * ESGF Web Front End 
     * ESGF Dashboard 
-  *  Releases  : 
-
-    *  [ Software Releases ](https://github.com/ESGF/esgf.github.io/wiki/|releases)  : listing of components and versions entering each release. 
-
-    *  [ Release Version 1.5 (current) ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.5) 
-
-    *  [ Release Version 1.4 ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.4) 
-
-    *  [ Release Version 1.2 ](https://github.com/ESGF/esgf.github.io/wiki/Release_1.2) 
 
   *  Installation  : instructions on how to run the Node installation script. 
 
@@ -102,8 +89,6 @@ ESGF.org to share information and collaborate.
 
     * [ Customizing the ESGF Node User Interface (a.k.a. Web Front End) ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_UI_Customization)
 
-    * [ Transitioning to the P2P system ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition)
-
     * [ ESGF Node Administrator Best Practices ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Best_Practices)
 
   *  Developer's Guide  : interfaces between software components, document APIs, protocols that connect components, tutorials. 
@@ -118,15 +103,12 @@ ESGF.org to share information and collaborate.
 
     * Tutorial:  [ Using the ESGF Access Control Filters to secure the Dashboard application ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Tutorial_Securing_The_Dashboard) 
 
-    *  [ ESGF Testing Template ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Testing_Template)  : a minimum set of checks to be performed on each P2P node after each release. 
 
     * [ THREDDS Catalogs Harvesting ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_THREDDS_Harvesting)
 
     * [ ESGF Publisher Internals ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Publisher_Internals)
 
   *  [ User Guide ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_Guide)  : documents that teach how to use the system to scientists, students, policy makers (  not  software engineers). 
-
-  *  [ Tools ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Tools)  : brief description of tools for the ESGF system, linking to more specific tool guides 
 
   *  [ Interface Groups ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups)  : groups to define interfaces for various parts of the architecture to promote integration and interoperability. 
 
@@ -136,9 +118,6 @@ ESGF.org to share information and collaborate.
 
   *  [ ESGF P2P Nodes ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_P2P_Nodes)  : list of P2P nodes throughout the federation. 
 
-  *  [ Demo of P2P system at GO-ESSP Conference Call ](https://github.com/ESGF/esgf.github.io/wiki/GO_ESSP_Demo_2012_01_24)  , January 24th 2012 
-
-  *  [ ESGF Developers Meeting Agenda ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Developers_Meetings) 
 
 * * *
 
@@ -160,12 +139,6 @@ ESGF.org to share information and collaborate.
 
     *  [ Just the FAQs ](https://github.com/ESGF/esgf.github.io/wiki/CMIP5_FAQs)  : Frequently Asked Questions for CMIP5 
 
-    * Older [ CMIP5 Gateway ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Gateway) project info and [ releases ](https://github.com/ESGF/esgf.github.io/wiki/|nexus|content|repositories|releases|sgf|gateway|)
-
-    * [ Node-Gateway interoperability ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Integration)
-
-    * [ ESGF Transition Status ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Transition_Status)
-
   *  [ CSSEF Community Wiki ](https://github.com/ESGF/esgf.github.io/wiki/CSSEF|CSSEF_Community_Index) 
 
     * Specs 
@@ -176,10 +149,6 @@ ESGF.org to share information and collaborate.
 
   * [ ESGF Website ](http://esgf.org/)
 
-  * [ ESGF Blog ](http://esgf.wordpress.com)
-
-[ How to use this site?
-](https://github.com/ESGF/esgf.github.io/wiki/OldFrontPage)
 
 * * *
 

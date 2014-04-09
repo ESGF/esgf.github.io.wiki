@@ -155,10 +155,10 @@ Access Control
   *  Registry Service  . The ESGF Registry Service maps a given attribute type to the URL of the Attribute Service that manages that attribute. 
 
     * Example: the attribute type "CMIP5 Research" is managed by the PCMDI Attribute Service: 
-      * <attribute type="CMIP5 Research" service=" [ https://esgf-node1.llnl.gov/esgf-security/saml/soap/secure/attributeService.htm"/> ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm"|>)
+      * <attribute type="CMIP5 Research" service=" https://esgf-node1.llnl.gov/esgf-security/saml/soap/secure/attributeService.htm"/>
 
     * Example: the attribute type "MY OWN" is managed by the local Attribute Service just installed: 
-      * <attribute type="MY OWN" service=" [ https://<HOSTNAME>/esgf-security/saml/soap/secure/attributeService.htm"/> ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-security|saml|soap|secure|attributeService.htm"|>)
+      * <attribute type="MY OWN" service=" https://<HOSTNAME>/esgf-security/saml/soap/secure/attributeService.htm"/>
 
 /esg/config/esgf_ats.xml
 

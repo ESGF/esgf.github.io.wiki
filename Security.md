@@ -11,10 +11,6 @@
 
   * [ FAQ ](https://github.com/ESGF/esgf.github.io/wiki/Security|FAQ) : An FAQ regarding Security. 
 
-  * [ Security Task Matrix ](https://github.com/ESGF/esgf.github.io/wiki/Security|TaskMatrix) : An overview of the status of security tasks. 
-
-  * [ Security Tasks and Priorities ](https://github.com/ESGF/esgf.github.io/wiki/Security|SecurityPriorities) : An overview of the security tasks and priorities. 
-
   * [ Interface Control Document ](https://github.com/ESGF/esgf.github.io/wiki/Security|InterfaceControlDocument) : Document on protocol and interfaces for secure access of the ESGF data. 
 
 ##  Tutorials
@@ -23,4 +19,4 @@
 
   * [ Securing a data node with openId+saml ](http://oodt.jpl.nasa.gov/wiki/display/CLIMATE/Tutorial+on+Securing+a+Data+Node+Application+with+ESG+infrastructure) (requires login) 
 
-  * [ Securing GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|EnhancedEndUserDownloadGridFTPModule)
+  * [ Securing GridFTP ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|EnhancedEndUserDownloadGridFTPModule)

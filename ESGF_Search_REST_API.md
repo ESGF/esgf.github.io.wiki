@@ -263,8 +263,7 @@ Examples:
 The keyword parameters  start=  and/or  end=  can be used to query for
 data with temporal coverage that _ overlaps _ the specified range. The
 parameter values can either be date-times in the format "YYYY-MM-DDTHH:MM:SSZ"
-(UTC ISO 8601 format), or special values supported by the Solr [ DateMath
-](https://github.com/ESGF/esgf.github.io/wiki/DateMath) syntax.
+(UTC ISO 8601 format), or special values supported by the Solr DateMath syntax.
 
 Examples:
 
@@ -298,8 +297,7 @@ creation_time="2012-03-15 12:59:09" (in the PDT time zone) becomes
 timestamp="2012-03-15T19:59:09Z".
 
 The constraint values can either be date-times in the format "YYYY-MM-
-DDTHH:MM:SSZ" (UTC ISO 8601 format), or special values supported by the Solr [
-DateMath ](https://github.com/ESGF/esgf.github.io/wiki/DateMath) syntax.
+DDTHH:MM:SSZ" (UTC ISO 8601 format), or special values supported by the Solr DateMath syntax.
 
 Examples:
 

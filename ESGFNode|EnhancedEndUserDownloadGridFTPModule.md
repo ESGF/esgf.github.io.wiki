@@ -94,8 +94,7 @@ Although it should be adjusted for the particular gateway that needs to be
 contacted.
 
 This Authorization Service will be contacted by the Module and passed the
-OpenID of the user (pulled by GridFTP from the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) certificate the user
+OpenID of the user (pulled by GridFTP from the MyProxy certificate the user
 was issued), along with the operation type (i.e. "read") and file name. The
 result of the Authorization service will determine if the user is able to
 transfer the file or not.

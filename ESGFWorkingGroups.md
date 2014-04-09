@@ -16,8 +16,7 @@ this context is the key architectural driver for how development is integrated
 into the host project and coordinates its release. Working groups meet
 regularly, we have found that tools like [ doodle poll ](http://doodle.com/)
 help greatly with coordinating working group meetings. Working groups are
-proposed on the [ esg-node-dev@lists.llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esg-node-dev@lists.llnl.gov)
+proposed on the esg-node-dev@lists.llnl.gov
 mailing list and must have at least 4 contributors, one of whom must be a _
 Project Leader _ . The Project Leader does not have to be the "lead" the
 working group, the proposer the working group would be the most likely
@@ -75,8 +74,7 @@ ceGroups|NotificationGroup)
 
 Gavin
 
-(note: Use the [ WorkingGroupTemplate
-](https://github.com/ESGF/esgf.github.io/wiki/WorkingGroupTemplate) to start a
+(note: Use the WorkingGroupTemplate to start a
 new working group - fill out the entries)
 
 _ See the [ roadmap ](https://github.com/ESGF/esgf.github.io/wiki/RoadMap)

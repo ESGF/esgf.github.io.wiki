@@ -36,7 +36,7 @@ You may also try [ this workaround
 warned you'll be turning off security from your side (i.e. no guarantee the
 data comes from where it is supposed to come)
 
-  *  Register at PCMDI  . At this time, we recommend that you run the wget scripts with an OpenID issued by the [ PCMDI Gateway ](http://pcmdi3.llnl.gov/esgcet/) . If you haven't done so already, access the PCMDI Gateway [ registration page ](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|ac|guest|secure|newUserRegistration-flow.htm) and create an account. You will be issued an OpenID of the form  [ https://pcmdi3.llnl.gov/esgcet/myopenid/your_username_here ](https://github.com/ESGF/esgf.github.io/wiki/|esgcet|myopenid|your_username_here)  which you can use to log in at any site through the ESG federation. 
+  *  Register at PCMDI  . At this time, we recommend that you run the wget scripts with an OpenID issued by the [ PCMDI Gateway ](http://pcmdi3.llnl.gov/esgcet/) . If you haven't done so already, access the PCMDI Gateway registration page and create an account. You will be issued an OpenID of the form  https://pcmdi3.llnl.gov/esgcet/myopenid/your_username_here  which you can use to log in at any site through the ESG federation. 
 
     * If you want to experiment with a new p2p openid, you can register at any of the new ESGF p2p sites, for example the [ PCMDI p2p Node ](http://pcmdi9.llnl.gov/) or [ NASA/JPL p2p Node ](http://esg-datanode.jpl.nasa.gov/)
 

@@ -1,12 +1,5 @@
 #  Archive
 
-  * For a view on what's been published see the [CMIP5 Data availability view](https://github.com/ESGF/esgf.github.io/wiki/cmip5|esg_tables|esg_static_tablel) . 
-
-  * For an overview of bulk data movement between core centres see [Cmip5Status/DataMovement](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|DataMovement)
-
-  * For an overview of the current archive data amounts see the [P2P CMIP5 Archive view](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|P2PArchiveView) new!  . 
-
-  * For an overview of the status of CMIP5 data nodes see the [CMIP5 Node Status](https://github.com/ESGF/esgf.github.io/wiki/Cmip5Status|CMIP5NodeStatus) page. 
 
 This last page is generated automatically every day. It is a prototype that
 harvest some Gateways that are known to have cmip5 data. Dataset deletion is

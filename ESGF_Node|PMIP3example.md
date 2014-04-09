@@ -1,7 +1,7 @@
 ##  Goal
 
 We want to use the existing ESGF tools and infrastructure to distribute data
-used in the [ PMIP3 project ](https://github.com/ESGF/esgf.github.io/wiki/|)
+used in the PMIP3 project
 (Paleoclimate Modelling Intercomparison Project Phase 3).
 
   * Some of the PMIP3 data is already available in the CMIP5 database: standard paleo experiments ( _ midHolocene _ , _ lgm _ and _ past1000 _ ) and other _ paleo-related _ experiments ( _ piControl _ and _ 1pctCO2 _ ) performed by institutes officially part of CMIP5. 
@@ -195,8 +195,7 @@ list used by drslib
 
 Get the current PMIP3_models_drslib.csv from [ PMIP3_models_drslib.csv
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example)
-(possibly out of date) or from [ JeanyvesPeterschmitt
-](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt)
+(possibly out of date) or from JeanyvesPeterschmitt
 
     
     
@@ -484,8 +483,7 @@ paleo experiments) to the models' table specified in esg.pmip3.ini file
 
 Get the current PMIP3 models' list from [ PMIP3_models_table.txt
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example)
-(possibly out of date) or from [ JeanyvesPeterschmitt
-](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt)
+(possibly out of date) or from JeanyvesPeterschmitt
 
     
     
@@ -502,7 +500,7 @@ Get the current PMIP3 models' list from [ PMIP3_models_table.txt
 
   * Unless the PMIP3 handler is added to the standard esgcet _ egg _ , make sure you make a backup of the PMIP3 handler before updating a data node, and put it back in place after the update! Otherwise you will get an error message at the _ esgscan_directory _ stage 
 
-  * You can get the current PMIP3 handler and _ init _ files from [ pmip3_handler.py ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example) and [ __init__.py ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example) (possibly out of date) or from [ JeanyvesPeterschmitt ](https://github.com/ESGF/esgf.github.io/wiki/JeanyvesPeterschmitt)
+  * You can get the current PMIP3 handler and _ init _ files from [ pmip3_handler.py ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example) and [ __init__.py ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node|PMIP3example) (possibly out of date) or from JeanyvesPeterschmitt
     
     
     # Create a PMIP3 handler based on the existing CMIP5 handler

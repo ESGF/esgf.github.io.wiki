@@ -1,30 +1,4 @@
 
-#  Upcoming Meetings
-
-  * How to setup and operate an ESGF Help Desk 
-  * Working group on increasing OpenDAP support in ESGF 
-  * Discuss how to coordinate and promote standards for MIPs, obs4MIPs, ana4MIPs 
-  * Defining metadata conventions and search facets for upcoming downscaled data projects 
-  * Discuss granularity of datasets with respect to variables, for future CMIPs 
-  * Discussion on CMIP5 vs. IPCC/AR5 (DDC) archive - how will the IPCC/AR5 archive be distinguished from CMIP5? 
-
-##  October 30th, 2012
-
-  * Update on retiring Legacy ESG Gateways 
-  * Discuss improving the ESGF public web site 
-    * web-fe Help tab 
-    * updated FAQs 
-    * linking help information with PURLs 
-    * linking to [ HelpDesk ](https://github.com/ESGF/esgf.github.io/wiki/HelpDesk)
-
-  * Replication software [ replication_software_usage.html ](https://github.com/ESGF/esgf.github.io/wiki/EsgfCmip5Meetings)
-
-For future telcos:
-
-  * Discuss methods to prevent bad publishing operations - like replacing files without republishing. 
-  * Discuss Release Process and installation mechanism 
-  * Improving documentation 
-  * GridFTP status pages 
 
 * * *
 
@@ -44,43 +18,15 @@ otherwise.
 
   * [ ESGFCmip5Meetings/20120320 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120320)
 
-  * [ ESGFCmip5Meetings/20120207 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120207)
-
   * [ ESGFCmip5Meetings/20122410 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20122410) (p2p demo) 
-
-  * [ ESGFCmip5Meetings/20120110 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20120110)
-
-  * [ ESGFCmip5Meetings/20111115 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111115)
-
-  * [ ESGFCmip5Meetings/20111101 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111101)
 
   * [ ESGFCmip5Meetings/20111025 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111025)
 
   * [ ESGFCmip5Meetings/20111018 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018)
 
-  * [ ESGFCmip5Meetings/20111018_QC ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111018_QC) ( [ also here ](http://redmine.dkrz.de/collaboration/projects/cmip5-qc/wiki/ESGFCmip5Meetings_20111018QC) ) 
-
-  * [ ESGFCmip5Meetings/20111005 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20111005)
+  * [ ESGFCmip5Meetings/20111018_QC ](http://redmine.dkrz.de/collaboration/projects/cmip5-qc/wiki/ESGFCmip5Meetings_20111018QC) 
 
   * [ ESGFCmip5Meetings/20110929 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110929)
-
-  * [ ESGFCmip5Meetings/20110808 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110808)
-
-  * [ ESGFCmip5Meetings/20110726 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110726)
-
-  * [ ESGFCmip5Meetings/20110719 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110719)
-
-  * [ ESGFCmip5Meetings/20110621 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110621)
-
-  * [ ESGFCmip5Meetings/20110614 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110614)
-
-  * [ ESGFCmip5Meetings/20110607 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110607)
-
-  * [ ESGFCmip5Meetings/20110531 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110531)
-
-  * [ ESGFCmip5Meetings/20110524 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110524)
-
-  * [ ESGFCmip5Meetings/20110517 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFCmip5Meetings|20110517)
 
 A historical record of earlier meetings is available on the [ GO-ESSP CMIP5
 Wiki Page ](http://proj.badc.rl.ac.uk/go-essp/wiki/CMIP5)

@@ -151,7 +151,7 @@ which will create the following files:
         -r-------- 1 root root   887 Oct  8 06:55 hostkey.pem
     -rw-r--r-- 1 root root  1380 Oct  8 06:55 hostcert_request.pem
 
-  4. Send the file ` hostcert_request.pem ` to [ esgf-ca group ](https://github.com/ESGF/esgf.github.io/wiki/esgf-ca@lists.llnl.gov) for signing. 
+  4. Send the file ` hostcert_request.pem ` to [ esgf-ca group ](mailto:esgf-ca@lists.llnl.gov) for signing. 
 
   5. Install the signed file as /etc/grid-security/hostcert.pem 
   6. esg-node restart 
@@ -164,8 +164,7 @@ Make sure your firewall has the port open. From the node try:
     
     telnet <your.gateway.host.domain>  7512
 
-_ Note: Change 7512 to the appropriate [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) port if you are not
+_ Note: Change 7512 to the appropriate MyProxy port if you are not
 using the default one. _
 
 An ` Unable&#160;to&#160;connect ` will signal a problem at the gateway.
@@ -226,8 +225,7 @@ This should be changed in future releases.
 ##  MyProxy fails with a "PAM authentication failed for <user>: Module is
 unknown"
 
-This error indicates that the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server is unable to
+This error indicates that the MyProxy server is unable to
 find/use the pam_pgsql modules on your system.
 
  Step 1  : Most probably the postgres library is missing (e.g. ` libpq.so* ` ). First check that the libpq.so.* files exist in /lib (or sometimes /lib64 on your system). If they do not, be sure to copy them over. For example, using the install scripts, they may be located in /usr/local/pgsql/lib/, so you can run the following to make sure that they are usable by the system: 
@@ -255,8 +253,7 @@ not found.
 
 ##  MyProxy is issuing a certificate without any username
 
-If the certificate from [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) has a subject like
+If the certificate from MyProxy has a subject like
 (notice the  null  ):
 
     
@@ -303,8 +300,7 @@ problems if the path is not correctly set.
 ##  I have a valid certificate but when trying to publish I get an SSL:
 Error...
 
-The certificates created by the [ MyProxy
-](https://github.com/ESGF/esgf.github.io/wiki/MyProxy) server are signed with
+The certificates created by the MyProxy server are signed with
 a master certificate. This certificate needs to be added to the truststore.
 
 Make sure the CA signing the gateway certificate is in the tomcat truststore.

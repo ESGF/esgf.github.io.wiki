@@ -9,15 +9,11 @@ The dress code is casual, check the [ weather
 All guests must fill out and return the [ Visitor Form ](http://esgf.org
 /visitor-forms/Group_Visitor_Data_Form.pdf)
 For non US Citizen, you must complete additional forms. To receive the forms,
-please e-mail: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) .  [ Foreign
+please e-mail: esgf-f2f@llnl.gov .  [ Foreign
 National Visitor Form ](http://esgf.org/visitor-
 forms/IA473_Foreign_National_Visitor_Info_Sheet_Extended.pdf)
-Please contact the e-mail list: [ esgf-f2f@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/esgf-f2f@llnl.gov) (cc [
-gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) &
-[ williams13@llnl.gov
-](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) for
+Please contact the e-mail list: esgf-f2f@llnl.gov (cc gavin@llnl.gov &
+williams13@llnl.gov for
 required forms by October 8th!!  This is to start the paper work rolling to
 get you on site.  You may also fax the required forms to us at 
 +1-925-422-7675  . Please have a cover page that indicates this is for the
@@ -32,7 +28,7 @@ ESGF workshop in care of  Dean Williams / Gavin Bell  .
       * [ The ESGF Computing Platform ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Gavin Bell) 
       * [ The Next Generation of ESGF Publishing Services ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Luca Cinquini) 
       * [ EZPub ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2012) (Mike Ganzberger.) 
-        * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](http://code.google.com/p/scigest/downloads/list) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( [ tbarron@ornl.gov ](https://github.com/ESGF/esgf.github.io/wiki/tbarron@ornl.gov) ). 
+        * Developed at ORNL as a light weight, simplified publishing tool. A Mac distribution is available for download here: [ http://code.google.com/p/scigest/downloads/list ](http://code.google.com/p/scigest/downloads/list) (use the most recent tarball, at the top of the list). Please send questions and feed back to Tom Barron ( tbarron@ornl.gov ). 
       * Web Portal UI update and future directions (John Harney) 
     *  10:45-11:00: Break 
     *  11:00-12:30: Presentations 
@@ -151,18 +147,17 @@ See you at next year's ESGF P2P F2F  2013!
   * [ Notes ](http://esgf.org/presentations/f2f_2012/ESGF_F2F_WORKSHOP_NOTES.pdf)
 (please look over the website and these resources in preparation for this
 meeting)
-  * This [ wiki ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Index) . 
   * [ Main ESGF P2P page ](http://esgf.org)
   * [ Developer's page ](http://esgf.org/developer.html)
   * [ Projects ](http://esgf.org/projects.html)
   * A great [ book on GIT ](http://progit.org/book/)
 ##  Contacts
   * Hosts 
-    * Dean Williams ( [ williams13@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/williams13@llnl.gov) ) 
-    * Gavin M. Bell ( [ gavin@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/gavin@llnl.gov) ) 
+    * Dean Williams ( williams13@llnl.gov ) 
+    * Gavin M. Bell ( gavin@llnl.gov ) 
   * Admins 
-    * Angela E. Jefferson ( [ jefferson9@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/jefferson9@llnl.gov) ) 
-    * Margie Altenbach ( [ Altenbach1@llnl.gov ](https://github.com/ESGF/esgf.github.io/wiki/Altenbach1@llnl.gov) ) 
+    * Angela E. Jefferson ( jefferson9@llnl.gov ) 
+    * Margie Altenbach ( Altenbach1@llnl.gov ) 
 ##  Attendees
   * Alexander Sim - Lawrence Berkeley National Laboratory 
   * Andrew Hart - Jet Propulsion Laboratory 
@@ -186,7 +181,7 @@ meeting)
   * Misha Krassovski - Oak Ridge National Laboratory 
   * Nathan Hook - National Center for Atmospheric Research 
   * Neil Miller - University of Chicago/Argonne National Laboratory 
-  * Renata [ McCoy ](https://github.com/ESGF/esgf.github.io/wiki/McCoy) \- Lawrence Livermore National Security 
+  * Renata McCoy \- Lawrence Livermore National Security 
   * Roland Schweitzer - Weathertop Consulting, LLC 
   * Sandro Fiore - Center for Climate Change (CMCC) 
   * Sebastien Denvil - Centre National de la Recherche Scientifique/Institut Pierre-Simon Laplace 

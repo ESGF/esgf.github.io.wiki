@@ -24,41 +24,10 @@
 
   * [ ESGF Testbed ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Testbed) : How to setup the testbed. 
 
-  * [ Federation Registry Service ](https://github.com/ESGF/esgf.github.io/wiki/FederationRegistry) : Central data store for disseminating federation info 
-
   * [ Configuring Metrics Service ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|ConfiguringMetricsService) : How to setup metrics service (with security) 
-
-  * [ ESGF Standalone Attribute Service ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_IdpReplication) : How to configure a standalone attribute service. 
 
   * [ MyProxy Installation and Configuration ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|IDP|MyProxyWithAttributeCalloutConfig) : A step by step guide on configuring the MyProxy server. 
 
-###  Sub Projects
-
-  * [ (projects page) ](http://esgf.org/projects.html)
-
-  * [ Installer ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|InstallationProcedure) [ (site) ](http://esgf.org/esgf-installer-site/)
-
-  * [ Node Manager ](https://github.com/ESGF/esgf.github.io/wiki/NodeManager) [ (site) ](http://esgf.org/esgf-node-manager-site/)
-
-  * [ Publisher ](https://github.com/ESGF/esgf.github.io/wiki/Cmip5DataNode|Publisher) [ (site) ](http://esgf.org/esg-publisher-site)
-
-  * [ IdP ](https://github.com/ESGF/esgf.github.io/wiki/IdP) [ (site) ](http://esgf.org/esgf-idp-site/)
-
-  * [ ORP ](https://github.com/ESGF/esgf.github.io/wiki/ORP) [ (site) ](http://esgf.org/esg-orp-site/)
-
-  * [ Security ](https://github.com/ESGF/esgf.github.io/wiki/Security) [ (site) ](http://esgf.org/esgf-security-site/)
-
-  * [ Search ](https://github.com/ESGF/esgf.github.io/wiki/Search) [ (site) ](http://esgf.org/esg-search-site/)
-
-  * [ Script Gen ](https://github.com/ESGF/esgf.github.io/wiki/Script%20Gen) [ (site) ](http://esgf.org/esg-script-gen-site/)
-
-  * [ DRSLib ](https://github.com/ESGF/esgf.github.io/wiki/DRSLib) [ (site) ](http://esgf.org/esgf-drslib-site/)
-
-  * [ Stager ](https://github.com/ESGF/esgf.github.io/wiki/Stager) [ (site) ](http://esgf.org/esgf-stager-site/)
-
-  * [ Web-Fe ](https://github.com/ESGF/esgf.github.io/wiki/FEDesign) [ (site) ](http://esgf.org/esgf-web-fe-site/)
-
-  * [ Dashboard ](https://github.com/ESGF/esgf.github.io/wiki/Dashboard) [ (site) ](http://esgf.org/esgf-dash-g-site/)
 
 ###  Links
 

@@ -69,11 +69,9 @@ how the gridFTP or SRM services will be used.).
         <property name="requires_authorization" value="false"/>
       </service>
 
-> ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) )  TODO: 
+> ( StephenPascoe )  TODO: 
 Define semantics of ` requires_authorization ` . The above says LAS and
-OPeNDAP does not require authorization. Is this right?  > ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) What is the
+OPeNDAP does not require authorization. Is this right?  > ( StephenPascoe ) What is the
 purpose of the ` application ` property?
 
 Below the service elements, the publisher provide a property that describes
@@ -165,8 +163,7 @@ describe the physical parameters that are contained in the sub-catalog. In
 this case we are describing the collecction as a whole and so this metadata is
 _ not _ inherited by the sub-data sets.
 
-> ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) )  NOTE: 
+> ( StephenPascoe )  NOTE: 
 Current ESGF THREDDS catalogs do not put the ` variables ` element inside `
 metadata ` , it is a child of the top-level ` dataset ` element.  TODO: 
 clarify the use of ` metadata ` tag.
@@ -198,8 +195,7 @@ at one time through its own user interface client. This access element will
 initialize an LAS UI and give the user access to all of the variables in this
 data set container.
 
-> ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) )  NOTE: 
+> ( StephenPascoe )  NOTE: 
 Current ESGF THREDDS catalogs only use the ` access ` elements for LAS
 endpoints. They use a ` @urlPath ` attribute on the ` dataset ` element and
 declare a ` service ` element for file datasets and aggregations.  TODO: 
@@ -300,8 +296,7 @@ will lead to the same user interface as the one above.
 This data set will also enable OPeNDAP access to the aggregation via the
 serviceName="gridded" attribute.
 
-> ( [ StephenPascoe
-](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe) ) We should be
+> ( StephenPascoe ) We should be
 clear that this snippet is of a THREDDS configuration catalog, not what
 clients will see over HTTP. The NcML definition will not be shown to the
 client.
@@ -327,7 +322,7 @@ compatible with ESGF THREDDS catalogs
 Catalogs can contain files labeled "*.nc_0", "*.nc_1" etc. This was unexpected
 and broke scripts
 
-[ StephenPascoe ](https://github.com/ESGF/esgf.github.io/wiki/StephenPascoe)
+StephenPascoe
 
 Changes to a catalog can only be detected by downloading it -- inefficient for
 large collections -- a checksum or change date for each catalogRef would be

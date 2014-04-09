@@ -31,7 +31,7 @@ Identity Provider.
   3. The channel between the Identity Provider and the Relying Party is over SSL, and is mutually authenticated. [PJK3] 
   4. OpenID identifiers issued are Yadis IDs, and XRI identifiers are not allowed. 
   5. Relying parties enforce Identity Provider white list once the OpenID protocol discovery establishes the OpenID provider to contact. 
-  6. An individual organization's deployed Relying Party(s) may accept [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) from outside the federation if they wish but they do so at their own risk. They may enable users with such OpenIDs to access resources within their organization but such OpenIDs may not be allocated ESG federation wide attributes. Only users with OpenIDs from one of the trusted [ IdPs ](https://github.com/ESGF/esgf.github.io/wiki/IdPs) may be allocated ESG federation attributes. 
+  6. An individual organization's deployed Relying Party(s) may accept IdPs from outside the federation if they wish but they do so at their own risk. They may enable users with such OpenIDs to access resources within their organization but such OpenIDs may not be allocated ESG federation wide attributes. Only users with OpenIDs from one of the trusted IdPs may be allocated ESG federation attributes. 
 
 ###  PKI Authentication
 
@@ -158,10 +158,8 @@ SAML protocol with SOAP bindings for querying and retrieving attributes from
 remote attribute services. The Attribute Service interface uses the standard
 SAML Assertion Query/Request Profile. It has a single operation:
 
-samlp:Request with saml: [ AttributeQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AttributeQuery) as input
-samlp:Response with saml:Assertion with saml: [ AttributeStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement) as output
+samlp:Request with saml: AttributeQuery as input
+samlp:Response with saml:Assertion with saml: AttributeStatement as output
 
 All interactions with the service should be over SSL with mutual
 authentication.
@@ -191,9 +189,7 @@ attributes.
 
 VO attributes can be embedded as part of the user's X.509 Certificate. It is
 required that the VO attribute "group" should be embedded in the user's X.509
-Certificate. The attribute is embedded as SAML v2.0 Assertion with [
-AttributeStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AttributeStatement) , as part of
+Certificate. The attribute is embedded as SAML v2.0 Assertion with AttributeStatement , as part of
 a non-critical certificate extension, with OID "1.2.3.4.4.3.2.1.7.8". The
 value of the extension is UTF-8 encoded saml:Assertion.
 
@@ -264,15 +260,12 @@ certificates from a trusted ESGF CA.
 
 The service has a single operation with following specification:
 
-SAMLRequest contains a [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) as input
-SAMLResponse contains an Assertion with [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) as
+SAMLRequest contains a AuthzDecisionQuery as input
+SAMLResponse contains an Assertion with AuthzDecisionStatement as
 output.
 
 SAMLRequest should be parsed, and for each action specified should be
-evaluated and a [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) with
+evaluated and a AuthzDecisionStatement with
 only permitted actions and decisions set to Permit returned to the caller. The
 service may also return a decision of Denied when access to the resource is
 denied, or Undetermined when an authorization decision cannot be established
@@ -280,8 +273,7 @@ denied, or Undetermined when an authorization decision cannot be established
 
  SOAP/SAML Request 
 
-The [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) request must
+The AuthzDecisionQuery request must
 be keyed on the user's OpenID (which uniquely identifies the user within the
 federation), a particular resource, and a single specific action. The Format
 of the OpenID has been agreed to "urn:esg:openid".
@@ -295,15 +287,10 @@ their local resources.
 
  SOAP/SAML Response 
 
-The [ AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) response
-references the [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) it's in
-response to, along with the decision for the query request.  One [
-AuthzDecisionStatement
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionStatement) is
-issued for each [ AuthzDecisionQuery
-](https://github.com/ESGF/esgf.github.io/wiki/AuthzDecisionQuery) the
+The AuthzDecisionStatement response
+references the AuthzDecisionQuery it's in
+response to, along with the decision for the query request.  One AuthzDecisionStatement is
+issued for each AuthzDecisionQuery the
 Authorization Service receives.
 
 ##  User Registration Interface

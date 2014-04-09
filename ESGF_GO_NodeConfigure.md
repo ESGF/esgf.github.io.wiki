@@ -4,8 +4,7 @@ This guide helps you to make sure that you ESGF P2P node is ready for use with
 Globus Online. There are not many steps, but please follow them carefully.
 
 First is to make sure that your node has a Globus Online endpoint name. If
-you're unsure how to do this, send mail to [ Neill Miller
-](https://github.com/ESGF/esgf.github.io/wiki/neillm@mcs.anl.gov) with the
+you're unsure how to do this, send mail to Neill Miller with the
 following information:
 
   * GridFTP server hostname and port 

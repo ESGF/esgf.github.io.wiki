@@ -29,6 +29,4 @@ of functions. These services are:
 
   *  [ ESGF SRM Services ](http://esgf.org/wiki/fe-services/SRMServices)  : services that control different aspects of the srm workflow. 
 
-For more information on service development see [ ESGF_WEB_FE_Developer
-](https://github.com/ESGF/esgf.github.io/wiki/ESGF_WEB_FE_Developer) .
 

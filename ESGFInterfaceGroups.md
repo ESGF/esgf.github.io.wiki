@@ -33,8 +33,8 @@ on a common interface.
 
 ##  1.1 Registry
 
-* Lead - [ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin)    
-* Interested Parties - Nate, Phil, [ Luca](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini), Feiyi,Rick, Neill
+* Lead - Gavin
+* Interested Parties - Nate, Phil, Luca, Feiyi,Rick, Neill
 
 Page [ Registry Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|RegistryGroup)
 
@@ -51,7 +51,7 @@ Items that need addressing include:
 
 ##  1.2 Search API
 
-* Lead - [ Luca ](https://github.com/ESGF/esgf.github.io/wiki/LucaCinquini)
+* Lead - Luca
 * Interested Parties - Mark Morgan, Eric, Stephan Kindermann, Feiyi, John Harney
 
 Page [ Search Group](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|SearchGroup)
@@ -73,7 +73,7 @@ distributed query.
 ##  1.3 Security
 
 * Lead - Rachana 
-* Interested Parties - Phil, Luca, Nate, [ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin), Neill
+* Interested Parties - Phil, Luca, Nate, Gavin, Neill
 
 Page [ Security Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|SecurityGroup)
 
@@ -86,7 +86,7 @@ implemented in the Gateway:
 
 ##  1.4 THREDDS Profile
 
-* Lead - [ Roland ](https://github.com/ESGF/esgf.github.io/wiki/RolandSchweitzer) & [Bob ](https://github.com/ESGF/esgf.github.io/wiki/drach1)
+* Lead - Roland & Bob
 * Interested Parties - Roland, Stephen Pascoe, Stephan Kindermann, Henrik Wiberg, Bob Drach, Hans Ramthum, Luca, John Harney, Feiyi Wang
 
 Page [ Thredds Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|ThreddsGroup)
@@ -127,7 +127,7 @@ not critical to current deployments.
 ##  2.1 Information Architecture (Data Model)
 
 * Lead - Stephen Pascoe 
-* Interested Parties - Luca, Sebastian, [ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin)
+* Interested Parties - Luca, Sebastian, Gavin
 
 Page [ Information Architecture Group ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|InformationArchitecture)
 
@@ -165,8 +165,8 @@ How DOIs interacts with version changes.
 
 ##  2.4 Notification
 
-* Lead - [ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin)
-* Interested Parties - [ Gavin ](https://github.com/ESGF/esgf.github.io/wiki/Gavin) ,
+* Lead - Gavin
+* Interested Parties - Gavin ,
 
 Page [ NotificationGroup ](https://github.com/ESGF/esgf.github.io/wiki/ESGFInterfaceGroups|NotificationGroup)
 

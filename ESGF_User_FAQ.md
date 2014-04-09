@@ -45,8 +45,7 @@ for CMIP5 access - please see [ instructions
 ###  Internal Server Error when registering for CMIP5 access
 
 The registration workflow doesn't work very well on Windows machines, even
-when using a recent version of [ FireFox
-](https://github.com/ESGF/esgf.github.io/wiki/FireFox) . You may find that
+when using a recent version of FireFox . You may find that
 after being redirected to the registration page, clicking on the registration
 button causes the following error:
 
@@ -57,7 +56,7 @@ idp|secure|registrationService.htm) error=HTTP/1.1 500 Internal Server Error
 
 Possible solutions:
 
-  * Quit [ FireFox ](https://github.com/ESGF/esgf.github.io/wiki/FireFox) , empty its cache, try again 
+  * Quit FireFox , empty its cache, try again 
 
   * Use Internet Explorer on Windows 
   * Log onto the pcmdi9 portal, go the Account page, and apply for CMIP5 Research group there 
@@ -136,12 +135,12 @@ The wget script does not trust the certificate of the server.
     * Solution: you might need to re-install the set of trusted ESGF certificates: 
       * remove everything in the directory ~/.esg/* 
       * run the wget script to download a new set of trusted certificates 
-    * Solution: contact the [ ESGF users mailing ](https://github.com/ESGF/esgf.github.io/wiki/esgf-user@lists.llnl.gov) list to notify the ESGF administrators there might be a problem with the server certificate 
+    * Solution: contact the [ ESGF users mailing ](mailto:esgf-user@lists.llnl.gov) list to notify the ESGF administrators there might be a problem with the server certificate 
 
 ###  use --no-check-certificate 2
 
 In a less common scenario it is possible that you might not have access to the
-[ VeriSign ](https://github.com/ESGF/esgf.github.io/wiki/VeriSign) CA and
+VeriSign CA and
 therefore you cannot download the required files from rainbow.
 
 To turn off the security checking create (or edit) the file ` $HOME/.wgetrc `
@@ -247,7 +246,7 @@ server and port you are trying to connect to). (see [ node port matrix
 
 ###  ERROR: The certificate of 'rainbow.llnl.gov' is not trusted
 
-  * This error is most commonly seen on MacOS systems, and is caused by wget not finding a standard CA certificate list or bundle. If wget was installed from [ MacPorts ](https://github.com/ESGF/esgf.github.io/wiki/MacPorts) , the easiest solution to this is to install the 'curl-ca-bundle' package, and then edit either /usr/local/etc/wgetrc or ~/.wgetrc to contain the following line: ` CA_CERTIFICATE=/opt/local/share/curl/curl-ca-bundle.crt `
+  * This error is most commonly seen on MacOS systems, and is caused by wget not finding a standard CA certificate list or bundle. If wget was installed from MacPorts , the easiest solution to this is to install the 'curl-ca-bundle' package, and then edit either /usr/local/etc/wgetrc or ~/.wgetrc to contain the following line: ` CA_CERTIFICATE=/opt/local/share/curl/curl-ca-bundle.crt `
 
 ###  Error 401 on MacOS 10.7
 

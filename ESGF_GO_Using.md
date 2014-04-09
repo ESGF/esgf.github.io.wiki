@@ -10,8 +10,7 @@ you're ready to move data.
 
 If you would like to download data from an ESG node to your personal
 workstation, laptop, or desktop machine, you will need to do a one time
-configuration of [ GlobusConnect
-](https://github.com/ESGF/esgf.github.io/wiki/|globus_connect|) , a cross
+configuration of GlobusConnect, a cross
 platform and easy to use tool for coordinating transfers.
 
 [ Setting up Globus Connect
