@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **REVISE**. |
+| This page contains useful content but needs revision.  It may contain out of date or inaccurate content. |
+
+
 #  CMIP5 Help Desk FAQ
 
 This FAQ contains some recent questions and answers that were presented to the

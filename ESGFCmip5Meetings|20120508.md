@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
 #  GO-ESSP-TECH telco May 8th, 2012 (@ 8:00am PDT)
 
   * User Support 

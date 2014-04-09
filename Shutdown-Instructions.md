@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 * [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
 * [Shutdown Info](https://github.com/ESGF/esgf.github.io/wiki/Shutdown-Info)
 

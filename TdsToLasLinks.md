@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 One data set catalog looks like this. The LAS links to keep and to eliminate
 are denoted with comments. <!-- LAS Keep this link. --> and <!-- LAS Remove
 this link. --> ![:-\)](http://esgf.org/media/images/wiki/smile.png)

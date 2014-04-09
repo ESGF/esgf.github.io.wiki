@@ -1,3 +1,10 @@
+
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **DEPR**. |
+| This page will be removed by May 1st 2014 unless we receive a specific request to keep it.  The content will be archived for recovery if necessary. |
+
+
 ##  Replication with Globus Online
 
 If you have used the Replication client to emit an output file for use with

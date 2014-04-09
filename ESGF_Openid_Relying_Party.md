@@ -1,4 +1,11 @@
 
+| Wiki Reorganisation |
+|:-------------------:|
+| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
+| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
+
+
+
 #  ESGF Openid Relying Party (ORP)
 
 The ESGF Openid Relying Party or ORP is a web application deployed on an ESGF
