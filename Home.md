@@ -1,33 +1,17 @@
 
 | Wiki Reorganisation |
 |:-------------------:|
-| This page has been classified for reorganisation.  It has been given the category **REVISE**. |
-| This page contains useful content but needs revision.  It may contain out of date or inaccurate content. |
+| We are reorganising this wiki to make it easier to navigate and update the content, removing incorrect and out of date information. All pages tagged for reorganisation should have a banner at the top like this one. |
 
 
-![ESGF small logo](http://esgf.org/media/images/wiki/esgfLogo.png)
+![ESGF small logo](http://esgf.org/media/images/esgf-modeling.png)
 
 ####Welcome to the ESGF wiki!
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. 
 
-####Quick Help
-* [Peer Node Status](https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-Status)
-* Visit the [ ESGF.org ](http://esgf.org) web site.
 
- System |  Version  (Release) 
- --- | ---
-[ ESGF (P2P) Node ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Node) | [1.6.2](http://esgf.org/releases.html) (Bushwick/Myrtle Release)
-
-* * *
-
-#  Great Meeting
-* [The Third Annual ESGF P2P F2F!!! - Scheduled for December 3rd - 5th 2013](https://github.com/ESGF/esgf.github.io/wiki/ESGF-P2P-F2F-2013)  (The week before AGU!)
-* [Group Photo](http://esgf.org/media/images/2014-F2F_group_photo.jpg) 
-
-* * *
-
-#  Documentation Index
+##  Documentation Index
 
   *  [ ESGF Overview ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Overview)  : high level overview of the ESGF goals and collaboration. 
 
