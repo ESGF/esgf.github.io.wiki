@@ -1,4 +1,3 @@
-
 | Wiki Reorganisation |
 |:-------------------:|
 | This page has been classified for reorganisation.  It has been given the category **REVISE**. |
@@ -43,8 +42,7 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 **Download the installation script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap  http://198.128.245.140/dist/esgf-installer/esg-bootstrap
-    diff <(md5sum esg-bootstrap | tr -s " " | cut -d " " -f 1) <(curl -s  http://198.128.245.140/dist/esgf-installer/esg-bootstrap.md5 | tr -s " " | cut -d " " -f 1) 
+    wget -O esg-bootstrap  https://raw.github.com/ESGF/esgf-dist/master/installer/master/esg-bootstrap
     chmod 555 esg-bootstrap
     esg-bootstrap
 
