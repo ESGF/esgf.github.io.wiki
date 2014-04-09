@@ -4,8 +4,6 @@
 | We are reorganising this wiki to make it easier to navigate and update the content, removing incorrect and out of date information. All pages tagged for reorganisation should have a banner at the top like this one. |
 
 
-![ESGF small logo](http://esgf.org/media/images/esgf-modeling.png)
-
 ####Welcome to the ESGF wiki!
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. 
