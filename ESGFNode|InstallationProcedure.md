@@ -43,8 +43,7 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 
     cd /usr/local/bin
     wget -O esg-bootstrap  https://raw.github.com/ESGF/esgf-dist/master/installer/master/esg-bootstrap
-    chmod 555 esg-bootstrap
-    esg-bootstrap
+    esg-bootstrap [--devel]
 
 
 
