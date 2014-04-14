@@ -15,7 +15,7 @@ DKRZ  | http://euclipse1.dkrz.de | Hans Ramthun | up
 DKRZ  | http://albedo2.dkrz.de| Stephan Kindermann | up 
 DKRZ | http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up 
 DKRZ | http://cmip3.dkrz.de | Stephan Kindermann | up 
-DKRZ | http://esgf-data.dkrz.de | Stephan Kindermann | down 
+DKRZ | http://esgf-data.dkrz.de | Stephan Kindermann | up 
 DKRZ  | http://carbon.dkrz.de | Katharina Berger | up 
 DMI | http://cordexesg.dmi.dk| Ole Bøssing Christensen | up 
 EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up 
@@ -44,4 +44,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 04/14/14 : 03:00:04
+last updated: 04/14/14 : 04:00:04
