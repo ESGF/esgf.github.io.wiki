@@ -47,7 +47,7 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 
 
 
-**Start the installation process**
+**Check ESGF version**
 
     esg-node --version
     [VERIFIED]
@@ -56,6 +56,7 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
 
+**Start the installation process**
 
     script -a -c "esg-node --type data compute --install" /tmp/esgf_install.log
 
