@@ -21,13 +21,6 @@ ESGF maintains several mailing lists for keeping up to date on our activities.  
 
 **TODO: How to subscribe**
 
-### Working team lists
-
-| Team                            | Mailing list name | Archive |
-|---------------------------------|-------------------|---------|
-| Installation working team (iwt) | esgf_iwt@llnl.gov | ?       |
-| Publishing working team (pwt)   | esgf_pwt@llnl.gov | ?       |
-|                                 |                   |         |
 
 ### Meetings
 
