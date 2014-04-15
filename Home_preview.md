@@ -1,4 +1,3 @@
-
 ## Welcome to the Earth System Grid Federation wiki!
 
 This page is an entry point to the most relevant/active resources for ESGF in terms of people, working groups, mailing lists, central (production & pre-production) services, software repository, FAQ, ticketing system, meetings, key external resources.  For an overview of the project please visit the [ESGF Home Page](http://esgf.github.io)
@@ -30,10 +29,6 @@ ESGF maintains several mailing lists for keeping up to date on our activities.  
 | Publishing working team (pwt)   | esgf_pwt@llnl.gov | ?       |
 |                                 |                   |         |
 
-| Wiki Reorganisation |
-|:-------------------:|
-| We are reorganising this wiki to make it easier to navigate and update the content, removing incorrect and out of date information. All pages tagged for reorganisation should have a banner at the top like this one. |
-
 ### Meetings
 
 We hold regular teleconferences which are announced on the [GO-ESSP-TECH list](mailto:go-essp-tech@ucar.edu).
@@ -41,6 +36,12 @@ We hold regular teleconferences which are announced on the [GO-ESSP-TECH list](m
  - Every second Tuesday at 8:00 PTD / 15:00 GMT (during summertime), 8:00 PST / 14:00 GMT (otherwise)
 
 * * *
+
+| Wiki Reorganisation |
+|:-------------------:|
+| We are reorganising this wiki to make it easier to navigate and update the content, removing incorrect and out of date information. All pages tagged for reorganisation should have a banner at the top like this one. |
+
+
 
 ###  Documentation Index
 
