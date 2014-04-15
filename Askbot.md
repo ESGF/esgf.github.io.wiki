@@ -43,7 +43,7 @@ Users asking questions can choose which tags they use to classify the question. 
 
 
 | Tag          | Purpose and guidance                                                    |
-|--------------+-------------------------------------------------------------------------|
+|--------------|-------------------------------------------------------------------------|
 | registration | Creating user accounts and registering for groups                       |
 | search       | Search through the web interface                                        |
 | search-api   | Search through the API                                                  |
