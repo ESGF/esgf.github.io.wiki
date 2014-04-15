@@ -1,5 +1,4 @@
 
-
 ## Welcome to the Earth System Grid Federation wiki!
 
 This page is an entry point to the most relevant/active resources for ESGF in terms of people, working groups, mailing lists, central (production & pre-production) services, software repository, FAQ, ticketing system, meetings, key external resources.  For an overview of the project please visit the [ESGF Home Page](http://esgf.github.io)
@@ -15,7 +14,7 @@ ESGF maintains several mailing lists for keeping up to date on our activities.  
 ### General Mailing lists
 
 | Mailing list name            | Goal                                                                                                                                                  | Archive |
-|------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------+---------|
+|------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | esgf-announce@lists.llnl.gov | Announces major system upgrades and downtime of nodes.  Very low volume list.                                                                         | No      |
 | esgf-user@lists.llnl.gov     | Provides support for users of ESGF.  May be deprecated in favour of [Askbot](http://esgf-web1.ceda.ac.uk/askbot). Medium volume, less technical list. | No      |
 | esgf-devel@lists.llnl.gov    | Technidal discussion on ESGF node administration and development.  High volume list.                                                                  | No      |
@@ -26,7 +25,7 @@ ESGF maintains several mailing lists for keeping up to date on our activities.  
 ### Working team lists
 
 | Team                            | Mailing list name | Archive |
-|---------------------------------+-------------------+---------|
+|---------------------------------|-------------------|---------|
 | Installation working team (iwt) | esgf_iwt@llnl.gov | ?       |
 | Publishing working team (pwt)   | esgf_pwt@llnl.gov | ?       |
 |                                 |                   |         |
@@ -41,7 +40,7 @@ We hold regular teleconferences which are announced on the [GO-ESSP-TECH list](m
 
  - Every second Tuesday at 8:00 PTD / 15:00 GMT (during summertime), 8:00 PST / 14:00 GMT (otherwise)
 
-<br/>
+* * *
 
 ###  Documentation Index
 
