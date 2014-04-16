@@ -2,9 +2,9 @@
 
 This page is an entry point to the most relevant/active resources for ESGF in terms of people, working groups, mailing lists, central (production & pre-production) services, software repository, FAQ, ticketing system, meetings, key external resources.  For an overview of the project please visit the [ESGF Home Page](http://esgf.github.io)
 
- - **Looking for help?** : Goto the [ESGF Askbot Q&A site](http://esgf-web1.ceda.ac.uk/askbot) where ESGF experts are ready to answer your questions.
+ - **Looking for help?** : Goto the [ESGF Askbot Q&A site](http://askbot.esgf.org) where ESGF experts are ready to answer your questions.
 
- - **Found a bug?** : Each ESGF component has it's own bug tracker on github.  Visit the [ESGF Components](TODO) page to decide where to file your bug.  If in doubt goto [Askbot](http://esgf-web1.ceda.ac.uk/askbot).
+ - **Found a bug?** : Each ESGF component has it's own bug tracker on github.  Visit the [ESGF Components](TODO) page to decide where to file your bug.  If in doubt goto [Askbot](http://askbot.esgf.org).
 
 ## Mailing lists
 
@@ -15,7 +15,7 @@ ESGF maintains several mailing lists for keeping up to date on our activities.  
 | Mailing list name            | Goal                                                                                                                                                  | Archive |
 |------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | esgf-announce@lists.llnl.gov | Announces major system upgrades and downtime of nodes.  Very low volume list.                                                                         | No      |
-| esgf-user@lists.llnl.gov     | Provides support for users of ESGF.  May be deprecated in favour of [Askbot](http://esgf-web1.ceda.ac.uk/askbot). Medium volume, less technical list. | No      |
+| esgf-user@lists.llnl.gov     | Provides support for users of ESGF.  May be deprecated in favour of [Askbot](http://askbot.esgf.org). Medium volume, less technical list. | No      |
 | esgf-devel@lists.llnl.gov    | Technidal discussion on ESGF node administration and development.  High volume list.                                                                  | No      |
 | go-essp-tech@ucar.edu        | General discussion on Earth System Science informatics                                                                                                |         |
 
