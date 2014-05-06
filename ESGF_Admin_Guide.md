@@ -1,4 +1,3 @@
-
 | Wiki Reorganisation |
 |:-------------------:|
 | This page has been classified for reorganisation.  It has been given the category **REVISE**. |
@@ -16,93 +15,12 @@ testing an ESGF peer-to-peer Node. The following abbreviatiosn are used:
 
 ###  Installation
 
-The complete installation guide is here: [
-http://esgf.org/wiki/ESGFNode/InstallationProcedure
-](http://esgf.org/wiki/ESGFNode/InstallationProcedure)  
-And you can find more specific information on the node here: [
-http://esgf.org/wiki/ESGF_Node ](http://esgf.org/wiki/ESGF_Node)
+See https://github.com/ESGF/esgf-installer/wiki for full installation instructions
+
 
 There are some [ ports being used
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|Ports) which will be
 require to be open.
-
-To install the full ESGF Node software stack, you must run the installation
-script and specify the node type values of  data  ,  index  ,  idp
- and  compute  .
-
-In short, to run the  release  version of the installation script, you
-will have to execute the following commands as root on the target ESGF Node
-machine:
-
-  * sudo -s 
-  * cd /usr/local/bin 
-  * wget [ http://rainbow.llnl.gov/dist/esgf-installer/esg-bootstrap ](http://rainbow.llnl.gov/dist/esgf-installer/esg-bootstrap)
-
-  * chmod 755 esg-bootstrap 
-  * esg-bootstrap 
-  * chmod 755 esg-node 
-  * esg-node --type data index idp compute --install 
-
-If you wish to run the  development  version of the installation script,
-do the following instead:
-
-  * sudo -s 
-  * cd /usr/local/bin 
-  * wget [ http://rainbow.llnl.gov/dist/devel/esgf-installer/esg-bootstrap ](http://rainbow.llnl.gov/dist/devel/esgf-installer/esg-bootstrap)
-
-  * chmod 755 esg-bootstrap 
-  * esg-bootstrap --devel 
-  * chmod 755 esg-node 
-  * esg-node --devel --type data index idp compute --install 
-
-(alternatively the type "all" can be used)
-
-  * esg-node --devel --type all install (note: install may or may not have the "--" prefix) 
-
-You can start and stop all the services at once with the following commands:
-
-  * esg-node [--type index data idp compute] start 
-  * esg-node stop 
-
-For details, please read the [ ESGF installer page ](http://esgf.org/esgf-
-installer-site) . You can also get more information via the script embedded
-help:
-
-  * esg-node --help 
-
-###  Testing
-
-The local rootAdmin OpenID is ( [ https://<esgf-node>/esgf-
-idp/openid/rootAdmin ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-idp|openid|rootAdmin) ) and the password is the one given at installation
-time, also present at /esg/config/.esgf_pass
-
-After starting the ESGF node, you may want to verify that all services are up.
-You can do so by using a web browser and accessing the following URLs (note
-that if you have not installed the full ESGF stack, some of these services
-will not be available):
-
-  * ESGF Node Manager: [ http://<HOSTNAME>/esgf-node-manager/ ](http://<HOSTNAME>/esgf-node-manager/) (this is simply a landing page for the ESGF Node Manager application, showing it is up) 
-
-  * ESGF Node Registry: [ http://<HOSTNAME>/esgf-node-manager/registration.xml ](http://<HOSTNAME>/esgf-node-manager/registration.xml) (this is the text output of the registry containing the critical information about this ESGF Node, and all other Nodes in the federation) 
-
-  * TDS: [ http://<HOSTNAME>/thredds/ ](http://<HOSTNAME>/thredds/) (the top-level TDS catalog) 
-
-  * ESGF Identity Provider: [ http://<HOSTNAME>/esgf-idp/ ](http://<HOSTNAME>/esgf-idp/) (index page used to test the Identity Provider, it is not usually seen when a user connects from another client) 
-
-  * ESGF Openid Relying Party: [ http://<HOSTNAME>/esg-orp/home.htm ](http://<HOSTNAME>/OpenidRelyingParty/home.htm) (main and only page of the ORP) 
-
-  * ESGF Security Services (Attribute and Authorization): [ http://<HOSTNAME>/esgf-security/ ](http://<HOSTNAME>/esgf-security/) (convenient page which used to test the Attribute and Authorization Services by issuing proper POST requests to the real web service endpoints) 
-
-  * ESG Search Web Services: [ http://<HOSTNAME>/esg-search/search/ ](http://<HOSTNAME>/esg-search/ws/rest/search/) (root REST URL to query the ESGF search services directly) 
-
-  * ESGF Web User Interface: [ http://<HOSTNAME>/esgf-web-fe/live ](http://<HOSTNAME>/esgf-web-fe/live) (index page of the ESGF web front end application) 
-
-  * Live Access Server: [ http://<HOSTNAME>/las/getUI.do ](http://<HOSTNAME>/las/getUI.do) (index page) 
-
-  * Solr master server: [ http://<HOSTNAME>:8984/solr/ ](http://<HOSTNAME>:8984/solr/) (index page only accessible from inside the firewall) 
-
-  * Solr slave server: [ http://<HOSTNAME>:8983/solr/ ](http://<HOSTNAME>:8983/solr/) (index page accessible from outside, it requires administrators to login) 
 
 ###  Configuration
 
