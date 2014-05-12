@@ -8,7 +8,7 @@ BCC | https://bcccsm.cma.gov.cn| Min Wei | up
 BNU | http://esg.bnu.edu.cn| Qizhong Wu | up 
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up 
 CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | up 
-CMCC| http://adm07.cmcc.it | Sandro Fiore| up 
+CMCC| http://adm07.cmcc.it | Sandro Fiore| down 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
 DKRZ  | http://euclipse1.dkrz.de | Hans Ramthun | up 
@@ -23,7 +23,7 @@ FIO | http://cmip5.fio.org.cn| Zhenya Song | up
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
-LASG | http://esg.lasg.ac.cn | Kangjun Chen | down 
+LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
 LLNL | http://pcmdi9.llnl.gov| Jeff Painter | up 
 LLNL | http://pcmdi11.llnl.gov| Jeff Painter | up 
 NASA-GISS | | Laura Carriere | - 
@@ -44,4 +44,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 05/11/14 : 19:00:04
+last updated: 05/11/14 : 20:00:04
