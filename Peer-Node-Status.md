@@ -22,7 +22,7 @@ EC-EARTH | http://esg2.e-inis.ie | Alastair McKinstry | up
 FIO | http://cmip5.fio.org.cn| Zhenya Song | down 
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
-IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | down 
+IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
 LLNL | http://pcmdi9.llnl.gov| Jeff Painter | up 
 LLNL | http://pcmdi11.llnl.gov| Jeff Painter | up 
@@ -40,8 +40,8 @@ NOAA-ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up
 NOAA-GFDL | http://esgdata.gfdl.noaa.gov| Serguei Nikonov | up 
 NSF-DOE-NCAR | | Shreyas Cholia | - 
 ORNL | http://esg.ccs.ornl.gov| John Harney | up 
-PIK | http://esg.pik-potsdam.de | Matthias Büchner | up 
+PIK | http://esg.pik-potsdam.de | Matthias Büchner | down 
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 05/14/14 : 03:00:05
+last updated: 05/14/14 : 04:00:05
