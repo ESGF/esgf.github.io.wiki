@@ -1,4 +1,3 @@
-
 | Wiki Reorganisation |
 |:-------------------:|
 | This page has been classified for reorganisation.  It has been given the category **DEPR**. |
@@ -31,47 +30,35 @@ The argument of "cmip5" indicates which idp file is fetched and used.
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
     
     <idp_whitelist xmlns="http://www.esgf.org/whitelist">
-    
-            <!-- gateways -->
-            <value>https://pcmdi3.llnl.gov/esgcet/openid/provider.htm</value>
-            <value>https://cmip-gw.badc.rl.ac.uk/openid/openidserver</value>
-            <value>https://ndgbeta.badc.rl.ac.uk/openid/openidserver</value>
-            <value>https://ndg3beta.badc.rl.ac.uk/OpenID/Provider/server</value>
-            <value>https://ceda.ac.uk/OpenID/Provider/server</value>
-            <value>https://ipcc-ar5.dkrz.de/openid/provider.htm</value>
-            <value>https://albedo2.dkrz.de/esgcet/openid/provider.htm</value>
-            <value>https://esg-gateway.jpl.nasa.gov/openid/provider.htm</value>
-            <value>https://www.earthsystemgrid.org/openid/provider.htm</value>
-            <value>https://esg.ucar.edu/openid/provider.htm</value>
-            <value>https://esg.nci.org.au/esgcet/openid/provider.htm</value>
-            <value>https://esg.nersc.gov/esgcet/openid/provider.htm</value>
-            <value>https://esg2-gw.ccs.ornl.gov/esgcet/openid/provider.htm</value>
-            <value>https://esg-gw.ornl.teragrid.org/openid/provider.htm</value>
-    
-            <!-- p2p -->
-            <value>https://dev.esg.anl.gov/esgf-idp/idp/openidServer.htm</value>
+
             <value>https://adm07.cmcc.it/esgf-idp/idp/openidServer.htm</value>
-            <value>https://euclipse1.dkrz.de/esgf-idp/idp/openidServer.htm</value>
+            <value>https://ceda.ac.uk/OpenID/Provider/server</value>
+            <value>https://ceda.ac.uk/openid/Provider/server</value>
+            <value>https://cordexesg.dmi.dk/esgf-idp/idp/openidServer.htm</value>
+            <value>https://dev.esg.anl.gov/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg-datanode.jpl.nasa.gov/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg-dn1.nsc.liu.se/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg.bnu.edu.cn/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg.ccs.ornl.gov/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg.pik-potsdam.de/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg01.nersc.gov/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esg2.e-inis.ie/esgf-idp/openid/openidServer.htm</value>
+            <value>https://esg2.nci.org.au/esgf-idp/idp/openidServer.htm</value>
+            <value>https://esgdata.gfdl.noaa.gov/esgf-idp/openid/openidServer.htm</value>
             <value>https://esgf-data.dkrz.de/esgf-idp/idp/openidServer.htm</value>
             <value>https://esgf-node.ipsl.fr/esgf-idp/idp/openidServer.htm</value>
             <value>https://esgf.nccs.nasa.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg-datanode.jpl.nasa.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg2.nci.org.au/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg.ccs.ornl.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://pcmdi9.llnl.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://pcmdi11.llnl.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg01.nersc.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg.bnu.edu.cn/esgf-idp/idp/openidServer.htm</value>
+            <value>https://euclipse1.dkrz.de/esgf-idp/idp/openidServer.htm</value>
             <value>https://hydra.fsl.noaa.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://dev-hydra.esrl.svc/esgf-idp/idp/openidServer.htm</value>
-            <value>https://test-datanode.jpl.nasa.gov/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg-dn1.nsc.liu.se/esgf-idp/idp/openidServer.htm</value>
-            <value>https://esg.pik-potsdam.de/esgf-idp/idp/openidServer.htm</value>
-    
+            <value>https://noresg.norstore.uio.no/esgf-idp/idp/openidServer.htm</value>
+            <value>https://pcmdi11.llnl.gov/esgf-idp/idp/openidServer.htm</value>
+            <value>https://pcmdi9.llnl.gov/esgf-idp/idp/openidServer.htm</value>
+            <value>https://www.earthsystemgrid.org/openid/provider.htm</value>
+           
     </idp_whitelist>
 
 The file above will help in guaranteeing that the data node will accept
-openids from the old gateways, and from all new P2P nodes. Additionally, data
+openids from all new P2P nodes and old gateway nodes that are still functional. Additionally, data
 node managers must make sure that they use an up-to-date ESGF truststore as
 part of their Tomcat installation.
 
