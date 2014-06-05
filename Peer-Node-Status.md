@@ -23,7 +23,7 @@ FIO | http://cmip5.fio.org.cn| Zhenya Song | down
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.fr| Sebastien Denvil | up 
 IPSL | http://vesg.ipsl.polytechnique.fr | Sebastien Denvil | up 
-LASG | http://esg.lasg.ac.cn | Kangjun Chen | down 
+LASG | http://esg.lasg.ac.cn | Kangjun Chen | up 
 LLNL | http://pcmdi9.llnl.gov| Jeff Painter | up 
 LLNL | http://pcmdi11.llnl.gov| Jeff Painter | up 
 NASA-GISS | | Laura Carriere | - 
@@ -44,4 +44,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | down 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| down 
-last updated: 06/05/14 : 02:00:05
+last updated: 06/05/14 : 03:00:07
