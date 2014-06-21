@@ -10,7 +10,7 @@ CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up
 CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | up 
 CMCC| http://adm07.cmcc.it | Sandro Fiore| up 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up 
-DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | down 
+DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up 
 DKRZ  | http://euclipse1.dkrz.de | Hans Ramthun | up 
 DKRZ  | http://albedo2.dkrz.de| Stephan Kindermann | up 
 DKRZ | http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up 
@@ -44,4 +44,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up
 SMHI-LIU-NSC | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up 
 UIO | http://noresg.norstore.uio.no | | up 
 UIO | http://noresg.norstore.uio.no | Ingo Bethke (CMIP5) / Martin King (CORDEX)| up 
-last updated: 06/21/14 : 01:00:06
+last updated: 06/21/14 : 02:00:07
