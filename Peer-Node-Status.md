@@ -1,13 +1,13 @@
 Node | URL | Admin | Status | Version | OS
 --- | --- | --- | --- | --- | ---
-ANL | http://dev.esg.anl.gov| Eric Blau | up | 1.5.0-brower_park-release-3-g5aab235-master [fe-2.4.0] | - 
-BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up | 1.5.0-brower_park-release-3-g9a0c6de-master [fe-2.4.1] | - 
-BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up | v0.6.12 brighton_beach release | - 
-BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up | v0.7.0 phoenix release | - 
-BCC | https://bcccsm.cma.gov.cn| Min Wei | up | v0.6.7 borough_park release | - 
-BNU | http://esg.bnu.edu.cn| Qizhong Wu | up | 1.4.2-master [fe-2.3.2] | - 
-CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up | v0.6.14 brower_park release | - 
-CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | up | v0.7.0 phoenix release | - 
+ANL | http://dev.esg.anl.gov| Eric Blau | up | 1.5.0 [fe-2.4.0] | - 
+BADC | http://esgf-index1.ceda.ac.uk| Stephen Pascoe | up | 1.5.0 [fe-2.4.1] | - 
+BADC | http://cmip-dn1.badc.rl.ac.uk| Stephen Pascoe | up | v0.6.12 | - 
+BADC | http://esgf-data1.ceda.ac.uk| Stephen Pascoe | up | v0.7.0 | - 
+BCC | https://bcccsm.cma.gov.cn| Min Wei | up | v0.6.7  | - 
+BNU | http://esg.bnu.edu.cn| Qizhong Wu | up | 1.4.2 [fe-2.3.2] | - 
+CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up | v0.6.14 | - 
+CEA (IPSL) | http://esgf.extra.cea.fr | Sebastien Denvil | up | v0.7.0 | - 
 CMCC| http://adm07.cmcc.it | Sandro Fiore| up | 1.5.0-brower_park-release-3-g9a0c6de-master [fe-2.4.1] | - 
 CNRM | http://esg.cnrm-game-meteo.fr| Eric Gerbier | up | v0.7.0 phoenix release | - 
 DIAS (MIROC/MRI/NICAM) | http://dias-esg-nd.tkl.iis.u-tokyo.ac.jp| Toshihiro Nemoto | up | v0.6.11 brighton_beach_rc2 release | - 
