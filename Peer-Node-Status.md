@@ -1,6 +1,6 @@
 Node | URL | Admin | Status | Version | OS
  --- | --- | --- | --- | --- | --- | ---
-ANL | http://dev.esg.anl.gov | Eric B | up | 1.5.0 / fe-2.4.0 | -
+ANL | http://dev.esg.anl.gov | Eric B | up | 1.5.0 fe-2.4.0 | -
 BADC | http://esgf-index1.ceda.ac.uk | Stephen P | up | 1.5.0 [fe-2.4.1] | -
 BADC | http://cmip-dn1.badc.rl.ac.uk | Stephen P | up | v0.6.12 | -
 BADC | http://esgf-data1.ceda.ac.uk | Stephen P | up | v0.7.0 | -
