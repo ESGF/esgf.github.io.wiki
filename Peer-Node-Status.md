@@ -46,4 +46,4 @@ PIK   | http://esg.pik-potsdam.de     | Matthias B  | up      | 1.7.0 [fe-2.5.3]
 SMHI  | http://esg-dn1.nsc.liu.se     | Prashanth D | up      | 1.6.2 [fe-2.4.10] | - 
 UIO   | http://noresg.norstore.uio.no |             | up      | 1.7.0 [fe-2.5.3]  | - 
 UIO   | http://noresg.norstore.uio.no | Martin K    | up      | 1.7.0 [fe-2.5.3]  | - 
-last updated: 07/10/14 : 11:58:05
+last updated: 07/10/14 : 12:00:05
