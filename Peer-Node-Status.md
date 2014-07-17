@@ -35,7 +35,7 @@ JPL | http://tinyurl.com/nljfm4a | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
 NCC |  | Ingo BethkeB | - | - | -
 NCEP |  | Laura CarriereC | - | - | -
 NCDC |  |  | - | - | -
-NCI | http://esg2.nci.org.au | Ben EvansE | down | 1.4.2 fe2.3.2 | -
+NCI | http://esg2.nci.org.au | Ben EvansE | up | 1.4.2 fe2.3.2 | -
 NERSC | http://esg01.nersc.gov | Shreyas CholiaC | up | 1.4.0 fe2.2.3 | -
 NIMR |  | Young Byun | - | - | -
 ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | -
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 07/16/14 : 22:00:04
+last updated: 07/16/14 : 23:00:04
