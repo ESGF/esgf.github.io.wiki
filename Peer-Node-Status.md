@@ -19,7 +19,7 @@ DKRZ | http://esgf-data.dkrz.de | Stephan Kindermann | up | 1.6.2 fe2.4.10 | -
 DKRZ | http://carbon.dkrz.de | Katharina Berger | up | 1.6.2 fe2.4.10 | -
 DMI | http://cordexesg.dmi.dk | Ole Christensen | up | 1.4.2 fe2.3.2 | -
 EC | http://esg2.e-inis.ie | Alastair McKinstry | up | 1.7.0 fe2.5.3 | -
-FIO | http://cmip5.fio.org.cn | Zhenya Song | up | v0.6.14 | -
+FIO | http://cmip5.fio.org.cn | Zhenya Song | down | v0.6.14 | -
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up | 1.7.1 fe2.5.5 | -
 IPSL | http://vesg.ipsl.fr | Sebastien Denvil | up | v0.7.0 | -
 IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | up | v0.7.0 | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | -
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 07/20/14 : 23:00:04
+last updated: 07/21/14 : 00:00:05
