@@ -33,8 +33,7 @@ and operating an ESGF Node.
       * %> esg-node --optimize-index
     
     * Better, run a optimization script every night to optimize each Solr instance (all cores for that instance). An example script for the master Solr is provided below.
-    
-	curl -s http://localhost:8984/solr/datasets/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
-	curl -s http://localhost:8984/solr/files/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
-	curl -s http://localhost:8984/solr/aggregations/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
+      * curl -s http://localhost:8984/solr/datasets/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
+      * curl -s http://localhost:8984/solr/files/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
+      * curl -s http://localhost:8984/solr/aggregations/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
 
