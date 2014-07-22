@@ -2,7 +2,7 @@
 | Wiki Reorganisation |
 |:-------------------:|
 | This page has been **REVISED**: |
-| Luca 2014/07/22. |
+| Luca: 2014/07/22. |
 
 #  ESGF Architecture
 
@@ -102,7 +102,7 @@ access to these services via rich desktop clients and toolkits, which allow
 scripted and more powerful access. Specifically, the following clients are
 being developed.
 
-  *  __UV-CDAT__ . UV-CDAT is a high-performace visualization client that allows the user to query the ESGF data catalogs via any metadata category, and either download the selected files, or create visualization plots. 
+ *  __UV-CDAT__ . UV-CDAT is a high-performace visualization client that allows the user to query the ESGF data catalogs via any metadata category, and either download the selected files, or create visualization plots. 
 
  * __esgf-pyclient__ . Python library for searching and downlloading ESGF holdings programmatically.
  
