@@ -25,16 +25,15 @@ and operating an ESGF Node.
   * Run Jetty (the Solr container) with extended memory, if available. For example, insert the following line in the file /etc/esg.env: 
     
     * export SOLR_JAVA_OPTS_<port>='-Xmx1024m -Xms512m -XX:MaxPermSize=512m'      
-      (these settings will be applied upon restart to the local mastr and slave Solr, as well as to all deployed replica shards) 
+      (these settings will be applied upon restart to the local master and slave Solr, as well as to all deployed replica shards) 
 
   * Optimizing the Solr index (i.e. reducing the number of its fragments) will boost the search performance at the local Node.
     
     * For one-time optimization, use the esg-node script with the --optimize-index option, which will optimize all the configured shards' cores. 
       * %> esg-node --optimize-index
     
-    * Better, run am optimization script every night to optimize each Solr instance (all cores for that instance). An example script for the master Solr is provided below.
+    * Better, run a optimization script every night to optimize each Solr instance (all cores for that instance). An example script for the master Solr is provided below.
     
-    	#!/bin/sh
 	    curl -s http://localhost:8984/solr/datasets/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
 	    curl -s http://localhost:8984/solr/files/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
 	    curl -s http://localhost:8984/solr/aggregations/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
