@@ -45,28 +45,27 @@ can be installed:
     * The  __ESGF Security Services__  . The ESGF Security framework includes functionality for distributed access control throughout the federation. It is composed of _client-side_ components (the access filters and OpenID Relying Party) that protect access to the data, and _server-side_ components (the Attribute and Authorization services) that can be queried to gather all necessary information to make an access control decision. The framework supports access both by browsers (via OpenID authentication), and desktop clients and libraries (via X509 certificates). 
 
     * The __GridFTP__  server. The GridFTP server, developed by the Globus alliance, is a high performance protocol for reliable data transfer. It includes a server, deployed on an ESGF Node, and a client-side library that the user must deploy on their desktop. 
+    
+    *  The __ESGF Dashboard__  . The ESGF Dashboard is a web application intended for system administrators to monitor the status of all services deployed at each Node. 
 
-  *  __IdP Node__  : includes services for authenticating users: 
+  *  __IdP Node__ : includes services for authenticating users: 
 
-    * The  OpenID Identity Provider  web application. The OpenID Identity Provider (IdP) allows users to register and authenticate with the system, including Single-Sign-On functionality for browser-based access throughout the federation. 
+    * The __OpenID Identity Provider__  web application. The OpenID Identity Provider (IdP) allows users to register and authenticate with the system, including Single-Sign-On functionality for browser-based access throughout the federation. 
 
-    * The  Globus SimpleCA  and  My Proxy  server. The My Proxy server, developed by NCSA, is used to issue short term certificates that can be used by client libraries and toolkits to authenticate the user during a data product request. The certificates are signed by the locally installed Globus Simple Certificate Authority (CA). 
+    * The  __Globus SimpleCA__  and  __MyProxy__  server. The MyProxy server, developed by NCSA, is used to issue short term certificates that can be used by client libraries and toolkits to authenticate the user during a data product request. The certificates are signed by the locally installed Globus Simple Certificate Authority (CA). 
 
-  *  Index Node  : includes the applications necessary to index and search metadata: 
+  *  __Index Node__ : includes the applications necessary to index and search metadata: 
 
-    * The  Apache Solr  engine. Apache Solr is a high performance, scalable web application for storing and searching metadata. 
+    * The  __Apache Solr__  engine. Apache Solr is a high performance, scalable web application for storing and searching metadata. 
 
-    * The  ESGF Search  back-end services. The ESGF Search module includes facilities for harvesting external metadata repositories (such as the THREDDS XML catalogs produced by the ESGF Publisher), and for searching the distributed metadata indexes deployed within the federation. 
+    * The  __ESGF Search__  back-end services. The ESGF Search module includes services for _pulling_ metadata from external repositories (such as the THREDDS XML catalogs produced by the ESGF Publisher) into the local Solr index, for _pushing_ complete metadata records to the local Solr index, and for searching the distributed Solr indexes deployed within the federation. 
 
-    * The  ESGF Web Portal  application. The ESGF Web Portal is a web application that contains the user interface to many of the other ESGF modules. It exposes web pages for registering users, searching for data, downloading data etc. 
+    * The  __ESGF Web Portal__  application. The ESGF Web Portal is a web application that contains the user interface to many of the other ESGF modules. It exposes web pages for registering users, searching for data, downloading data etc. 
 
-  *  Compute Node  : includes services for data analysis and visualization, namely: 
+  *  __Compute Node__  : includes services for data analysis and visualization, namely: 
 
-    * The  Live Access Server  . The Live Access Server (LAS), developed by NOAA/PMEL, is an analysis and visualization engine that allows users to request advanced data and imaging products from multiple ESGF Nodes at once. Internally, it relies on the TDS catalogs and OpenDAP services for configuration and remote data access. It can be configured with a pluggable visualization engine such as Ferret (the default), NCL or CDAT. 
+    * The __Live Access Server__  . The Live Access Server (LAS), developed by NOAA/PMEL, is an analysis and visualization engine that allows users to request advanced data and imaging products from multiple ESGF Nodes at once. Internally, it relies on the TDS catalogs and OpenDAP services for configuration and remote data access. It can be configured with a pluggable visualization engine such as Ferret (the default), NCL or CDAT. 
 
-  *  Future modules  : 
-
-    *  ESGF Dashboard  . The ESGF Dashboard is a web application intended for system administrators to monitor the status of all services deployed at each Node. 
 
 ![ESGFNodetypes-19.jpg](http://esgf.org/media/images/wiki/ESGFNodetypes-19.jpg)
 
