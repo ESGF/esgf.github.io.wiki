@@ -13,7 +13,7 @@ each node can expose different services according to how it is configured, and
 can act as the provider or the consumer of services depending on the
 situation. In a peer-to-peer system, Nodes can join or leave the federation
 dynamically, without affecting the operations of the other Nodes. This is in
-stark contrast to a traditional architecture, where the server represents a
+stark contrast to a traditional client-server architecture, where the server represents a
 single point of failure for the operations of multiple clients.  There are two
 main characteristics that make ESGF a peer-to-peer system:
 
