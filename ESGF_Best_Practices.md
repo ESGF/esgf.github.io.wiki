@@ -1,10 +1,3 @@
-
-| Wiki Reorganisation |
-|:-------------------:|
-| This page has been classified for reorganisation.  It has been given the category **MOVE**. |
-| The content of this page will be revised and moved to one or more other pages in the new wiki structure. |
-
-
 ##  ESGF Node Administrator Best Practices
 
 This document collects some of the recommended best practices for configuring
@@ -32,7 +25,7 @@ and operating an ESGF Node.
     * For one-time optimization, use the esg-node script with the --optimize-index option, which will optimize all the configured shards' cores. 
       * %> esg-node --optimize-index
     
-    * Better, run a optimization script every night to optimize each Solr instance (all cores for that instance). An example script for the master Solr is provided below.
+    * Better yet, run a optimization script every night to optimize each Solr instance (all cores for that instance). An example script for the master Solr is provided below.
       * curl -s http://localhost:8984/solr/datasets/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
       * curl -s http://localhost:8984/solr/files/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
       * curl -s http://localhost:8984/solr/aggregations/update?commit=true -H "Content-Type:text/xml" --data-binary '<optimize/>' 
