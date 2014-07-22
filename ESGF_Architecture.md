@@ -1,9 +1,3 @@
-
-| Wiki Reorganisation |
-|:-------------------:|
-| This page has been **REVISED**: |
-| Luca: 2014/07/22. |
-
 #  ESGF Architecture
 
 The ESGF architecture is that of a global system of distributed Nodes, which
