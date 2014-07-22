@@ -25,6 +25,9 @@ These two characteristics are described in more detail below.
 
 ![ESGF Peer To Peer Architecture.png](http://esgf.org/media/images/wiki/Architecture.png)
 
+Figure 1: Schematic representation of the ESGF architecture as a system of Nodes that interact with each other through a peer-to-peer paradigm.
+
+
 ##  The ESGF Software Stack
 
 A common ESGF Software Stack is deployed at each Node in the federation to
@@ -66,8 +69,10 @@ can be installed:
 
     * The __Live Access Server__  . The Live Access Server (LAS), developed by NOAA/PMEL, is an analysis and visualization engine that allows users to request advanced data and imaging products from multiple ESGF Nodes at once. Internally, it relies on the TDS catalogs and OpenDAP services for configuration and remote data access. It can be configured with a pluggable visualization engine such as Ferret (the default), NCL or CDAT. 
 
-
 ![ESGFNodetypes-19.jpg](http://esgf.org/media/images/wiki/ESGFNodetypes-19.jpg)
+
+Figure 2. Detailed representation of the software components that comprise the ESGF software stack. 
+
 
 ##  The ESGF Federation Protocols
 
@@ -76,30 +81,30 @@ peer paradigm for exchanging information about services, trusts, and metadata
 holdings. Specifically, the following protocols and mechanism make all the
 Nodes in the federation work together as a whole:
 
-  *  The ESGF Registry  . The ESGF Registry contains all relevant information about each Node in the federation: its type, the URL endpoints of the services it exposes, its public certificates, and so on. This information is not kept in a central location, rather it is continually exchanged among all Nodes so that each Node always has a local up-to-date copy of the state of the whole federation. 
+  *  The __ESGF Registry__  . The ESGF Registry contains all relevant information about each Node in the federation: its type, the URL endpoints of the services it exposes, its public certificates, and so on. This information is not kept in a central location, rather it is continually exchanged among all Nodes so that each Node always has a local up-to-date copy of the state of the whole federation. 
 
-  *  Single-Sign-On  . Because all ESGF Nodes trust each other's certificate authorities, a user can register and authenticate at any of the Nodes, and be granted credentials that are honored throughout the federation. The type of credentials granted depends on how the user is accessing the system: 
+  *  __Single-Sign-On__  . Because all ESGF Nodes trust each other's certificate authority, a user can register and authenticate at any of the Nodes, and be granted credentials that are honored throughout the federation. The type of credentials granted depends on how the user is accessing the system: 
 
-    * if using a web browser, the _ OpenID _ protocol is used to exchange authentication information between the site where the user authenticates, and any other site 
+    * if using a web browser, the _OpenID_ protocol is used to exchange authentication information between the site where the user authenticates, and any other site 
 
-    * if using a desktop client, an _ X509 _ short term certificate is transmitted by the client to any server that requests the user to authenticate 
+    * if using a desktop client, an _X509_ short term certificate is transmitted by the client to any server that requests the user to authenticate 
 
-  *  Distributed Access Control  . The data served from each Node may need to be protected by policies that are administered at another Node. The ESGF security infrastructure supports this model by establishing mutual trust among all the constituents Nodes, and by transmitting security information (Attribute and Authorization statements) as signed documents encoded as SAML (The Security Assertion Markup Language). 
+  *  __Distributed Access Control__  . The data served from each Node may need to be protected by policies that are administered at another Node. For example. CMIP5 data hosted throughout the federation is protected by the _CMIP5 Research- and _CMIP5 Commercial_ attributed that are administered by PCMDI. The ESGF security infrastructure supports this model by establishing mutual trust among all the constituents Nodes, and by transmitting security information (Attribute and Authorization statements) as signed documents encoded as SAML (the Security Assertion Markup Language). 
 
-  *  Metadata Exchange  . All Nodes in the federation continually exchange search and discovery metadata about their data holdings. As a consequence, when users initiate a search at any one site, they are able to discover resources of interest through the whole federation. 
+  *  __Metadata Exchange__  . All Nodes in the federation are configured to query (or fully replicate) each other's metadata holdings. As a consequence, when users initiate a search at any one site, they are able to discover resources of interest throughout the whole federation. 
 
 ##  ESGF Clients
 
 Traditionally, the data and metadata services deployed throughout the ESGF
-system have been made available to users through a standard web browser.
+system have been made available to users through a standard web browser client.
 Increasingly though the ESGF collaboration is working towards enabling direct
 access to these services via rich desktop clients and toolkits, which allow
 scripted and more powerful access. Specifically, the following clients are
 being developed.
 
-  *  UV-CDAT  . UV-CDAT is a high-performace visualization client that allows the user to query the ESGF data catalogs via any metadata category, and either download the selected files, or create visualization plots. 
+  *  __UV-CDAT__ . UV-CDAT is a high-performace visualization client that allows the user to query the ESGF data catalogs via any metadata category, and either download the selected files, or create visualization plots. 
 
-  *  Data Mover Light  . Data Mover Light (DML) is a high performance desktop client that allows bulk download of data files via either HTTP or GridFTP. 
-
-  *  Climate Data Exchange  . The Climate Data Exchange (CDX) is the combination of server-side components and a client-side toolkit library that work together to expose the ESGF distributed data holdings as if it was a local file system, and to issue data processing commands that are executed on the servers, returning only the data results to the user desktop. 
+ * __esgf-pyclient__ . Python library for searching and downlloading ESGF holdings programmatically.
+ 
+ * __esgfpy-publish__ . Python library for generating and publishing metadata records to the ESGF system.
 
