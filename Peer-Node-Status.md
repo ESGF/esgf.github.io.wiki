@@ -45,5 +45,5 @@ ORNL | http://esg.ccs.ornl.gov | John Harney | down | - | -
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
-UIO | http://noresg.norstore.uio.no | Martin King | down | 1.7.0 fe2.5.3 | -
-last updated: 07/24/14 : 21:00:04
+UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
+last updated: 07/24/14 : 22:00:04
