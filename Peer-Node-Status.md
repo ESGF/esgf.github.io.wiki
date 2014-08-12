@@ -1,6 +1,6 @@
 Node | URL | Admin | Status | Version | OS
 --- | --- | --- | --- | --- | --- | ---
-ANL | http://dev.esg.anl.gov | Eric Blau | down | 1.5.0 fe2.4.0 | -
+ANL | http://dev.esg.anl.gov | Eric Blau | up | 1.5.0 fe2.4.0 | -
 BADC | http://esgf-index1.ceda.ac.uk | Stephen Pascoe | up | 1.5.0 fe2.4.1 | -
 BADC | http://cmip-dn1.badc.rl.ac.uk | Stephen Pascoe | up | v0.6.12 | -
 BADC | http://esgf-data1.ceda.ac.uk | Stephen Pascoe | up | v0.7.0 | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 08/12/14 : 12:00:04
+last updated: 08/12/14 : 13:00:05
