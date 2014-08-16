@@ -10,7 +10,7 @@ CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up | v0.6.14 | -
 CEA | http://esgf.extra.cea.fr | Sebastien Denvil | up | v0.7.0 | -
 CMCC | http://adm07.cmcc.it | Sandro Fiore | up | 1.5.0 fe2.4.1 | -
 CNRM | http://esg.cnrm-game-meteo.fr | Eric Gerbier | up | v0.7.0 | -
-DIAS | http://tinyurl.com/oztg62j | Toshihiro Nemoto | up | v0.6.11 | -
+DIAS | http://tinyurl.com/oztg62j | Toshihiro Nemoto | down | v0.6.11 | -
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up | 1.6.2 fe2.4.10 | -
 DKRZ | http://albedo2.dkrz.de | Stephan Kindermann | up | v0.6.19 | -
 DKRZ | http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up | v0.6.19 | -
@@ -22,7 +22,7 @@ EC | http://esg2.e-inis.ie | Alastair McKinstry | up | 1.7.0 fe2.5.3 | -
 FIO | http://cmip5.fio.org.cn | Zhenya Song | up | v0.6.14 | -
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up | 1.7.1 fe2.5.5 | -
 IPSL | http://vesg.ipsl.fr | Sebastien Denvil | up | v0.7.0 | -
-IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | down | v0.7.0 | -
+IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | up | v0.7.0 | -
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up | v0.6.19 | -
 LLNL | http://pcmdi7.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://pcmdi9.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 08/16/14 : 00:00:05
+last updated: 08/16/14 : 01:00:04
