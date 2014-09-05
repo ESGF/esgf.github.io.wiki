@@ -22,7 +22,7 @@ EC | http://esg2.e-inis.ie | Alastair McKinstry | up | 1.7.0 fe2.5.3 | -
 FIO | http://cmip5.fio.org.cn | Zhenya Song | up | v0.6.14 | -
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up | 1.7.1 fe2.5.5 | -
 IPSL | http://vesg.ipsl.fr | Sebastien Denvil | up | v0.7.0 | -
-IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | up | v0.7.0 | -
+IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | down | v0.7.0 | -
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up | v0.6.19 | -
 LLNL | http://pcmdi7.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://pcmdi9.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/05/14 : 14:00:03
+last updated: 09/05/14 : 15:00:04
