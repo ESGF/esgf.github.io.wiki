@@ -31,7 +31,7 @@ LLNL | http://aims2.llnl.gov | Jeff Painter | down | 1.7.0 fe2.5.3 | RH 6.5
 GISS |  | Laura Carriere | - | - | -
 GMAO |  | Laura Carriere | - | - | -
 GSFC | http://esgdata1.nccs.nasa.gov | Zed Pobre | up | v0.7.0 | -
-JPL | http://tinyurl.com/nljfm4a | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
+JPL | http://tinyurl.com/nljfm4a | Luca Cinquini | down | 1.7.0 fe2.5.3 | -
 NCC |  | Ingo BethkeB | - | - | -
 NCEP |  | Laura CarriereC | - | - | -
 NCDC |  |  | - | - | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.0 fe2.5.3 | -
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/06/14 : 20:00:04
+last updated: 09/06/14 : 21:00:04
