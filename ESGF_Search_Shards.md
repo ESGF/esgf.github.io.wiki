@@ -1,0 +1,1 @@
+http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/lists/esgf_shards_cmip5.xml
