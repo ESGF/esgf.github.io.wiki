@@ -4,7 +4,7 @@
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
     shards xmlns="http://www.esgf.org/whitelist">
        <value>localhost:8983/solr</value>
-        !-- US -->
+        <!-- US -->
        <value>pcmdi9.llnl.gov:8983/solr</value>
        <value>pcmdi11.llnl.gov:8983/solr</value>
        <value>esg-datanode.jpl.nasa.gov:8983/solr</value>
