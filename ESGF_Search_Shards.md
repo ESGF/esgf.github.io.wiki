@@ -26,6 +26,7 @@
        <value>esg.pik-potsdam.de:8983/solr</value>
        <value>esg2.e-inis.ie:8983/solr</value>
        <value>euclipse1.dkrz.de:8983/solr</value>
+
        <!-- Australia -->
        <value>esg2.nci.org.au:8983/solr</value>
 
