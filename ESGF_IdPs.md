@@ -30,6 +30,7 @@ Ensure that the /esg/config/esgf_idp_static.xml file that you have is identical 
         <value>https://noresg.norstore.uio.no/esgf-idp/idp/openidServer.htm</value>
         <value>https://pcmdi9.llnl.gov/esgf-idp/idp/openidServer.htm</value>
         <value>https://pcmdi11.llnl.gov/esgf-idp/idp/openidServer.htm</value>
+        <value>https://vesgint-idx.ipsl.jussieu.fr/esgf-idp/idp/openidServer.htm</value>
         <value>https://www.earthsystemgrid.org/openid/provider.htm</value>
 
     </idp_whitelist>
