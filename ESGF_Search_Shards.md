@@ -1,6 +1,7 @@
 #  ESGF Search Services Configuration
 
  CMIP5/CORDEX Production Group 
+
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
     <shards xmlns="http://www.esgf.org/whitelist">
        <value>localhost:8983/solr</value>
