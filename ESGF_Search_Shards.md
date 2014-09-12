@@ -2,7 +2,7 @@
 
  CMIP5/CORDEX Production Group 
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    shards xmlns="http://www.esgf.org/whitelist">
+    <shards xmlns="http://www.esgf.org/whitelist">
        <value>localhost:8983/solr</value>
        <!-- US -->
        <value>pcmdi9.llnl.gov:8983/solr</value>
@@ -15,7 +15,7 @@
        <value>hydra.fsl.noaa.gov:8983/solr</value>
        <value>esgf-data.ucar.edu:8983/solr</value>
 
-       !-- Europe -->
+       <!-- Europe -->
        <value>esgf-index1.ceda.ac.uk:8983/solr</value>
        <value>esgf-data.dkrz.de:8983/solr</value>
        <value>adm07.cmcc.it:8983/solr</value>
@@ -30,7 +30,7 @@
 
        <!-- Asia -->
        <value>esg.bnu.edu.cn:8983/solr</value>
-    /shards>
+    </shards>
     
  CCSEF project 
     
