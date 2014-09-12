@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ##  Static List of ESGF IdPs
 
 Ensure that the /esg/config/esgf_idp_static.xml file that you have is identical to this:  
@@ -37,7 +36,3 @@ Ensure that the /esg/config/esgf_idp_static.xml file that you have is identical 
 
 See also the [ search static file
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_Shards)
-
-=======
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/lists/esgf_idp_cmip5.xml
->>>>>>> a26ff8b01ddeedbab7f0746a1142f3fa2517e2b0

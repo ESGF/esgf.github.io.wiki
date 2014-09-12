@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #  ESGF Search Services Configuration
 
  CMIP5/CORDEX Production Group 
@@ -47,6 +46,3 @@
 
 See also [ idp static file
 ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_IdPs)
-=======
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/lists/esgf_shards_cmip5.xml
->>>>>>> a26ff8b01ddeedbab7f0746a1142f3fa2517e2b0
