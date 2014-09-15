@@ -30,8 +30,8 @@ LLNL | http://pcmdi11.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://aims2.llnl.gov | Jeff Painter | down | 1.7.0 fe2.5.3 | RH 6.5
 GISS |  | Laura Carriere | - | - | -
 GMAO |  | Laura Carriere | - | - | -
-GSFC | http://esgdata1.nccs.nasa.gov | Zed Pobre | down | v0.7.0 | -
-JPL | http://tinyurl.com/nljfm4a | Luca Cinquini | down | 1.7.0 fe2.5.3 | -
+GSFC | http://esgdata1.nccs.nasa.gov | Zed Pobre | up | v0.7.0 | -
+JPL | http://tinyurl.com/nljfm4a | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
 NCC |  | Ingo BethkeB | - | - | -
 NCEP |  | Laura CarriereC | - | - | -
 NCDC |  |  | - | - | -
@@ -42,8 +42,8 @@ ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
 GFDL | http://esgdata.gfdl.noaa.gov | Serguei Nikonov | up | 1.5.0 fe2.4.1 | -
 NSF |  | Shreyas Cholia | - | - | -
 ORNL | http://esg.ccs.ornl.gov | John Harney | up | - | -
-PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.1 fe2.5.5 | CentOS 6.5
+PIK | http://esg.pik-potsdam.de | Matthias Büchner | down | 1.7.1 fe2.5.5 | CentOS 6.5
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/15/14 : 04:00:04
+last updated: 09/15/14 : 05:00:06
