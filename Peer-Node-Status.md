@@ -41,9 +41,9 @@ NIMR |  | Young Byun | - | - | -
 ESRL | http://hydra.fsl.noaa.gov | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
 GFDL | http://esgdata.gfdl.noaa.gov | Serguei Nikonov | up | 1.5.0 fe2.4.1 | -
 NSF |  | Shreyas Cholia | - | - | -
-ORNL | http://esg.ccs.ornl.gov | John Harney | down | - | -
+ORNL | http://esg.ccs.ornl.gov | John Harney | up | - | -
 PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.1 fe2.5.5 | CentOS 6.5
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/18/14 : 15:00:04
+last updated: 09/18/14 : 16:00:06
