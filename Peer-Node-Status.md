@@ -26,7 +26,7 @@ IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | up | v0.7.0 | -
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up | v0.6.19 | -
 LLNL | http://pcmdi7.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://pcmdi9.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
-LLNL | http://pcmdi11.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
+LLNL | http://pcmdi11.llnl.gov | Jeff Painter | down | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://aims2.llnl.gov | Jeff Painter | down | 1.7.0 fe2.5.3 | RH 6.5
 GISS |  | Laura Carriere | - | - | -
 GMAO |  | Laura Carriere | - | - | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.1 fe2.5.5 | CentO
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/18/14 : 08:00:06
+last updated: 09/18/14 : 09:00:06
