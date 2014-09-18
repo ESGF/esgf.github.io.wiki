@@ -8,7 +8,7 @@ BCC | https://bcccsm.cma.gov.cn | Min Wei | up | v0.6.7 | -
 BNU | http://esg.bnu.edu.cn | Qizhong Wu | up | 1.4.2 fe2.3.2 | -
 CCCma | http://dapp2p.cccma.ec.gc.ca | Mike Berkley | up | v0.6.14 | -
 CEA | http://esgf.extra.cea.fr | Sebastien Denvil | up | v0.7.0 | -
-CMCC | http://adm07.cmcc.it | Sandro Fiore | down | 1.5.0 fe2.4.1 | -
+CMCC | http://adm07.cmcc.it | Sandro Fiore | up | 1.5.0 fe2.4.1 | -
 CNRM | http://esg.cnrm-game-meteo.fr | Eric Gerbier | up | v0.7.0 | -
 DIAS | http://tinyurl.com/oztg62j | Toshihiro Nemoto | up | v0.6.11 | -
 DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | down | 1.6.2 fe2.4.10 | -
@@ -30,7 +30,7 @@ LLNL | http://pcmdi11.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://aims2.llnl.gov | Jeff Painter | down | 1.7.0 fe2.5.3 | RH 6.5
 GISS |  | Laura Carriere | - | - | -
 GMAO |  | Laura Carriere | - | - | -
-GSFC | http://esgdata1.nccs.nasa.gov | Zed Pobre | down | v0.7.0 | -
+GSFC | http://esgdata1.nccs.nasa.gov | Zed Pobre | up | v0.7.0 | -
 JPL | http://tinyurl.com/nljfm4a | Luca Cinquini | up | 1.7.0 fe2.5.3 | -
 NCC |  | Ingo BethkeB | - | - | -
 NCEP |  | Laura CarriereC | - | - | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.1 fe2.5.5 | CentO
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/18/14 : 02:00:05
+last updated: 09/18/14 : 03:00:05
