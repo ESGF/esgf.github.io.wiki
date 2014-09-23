@@ -11,7 +11,7 @@ CEA | http://esgf.extra.cea.fr | Sebastien Denvil | up | v0.7.0 | -
 CMCC | http://adm07.cmcc.it | Sandro Fiore | up | 1.5.0 fe2.4.1 | -
 CNRM | http://esg.cnrm-game-meteo.fr | Eric Gerbier | up | v0.7.0 | -
 DIAS | http://tinyurl.com/oztg62j | Toshihiro Nemoto | up | v0.6.11 | -
-DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | down | 1.6.2 fe2.4.10 | -
+DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | up | 1.6.2 fe2.4.10 | -
 DKRZ | http://albedo2.dkrz.de | Stephan Kindermann | up | v0.6.19 | -
 DKRZ | http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | up | v0.6.19 | -
 DKRZ | http://cmip3.dkrz.de | Stephan Kindermann | up | v0.6.19 | -
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.1 fe2.5.5 | CentO
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 09/23/14 : 07:00:06
+last updated: 09/23/14 : 08:00:04
