@@ -2,7 +2,7 @@ Node | URL | Admin | Status | Version | OS
 --- | --- | --- | --- | --- | --- | ---
 ANL | http://dev.esg.anl.gov | Eric Blau | up | 1.5.0 fe2.4.0 | -
 BADC | http://esgf-index1.ceda.ac.uk | Stephen Pascoe | up | 1.5.0 fe2.4.1 | -
-BADC | http://cmip-dn1.badc.rl.ac.uk | Stephen Pascoe | up | v0.6.12 | -
+BADC | http://cmip-dn1.badc.rl.ac.uk | Stephen Pascoe | down | v0.6.12 | -
 BADC | http://esgf-data1.ceda.ac.uk | Stephen Pascoe | up | v0.7.0 | -
 BCC | https://bcccsm.cma.gov.cn | Min Wei | up | v0.6.7 | -
 BNU | http://esg.bnu.edu.cn | Qizhong Wu | up | 1.4.2 fe2.3.2 | -
@@ -22,7 +22,7 @@ EC | http://esg2.e-inis.ie | Alastair McKinstry | up | 1.7.0 fe2.5.3 | -
 FIO | http://cmip5.fio.org.cn | Zhenya Song | up | v0.6.14 | -
 IPSL | http://esgf-node.ipsl.fr | Sebastien Denvil | up | 1.7.1 fe2.5.5 | -
 IPSL | http://vesg.ipsl.fr | Sebastien Denvil | up | v0.7.0 | -
-IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | down | v0.7.0 | -
+IPSL | http://tinyurl.com/nehuqpb | Sebastien Denvil | up | v0.7.0 | -
 LASG | http://esg.lasg.ac.cn | Kangjun Chen | up | v0.6.19 | -
 LLNL | http://pcmdi7.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
 LLNL | http://pcmdi9.llnl.gov | Jeff Painter | up | 1.7.0 fe2.5.3 | RH 6.5
@@ -46,4 +46,4 @@ PIK | http://esg.pik-potsdam.de | Matthias Büchner | up | 1.7.1 fe2.5.5 | CentO
 SMHI | http://esg-dn1.nsc.liu.se | Prashanth Dwarakanath | up | 1.6.2 fe2.4.10 | CentOS 6.5
 UIO | http://noresg.norstore.uio.no |  | up | 1.7.0 fe2.5.3 | -
 UIO | http://noresg.norstore.uio.no | Martin King | up | 1.7.0 fe2.5.3 | -
-last updated: 10/06/14 : 08:00:06
+last updated: 10/06/14 : 09:00:06
