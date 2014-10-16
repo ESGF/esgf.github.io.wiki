@@ -13,6 +13,10 @@ site, which at this time works differently than all others sites: you will
 have to log onto that site (www.earthsystemgrid.org) with your openid once,
 after which you should be able to run the wget scripts.
 
+### I heard that esgf supports OpenDAP downloads.  However, I see no indication of how this is done.
+
+The OpenDAP urls are available on a per file bases.  Once search results (datasets) have been added to your Data Cart, on that pane use the "Show Files" link for a dataset, to reveal the files and OpenDAP links for each. 
+
 ##  Registration FAQ
 
 ###  I have not received any email to confirm my registration. How can I
