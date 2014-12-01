@@ -140,9 +140,6 @@ where it will be automatically found by the wget script.
 
 ###  References
 
-  * [ List of allowed ESGF search categories, and corresponding values ](http://www.esgf.org/wiki/ESGF_Search_CV)
+  * [ Detailed description of ESGF query syntax ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
 
-  * [ Detailed description of ESGF query syntax ](http://www.esgf.org/wiki/ESGF_Search_API)
-
-  * [ More details on ESGF query syntax and examples ](http://www.esgf.org/wiki/ESGF_Search_Service)
 
