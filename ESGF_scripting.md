@@ -29,7 +29,7 @@ described below.
 Before being able to execute a wget download script, the following pre-
 requistes must be satisfied:
 
-  *  The user must have the wget application (version 1.12 or later) installed on their computer compiled with the OpenSSL libraries (normally it is) and java 1.5+, and available in their execution PATH 
+  *  The user must have the wget application (version 1.12 or later) installed on their computer compiled with the OpenSSL libraries (normally it is) and Oracle Java 1.7+, and available in their execution PATH 
 
     * Note: on a Unix system, you can typically type the following instruction at the command line to check the availability and version of wget: _ wget --version _
 
