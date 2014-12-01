@@ -140,6 +140,6 @@ where it will be automatically found by the wget script.
 
 ###  References
 
-  * [ Detailed description of ESGF query syntax ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
+  * Detailed description of ESGF query syntax: [ ESGF Search RESTful API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
 
 
