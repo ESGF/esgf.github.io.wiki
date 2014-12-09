@@ -34,13 +34,13 @@ to start using a new "pcmdi9" openid, as the pcmdi3 server has been retired.
 If your username was say, "foobar"... on pcmdi3, you should have been assigned
 a new ESGF openid in the form:  [ https://pcmdi9.llnl.gov/esgf-
 idp/openid/foobar ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-idp|openid|foobar)  . The best way to check is to login to the pcmdi9 node (
-[ http://pcmdi9.llnl.gov/esgf-web-fe/login ](http://pcmdi9.llnl.gov/esgf-web-
-fe/login) ) and put in your new ESGF openid, as described above, and you
+idp|openid|foobar)  . The best way to check is to login to the pcmdi9 node (go to
+[ http://pcmdi9.llnl.gov/esgf-web-fe/ ](http://pcmdi9.llnl.gov/esgf-web-
+fe/) and press "Login" ) and put in your new ESGF openid, as described above, and you
 should then be able to enter your password and complete the login. If not,
 please create an account for yourself ( [ https://pcmdi9.llnl.gov/esgf-web-
-fe/createAccount ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-web-
-fe|createAccount) ) and use those credentials where credentials are required.
+fe/createAccount ](https://pcmdi9.llnl.gov/esgf-web-
+fe/createAccount) ) and use those credentials where credentials are required.
 
 Please note that it might be necessary to re-register the new "pcmdi9" openid
 for CMIP5 access - please see [ instructions
@@ -55,12 +55,13 @@ button causes the following error:
 
 HTTP Status 500 - java.lang.Exception: HTTP POST request failed: url= [
 https://pcmdi9.llnl.gov/esgf-idp/secure/registrationService.htm
-](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
-idp|secure|registrationService.htm) error=HTTP/1.1 500 Internal Server Error
+](https://pcmdi9.llnl.gov/esgf-idp/secure/registrationService.htm) error=HTTP/1.1 500 Internal Server Error
 
 Possible solutions:
 
   * Quit FireFox , empty its cache, try again 
+
+  * Restart FireFox, open a "New Private Window" (FireFox does not remember its cache and cookies in this mode)
 
   * Use Internet Explorer on Windows 
   * Log onto the pcmdi9 portal, go the Account page, and apply for CMIP5 Research group there 
@@ -238,7 +239,7 @@ server and port you are trying to connect to). (see [ node port matrix
 
   * Solution 1: remove all contents of the directory ~/.esg and try running the wget script again 
   * Solution 2: the wget application installed on your system might not be compiled with SSL. You can check this by issuing "wget -help" and investigating wether or not there are some SSL options. If not, talk to your system administrator about installing a new version of wget with SSL support 
-  * Solution 3: your system might not be trusting [ VeriSign ](https://github.com/ESGF/esgf.github.io/wiki/VeriSign) , the Certificate Authority that issued the certificate of "rainbow". Try to do the following: 
+  * Solution 3: your system might not be trusting VeriSign, the Certificate Authority that issued the certificate of "rainbow". Try to do the following: 
 
     * Create a file ~/.wgetrc with the following content: check_certificate = off . This line is instructing wget to accept all certificates, from any host. 
     * Remove all contents of the directory ~/.esg 
@@ -266,5 +267,5 @@ RSA/ECB/PKCS1Padding is not available from provider Cryptix"
 
 #  Other ESGF FAQs
 
-  * [ Just the FAQs ma'am ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_FAQs) ![:-\)](http://esgf.org/media/images/wiki/smile.png)
+  * [ Just the FAQs ma'am ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_FAQ) ![:-\)](http://esgf.org/media/images/wiki/smile.png)
 
