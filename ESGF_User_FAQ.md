@@ -140,8 +140,7 @@ The wget script does not trust the certificate of the server.
 ###  use --no-check-certificate 2
 
 In a less common scenario it is possible that you might not have access to the
-VeriSign CA and
-therefore you cannot download the required files from rainbow.
+VeriSign CA and therefore you cannot download the required files from rainbow.
 
 To turn off the security checking create (or edit) the file ` $HOME/.wgetrc `
 and add this line to the bottom of it:  ( _ please note this is a security
@@ -186,7 +185,7 @@ failed [Caused by: org.ietf.jgss.GSSException, major code: 11, minor code: 0
     Use --help to display help.
     Certificate could not be retrieved
 
-  * Solution: make sure that your version of Java is 1.6 or above, try running "java -version". 
+  * Solution: make sure that you have installed Oracle Java 1.7 or above, try running "java -version" and "java -showversion". 
 
 ###  "Connection time out" or "Connection refused" when retrieving certificate
 through wget script or MyProxyLogon
@@ -258,7 +257,11 @@ server and port you are trying to connect to). (see [ node port matrix
 ###  ERROR: "java.security.NoSuchAlgorithmException: algorithm
 RSA/ECB/PKCS1Padding is not available from provider Cryptix"
 
-  * The problem is that the wget script needs Oracle Java to work . It wont work with OpenJRE where you'll get cryptographic provider errors. 
+  * The problem is that the wget script needs Oracle Java 1.7 or newer to work. It wont work with OpenJRE where you'll get cryptographic provider errors. Try running "java -showversion" to check your Java. 
+
+###  ERROR: "Received fatal alert: handshake_failure"
+
+  * The problem is again that the wget script needs Oracle Java 1.7 or newer to work. Because of security reasons one of the SSL protocol versions had to be disabled on ESGF servers. If your Java cannot switch to another protocol version, a handshake is not possible. Try running "java -showversion" to check your Java.
 
 #  Other ESGF FAQs
 
