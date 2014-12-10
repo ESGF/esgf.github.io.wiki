@@ -32,11 +32,11 @@ described in the [ ESGF Data Download Guide
 We encourage all users that are currently registered with the "pcmdi3" server
 to start using a new "pcmdi9" openid, as the pcmdi3 server has been retired.
 If your username was say, "foobar"... on pcmdi3, you should have been assigned
-a new ESGF openid in the form:  [ https://pcmdi9.llnl.gov/esgf-
+a new ESGF openid in the form: https://pcmdi9.llnl.gov/esgf-
 idp/openid/foobar ](https://github.com/ESGF/esgf.github.io/wiki/|esgf-
 idp|openid|foobar)  . The best way to check is to login to the pcmdi9 node (go to
-[ http://pcmdi9.llnl.gov/esgf-web-fe/ ](http://pcmdi9.llnl.gov/esgf-web-
-fe/) and press "Login" ) and put in your new ESGF openid, as described above, and you
+[ http://pcmdi9.llnl.gov/esgf-web-fe/ ](http://pcmdi9.llnl.gov|esgf-web-
+fe) and press "Login" ) and put in your new ESGF openid, as described above, and you
 should then be able to enter your password and complete the login. If not,
 please create an account for yourself ( [ https://pcmdi9.llnl.gov/esgf-web-
 fe/createAccount ](https://pcmdi9.llnl.gov/esgf-web-
