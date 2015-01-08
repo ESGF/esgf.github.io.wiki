@@ -79,11 +79,11 @@ where the user registered:
 
 ##  Search FAQ
 
-###  There seems to be data missing from the new P2P system
+###  There seems to be data missing
 
-The new system contains all the data of the old system, plus more. To find all
-the data, you need to make sure that the checkbox "Search all Sites" is
-checked.
+Make sure that the checkbox "Search all Sites" is checked.
+
+In general, search results should not depend on the ESGF portal but in reality there are sometimes differences. Our node administrators and developers are continuously working on improvements but running a worldwide data grid isn't easy. The numbers of datasets "seen" by each ESGF portal are listed in the [ ESGF Data Visibility API ](https://github.com/ESGF/esgf.github.io/wiki/ESGF-Data-Visibility-API) for the most important projects. There, look for part "indexes" since ESGF portals are "index nodes". The information in the ESGF Data Visibility API is refreshed every 5 hours. 
 
 ##  wget FAQ
 
