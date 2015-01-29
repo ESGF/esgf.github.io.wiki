@@ -15,7 +15,7 @@ DKRZ | http://euclipse1.dkrz.de | Hans Ramthun | 1.7.2 fe2.5.6 | -
 DKRZ | http://albedo2.dkrz.de | Stephan Kindermann | v0.6.19 | -
 DKRZ | http://bmbf-ipcc-ar5.dkrz.de | Stephan Kindermann | v0.6.19 | -
 DKRZ | http://cmip3.dkrz.de | Stephan Kindermann |  v0.6.19 | -
-DKRZ | http://esgf-data.dkrz.de | Stephan Kindermann | up | 1.6.2 fe2.4.10 | -
+DKRZ | http://esgf-data.dkrz.de | Stephan Kindermann | 1.6.2 fe2.4.10 | - 
 DKRZ | http://carbon.dkrz.de | Katharina Berger | 1.6.2 fe2.4.10 | -
 DMI | http://cordexesg.dmi.dk | Ole Christensen  | 1.4.2 fe2.3.2 | -
 EC | http://esg2.e-inis.ie | Alastair McKinstry | 1.7.0 fe2.5.3 | -
