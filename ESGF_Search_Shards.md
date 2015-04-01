@@ -32,6 +32,7 @@
 
        <!-- Asia -->
        <value>esg.bnu.edu.cn:8983/solr</value>
+       <value>esg-cccr.tropmet.res.in:8983/solr</value>
     </shards>
     
  CCSEF project 
