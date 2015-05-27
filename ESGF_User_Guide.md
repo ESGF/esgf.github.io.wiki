@@ -17,7 +17,7 @@ find, download, visualize and analyze data across the federation.
 
   *  [ ESGF Registration and Data Download ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Data_Download) 
 
-  *  [ User FAQs ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_FAQ) 
+  *  [ User FAQ ](http://esgf.github.io/esgf-swt/) 
 
   *  [ Search Help ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Web_Search_User_Guide)  (short) user guide to the ESGF web search interface 
 
