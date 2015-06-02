@@ -928,7 +928,7 @@ Of course you could use the map files if you still have them and issue:
 
     
     
-    esgpublish --map mapfile.map --noscna --thredds
+    esgpublish --map mapfile.map --noscan --thredds
 
 But if you don't, you could get a list of the datasets (e.g. of project cmip5)
 via
@@ -953,6 +953,17 @@ Basically to recreate the complete catalog you could issue:
 This will recreate the catalogs, but if they were already published to a
 gateway, it must be republished or somehow that new url must get in there
 ![:-\)](http://esgf.org/media/images/wiki/smile.png)
+
+###  In trying to publish I get this error:   :SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure'),)
+
+We're forcing TLS to overcome a security vulnerability in sslv3.  Unfortunately, this requires for now a manual patch to the python installed with uvcdat for use with the publisher.
+
+ * Edit /usr/local/uvcdat/1.5.0/lib/python2.7/httplib.py
+
+ * Modify line 1176
+
+    self.sock = ssl.wrap_socket(sock, self.key_file, self.cert_file,ssl_version=ssl.PROTOCOL_TLSv1)
+
 
 ###  I'm still having problems
 
