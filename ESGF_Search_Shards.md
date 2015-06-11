@@ -7,7 +7,6 @@
        <value>localhost:8983/solr</value>
        <!-- US -->
        <value>pcmdi9.llnl.gov:8983/solr</value>
-       <value>pcmdi11.llnl.gov:8983/solr</value>
        <value>esg-datanode.jpl.nasa.gov:8983/solr</value>
        <value>esg.ccs.ornl.gov:8983/solr</value>
        <value>esgf.nccs.nasa.gov:8983/solr</value>
@@ -18,6 +17,7 @@
 
        <!-- Europe -->
        <value>esgf-index1.ceda.ac.uk:8983/solr</value>
+       <value>esg-dn1.nsc.liu.se/solr</value>
        <value>esgf-data.dkrz.de:8983/solr</value>
        <value>adm07.cmcc.it:8983/solr</value>
        <value>esgf-node.ipsl.fr:8983/solr</value>
