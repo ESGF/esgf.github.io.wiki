@@ -30,6 +30,9 @@
        <!-- Australia -->
        <value>esg2.nci.org.au:8983/solr</value>
 
+       <!-- South America -->
+       <value>dm1.cptec.inpe.br:8983/solr</value>
+
        <!-- Asia -->
        <value>esg.bnu.edu.cn:8983/solr</value>
        <value>esg-cccr.tropmet.res.in:8983/solr</value>
