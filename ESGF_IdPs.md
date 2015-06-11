@@ -11,6 +11,7 @@ Ensure that the /esg/config/esgf_idp_static.xml file that you have is identical 
         <value>https://ceda.ac.uk/OpenID/Provider/server</value>
         <value>https://cordexesg.dmi.dk/esgf-idp/idp/openidServer.htm</value>
         <value>https://dev.esg.anl.gov/esgf-idp/idp/openidServer.htm</value>
+        <value>https://dm1.cptec.inpe.br/esgf-idp/idp/openidServer.htm</value>
         <value>https://esg-cccr.tropmet.res.in/esgf-idp/idp/openidServer.htm</value>
         <value>https://esg01.nersc.gov/esgf-idp/idp/openidServer.htm</value>
         <value>https://esg2.e-inis.ie/esgf-idp/idp/openidServer.htm</value>
