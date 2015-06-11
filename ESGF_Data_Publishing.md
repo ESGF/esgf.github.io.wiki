@@ -213,18 +213,18 @@ neither the THREDDS catalogs, nor the local Postgres database.
 Examples:
 
   * Remove all records from project "CMIP5": 
-    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>project:CMIP5\</query\>\</delete\>' 
 
-    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary \<delete\>\<query\>project:CMIP5\</query\>\</delete\>' 
 
-    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>project:CMIP5</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary \<delete\>\<query\>project:CMIP5\</query\>\</delete\>' 
 
   * Remove ALL records from the local ESGF index: 
-    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>*:*\</query\>\</delete\>' 
 
-    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>*:*\</query\>\</delete\>' 
 
-    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '<delete><query>*:*</query></delete>' 
+    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>*:*\</query\>\</delete\>' 
 
 ##  Security
 
@@ -283,4 +283,3 @@ Type:text/xml" --data-binary '<optimize/>'  }}}
   * [ ESG Publisher Configuration ](http://www2-pcmdi.llnl.gov/Members/bdrach/.personal/esg-publisher-configuration/) ESG Publisher documentation at PCMDI 
 
   * [ Customizing the ESG Publisher ](http://esg-pcmdi.llnl.gov/internal/esg-data-node-documentation/customizing-the-esg-publisher-with-handlers/) ESG Publisher documentation at PCMDI 
-
