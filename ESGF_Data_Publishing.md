@@ -220,11 +220,11 @@ Examples:
     * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary \<delete\>\<query\>project:CMIP5\</query\>\</delete\>' 
 
   * Remove ALL records from the local ESGF index: 
-    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>*:*\</query\>\</delete\>' 
+    * curl -s [ http://localhost:8984/solr/datasets/update?commit=true ](http://localhost:8984/solr/datasets/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>\*:\*\</query\>\</delete\>' 
 
-    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>*:*\</query\>\</delete\>' 
+    * curl -s [ http://localhost:8984/solr/files/update?commit=true ](http://localhost:8984/solr/files/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>\*:\*\</query\>\</delete\>' 
 
-    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>*:*\</query\>\</delete\>' 
+    * curl -s [ http://localhost:8984/solr/aggregations/update?commit=true ](http://localhost:8984/solr/aggregations/update?commit=true) -H "Content-Type:text/xml" --data-binary '\<delete\>\<query\>\*:\*\</query\>\</delete\>' 
 
 ##  Security
 
