@@ -104,13 +104,13 @@ Solr engine is accessible on _ localhost:8984 _ ) :
 
     * Optionally, the path to a log file can be supplied as the last invocation argument - the log file will keep track of which THREDDS catalogs were published successfully, and which failed. 
     * Example: to publish the full hierarchy of NASA-JPL THREDDS catalogs: 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. PublishingServiceMain [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) * THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. PublishingServiceMain [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) '*' THREDDS true /tmp/publishing.log 
 
     * Example: to publish only those catalogs in the NASA-JPL hierarchy that match the regular expression ".*AIRS.*" (note the leading and trailing symbols...): 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. PublishingServiceMain [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) .*AIRS.* THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. PublishingServiceMain [ http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml ](http://esg-datanode.jpl.nasa.gov/thredds/esgcet/catalog.xml) '.*AIRS.*' THREDDS true /tmp/publishing.log 
 
     * Example: to publish the full hierarchy of PCMDI THREDDS catalogs: 
-      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. PublishingServiceMain [ http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml ](http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml) * THREDDS true /tmp/publishing.log 
+      * java -Dlog4j.configuration=./log4j.xml -Djava.ext.dirs=../lib esg.search.publish.impl. PublishingServiceMain [ http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml ](http://pcmdi9.llnl.gov/thredds/esgcet/catalog.xml) '*' THREDDS true /tmp/publishing.log 
 
 ###  Using the esgf-crawl command
 
