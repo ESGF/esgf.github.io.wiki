@@ -514,6 +514,49 @@ disposable. So you can rm -rf it if you'd like before every MyProxy logon if you
 be very inefficient about things. In most cases if you run into trouble, that
 will solve the issue.
 
+### During data node installation, error during "Registering the Data node with Globus Platform"
+
+Symptom:
+
+```
+Please provide a Globus username []: <hidden>
+Globus password []: Creating directory: /var/lib/globus-connect-server
+ENTER: IO.setup()
+ENTER: IO.configure_credential()
+ENTER: GCMU.configure_credential()
+EXIT: GCMU.configure_credential()
+Writing GridFTP credential configuration
+EXIT: IO.configure_credential()
+ENTER: configure_server()
+Creating gridftp configuration
+EXIT: IO.configure_server()
+ENTER: IO.configure_sharing()
+GridFTP Sharing Disabled
+ENTER: IO.configure_trust_roots()
+ENTER: GCMU.configure_trust_roots()
+Fetching MyProxy CA trust roots
+ENTER: get_myproxy_dn_from_server()
+fetching myproxy dn from server
+MyProxy DN is None
+EXIT: get_myproxy_dn_from_server()
+Traceback (most recent call last):
+  File "/usr/lib/python2.6/site-packages/globus/connect/server/io/setup.py", line 137, in <module>
+    ioobj.setup(reset=reset)
+  File "/usr/lib/python2.6/site-packages/globus/connect/server/io/__init__.py", line 68, in setup
+    self.configure_trust_roots(**kwargs)
+  File "/usr/lib/python2.6/site-packages/globus/connect/server/io/__init__.py", line 285, in configure_trust_roots
+    super(IO, self).configure_trust_roots(**kwargs)
+  File "/usr/lib/python2.6/site-packages/globus/connect/server/__init__.py", line 475, in configure_trust_roots
+    self.get_myproxy_dn_from_server()
+  File "/usr/lib64/python2.6/os.py", line 471, in __setitem__
+    putenv(key, item)
+TypeError: putenv() argument 2 must be string, not None
+
+```
+* Underlying problem: it is trying to do `myproxy-logon -b -s <myproxy_endpoint>` and failing.
+* Possible cause: firewall. Check what host is in `myproxy.endpoint` in `/esg/config/esgf.properties`, and if it is your host, check that incoming port 7512/tcp is open from the data nodes.
+* Testing: as non-root (e.g. user globus), try the `myproxy-logon -b -s <myproxy_endpoint>`. Do not try it as root. If you try it as root, it will fail for some other reason even if it is in fact working fine as non-root.
+
 ###  MyProxy Alert 42 and 43
 
 The next two errors are different than the above, and are somewhat related.
