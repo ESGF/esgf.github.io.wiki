@@ -481,9 +481,9 @@ Examples of File URLs:
 ##  Wget scripting
 
 The same RESTful API that is used to query the ESGF search services can also
-be used, with minor modifications, to generate a wget script to download all
+be used, with minor modifications, to generate a Wget script to download all
 files matching the given constraints. Specifically, each ESGF Index Node
-exposes the following URL for generating wget scripts:
+exposes the following URL for generating Wget scripts:
 
     
     
@@ -498,7 +498,9 @@ Index Node. The only syntax differences with respect to the search URL are:
 
   * The keyword parameter _ limit= _ is assigned a default value of  limit=1000  (and must still be limit < 10,000). 
 
-  * The keyword parameter _ download_structure= _ is used for defining a relative directory structure for the download by using the facets value (i.e. of Files and not Datasets) 
+  * The keyword parameter _ download_structure= _ is used for defining a relative directory structure for the download by using the facets value (i.e. of Files and not Datasets). For example, if you want to create a CMIP5 directory structure on your local computer and to copy your download files into this structure, run the Wget script created by
+     http://esgf-data.dkrz.de/esg-search/wget?download_structure=project,product,institute,model,experiment,time_frequency,realm,cmor_table,ensemble,version,variable&project=CMIP5&experiment=historical&cmor_table=Amon&variable=tas&variable=pr
+
 
   * The keyword parameter _ download_emptypath= _ is used to define what to do it download_structure is set and the facet return no value (e.g. mixing files from CMIP5 and obs4MIP and selecting _ instrument _ as a facet value will result in all CMIP5 files returning an empty value) 
 
