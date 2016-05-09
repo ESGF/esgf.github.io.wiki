@@ -49,7 +49,7 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 5.9	 | Implement support for sign-in using other federation identities, e.g., InCommon and ESA identity federation | 0 | 	Not Started | 02/2017 | 06/2017 |  | L | 
 5.10	 | Evaluate Assent for use with ESGF—enables integration of Eduroam with Single sign-on | 0 | Not Started | 	06/2017 | 09/2017 |  | L | 
 6	 | **Compute Working Team**
-6.1	 | Finalize Version 1 of WPS API50 | On Schedule | 01/2016 | 04/2016 |  | H | 
+6.1	 | Finalize Version 1 of WPS API | 50 | On Schedule | 01/2016 | 04/2016 |  | H | 
 6.2	 | Create and finalize API for computational kernels | 10 | On Schedule | 03/2016 | 06/2016 | | M | 
 6.3	 | Deploy proof of concept at LLNL | 50 | On Schedule | 01/2016 | 07/2016 | | M | 
 6.4	 | Define standard data set and unit tests | 0 | Not Started | 04/2016 | 08/2016 | | M | 
@@ -69,7 +69,7 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 8	 | **Installation Working Team**
 8.1	 | ESGF admin guide review— configuration part | 0 | Not Started | N/A | 04/2016 |  | H | 
 8.2      | ESGF test suite review—CoG support | 15 | Test suite reviewed – CoG support ongoing | N/A | 05/2016 |  | H | 
-8.3      | Integrate publication test suite written by PWT	0 | Not Started | N/A | 06/2016 | | H | 
+8.3      | Integrate publication test suite written by PWT | 0 | Not Started | N/A | 06/2016 | | H | 
 8.4	 | Make Globus Online credentials storage optional during installation | 0 | Not Started | N/A | 08/2016 |  | H | 
 8.5	 | RHEL/CentOS/SL 7 Support | 0 | Not Started | N/A | 10/2016 |  | H | 
 8.6	 | Migrate tomcat component installation to RPM | 0 | Not Started | N/A | 2017 |  | M | 
@@ -82,12 +82,12 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 9.3	 | Design and first implementation of federated statistics views | 20 | On Schedule | 02/2016 | 10/2016 |  | H | 
 9.4	 | Integration of perfSONAR statistics into the dashboard | 0 | Not Started | N/A | 12/2016 |  | H | 
 9.5	 | First implementation of new front-end presentation layer | 0 | Not Started | N/A | 12/2017 |  | M | 
-9.6	 | Extended set of statistics based on user requirements | 0 | Not Started | 02/2016 | 12/2019	| M | 
+9.6	 | Extended set of statistics based on user requirements | 0 | Not Started | 02/2016 | 12/2019	|  | M | 
 10	 | **International Climate Network Working Group**
 10.1	 | Deploy perfSONAR at sites | 10 | Started | 06/2015 | 12/2016 |  | H | 
 10.2	 | Publish data with GridFTP URLs | 50 | Started | 01/2016 | 06/2016 |  | H | 
-10.3	 | Configure perfSONAR tests at selected sites | 0 | Not Started | N/A |  | M | 
-10.4     | Deploy DTNs | 50 | Started | 06/2015 | 12/2016 | H | 
+10.3	 | Configure perfSONAR tests at selected sites | 0 | Not Started | N/A |  | |  M | 
+10.4     | Deploy DTNs | 50 | Started | 06/2015 | 12/2016 |  | H | 
 10.5	 | Test Synda replication in collaboration with replication team | 50 | Started | 02/2016 | 06/2016 |  | H | 
 10.6	 | Scale up DTNs | 0 | Not Started | N/A | 12/2018 | | H | 
 10.7	 | Create agreed reference design for next-generation ESGF deployment | 0 | Not Started | N/A | 12/2018 |  | M | 
@@ -95,16 +95,16 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 11.1	 | Deploy Globus Connect Server with automated certificate provisioning as the default installation option on all data nodes in ESGF | 80 | In Progress | N/A | 5/2016 |  | H | 
 11.2	 | Integrate Globus Transfer support for public data sets via CoG into the installer and deploy at various nodes | 70 | In Progress | N/A | 5/2016 |  | H | 
 11.3	 | Implement Globus Transfer support for restricted data sets. Integrate with the ESGF installer and make it available for deployment | 15 | In Progress | N/A | 8/2016 |  | H | 
-11.4	 | Integrate Globus Transfer as an option for data replication using Synda. Test and integrate with Synda. Participate in performance testing, in collaboration with ICNWG for optimization of performance replication | 60 | In Progress | N/A | 10/2016 | H | 
+11.4	 | Integrate Globus Transfer as an option for data replication using Synda. Test and integrate with Synda. Participate in performance testing, in collaboration with ICNWG for optimization of performance replication | 60 | In Progress | N/A | 10/2016 | |  H | 
 11.5	 | Integrate use of OAuth for delegation of credentials to Globus, for improved user experience for browser-based flows using Globus for data transfer. Implement, test, and deploy this feature | 0 | Not Started | N/A | 11/2016 |  | M | 
 12	 | **Software Security Working Team**
 12.1	 | Coordinate audits of the ESGF software suite release candidates using static and dynamic tools and code inspection as necessary | 0 | As-Needed | N/A | N/A |  | H | 
-12.2	 | Document findings and aid in issue resolution for all findings of moderate or higher impact | 0 | As-Needed | N/A | N/A | H | 
+12.2	 | Document findings and aid in issue resolution for all findings of moderate or higher impact | 0 | As-Needed | N/A | N/A |  | H | 
 12.3	 | Inform and assist the ESGF XC in assessing risks related to findings | 0 | As-Needed | N/A | N/A |  | M | 
 12.4	 | Support the ESGF Risk Executive in performing their function | 0 | As-Needed | N/A | N/A  | | M | 
 12.5	 | Document ESGF Site best practices regarding protective measures | 0 | Contained in Software Security Plan | 4/2016 | Goal: DRAFT approval + 3 mo. |  | M | 
 12.6	 | Participate in documenting the “as-is” state of the ESGF software suite build process | 0 | Not Started | TBD (upon DRAFT approval) | Goal: DRAFT approval + 6 mo. |  | M | 
-12.7	 | Maintain both the major and minor release procedures | 0 | On-Going | N/A | N/A | L | 
+12.7	 | Maintain both the major and minor release procedures | 0 | On-Going | N/A | N/A | |  L | 
 13	 | **Support Working Team**
 13.1	 | Create support documentation plan | 0 | Not Started | N/A | 4/2016 |  | M | 
 13.2	 | Revise documentation structure | 0 | Not Started | N/A | 5/2016 |  | M | 
@@ -122,6 +122,6 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 15.6	 | Complete full integration of PID services with web GUI | 0 | Not Started | 07/2016 | 10/2016 |  | M | 
 15.7	 | Test large transfers between core sites based on Synda and work on optimizing end-to-end transfer bandwidth | 0 | Not Started | N/A | 11/2016 |  | M | 
 15.8	 | Complete initial integration of replica publication at core sites to the Synda-based replication workflow | 0 | Not Started | N/A | 11/2016 |  | M | 
-15.9	 | Integrate replication and versioning with PID infrastructure as part of ESGF CMIP6 publication workflow | 0 | Not Started | 11/2016 |  | M | 
+15.9	 | Integrate replication and versioning with PID infrastructure as part of ESGF CMIP6 publication workflow | 0 | Not Started | 11/2016 |  |  | M | 
 16	 | **Provenance Capture Working Team**
 16.1	 | Under development | 0 | Not Started | N/A | N/A |  | H | 
