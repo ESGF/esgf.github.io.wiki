@@ -1,54 +1,54 @@
-Task No. | Task  | % Complete  | Status  | Day Started | Day to be Completed | Actual Date Completed | Priority  | Milestone
----      | ---   | ---         | ---     | ---         | ---                 | ---                   | ---       | ---
-1        |CoG User Interface Working Team
+Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actual Date Completed | Priority | Milestone
+---      | --- | --- | --- | --- | --- | --- | --- | ---
+1        | **CoG User Interface Working Team**
 1.1      | Support CoG deployments | 50 | On Schedule | 01/2016 | 12/2016 | | H | 
 1.2	 | CoG with Globus API	| 90 | Almost Done | 02/2016 | 06/2016 | | H | 
 1.3	 | Improve speed and responsiveness | 0	| Not Started | NA | 12/2016| |	M | 
-1.4	 | Multiple virtual organizations	0	Not Started	NA	12/2017		H
-1.5	 | Integrate with computing analysis and visualization UI	0	Not Started	NA	12/2019		H
-2	 | Metadata and Search Working Team
-2.1	 | Policy for index nodes	10	On Schedule	01/2016	05/2016		H
-2.2 	 | Automatic metadata updates	90	Almost Done	01/2016	05/2016		H
-2.3	 | Tag data with multiple activities	50	On Schedule	03/2016	06/2016		H
-2.4	 | Enforce controlled vocabularies	10	Started	02/2016	12/2016		H
-2.5	 | Support other data types	0	Not Started	NA	12/2017		M
-2.6	 | Solr cloud architecture	50	Ahead of Schedule	01/2016	12/2017		H
-2.7	 | Search by location and time	0	Not Started	NA	12/2017		M
-3	 | Publication Working Team
-3.1	 | Recommend changes to publisher tool	50	On Schedule	01/2016	12/2017		M
-3.2	 | Test suite	75	On Schedule	11/2015	06/2016		L
-3.3	 | New esgscan_directory	75	On Schedule	01.2016	06/2016		L
-3.4	 | Drs_lite	0	Not Started	04/2016	06/2016		L
-3.5	 | Support TDS new feature	0	Not Started	07/2016	09/2016		L
-3.6	 | Multiple facet values	75	Ahead of Schedule	02/2016	06/2016		M
-3.7	 | CV integration/CMOR checker	0	Not Started	04/2016	06/2016		H
-3.8	 | Support for new data services	75	Almost Done	01/2016	05/2016		M
-3.9	 | Best practices document	10	Started	04/2016	04/2016		L
-3.10	 | Ingest Service updates						M
-3.11	 | Update Ingest Service to replace publisher tool	0	Not Started	N/A	12/17		L
-4	 | Node Manager Working Team
-4.1	 | Shard file generation	0	Not Started	04/2016	06/2016		M
-4.2	 | Vet member nodes	0	Not Started	04/2016	05/2016		H
-4.3	 | Integrate with desktop/dashboard	10	Design Proposed	01/2016	08/2016		H
-4.4	 | Port to Flask	0	Not Started	N/A	06/2017		L
-4.5	 | Standby node mode	0	Not Started	N/A	03/2017		M
-4.6	 | Administrators’ console	0	Not Started	N/A	08/2017		M
-4a	 | Tracking/Feedback (Notification) Working Team
-16.1	 | Proof of concept “Cron” job	0	Not Started	04/2016	09/2016		M
-16.2	 | Real-time tracking queries in GUI	0	Not Started	N/A	12/2017		L
-16.3	 | Installer integration	0	Not Started	N/A	04/2017		L
-5	 | Identity Entitlement Access Management Working Team
-5.1	 | Pilot integration of Live Access Service with CEDA ESGF OAuth 2.0 service 	100	Done	02/2016	03/2016	03/2016	H
-5.2	 | Implement service discovery mechanism for OAuth 2.0	5	Design Proposed	03/2016	05/2016		H
-5.3	 | Deploy OAuth 2.0 and Online CA services operationally with ESGF Identity Providers	0	Not Started	06/2016	07/2016		H
-5.4	 | Pilot integration of Globus with ESGF OpenID Connect service	5	Design Proposed	11/2016	12/2016		M
-5.5	 | Retire MyProxyCA service (replaced by Online CA service)	0	Not Started	10/2016	10/2016		M
-5.6	 | Implement and Integrate OpenID Connect into ESGF	0	Not Started	09/2016	12/2016		M
-5.7	 | Retire OpenID 2.0 service	0	Not Started	N/A	03/2017		H
-5.8	 | Implement Attribute (role) registration web service interface	0	Not Started – may require reprioritization	01/2017	03/2017		H
-5.9	 | Implement support for sign-in using other federation identities, e.g., InCommon and ESA identity federation	0	Not Started	02/2017	06/2017		L
-5.10	 | Evaluate Assent for use with ESGF—enables integration of Eduroam with Single sign-on	0	Not Started	06/2017	09/2017		L
-6	 | Compute Working Team
+1.4	 | Multiple virtual organizations | 0 | Not Started | NA | 12/2017 | | H |
+1.5	 | Integrate with computing analysis and visualization UI | 0 | Not Started | NA | 12/2019 |  | H
+2	 | **Metadata and Search Working Team**
+2.1	 | Policy for index nodes | 10 | On Schedule | 01/2016 | 05/2016 |  | H | 
+2.2 	 | Automatic metadata updates | 90 | Almost Done | 01/2016 | 05/2016 |  | H | 
+2.3	 | Tag data with multiple activities | 50 | On Schedule | 03/2016 | 06/2016 |  | H
+2.4	 | Enforce controlled vocabularies | 10 | Started | 02/2016 | 12/2016 |  | H | 
+2.5	 | Support other data types | 0 | Not Started | NA | 12/2017 |  | M | 
+2.6	 | Solr cloud architecture | 50 | Ahead of Schedule | 01/2016 | 12/2017 |  | H | 
+2.7	 | Search by location and time | 0 | Not Started | NA | 12/2017 |  | M
+3	 | **Publication Working Team**
+3.1	 | Recommend changes to publisher tool | 50 | On Schedule | 01/2016 | 12/2017 |  | M | 
+3.2	 | Test suite | 75 | On Schedule | 11/2015 | 06/2016 |  | L | 
+3.3	 | New esgscan_directory | 75 | On Schedule | 01/2016 | 06/2016 |  | L | 
+3.4	 | Drs_lite | 0 | Not Started | 04/2016 | 06/2016 |  | L | 
+3.5	 | Support TDS new feature | 0 | Not Started | 07/2016 | 09/2016 |  | L | 
+3.6	 | Multiple facet values | 75 | Ahead of Schedule | 02/2016 | 06/2016 |  | M | 
+3.7	 | CV integration/CMOR checker | 0 | Not Started | 04/2016 | 06/2016 |  | H | 
+3.8	 | Support for new data services | 75 | Almost Done | 01/2016 | 05/2016 |  | M | 
+3.9	 | Best practices document | 10 | Started | 04/2016 | 04/2016 |  | L | 
+3.10	 | Ingest Service updates |  |  |  |  |  | M | 
+3.11	 | Update Ingest Service to replace publisher tool | 0 | Not Started | N/A | 12/17 |  | L | 
+4	 | **Node Manager Working Team**
+4.1	 | Shard file generation | 0 | Not Started | 04/2016 | 06/2016 |  | M | 
+4.2	 | Vet member nodes | 0 | Not Started | 04/2016 | 05/2016 |  | H | 
+4.3	 | Integrate with desktop/dashboard | 10 | Design Proposed | 01/2016 | 08/2016 |  | H | 
+4.4	 | Port to Flask | 0 | Not Started | N/A | 06/2017 |  | L | 
+4.5	 | Standby node mode | 0 | Not Started | N/A | 03/2017 |  | M | 
+4.6	 | Administrators’ console | 0 | Not Started | N/A | 08/2017 | | M | 
+4a	 | **Tracking/Feedback (Notification) Working Team**
+4a.1	 | Proof of concept “Cron” job | 0 | Not Started | 04/2016 | 09/2016 |  | M | 
+4a.2	 | Real-time tracking queries in GUI | 0 | Not Started | N/A | 12/2017 |  | L | 
+4a.3	 | Installer integration | 0 | Not Started | N/A | 04/2017 |  | L | 
+5	 | **Identity Entitlement Access Management Working Team**
+5.1	 | Pilot integration of Live Access Service with CEDA ESGF OAuth 2.0 service | 100 | Done | 02/2016 | 03/2016 | 	03/2016 | H | 
+5.2	 | Implement service discovery mechanism for OAuth 2.0 | 5 | Design Proposed | 03/2016 | 05/2016 |  | H | 
+5.3	 | Deploy OAuth 2.0 and Online CA services operationally with ESGF Identity Providers | 0 | Not Started | 06/2016 | 	07/2016 |  | H | 
+5.4	 | Pilot integration of Globus with ESGF OpenID Connect service | 5 | Design Proposed | 11/2016 | 12/2016 | | M | 
+5.5	 | Retire MyProxyCA service (replaced by Online CA service) | 0 | Not Started | 10/2016 | 10/2016 | | M | 
+5.6	 | Implement and Integrate OpenID Connect into ESGF | 0 | Not Started | 09/2016 | 12/2016 |  | M | 
+5.7	 | Retire OpenID 2.0 service | 0 | Not Started | N/A | 03/2017 | | H | 
+5.8	 | Implement Attribute (role) registration web service interface – may require reprioritization | 0 | Not Started | 	01/2017 | 03/2017 |  | H | 
+5.9	 | Implement support for sign-in using other federation identities, e.g., InCommon and ESA identity federation | 0 | 	Not Started | 02/2017 | 06/2017 |  | L | 
+5.10	 | Evaluate Assent for use with ESGF—enables integration of Eduroam with Single sign-on | 0 | Not Started | 	06/2017 | 09/2017 |  | L | 
+6	 | **Compute Working Team**
 6.1	 | Finalize Version 1 of WPS API 	50	On Schedule	01/2016	04/2016		H
 6.2	 | Create and finalize API for computational kernels	10	On Schedule	03/2016	06/2016		M
 6.3	 | Deploy proof of concept at LLNL	50	On Schedule	01/2016	07/2016		M
@@ -125,4 +125,3 @@ Task No. | Task  | % Complete  | Status  | Day Started | Day to be Completed | A
 15.9	 | Integrate replication and versioning with PID infrastructure as part of ESGF CMIP6 publication workflow	0	Not Started		11/2016		M
 16	 | Provenance Capture Working Team
 16.0	 | Under development	0	Not Started	N/A	N/A		H
-
