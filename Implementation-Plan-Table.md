@@ -45,7 +45,7 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 5.5	 | Retire MyProxyCA service (replaced by Online CA service) | 0 | Not Started | 10/2016 | 10/2016 | | M | 
 5.6	 | Implement and Integrate OpenID Connect into ESGF | 0 | Not Started | 09/2016 | 12/2016 |  | M | 
 5.7	 | Retire OpenID 2.0 service | 0 | Not Started | N/A | 03/2017 | | H | 
-5.8	 | Implement Attribute (role) registration web service interface – may require reprioritization | 0 | Not Started | 	01/2017 | 03/2017 |  | H | 
+5.8	 | Implement Attribute (role) registration web service interface | 0 | Not Started – may require reprioritization | 	01/2017 | 03/2017 |  | H | 
 5.9	 | Implement support for sign-in using other federation identities, e.g., InCommon and ESA identity federation | 0 | 	Not Started | 02/2017 | 06/2017 |  | L | 
 5.10	 | Evaluate Assent for use with ESGF—enables integration of Eduroam with Single sign-on | 0 | Not Started | 	06/2017 | 09/2017 |  | L | 
 6	 | **Compute Working Team**
