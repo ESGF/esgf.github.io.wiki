@@ -8,12 +8,13 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 1.5	 | Integrate with computing analysis and visualization UI | 0 | Not Started | NA | 12/2019 |  | H
 2	 | **Metadata and Search Working Team**
 2.1	 | Policy for index nodes | 10 | On Schedule | 01/2016 | 05/2016 |  | H | 
-2.2 	 | Automatic metadata updates | 90 | Almost Done | 01/2016 | 05/2016 |  | H | 
+2.2 	 | Atomic metadata updates | 90 | Almost Done | 01/2016 | 05/2016 |  | H | 
 2.3	 | Tag data with multiple activities | 50 | On Schedule | 03/2016 | 06/2016 |  | H
 2.4	 | Enforce controlled vocabularies | 10 | Started | 02/2016 | 12/2016 |  | H | 
-2.5	 | Support other data types | 0 | Not Started | NA | 12/2017 |  | M | 
-2.6	 | Solr cloud architecture | 50 | Ahead of Schedule | 01/2016 | 12/2017 |  | H | 
-2.7	 | Search by location and time | 0 | Not Started | NA | 12/2017 |  | M
+2.5	 | Transition harvesting to new Thredds API | 0 | Not Started | NA | 08/2016 |  | H | 
+2.6	 | Support other data types | 0 | Not Started | NA | 12/2017 |  | M | 
+2.7	 | Solr cloud architecture | 50 | Ahead of Schedule | 01/2016 | 12/2017 |  | H | 
+2.8	 | Search by location and time | 0 | Not Started | NA | 12/2017 |  | M
 3	 | **Publication Working Team**
 3.1	 | Recommend changes to publisher tool | 50 | On Schedule | 01/2016 | 12/2017 |  | M | 
 3.2	 | Test suite | 75 | On Schedule | 11/2015 | 06/2016 |  | L | 
