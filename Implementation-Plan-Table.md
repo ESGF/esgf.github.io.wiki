@@ -1,14 +1,14 @@
 Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actual Date Completed | Priority | Milestone
 ---      | --- | --- | --- | --- | --- | --- | --- | ---
 1        | **CoG User Interface Working Team**
-1.1      | Support CoG deployments | 50 | On Schedule | 01/2016 | 12/2016 | | H | 
-1.2	 | CoG with Globus API	| 90 | Almost Done | 02/2016 | 06/2016 | | H | 
+1.1      | Support CoG deployments | 100 | Completed | 01/2016 | 12/2016 | | H | 
+1.2	 | CoG with Globus API	| 80 | On Schedule | 02/2016 | 06/2016 | | H | 
 1.3	 | Improve speed and responsiveness | 0	| Not Started | NA | 12/2016| |	M | 
 1.4	 | Multiple virtual organizations | 0 | Not Started | NA | 12/2017 | | H |
 1.5	 | Integrate with computing analysis and visualization UI | 0 | Not Started | NA | 12/2019 |  | H
 2	 | **Metadata and Search Working Team**
-2.1	 | Policy for index nodes | 10 | On Schedule | 01/2016 | 05/2016 |  | H | 
-2.2 	 | Atomic metadata updates | 90 | Almost Done | 01/2016 | 05/2016 |  | H | 
+2.1	 | Policy for index nodes | 50 | On Schedule | 01/2016 | 05/2016 |  | H | 
+2.2 	 | Atomic metadata updates | 100 | Completed | 01/2016 | 05/2016 |  | H | 
 2.3	 | Enforce controlled vocabularies | 10 | Started | 02/2016 | 12/2016 |  | H | 
 2.4	 | Transition harvesting to new Thredds API | 0 | Not Started | NA | 08/2016 |  | H | 
 2.5	 | Tag data with multiple activities | 0 | Not Started | NA | 08/2016 |  | H
