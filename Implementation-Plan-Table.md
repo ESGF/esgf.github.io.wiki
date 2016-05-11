@@ -115,7 +115,7 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 14.2	 | Refactor and reorganize documentation, splitting into user-, administrator-, and developer-centric hubs | 0 | Not Started | N/A | 11/2016 |  | M | 
 14.3	 | Coordinate with SWT to refactor and reorganize wiki | 0 | Not Started | N/A | 12/2016 |  | M | 
 15	 | **Replication and Versioning Working Team**
-15.1	 | PID service performance and reliability tests | 30 | On Schedule | 03/2016 | 04/2016 |  | M | 
+15.1	 | PID service performance and reliability tests | 100 | Completed | 03/2016 | 04/2016 |  | M | 
 15.2	 | Install and test Synda installations at DTNs of core sites | 5 | Started | 03/2016 | 06/2016 |  | M | 
 15.3	 | Initial deployment of PID infrastructure components and publication workflow tests at multiple sites | 0 | Not Started | 05/2016 | 10/2016 |  | H | 
 15.4	 | Integrate and test Synda with Globus at core sites | 0 | Not Started | N/A | 07/2016	 |  | M | 
