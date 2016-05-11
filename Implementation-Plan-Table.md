@@ -19,7 +19,7 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 3.1	 | Recommend changes to publisher tool | 50 | On Schedule | 01/2016 | 12/2017 |  | M | 
 3.2	 | Test suite | 75 | On Schedule | 11/2015 | 06/2016 |  | L | 
 3.3	 | New esgscan_directory | 75 | On Schedule | 01/2016 | 06/2016 |  | L | 
-3.4	 | Drs_lite | 0 | Not Started | 04/2016 | 06/2016 |  | L | 
+3.4	 | Drs_lite | 0 | Started | 04/2016 | 06/2016 |  | L | 
 3.5	 | Support TDS new feature | 0 | Not Started | 07/2016 | 09/2016 |  | L | 
 3.6	 | Multiple facet values | 75 | Ahead of Schedule | 02/2016 | 06/2016 |  | M | 
 3.7	 | CV integration/CMOR checker | 0 | Not Started | 04/2016 | 06/2016 |  | H | 
@@ -57,9 +57,9 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 6.5	 | Update to use cases  | 0 | Not Started | 04/2016 | 10/2016 | | M | 
 6.6	 | Deploy second proof of concept at GSFC | 40 | On Schedule | 01/2016 | 12/2016 | | M | 
 7	 | **Quality Control Working Team**
-7.1	 | Errata Service: Fix errata concept (WIP paper) | 0 | Not Started | 04/2016 | 05/2016 | | H | 
+7.1	 | Errata Service: Fix errata concept (WIP paper) | 100 | On schedule | 04/2016 | 05/2016 | | H | 
 7.2	 | Citation Service: Create development-operational instances | 100 | Completed | 04/2016 | 05/2016 | | M | 
-7.3	 | Errata Service: Fix issue information design + registration test on remote issue tracker and Handle Service + Django errata module development | 0 | Not Started | 05/2016 | 06/2016 |  | M | 
+7.3	 | Errata Service: Fix issue information design + registration test on remote issue tracker and Handle Service + Django errata module development | 60 | Started | 05/2016 | 06/2016 |  | M | 
 7.4	 | Citation Service: APEX GUI availability for modeling centers; integrate citation information in ESGF CoG; finalize citation landing page design and content | 80 | On Schedule | 05/2016 | 06/2016 |  | M | 
 7.5	 | Errata Service: Register operable issues + integrate CoG errata module | 0 | Not Started | 06/2016 | 09/2016 |  | 		M | 
 7.6	 | Citation Service: Add functionality to citation service (early citation is operational) | 20 | Started | 	06/2016 | 09/2016 |  | L | 
