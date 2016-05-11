@@ -62,7 +62,7 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 7.3	 | Errata Service: Fix issue information design + registration test on remote issue tracker and Handle Service + Django errata module development | 0 | Not Started | 05/2016 | 06/2016 |  | M | 
 7.4	 | Citation Service: APEX GUI availability for modeling centers; integrate citation information in ESGF CoG; finalize citation landing page design and content | 80 | On Schedule | 05/2016 | 06/2016 |  | M | 
 7.5	 | Errata Service: Register operable issues + integrate CoG errata module | 0 | Not Started | 06/2016 | 09/2016 |  | 		M | 
-7.6	 | Citation Service: Add functionality to citation service (early citation is operational) | 20 | Not Started | 	06/2016 | 09/2016 |  | L | 
+7.6	 | Citation Service: Add functionality to citation service (early citation is operational) | 20 | Started | 	06/2016 | 09/2016 |  | L | 
 7.7	 | Draft on recommendations for the integration of external information into ESGF | 0 | Not Started | 06/2016 | 	09/2016 |  | L | 
 7.8	 | Errata Service: full operability | 0 | Not Started | 09/2016 | 12/2016 |  | M | 
 7.9	 | Citation Service: Integrate citation into LTA/IPCC-DDC and DataCite DOI process | 0 | Not Started | 09/2016 | 	12/2016	 |  | M | 
