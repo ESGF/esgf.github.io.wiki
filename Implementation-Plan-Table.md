@@ -125,4 +125,6 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 15.8	 | Complete initial integration of replica publication at core sites to the Synda-based replication workflow | 0 | Not Started | N/A | 11/2016 |  | M | 
 15.9	 | Integrate replication and versioning with PID infrastructure as part of ESGF CMIP6 publication workflow | 0 | Not Started | 11/2016 |  |  | M | 
 16	 | **Provenance Capture Working Team**
-16.1	 | Under development | 0 | Not Started | N/A | N/A |  | H | 
+16.1	 | Develop different language bindings for ProvEn Client API  | 0 | Not Started | N/A | 08/2016 |  | M | 
+16.2     | Requirement gathering for capturing existing sources of provenance information | 0 | Started | 04/2016 | 06/2016| | H |
+16.3     | Performance reporting User Interface | 0 | Not Started | 05/2016 | 07/2016 | | L |
