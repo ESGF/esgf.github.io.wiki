@@ -20,11 +20,11 @@ Task No. | Task | % Complete | Status | Day Started | Day to be Completed | Actu
 3.2	 | Test suite | 75 | On Schedule | 11/2015 | 06/2016 |  | L | 
 3.3	 | New esgscan_directory | 75 | On Schedule | 01/2016 | 06/2016 |  | L | 
 3.4	 | Drs_lite | 0 | Started | 04/2016 | 06/2016 |  | L | 
-3.5	 | Support TDS new feature | 0 | Not Started | 07/2016 | 09/2016 |  | L | 
+3.5	 | Support TDS new feature | 0 | Not Started |  NA | NA |  | L | 
 3.6	 | Multiple facet values | 75 | Ahead of Schedule | 02/2016 | 06/2016 |  | M | 
 3.7	 | CV integration/CMOR checker | 0 | Not Started | 04/2016 | 06/2016 |  | H | 
-3.8	 | Support for new data services | 75 | Almost Done | 01/2016 | 05/2016 |  | M | 
-3.9	 | Best practices document | 10 | Started | 04/2016 | 04/2016 |  | L | 
+3.8	 | Support for new data services | 95 | Almost done | 01/2016 | 05/2016 |  | M | 
+3.9	 | Best practices document | 90 | Almost done | 04/2016 | 04/2016 |  | L | 
 3.10	 | Ingest Service developed and integrated with installer |  80 | On Schedule  |  | 7/2016 |  | M | 
 3.11	 | Update Ingest Service to replace publisher tool | 0 | Not Started | N/A | 12/17 |  | L | 
 4	 | **Node Manager Working Team**
