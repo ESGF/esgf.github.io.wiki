@@ -1,4 +1,12 @@
 Site | hostname | Administrator | contact email | Is IdP?
 ---- | ---- | ---- | ---- | ---- 
 LLNL | pcmdi.llnl.gov | Sasha Ames | ames4@llnl.gov | Y
-JPL | 
+JPL | esgf-node.jpl.nasa.gov
+CEDA | esgf-index1.ceda.ac.uk 
+    | 
+DKRZ | 
+LIU | pchengi@nsc.liu.se
+IPSL |
+NCI |
+GFDL |
+ORNL | 
