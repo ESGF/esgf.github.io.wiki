@@ -1,5 +1,5 @@
-Site | hostname | Administrator | contact email | Is IdP?
----- | ---- | ---- | ---- | ---- 
+Site | hostname | Administrator | contact email | Is IdP? |
+---- | ---- | ---- | ---- | ---- |
 LLNL | pcmdi.llnl.gov | Sasha Ames | ames4@llnl.gov | Y
 JPL  | esgf-node.jpl.nasa.gov | Luca Cinquini | Luca.Cinquini@jpl.nasa.gov | Y
 CEDA | esgf-index1.ceda.ac.uk | Alan Iwi | alan.iwi@stfc.ac.uk | N
