@@ -1,4 +1,7 @@
 
+# The ESGF FAQ Page has moved to https://www.earthsystemcog.org/projects/cog/tutorials_web
+
+
 | Wiki Reorganisation |
 |:-------------------:|
 | This page has been classified for reorganisation.  It has been given the category **REVISE**. |
@@ -73,4 +76,3 @@ installer/HOWTO) (from the [ installation page
 Other Resources:
 
   1. [ ESGF Main Site ](http://esgf.org)
-
