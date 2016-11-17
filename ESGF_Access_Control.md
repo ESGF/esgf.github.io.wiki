@@ -23,17 +23,19 @@ people, follow the steps below:
 
   * Create a new user group in the database, for example named _ Area_51 _ . You can either do so by logging in as rootAdmin in the web front end (recommended), using the esgf shell CLI interface _ (esgf-sh) _ or by issuing SQL statements directly to your database (not recommended!). All access control groups within ESGF are _ exported _ by the P2P node manager from the individual databases to the common federation registry, and are written on each node into the local file  /esg/config/esgf_ats.xml  . After creating your new group, you can verify that (within a few minutes) the group shows up in this file, together with an attribute service and a registration service endpoint. For example, the entry for the _ Area_51 _ group will look something like: 
     
-    
+```    
     <attribute type="Area_51"
                description="Secret Base Group"
                attributeService="https://<your data node here>/esgf-security/saml/soap/secure/attributeService.htm"
                registrationService="https://<your data node here>/esgf-security/secure/registrationService.htm" />
+```
 
   * You must edit the file  /esg/config/esgf_policies_local.xml  to contain the following instructions, which will grant download privileges (aka _ Read _ ) to members of the _ Area_51 _ group with role=user (the default), and publishing privileges (aka _ Write _ ) to members of the same group that are granted the special role=publisher. 
     
-    
+```   
       <policy resource=".*projectX.*" attribute_type="Area_51" attribute_value="user" action="Read"/>
       <policy resource=".*projectX.*" attribute_type="Area_51" attribute_value="publisher" action="Write"/>
+```
 
   * Note that there is a difference in vocabulary between the user administration context and the policy/registry (attribute) context. More specifically here is the lexicon mapping: 
     * "group" => "attribute_type" 
@@ -50,17 +52,19 @@ people, follow the steps below:
 
   * If a resource matches one or more statements in the file _ esgf_policies_local.xml _ and _ esgf_policies_common.xml _ , authorization will be granted if the user is granted either set of privileges. For example, the following two statements: 
     
-    
+```    
       <policy resource=".*projectX.*" attribute_type="Area_51" attribute_value="user" action="Read"/>
       <policy resource=".*projectX.*" attribute_type="UsGov" attribute_value="user" action="Read"/>
+```
 
 will grant reading privileges to the projectX resources to members of the _
 Area_51 _ group, and members of the _ UsGov _ group.
 
   * The special group _ ANY _ can be used to allow unrestricted access to all users, independently of role. For example, the following statement: 
     
-    
+```    
     <policy resource=".*test.*" attribute_type="ANY" attribute_value="" action="Read"/>
+```
 
   * allows all test resources to be read by all, with no restrictions. Note that _ ANY _ is a special group, and does not need to be contained in the esgf_policies_local.xml 
 
