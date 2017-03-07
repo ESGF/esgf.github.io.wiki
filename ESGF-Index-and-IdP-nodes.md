@@ -9,7 +9,6 @@ LIU  | esg-dn1.nsc.liu.se | Prashanth Dwarakanath | pchengi@nsc.liu.se | Y
 IPSL | esgf-node.ipsl.upmc.fr | Nicolas Carenton | ncarenton@ipsl.jussieu.fr | Y
 NCI  | esgf.nci.org.au | Claire Trenham | claire.trenham@anu.edu.au | Y
 GFDL | esgdata.gfdl.noaa.gov | Hans Vahlenkamp | hans.vahlenkamp@noaa.gov | Y
-ORNL | esg.ccs.ornl.gov | John Harney | harneyjf@ornl.gov | Y
 GSFC | esgf.nccs.nasa.gov | Zed Pobre | | N
 PIK  | esg.pik-potsdam.de | Matthias Büchner | buechner@pik-potsdam.de | N
 * - Idp only
