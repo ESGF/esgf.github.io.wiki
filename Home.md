@@ -4,7 +4,7 @@
 | We are reorganising this wiki to make it easier to navigate and update the content, removing incorrect and out of date information. All pages tagged for reorganisation should have a banner at the top like this one. |
 
 
-####Welcome to the ESGF wiki!
+#### Welcome to the ESGF wiki!
 The purpose of this wiki is to provide a workspace for people involved in
 ESGF.org to share information and collaborate. 
 
@@ -16,12 +16,14 @@ ESGF.org to share information and collaborate.
   *  [ ESGF Functionality ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Functionality)  : summary listing of the current functionality supported by the ESGF system. 
 
   *  [ ESGF Architecture ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Architecture)  : high-level description of the system architecture. 
+  *  ESGF Node Manager 
 
-    * ESGF Node Manager 
-      * [ Registry Component ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Registry)
+  * [ Registry Component ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Registry)
 
     * ESGF Security 
-      * Identity Provider 
+
+    * Identity Provider 
+
       * [ Registration Service ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Registration_Service)
 
       * [ Attribute Service ](https://github.com/ESGF/esgf.github.io/wiki/ESGF_Attribute_Service)
